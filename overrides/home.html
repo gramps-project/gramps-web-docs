@@ -173,6 +173,21 @@
     font-weight: 600;
   }
 
+  /* Marks English blog content on the pages of the other languages */
+  .lang-tag {
+    flex-shrink: 0;
+    display: inline-block;
+    padding: 0 4px;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 15px;
+    letter-spacing: 0.04em;
+    opacity: 0.7;
+    vertical-align: 2px;
+  }
+
   .hero-news .label {
     overflow: hidden;
     text-overflow: ellipsis;
@@ -294,9 +309,10 @@
       </div>
       <div class="hero-text">
         {% if latest_posts and latest_posts[0].recent %}
-        <a class="hero-news" href="{{ base_url }}/{{ latest_posts[0].url }}">
+        <a class="hero-news" href="{{ base_url }}/{{ latest_posts[0].url }}" hreflang="en">
           <span class="badge">{{ news.new }}</span>
-          <span class="label">{{ latest_posts[0].title }}</span>
+          <span class="label" lang="en">{{ latest_posts[0].title }}</span>
+          {% if lang != 'en' %}<span class="lang-tag" lang="en" title="English">EN</span>{% endif %}
         </a>
         {% endif %}
         <h1>{{ config.site_name }}</h1>
@@ -343,8 +359,8 @@
         {% for post in latest_posts %}
         <li>
           <span class="date">{{ post.date }}</span>
-          <a class="post-title" href="{{ base_url }}/{{ post.url }}">{{ post.title }}</a>
-          {% if post.description %}
+          <a class="post-title" href="{{ base_url }}/{{ post.url }}" hreflang="en" lang="en">{{ post.title }}{% if lang != 'en' %} <span class="lang-tag" title="English">EN</span>{% endif %}</a>
+          {% if post.description and lang == 'en' %}
           <span class="post-description">{{ post.description }}</span>
           {% endif %}
         </li>
