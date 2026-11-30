@@ -7,9 +7,13 @@ import json
 import yaml
 import re
 import logging
+from datetime import datetime
+import posixpath
 from pathlib import Path
 
+from babel.dates import format_date
 from mkdocs.plugins import event_priority
+from mkdocs.structure.files import InclusionLevel
 
 log = logging.getLogger(f"mkdocs.plugins.hooks")
 
@@ -38,9 +42,61 @@ def load_translations(translation_file):
 
 
 def on_env(env, config, files, **kwargs):
-    """MkDocs hook to inject translations into home.html environment."""
+    """MkDocs hook to inject translations and the latest blog posts into home.html."""
     env.globals['home_translations'] = load_translations('home.translations.yml')
+    env.globals['latest_posts'] = latest_blog_posts(config)
     return env
+
+
+def latest_blog_posts(config, count=3):
+    """Return title, URL, date and description of the newest blog posts."""
+    blog = config.plugins.get("material/blog")
+    if blog is None or not blog.config.enabled or not hasattr(blog, "blog"):
+        return []
+    locale = config.theme.get("language") or "en"
+    posts = []
+    for post in blog.blog.posts[:count]:
+        title = next(
+            (line[2:].strip() for line in post.markdown.splitlines() if line.startswith("# ")),
+            post.meta.get("title", ""),
+        )
+        created = post.config.date.created
+        try:
+            date = format_date(created, format="long", locale=locale)
+        except Exception:
+            date = created.date().isoformat()
+        posts.append({
+            "title": title,
+            "url": post.file.url,
+            "date": date,
+            "description": post.meta.get("description", ""),
+            "recent": (datetime.now(created.tzinfo) - created).days <= 60,
+        })
+    return posts
+
+
+@event_priority(-150)
+def on_files(files, config, **kwargs):
+    """
+    Let the blog plugin resolve its posts again after mkdocs-static-i18n.
+
+    Both plugins handle on_files, the blog plugin (priority -50) before the
+    i18n plugin (priority -100). The i18n plugin replaces every File object,
+    so the posts the blog plugin resolved are no longer part of the build.
+    Running the blog plugin's on_files again resolves them from the new files.
+    The copies keep the temporary exclusion the blog plugin gave the posts, so
+    it is reverted first, as the blog plugin only looks at included pages.
+    """
+    blog = config.plugins.get("material/blog")
+    if blog is None or not blog.config.enabled:
+        return files
+    posts_dir = posixpath.normpath(
+        blog.config.post_dir.format(blog=blog.config.blog_dir)
+    )
+    for file in files:
+        if file.is_documentation_page() and file.src_uri.startswith(posts_dir + "/"):
+            file.inclusion = InclusionLevel.UNDEFINED
+    return blog.on_files(files, config=config) or files
 
 
 def on_page_context(context, page, config, nav, **kwargs):
@@ -59,7 +115,14 @@ def on_page_context(context, page, config, nav, **kwargs):
         
         if original_url != new_url:
             page.edit_url = new_url
-    
+
+    # The blog is English only. Its copies in the other language builds point
+    # search engines to the English original.
+    if page and page.canonical_url:
+        page.canonical_url = re.sub(
+            r"/[a-z]{2}/blog/", "/blog/", page.canonical_url, count=1
+        )
+
     return context
 
 

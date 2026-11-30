@@ -8,6 +8,12 @@ plugins:
           name: English
           default: true
           build: true
+  - blog:
+      blog_dir: blog
+      post_url_format: "{date}/{slug}"
+      post_readtime: false
+      archive: false
+      categories: false
   - search
   - glightbox:
       manual: false

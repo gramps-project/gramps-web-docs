@@ -23,8 +23,10 @@ python -m pip install -r requirements.txt
 Then, you can serve the documentation and open it in the browser with:
 
 ```bash
-mkdocs serve -a localhost:8211 -o
+mkdocs serve -a localhost:8211 -o --livereload
 ```
+
+The `--livereload` flag is needed with Click 8.2.2 or newer, which otherwise turns off reloading when files change.
 
 ## Contributing
 

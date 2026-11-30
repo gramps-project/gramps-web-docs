@@ -2,6 +2,7 @@ nav:
   - Home: index.md
   - Features:
       - features/index.md
+  - Blog: blog/index.md
   - Install/Setup:
       - Getting Started: install_setup/setup.md
       - Try out locally: install_setup/quickstart.md
@@ -510,6 +511,7 @@ plugins:
             Translation: 翻译
             Contribute: 贡献
             Get Help: 获取帮助
+            Blog: 博客
         - locale: vi
           name: Tiếng Việt
           build: true
@@ -777,6 +779,7 @@ plugins:
             Translation: Перевод
             Contribute: Внести вклад
             Get Help: Получить помощь
+            Blog: Блог
         - locale: pt
           name: Português
           build: true
@@ -955,6 +958,7 @@ plugins:
             Translation: 翻訳
             Contribute: 貢献
             Get Help: ヘルプを取得
+            Blog: ブログ
         - locale: da
           name: Dansk
           build: true
@@ -1133,6 +1137,7 @@ plugins:
             Translation: Käännös
             Contribute: Osallistu
             Get Help: Pyydä apua
+            Blog: Blogi
         - locale: it
           name: Italiano
           build: true
@@ -1311,6 +1316,13 @@ plugins:
             Translation: Переклад
             Contribute: Внесок
             Get Help: Отримати допомогу
+            Blog: Блог
+  - blog:
+      blog_dir: blog
+      post_url_format: "{date}/{slug}"
+      post_readtime: false
+      archive: false
+      categories: false
   - search
   - glightbox:
       manual: false # optional lightboxing.  Requires HTML in markdown.

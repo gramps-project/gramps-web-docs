@@ -298,3 +298,105 @@ learn_more:
     development:
       title: "Документація для розробників"
       description: "Зануртеся в кодову базу, документацію API та технічні деталі для розширення Gramps Web."
+
+news:
+  en:
+    title: "What's new"
+    all_posts: "All posts"
+    new: "New"
+  de:
+    title: "Neuigkeiten"
+    all_posts: "Alle Beiträge"
+    new: "Neu"
+  fr:
+    title: "Nouveautés"
+    all_posts: "Tous les articles"
+    new: "Nouveau"
+  es:
+    title: "Novedades"
+    all_posts: "Todas las entradas"
+    new: "Nuevo"
+  zh:
+    title: "最新动态"
+    all_posts: "全部文章"
+    new: "新"
+  vi:
+    title: "Có gì mới"
+    all_posts: "Tất cả bài viết"
+    new: "Mới"
+  tr:
+    title: "Yenilikler"
+    all_posts: "Tüm yazılar"
+    new: "Yeni"
+  ru:
+    title: "Что нового"
+    all_posts: "Все записи"
+    new: "Новое"
+  pt:
+    title: "Novidades"
+    all_posts: "Todas as publicações"
+    new: "Novo"
+  ja:
+    title: "新着情報"
+    all_posts: "すべての記事"
+    new: "新着"
+  da:
+    title: "Nyheder"
+    all_posts: "Alle indlæg"
+    new: "Nyt"
+  fi:
+    title: "Uutta"
+    all_posts: "Kaikki kirjoitukset"
+    new: "Uusi"
+  it:
+    title: "Novità"
+    all_posts: "Tutti gli articoli"
+    new: "Nuovo"
+  uk:
+    title: "Що нового"
+    all_posts: "Усі дописи"
+    new: "Нове"
+
+help:
+  en:
+    title: "Get help"
+    description: "Ask questions in the forum or report a problem."
+  de:
+    title: "Hilfe erhalten"
+    description: "Stell Fragen im Forum oder melde ein Problem."
+  fr:
+    title: "Obtenir de l'aide"
+    description: "Posez vos questions sur le forum ou signalez un problème."
+  es:
+    title: "Obtener ayuda"
+    description: "Haga preguntas en el foro o informe de un problema."
+  zh:
+    title: "获取帮助"
+    description: "在论坛提问或报告问题。"
+  vi:
+    title: "Nhận trợ giúp"
+    description: "Đặt câu hỏi trên diễn đàn hoặc báo cáo sự cố."
+  tr:
+    title: "Yardım Al"
+    description: "Forumda soru sorun veya bir sorunu bildirin."
+  ru:
+    title: "Получить помощь"
+    description: "Задайте вопрос на форуме или сообщите о проблеме."
+  pt:
+    title: "Obter ajuda"
+    description: "Faça perguntas no fórum ou relate um problema."
+  ja:
+    title: "ヘルプを取得"
+    description: "フォーラムで質問したり、問題を報告したりできます。"
+  da:
+    title: "Få hjælp"
+    description: "Stil spørgsmål i forummet, eller rapportér et problem."
+  fi:
+    title: "Pyydä apua"
+    description: "Kysy foorumilla tai ilmoita ongelmasta."
+  it:
+    title: "Ottieni aiuto"
+    description: "Fai domande nel forum o segnala un problema."
+  uk:
+    title: "Отримати допомогу"
+    description: "Поставте запитання на форумі або повідомте про проблему."

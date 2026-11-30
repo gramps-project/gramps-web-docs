@@ -29,6 +29,9 @@ For a faster English-only preview you can use the dev config: `mkdocs serve -f m
   `docs/en/`** by `translate.py` (OpenAI GPT-4o-mini), run by maintainers. **Do not hand-edit the
   translated files** — your changes will be overwritten, and editing them creates drift. Only ever
   add or change content under `docs/en/`.
+- The one exception is the **blog** in `docs/blog/`. It is English only and not translated, which is
+  why it lives outside `docs/en/`. Posts go in `docs/blog/posts/` with a `date` in the front matter,
+  and link to docs pages through `../../en/…`.
 
 ## Adding or editing a page
 
