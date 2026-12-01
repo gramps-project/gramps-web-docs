@@ -17,7 +17,7 @@ The following option keys exist.
 Key |Type | Description 
 ----|-----|-----------
 `hideDNALink` | boolean | If true, hide the DNA link on the navigation bar.
-`hideRegisterLink` | boolean | If true, hide the registration link on the login page. This should be used for multi-tree deployments.
+`hideRegisterLink` | boolean | If true, hide the registration link on the login page. This should be used for multi-tree deployments. It only hides the link; to disallow registration, set `REGISTRATION_DISABLED` in the [server configuration](../configuration/), which since Gramps Web API 3.26 also hides the link.
 `loginRedirect` | string | URL to redirect to when not logged in and navigating to any page other than "login" or "register"
 `mapBaseStyleLight` | string | MapLibre style URL for the base map in light theme (default: `https://tiles.openfreemap.org/styles/liberty`)
 `mapBaseStyleDark` | string | MapLibre style URL for the base map in dark theme (default: `https://tiles.openfreemap.org/styles/dark`)
