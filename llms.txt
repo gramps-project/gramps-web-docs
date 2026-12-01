@@ -119,4 +119,6 @@ Where to get help with Gramps Web.
 
 ## Optional
 
-- [November 2026: a fresh look, an AI assistant that edits your tree, and more](https://www.grampsweb.org/blog/2026/11/18/gramps-web-november-2026.md): A refreshed look, an AI assistant that can edit your tree, easier editing, and a server that needs a third of the memory.
+Blog posts: news about past releases. They may be outdated – the documentation pages above describe the current version.
+
+- [November 2026: a fresh look, an AI assistant that edits your tree, and more](https://www.grampsweb.org/blog/2026/11/18/gramps-web-november-2026.md) (2026-11-18): A refreshed look, an AI assistant that can edit your tree, easier editing, and a server that needs a third of the memory.
