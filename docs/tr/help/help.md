@@ -1,42 +1,48 @@
 ---
 title: Yardım Alın
-description: Gramps Web hakkında sorularınızı nerede soracağınız, sorunları nasıl bildireceğiniz ve yeni özellikleri nasıl önereceğiniz.
+description: Gramps Web hakkında soruların nerede sorulacağı, yapay zekâ asistanlarından nasıl daha iyi yanıtlar alınacağı, sorunların nasıl bildirileceği ve yeni özelliklerin nasıl önerileceği.
 ---
 
-Gramps Web'i kullanırken sorunlarla karşılaşırsanız veya yardıma ihtiyacınız olursa lütfen aşağıdaki seçeneklerden birini tercih edin.
+Gramps Web ile ilgili sorunlarla karşılaşırsanız veya yardıma ihtiyaç duyarsanız lütfen aşağıdaki seçeneklerden birini tercih edin.
 
 <a class="gw-button" href="https://gramps.discourse.group/c/gramps-web/">Forum</a>
-<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Arka uç sorunları</a>
-<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Ön yüz sorunları</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Backend sorunları</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Frontend sorunları</a>
 
-Öncelikle nereye başvurmanız gerektiğine ilişkin bazı yönlendirmeleri aşağıda bulabilirsiniz.
+Öncelikle nereye başvurmanız gerektiğine ilişkin bazı yönergeleri aşağıda bulabilirsiniz.
 
 ## Soru sorma
 
-Resmî Gramps Discourse forumunda [Gramps Web için ayrı bir kategori](https://gramps.discourse.group/c/gramps-web/) bulunmaktadır. Gramps Web hakkında sahip olabileceğiniz her türlü soruyu, örneğin aşağıdaki konularda sormak için lütfen bu kategoriyi kullanın:
+Resmî Gramps Discourse forumunda [Gramps Web için ayrı bir kategori](https://gramps.discourse.group/c/gramps-web/) bulunmaktadır. Gramps Web hakkında sahip olduğunuz soruları sormak için bu kategoriyi kullanın; örneğin:
 
-- Gramps Web'in kullanımıyla ilgili sorular
-- Gramps Web'in yapılandırılmasıyla ilgili sorular
+- Gramps Web kullanımıyla ilgili sorular
+- Gramps Web yapılandırmasıyla ilgili sorular
 - Gramps Web dağıtımıyla ilgili sorun giderme
-- Gramps Web'i geliştirmeye yönelik fikirler
+- Gramps Web ile ilgili iyileştirme fikirleri
 - ...
+
+## Yapay zekâ asistanına sorma
+
+ChatGPT veya Claude gibi genel yapay zekâ asistanları genellikle Gramps Web hakkında çok az bilgiye sahiptir.
+Daha iyi yanıtlar almak için sorunuzla birlikte asistana [https://www.grampsweb.org/llms.txt](https://www.grampsweb.org/llms.txt) bağlantısını verin: Bu bağlantı, bu belgelerdeki tüm sayfaları listeler; böylece asistan ihtiyaç duyduğu sayfaları okuyabilir.
+Yanıtlar yine de hatalı olabilir; bu nedenle yanıtları belgelerle karşılaştırarak kontrol edin.
 
 ## Sorun bildirme
 
 Gramps Web'de bir hata olduğuna inandığınız bir sorunla karşılaşırsanız lütfen bunu GitHub üzerinden bildirin.
 
-Gramps Web'de kullanılan kod için biri kullanıcı arayüzüne (&ldquo;ön yüz&rdquo;), diğeri sunucu koduna (&ldquo;arka uç&rdquo;) yönelik olmak üzere iki ayrı GitHub deposu bulunmaktadır:
+Gramps Web'de kullanılan kod için iki ayrı GitHub deposu bulunmaktadır: biri kullanıcı arayüzü (&ldquo;frontend&rdquo;), diğeri sunucu kodu (&ldquo;backend&rdquo;) içindir:
 
-- [Ön yüz sorunları](https://github.com/gramps-project/gramps-web/issues)
-- [Arka uç sorunları](https://github.com/gramps-project/gramps-web-api/issues)
+- [Frontend sorunları](https://github.com/gramps-project/gramps-web/issues)
+- [Backend sorunları](https://github.com/gramps-project/gramps-web-api/issues)
 
 
-Bir sorunu nereye bildirmeniz gerektiğinden emin değilseniz endişelenmeyin; iki seçenekten birini seçmeniz yeterlidir &ndash; gerekirse bakımcılar sorunu aktarabilir.
+Bir sorunun nereye gönderileceğinden emin değilseniz endişelenmeyin; iki seçenekten birini seçmeniz yeterlidir &ndash; gerektiğinde bakımcılar sorunu doğru yere aktarabilir.
 
 Her iki durumda da lütfen bildiriminize her zaman aşağıdaki bilgileri ekleyin:
 
-- Kurulumunuzla ilgili ayrıntılar (ör. hassas değerleri çıkarılmış bir docker-compose dosyası veya Grampshub gibi barındırılan bir sürüm ya da DigitalOcean gibi önceden yapılandırılmış bir imaj kullanıp kullanmadığınız)
-- Sürüm bilgileri. Bu bilgileri edinmek için Gramps Web'de Ayarlar sayfasındaki "Sistem bilgileri" sekmesine gidin ve kutudaki değerleri kopyalayıp yapıştırın. Değerler aşağıdakine benzer görünmelidir:
+- Kurulumunuzla ilgili ayrıntılar (ör. hassas değerleri çıkarılmış bir docker-compose dosyası veya Grampshub gibi barındırılan bir sürümü ya da DigitalOcean gibi önceden yapılandırılmış bir imajı kullanıp kullanmadığınız)
+- Sürüm bilgileri. Bu bilgileri almak için Gramps Web'de Ayarlar sayfasındaki "Sistem bilgileri" sekmesine gidin ve kutudaki değerleri kopyalayıp yapıştırın. Değerler aşağıdakine benzer görünmelidir:
 
 ```
 Gramps 5.1.6
@@ -47,8 +53,8 @@ multi-tree: false
 task queue: true
 ```
 
-## Geliştirme önerme
+## İyileştirme önerme
 
-Gelecekteki geliştirmelerle ilgili genel fikir ve tartışmalar için [forumda](https://gramps.discourse.group/c/gramps-web/) bir tartışma başlatabilirsiniz. Belirli bir özelliğin hâlihazırda planlanıp planlanmadığını veya üzerinde çalışılıp çalışılmadığını görmek için sorun sayfalarını da (yukarıdaki bağlantılara bakın) incelemek isteyebilirsiniz.
+Gelecekteki iyileştirmelerle ilgili genel fikir ve tartışmalar için [forumda](https://gramps.discourse.group/c/gramps-web/) bir tartışma başlatabilirsiniz. Ayrıca belirli bir özelliğin zaten planlanıp planlanmadığını veya üzerinde çalışılıp çalışılmadığını görmek için sorun sayfalarını (yukarıdaki bağlantılara bakın) incelemek isteyebilirsiniz.
 
-Kapsamı sınırlı olan belirli geliştirmeler için uygun ön yüz veya arka uç GitHub deposunda bir özellik isteğiyle doğrudan sorun kaydı oluşturabilirsiniz.
+Kapsamı sınırlı, belirli iyileştirmeler için uygun frontend veya backend Github deposunda doğrudan bir özellik isteği sorunu açabilirsiniz.
