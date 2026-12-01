@@ -115,7 +115,7 @@ How to help the Gramps Web project.
 
 Where to get help with Gramps Web.
 
-- [Get Help](https://www.grampsweb.org/help/help.md): Where to ask questions about Gramps Web, how to report problems and how to suggest new features.
+- [Get Help](https://www.grampsweb.org/help/help.md): Where to ask questions about Gramps Web, how to get better answers from AI assistants, how to report problems and how to suggest new features.
 
 ## Optional
 

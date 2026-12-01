@@ -4568,7 +4568,7 @@ If you have experience with developing with Python and GTK, contribute to the im
 
 URL: https://www.grampsweb.org/help/help/
 
-> Where to ask questions about Gramps Web, how to report problems and how to suggest new features.
+> Where to ask questions about Gramps Web, how to get better answers from AI assistants, how to report problems and how to suggest new features.
 
 If you run into issues or need help with Gramps Web, please pick one of the following options.
 
@@ -4587,6 +4587,12 @@ The official Gramps Discourse forum has a [separate category for Gramps Web](htt
 - Troubleshooting a deployment of Gramps Web
 - Ideas about improvements to Gramps Web
 - ...
+
+## Asking an AI assistant
+
+General AI assistants such as ChatGPT or Claude often know little about Gramps Web.
+For better answers, give the assistant the link [https://www.grampsweb.org/llms.txt](https://www.grampsweb.org/llms.txt) together with your question: it lists all pages of this documentation, so the assistant can read the ones it needs.
+The answers can still be wrong, so check them against the documentation.
 
 ## Reporting issues
 
