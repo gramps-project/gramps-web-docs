@@ -85,7 +85,7 @@
 </ul>
 <p>要将更改应用到远程数据库，您需要拥有 editor、owner 或 administrator 角色的帐户。</p>
 <h3 id="保持登录状态可选">保持登录状态（可选）</h3>
-<p>请安装 <code>keyring</code>（例如 <code>sudo apt install python3-keyring</code> 或 <code>sudo dnf install python3-keyring</code>），这样附加组件便可以保持您的登录状态，请参阅<a href="#connecting">连接</a>。如果无法使用密钥环，附加组件会提示您，并在没有密钥环的情况下继续运行——您只需每次输入密码。</p>
+<p>请安装 <code>keyring</code>（例如 <code>sudo apt install python3-keyring</code> 或 <code>sudo dnf install python3-keyring</code>），这样附加组件便可以保持您的登录状态，请参阅<a href="#连接">连接</a>。如果无法使用密钥环，附加组件会提示您，并在没有密钥环的情况下继续运行——您只需每次输入密码。</p>
 <p>在 Gramps 的 <strong>Snap</strong> 软件包中，系统密钥环会受到沙盒限制，直到您连接一次该接口。附加组件检测到这种情况时会显示以下命令：</p>
 <div class="expressive-code"><link rel="stylesheet" href="/_astro/ec.37f5r.css"><script type="module" src="/_astro/ec.0vx5m.js"></script><figure class="frame is-terminal not-content"><figcaption class="header"><span class="title"></span><span class="sr-only">Terminal window</span></figcaption><pre data-language="bash"><code><div class="ec-line"><div class="code"><span style="--0:#FFA657;--1:#953800">snap</span><span style="--0:#E6EDF3;--1:#1F2328"> </span><span style="--0:#A5D6FF;--1:#0A3069">connect</span><span style="--0:#E6EDF3;--1:#1F2328"> </span><span style="--0:#A5D6FF;--1:#0A3069">gramps:password-manager-service</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="snap connect gramps:password-manager-service"><div></div></button></div></figure></div>
 <p>在许多 Gnome 桌面配置中，<a href="https://github.com/jaraco/keyring/issues/496">python keyring 中的一个错误</a>意味着您必须创建配置文件 <code>~/.config/python_keyring/keyringrc.cfg</code>，内容如下：</p>

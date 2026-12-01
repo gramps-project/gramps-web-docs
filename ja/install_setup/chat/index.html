@@ -82,7 +82,7 @@
 <li>必要な依存関係のインストール、</li>
 <li>LLMプロバイダーの設定。</li>
 </ol>
-<p>これらの2つのステップについては、以下で順に説明します。最後に、オーナーまたは管理者は<a href="../users/#configuring-who-can-use-ai-chat">チャット機能にアクセスできるユーザーを設定する</a>必要があります。</p>
+<p>これらの2つのステップについては、以下で順に説明します。最後に、オーナーまたは管理者は<a href="../users/#aiチャットを使用できるユーザーの設定">チャット機能にアクセスできるユーザーを設定する</a>必要があります。</p>
 <h2 id="必要な依存関係のインストール">必要な依存関係のインストール</h2>
 <p>Gramps Webの標準Dockerイメージには、AIチャットに必要なすべての依存関係が事前にインストールされています。</p>
 <p><code>pip</code>を使用してGramps Web APIをインストールする場合（Dockerイメージを使用する場合は必要ありません）、必要な依存関係は以下のコマンドでインストールされます。</p>
@@ -124,6 +124,6 @@
 <h3 id="質問に画像を含める">質問に画像を含める</h3>
 <p>モデルが画像を受け入れる場合、<code>LLM_VISION</code>を<code>True</code>に設定して、ユーザーが質問に画像を添付できるようにします。たとえば、記録のスキャン（Gramps Web API 3.26以上）。画像は、モデルに送信される前に、長辺が最大1568ピクセルになるように縮小されます。モデルが本当に画像入力をサポートしていることを確認してください：多くの小さなローカルモデルはサポートしておらず、プロバイダーは画像を含む質問を拒否します。</p>
 <h3 id="アシスタントに変更を提案させる">アシスタントに変更を提案させる</h3>
-<p><code>LLM_ALLOW_WRITE_PROPOSALS</code>を<code>True</code>に設定すると（Gramps Web API 3.26以上）、アシスタントは<a href="../../user-guide/chat/#letting-the-assistant-change-your-tree">ツリーに変更を提案する</a>ことができ、ユーザーはそれをレビューした後に適用します。アシスタント自体はデータベースに書き込むことはありません。提案は、オブジェクトを追加、編集、削除できるユーザー、すなわちエディター以上のユーザーにのみ提供され、チャットを使用できるユーザーに限ります。</p>
+<p><code>LLM_ALLOW_WRITE_PROPOSALS</code>を<code>True</code>に設定すると（Gramps Web API 3.26以上）、アシスタントは<a href="../../user-guide/chat/#アシスタントに家系図を変更させる">ツリーに変更を提案する</a>ことができ、ユーザーはそれをレビューした後に適用します。アシスタント自体はデータベースに書き込むことはありません。提案は、オブジェクトを追加、編集、削除できるユーザー、すなわちエディター以上のユーザーにのみ提供され、チャットを使用できるユーザーに限ります。</p>
 <p>正しい提案を書くことは、質問に答えるよりもモデルにとって難しいため、ユーザーに対して有効にする前にモデルでテストしてください。追加のツールにより、モデルへの各リクエストも若干大きくなります。</p>
 </div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k><a href="https://github.com/gramps-project/gramps-web-docs/edit/main/docs/en/install_setup/chat.md" class="sl-flex print:hidden" data-astro-cid-qlekgd3o><svg data-astro-cid-qlekgd3o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.2em;" data-astro-cid-hkc32dio><path d="M22 7.24a1 1 0 0 0-.29-.71l-4.24-4.24a1 1 0 0 0-1.1-.22 1 1 0 0 0-.32.22l-2.83 2.83L2.29 16.05a1 1 0 0 0-.29.71V21a1 1 0 0 0 1 1h4.24a1 1 0 0 0 .76-.29l10.87-10.93L21.71 8c.1-.1.17-.2.22-.33a1 1 0 0 0 0-.24v-.14l.07-.05ZM6.83 20H4v-2.83l9.93-9.93 2.83 2.83L6.83 20ZM18.17 8.66l-2.83-2.83 1.42-1.41 2.82 2.82-1.41 1.42Z"/></svg>ページを編集</a></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3></div></footer></div></div></main></div></div></div></div></div></body></html>

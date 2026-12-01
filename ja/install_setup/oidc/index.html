@@ -84,8 +84,8 @@
 <li>必要に応じてローカルのユーザー名/パスワード認証を無効にする</li>
 </ul>
 <h2 id="設定">設定</h2>
-<p>OIDC 認証を有効にするには、Gramps Web の設定ファイルまたは環境変数に適切な設定を構成する必要があります。利用可能な OIDC 設定の完全なリストについては、<a href="../configuration/#settings-for-oidc-authentication">サーバー設定</a> ページを参照してください。</p>
-<div><p>環境変数を使用する場合は、各設定名の前に <code>GRAMPSWEB_</code> を付けることを忘れないでください (例: <code>GRAMPSWEB_OIDC_ENABLED</code>)。詳細については、<a href="../configuration/#configuration-file-vs-environment-variables">設定ファイルと環境変数</a> を参照してください。</p></div>
+<p>OIDC 認証を有効にするには、Gramps Web の設定ファイルまたは環境変数に適切な設定を構成する必要があります。利用可能な OIDC 設定の完全なリストについては、<a href="../configuration/#oidc-認証の設定">サーバー設定</a> ページを参照してください。</p>
+<div><p>環境変数を使用する場合は、各設定名の前に <code>GRAMPSWEB_</code> を付けることを忘れないでください (例: <code>GRAMPSWEB_OIDC_ENABLED</code>)。詳細については、<a href="../configuration/#設定ファイルと環境変数">設定ファイルと環境変数</a> を参照してください。</p></div>
 <h3 id="組み込みプロバイダー">組み込みプロバイダー</h3>
 <p>Gramps Web は人気のアイデンティティプロバイダーに対する組み込みサポートを提供しています。これらを使用するには、クライアント ID とクライアントシークレットを提供するだけで済みます：</p>
 <ul>
@@ -93,7 +93,7 @@
 <li><strong>Microsoft</strong>: <code>OIDC_MICROSOFT_CLIENT_ID</code> と <code>OIDC_MICROSOFT_CLIENT_SECRET</code></li>
 </ul>
 <p>複数のプロバイダーを同時に構成できます。システムは、設定値に基づいて利用可能なプロバイダーを自動的に検出します。</p>
-<div><p>Microsoft: シングルテナントデプロイメント</p><p>組み込みの Microsoft プロバイダーはマルチテナントの <code>/common</code> エンドポイントを使用し、設計上、任意の Microsoft アカウントからのログインを受け入れます。自分のテナントのユーザーのみを許可したい場合は、テナント固有の発行者 URL を使用して <a href="#custom-oidc-providers">カスタム OIDC プロバイダー</a> を使用してください。これにより、発行者の検証がアクティブになり、そのテナントへのログインが制限されます。</p></div>
+<div><p>Microsoft: シングルテナントデプロイメント</p><p>組み込みの Microsoft プロバイダーはマルチテナントの <code>/common</code> エンドポイントを使用し、設計上、任意の Microsoft アカウントからのログインを受け入れます。自分のテナントのユーザーのみを許可したい場合は、テナント固有の発行者 URL を使用して <a href="#カスタム-oidc-プロバイダー">カスタム OIDC プロバイダー</a> を使用してください。これにより、発行者の検証がアクティブになり、そのテナントへのログインが制限されます。</p></div>
 <h3 id="カスタム-oidc-プロバイダー">カスタム OIDC プロバイダー</h3>
 <p>カスタム OIDC プロバイダー (Keycloak、Authentik、Authelia、またはシングルテナントの Microsoft Entra テナントなど) の場合は、次の設定を使用します：</p>
 <table>
@@ -151,7 +151,7 @@
 <p>PKCE コード検証子は、プロバイダーへのリダイレクトとコールバックの間にユーザーのセッションに保持されるため、リダイレクト URI に変更は必要ありません。</p>
 <h3 id="マルチツリーセットアップ">マルチツリーセットアップ</h3>
 <p>マルチツリーサーバーでは、Gramps Web アカウントに既にリンクされているアイデンティティでサインインしたユーザーは、そのアカウントのツリーにログインしますので、通常のログインページは彼らにとって機能します。</p>
-<p>OIDC アイデンティティで <em>新しい</em> アカウントを作成するには、Gramps Web はそれが属すべきツリーを知る必要があります。したがって、新しいユーザーはツリーの登録リンク (<code>/register/&lt;tree_id&gt;</code>、<a href="../../administration/users/#registration-link-multi-tree-setup-only">登録リンク</a> を参照) またはツリーのログインページ (<code>/login/&lt;tree_id&gt;</code>) から開始する必要があります。どちらも構成されたプロバイダーを提供します。通常のログインページから未知のアイデンティティでサインインすることは拒否され、登録リンクを指摘するメッセージが表示されます。これは Gramps Web API 3.25.3 および Gramps Web 26.11.2 以降が必要です。</p>
+<p>OIDC アイデンティティで <em>新しい</em> アカウントを作成するには、Gramps Web はそれが属すべきツリーを知る必要があります。したがって、新しいユーザーはツリーの登録リンク (<code>/register/&lt;tree_id&gt;</code>、<a href="../../administration/users/#登録リンクマルチツリーセットアップのみ">登録リンク</a> を参照) またはツリーのログインページ (<code>/login/&lt;tree_id&gt;</code>) から開始する必要があります。どちらも構成されたプロバイダーを提供します。通常のログインページから未知のアイデンティティでサインインすることは拒否され、登録リンクを指摘するメッセージが表示されます。これは Gramps Web API 3.25.3 および Gramps Web 26.11.2 以降が必要です。</p>
 <p>内部的には、ログインは次のように開始されます：</p>
 <div class="expressive-code"><link rel="stylesheet" href="/_astro/ec.37f5r.css"><script type="module" src="/_astro/ec.0vx5m.js"></script><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="plaintext"><code><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">GET /api/oidc/login/?provider=&lt;id&gt;&amp;tree=&lt;tree_id&gt;</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="GET /api/oidc/login/?provider=<id>&amp;tree=<tree_id>"><div></div></button></div></figure></div>
 <p>ここで <code>tree</code> は、新しいアカウントが作成される場合を除きオプションです。存在しないツリーの ID を渡すとログインは失敗します。シングルツリーサーバーでは <code>tree</code> はオプションですが、指定された場合は構成された <code>TREE</code> と一致する必要があります。</p>
@@ -217,7 +217,7 @@
 </tbody>
 </table>
 <h3 id="ロールマッピングの動作">ロールマッピングの動作</h3>
-<p><code>OIDC_GROUP_*</code> 設定が全く構成されていない場合、ロールマッピングはオフになり、ロールは Gramps Web 内で手動で管理されます。この場合、新しい OIDC アカウントは無効として作成され、既存のオーナーまたは管理者によって承認される必要があります (下記の <a href="#first-login-and-bootstrapping">初回ログインとブートストラップ</a> を参照)。</p>
+<p><code>OIDC_GROUP_*</code> 設定が全く構成されていない場合、ロールマッピングはオフになり、ロールは Gramps Web 内で手動で管理されます。この場合、新しい OIDC アカウントは無効として作成され、既存のオーナーまたは管理者によって承認される必要があります (下記の <a href="#初回ログインとブートストラップ">初回ログインとブートストラップ</a> を参照)。</p>
 <p>ロールマッピングが構成されると、毎回のログイン時に：</p>
 <ul>
 <li>ロールクレームが存在し、ユーザーがマッピングされたグループに属している場合、対応するロールが付与されます。</li>
@@ -237,7 +237,7 @@
 </ul>
 <p>衝突時には数値サフィックスが追加されます。OIDC によって作成されたアカウントのユーザー名を後で変更する方法はありません; 対照的に、フルネームとメールアドレスは毎回のログインで更新されます。</p>
 <p>OIDC ログインは、たまたま同じメールアドレスを共有する既存のローカルアカウントに自動的に関連付けられることはありません - これは意図的であり、メールによるアカウントのリンクはアカウント乗っ取りのベクトルだからです。すでにローカルアカウントを持っているユーザーは、OIDC 経由で初めてログインする際に、別の独立したアカウントが作成されます。最初にプロバイダーをアカウントにリンクしない限り、そうなります。</p>
-<p>Gramps Web API 3.24 以降、ユーザーは OIDC アイデンティティを既存のアカウントにリンクし、<a href="../../user-guide/settings/#linked-sign-in-methods">ユーザー設定 &gt; リンクされたサインイン方法</a> でそれらを一覧表示およびリンク解除できます。リンクには最近のログインが必要であり、ユーザー自身のトークンで確認されるため、フロントエンドが API とは異なるオリジンにある場合でも機能します。アイデンティティは 1 つのアカウントにのみ属することができ、すでに独自のアカウントを持っているアイデンティティをリンクするには、管理者が最初にそのアカウントを削除する必要があります (その編集は残りますが、リビジョン履歴にはその名前は表示されません)。最後にリンクされたアイデンティティは、アカウントの現在のパスワードでのみリンク解除でき、<code>OIDC_DISABLE_LOCAL_AUTH</code> が設定されている場合は全くリンク解除できません。</p>
+<p>Gramps Web API 3.24 以降、ユーザーは OIDC アイデンティティを既存のアカウントにリンクし、<a href="../../user-guide/settings/#リンクされたサインイン方法">ユーザー設定 &gt; リンクされたサインイン方法</a> でそれらを一覧表示およびリンク解除できます。リンクには最近のログインが必要であり、ユーザー自身のトークンで確認されるため、フロントエンドが API とは異なるオリジンにある場合でも機能します。アイデンティティは 1 つのアカウントにのみ属することができ、すでに独自のアカウントを持っているアイデンティティをリンクするには、管理者が最初にそのアカウントを削除する必要があります (その編集は残りますが、リビジョン履歴にはその名前は表示されません)。最後にリンクされたアイデンティティは、アカウントの現在のパスワードでのみリンク解除でき、<code>OIDC_DISABLE_LOCAL_AUTH</code> が設定されている場合は全くリンク解除できません。</p>
 <p>プロバイダーからのメールアドレスは、プロバイダーがそれを検証済みとしてマークする場合にのみ保存されます (または <code>email_verified</code> クレームを完全に省略する場合); そうでない場合、ログインはメールアドレスを保存せずに進行します。メールアドレスは一意である必要はないため (Gramps Web API 3.22 以降)、他のアカウントがすでに使用している場合でもアドレスは保存されます。</p>
 <h2 id="oidc-ログアウト">OIDC ログアウト</h2>
 <p>Gramps Web は OIDC プロバイダーに対してシングルサインアウト (SSO ログアウト) をサポートしています。<code>GET /api/oidc/logout/</code> はプロバイダーの <code>end_session_endpoint</code> を検索し、応答の <code>logout_url</code> として返します; 実際にアイデンティティプロバイダーでセッションを終了するためにブラウザをそこにナビゲートするのは Gramps Web フロントエンドです。プロバイダーに <code>end_session_endpoint</code> がない場合、<code>logout_url</code> は <code>null</code> になります。</p>
@@ -253,8 +253,8 @@
 <p><strong>2. プロバイダーに送信された直後にブラウザがエラーを受け取りますか？</strong></p>
 <p>エラーはアイデンティティプロバイダーによって表示され、ログイン前に発生します。</p>
 <ul>
-<li><em>“リダイレクト URI の不一致”</em> (または類似): プロバイダーに登録されたリダイレクト URI は、スキーム、ホスト、ポート、プロバイダー ID を含めて完全に一致する必要があります。<a href="#required-redirect-uris">必要なリダイレクト URI</a> を参照してください。これは <code>BASE_URL</code> から構成されるため、間違った <code>BASE_URL</code> は間違ったリダイレクト URI を生成します。</li>
-<li><em>PKCE エラー</em> (例えば <code>invalid_request</code>、“code challenge required”、または <code>code_challenge</code> パラメータが欠如): プロバイダーが PKCE を要求していますが、Gramps Web がそれを送信しませんでした。<a href="#pkce-branch">PKCE の分岐</a> に進んでください。</li>
+<li><em>“リダイレクト URI の不一致”</em> (または類似): プロバイダーに登録されたリダイレクト URI は、スキーム、ホスト、ポート、プロバイダー ID を含めて完全に一致する必要があります。<a href="#必要なリダイレクト-uri">必要なリダイレクト URI</a> を参照してください。これは <code>BASE_URL</code> から構成されるため、間違った <code>BASE_URL</code> は間違ったリダイレクト URI を生成します。</li>
+<li><em>PKCE エラー</em> (例えば <code>invalid_request</code>、“code challenge required”、または <code>code_challenge</code> パラメータが欠如): プロバイダーが PKCE を要求していますが、Gramps Web がそれを送信しませんでした。<a href="#pkce-分岐">PKCE の分岐</a> に進んでください。</li>
 </ul>
 <p><strong>3. プロバイダーがログインを受け入れますが、Gramps Web がその後エラーを表示しますか？</strong></p>
 <ul>
@@ -263,7 +263,7 @@
 <li><em>試行回数が多すぎます</em>: ログインおよびコールバックエンドポイントはレート制限されています (1 分間に 5 回のリクエスト)。1 分待って再試行してください。</li>
 </ul>
 <p><strong>4. ログインが成功しますが、「アカウントがレビュー中」と表示される、または何もできませんか？</strong></p>
-<p>新しいアカウントは、ロールマッピングがロールを割り当てない限り無効として作成されます。<a href="#first-login-and-bootstrapping">初回ログインとブートストラップ</a> および <a href="#role-mapping-behavior">ロールマッピングの動作</a> を参照してください。管理者は、設定 &gt; 管理 &gt; ユーザー管理の下でアカウントを有効にすることもできます。</p>
+<p>新しいアカウントは、ロールマッピングがロールを割り当てない限り無効として作成されます。<a href="#初回ログインとブートストラップ">初回ログインとブートストラップ</a> および <a href="#ロールマッピングの動作">ロールマッピングの動作</a> を参照してください。管理者は、設定 &gt; 管理 &gt; ユーザー管理の下でアカウントを有効にすることもできます。</p>
 <h3 id="pkce-分岐">PKCE 分岐</h3>
 <p>Gramps Web はログインが開始されるときに PKCE を使用するかどうかを決定します ( <a href="#pkce">PKCE</a> を参照)。あなたのセットアップで何が起こったのかを知るために、これらの質問を順番に進んでください：</p>
 <ol>
@@ -304,7 +304,7 @@
 </div></div><div class="ec-line"><div class="code"><span style="--0:#8B949E;--1:#5B636B"># Google OAuth</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">OIDC_GOOGLE_CLIENT_ID</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"your-google-client-id"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">OIDC_GOOGLE_CLIENT_SECRET</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"your-google-client-secret"</span></div></div><div class="ec-line"><div class="code">
 </div></div><div class="ec-line"><div class="code"><span style="--0:#8B949E;--1:#5B636B"># Microsoft OAuth</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">OIDC_MICROSOFT_CLIENT_ID</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"your-microsoft-client-id"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">OIDC_MICROSOFT_CLIENT_SECRET</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"your-microsoft-client-secret"</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="TREE=&quot;My Family Tree&quot;BASE_URL=&quot;https://mytree.example.com&quot;SECRET_KEY=&quot;...&quot;  # あなたの秘密鍵USER_DB_URI=&quot;sqlite:////path/to/users.sqlite&quot;# カスタムプロバイダーOIDC_ENABLED=TrueOIDC_ISSUER=&quot;https://auth.example.com/realms/myrealm&quot;OIDC_CLIENT_ID=&quot;gramps-web&quot;OIDC_CLIENT_SECRET=&quot;your-client-secret&quot;OIDC_NAME=&quot;Company SSO&quot;# Google OAuthOIDC_GOOGLE_CLIENT_ID=&quot;your-google-client-id&quot;OIDC_GOOGLE_CLIENT_SECRET=&quot;your-google-client-secret&quot;# Microsoft OAuthOIDC_MICROSOFT_CLIENT_ID=&quot;your-microsoft-client-id&quot;OIDC_MICROSOFT_CLIENT_SECRET=&quot;your-microsoft-client-secret&quot;"><div></div></button></div></figure></div>
 <h3 id="pocket-id">Pocket ID</h3>
-<p>Pocket ID でリダイレクト URI <code>&lt;BASE_URL&gt;/api/oidc/callback/custom</code> を使用して OIDC クライアントを作成します ( <a href="#required-redirect-uris">必要なリダイレクト URI</a> を参照)。クライアントに対して “PKCE を要求” を有効にする場合、追加の Gramps Web 設定は必要ありません。Pocket ID はそのディスカバリードキュメントで PKCE サポートを広告しています。次に、次のように構成します：</p>
+<p>Pocket ID でリダイレクト URI <code>&lt;BASE_URL&gt;/api/oidc/callback/custom</code> を使用して OIDC クライアントを作成します ( <a href="#必要なリダイレクト-uri">必要なリダイレクト URI</a> を参照)。クライアントに対して “PKCE を要求” を有効にする場合、追加の Gramps Web 設定は必要ありません。Pocket ID はそのディスカバリードキュメントで PKCE サポートを広告しています。次に、次のように構成します：</p>
 <div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="plaintext"><code><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">GRAMPSWEB_OIDC_ENABLED=True</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">GRAMPSWEB_OIDC_ISSUER=https://id.example.com</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">GRAMPSWEB_OIDC_CLIENT_ID=&lt;client id&gt;</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">GRAMPSWEB_OIDC_CLIENT_SECRET=&lt;client secret&gt;</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">GRAMPSWEB_OIDC_NAME=Pocket ID</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="GRAMPSWEB_OIDC_ENABLED=TrueGRAMPSWEB_OIDC_ISSUER=https://id.example.comGRAMPSWEB_OIDC_CLIENT_ID=<client id>GRAMPSWEB_OIDC_CLIENT_SECRET=<client secret>GRAMPSWEB_OIDC_NAME=Pocket ID"><div></div></button></div></figure></div>
 <h3 id="authelia">Authelia</h3>
 <p>Gramps Web 用のコミュニティ製 OIDC セットアップガイドは、<a href="https://www.authelia.com/integration/openid-connect/clients/gramps/">公式 Authelia ドキュメントサイト</a> で入手できます。</p>

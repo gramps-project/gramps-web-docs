@@ -82,7 +82,7 @@
 <li>安装所需的依赖项，</li>
 <li>设置 LLM 提供者。</li>
 </ol>
-<p>这两个步骤将依次描述。最后，所有者或管理员必须在管理用户设置中 <a href="../users/#configuring-who-can-use-ai-chat">配置哪些用户可以访问聊天功能</a>。</p>
+<p>这两个步骤将依次描述。最后，所有者或管理员必须在管理用户设置中 <a href="../users/#配置谁可以使用-ai-聊天">配置哪些用户可以访问聊天功能</a>。</p>
 <h2 id="安装所需的依赖项">安装所需的依赖项</h2>
 <p>Gramps Web 的标准 Docker 镜像已经预装了 AI 聊天所需的所有依赖项。</p>
 <p>通过 <code>pip</code> 安装 Gramps Web API 时（使用 Docker 镜像时不需要），可以使用以下命令安装必要的依赖项：</p>
@@ -124,6 +124,6 @@
 <h3 id="问题中的图像">问题中的图像</h3>
 <p>如果您的模型接受图像，请将 <code>LLM_VISION</code> 设置为 <code>True</code>，以允许用户将图像附加到他们的问题中，例如记录的扫描件（Gramps Web API 3.26+）。图像在发送到模型之前会缩小到最长边最多 1568 像素。请检查模型是否确实支持图像输入：许多小型本地模型不支持，提供者会拒绝带有图像的问题。</p>
 <h3 id="让助手提议更改">让助手提议更改</h3>
-<p>将 <code>LLM_ALLOW_WRITE_PROPOSALS</code> 设置为 <code>True</code>（Gramps Web API 3.26+）时，助手可以 <a href="../../user-guide/chat/#letting-the-assistant-change-your-tree">提议对树的更改</a>，用户在审核后应用这些更改。助手本身从不写入数据库。提议仅提供给被允许添加、编辑和删除对象的用户，即编辑者及以上，并且被允许使用聊天功能。</p>
+<p>将 <code>LLM_ALLOW_WRITE_PROPOSALS</code> 设置为 <code>True</code>（Gramps Web API 3.26+）时，助手可以 <a href="../../user-guide/chat/#让助手更改您的家谱">提议对树的更改</a>，用户在审核后应用这些更改。助手本身从不写入数据库。提议仅提供给被允许添加、编辑和删除对象的用户，即编辑者及以上，并且被允许使用聊天功能。</p>
 <p>为模型写出正确的提议比回答问题更难，因此在为用户启用之前，请先用您的模型测试它。额外的工具也使每个请求到模型的大小有所增加。</p>
 </div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k><a href="https://github.com/gramps-project/gramps-web-docs/edit/main/docs/en/install_setup/chat.md" class="sl-flex print:hidden" data-astro-cid-qlekgd3o><svg data-astro-cid-qlekgd3o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.2em;" data-astro-cid-hkc32dio><path d="M22 7.24a1 1 0 0 0-.29-.71l-4.24-4.24a1 1 0 0 0-1.1-.22 1 1 0 0 0-.32.22l-2.83 2.83L2.29 16.05a1 1 0 0 0-.29.71V21a1 1 0 0 0 1 1h4.24a1 1 0 0 0 .76-.29l10.87-10.93L21.71 8c.1-.1.17-.2.22-.33a1 1 0 0 0 0-.24v-.14l.07-.05ZM6.83 20H4v-2.83l9.93-9.93 2.83 2.83L6.83 20ZM18.17 8.66l-2.83-2.83 1.42-1.41 2.82 2.82-1.41 1.42Z"/></svg>编辑此页</a></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3></div></footer></div></div></main></div></div></div></div></div></body></html>

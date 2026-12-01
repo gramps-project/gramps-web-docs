@@ -76,7 +76,7 @@
 <p>Gramps Web 中的 Y-DNA 视图可以使用原始 Y 染色体单核苷酸多态性 (SNP) 数据来确定一个人最可能的 Y-DNA 单倍群，并在人体 Y 染色体树中显示派生祖先及其时间估计。</p>
 <h2 id="如何获取和存储-y-dna-snp-数据">如何获取和存储 Y-DNA SNP 数据</h2>
 <p>要获取 Y-DNA SNP 数据，您需要通过基因检测服务进行 Y-DNA 测试。结果以一组突变 (SNP) 表示，每个突变由一个字符串标识（例如 <code>R-BY44535</code>）和一个 <code>+</code> 或 <code>-</code> 符号，指示该突变是否存在。Gramps Web 期望以格式 <code>SNP1+, SNP2-, SNP3+,...</code> 存储所有测试过的 SNP 字符串在自定义类型 <code>Y-DNA</code> 的个人属性中（区分大小写）。您可以在 Gramps Web 或 Gramps Desktop 中手动创建此属性，或导航到 Gramps Web 中的 Y-DNA 视图，单击蓝色的“添加”按钮，选择要添加数据的个人，然后粘贴 SNP 字符串。在任何情况下，数据都将作为个人属性存储在您的 Gramps 数据库中。</p>
-<p><a href="#instructions-for-obtaining-snp-data-from-testing-services">请参见下文</a> 获取有关如何从各种检测服务获取 SNP 数据的说明。</p>
+<p><a href="#从检测服务获取-snp-数据的说明">请参见下文</a> 获取有关如何从各种检测服务获取 SNP 数据的说明。</p>
 <h2 id="工作原理">工作原理</h2>
 <p>一旦一个人拥有包含 SNP 数据的 <code>Y-DNA</code> 属性，Gramps Web 将使用开源的 <a href="https://github.com/DavidMStraub/yclade">yclade</a> Python 库来确定该人最可能在人体 Y 染色体树上的位置。该树是由 <a href="https://www.yfull.com/">YFull</a> 项目基于数万个 Y-DNA 测试创建的。请注意，Gramps Web 使用 YFull 树的本地副本，因此不会将数据发送给任何第三方。</p>
 <p>树从根到叶子进行遍历，在每个节点上，将与该节点相关的 SNP 与该人阳性和阴性测试的 SNP 进行比较，并遵循适当的分支。</p>

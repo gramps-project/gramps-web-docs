@@ -84,8 +84,8 @@
 <li>可选地禁用本地用户名/密码认证</li>
 </ul>
 <h2 id="配置">配置</h2>
-<p>要启用 OIDC 认证，您需要在 Gramps Web 配置文件或环境变量中配置适当的设置。有关可用 OIDC 设置的完整列表，请参见 <a href="../configuration/#settings-for-oidc-authentication">服务器配置</a> 页面。</p>
-<div><p>使用环境变量时，请记得在每个设置名称前加上 <code>GRAMPSWEB_</code> 前缀（例如，<code>GRAMPSWEB_OIDC_ENABLED</code>）。有关详细信息，请参见 <a href="../configuration/#configuration-file-vs-environment-variables">配置文件与环境变量</a>。</p></div>
+<p>要启用 OIDC 认证，您需要在 Gramps Web 配置文件或环境变量中配置适当的设置。有关可用 OIDC 设置的完整列表，请参见 <a href="../configuration/#oidc-身份验证的设置">服务器配置</a> 页面。</p>
+<div><p>使用环境变量时，请记得在每个设置名称前加上 <code>GRAMPSWEB_</code> 前缀（例如，<code>GRAMPSWEB_OIDC_ENABLED</code>）。有关详细信息，请参见 <a href="../configuration/#配置文件与环境变量">配置文件与环境变量</a>。</p></div>
 <h3 id="内置提供者">内置提供者</h3>
 <p>Gramps Web 内置支持流行的身份提供者。要使用它们，您只需提供客户端 ID 和客户端密钥：</p>
 <ul>
@@ -93,7 +93,7 @@
 <li><strong>Microsoft</strong>: <code>OIDC_MICROSOFT_CLIENT_ID</code> 和 <code>OIDC_MICROSOFT_CLIENT_SECRET</code></li>
 </ul>
 <p>您可以同时配置多个提供者。系统将根据配置值自动检测可用的提供者。</p>
-<div><p>Microsoft: 单租户部署</p><p>内置的 Microsoft 提供者使用多租户的 <code>/common</code> 端点，并按设计接受来自任何 Microsoft 帐户的登录。如果您只想允许来自自己租户的用户，请使用 <a href="#custom-oidc-providers">自定义 OIDC 提供者</a> 及您特定租户的发行者 URL，这样可以保持发行者验证处于活动状态，并将登录限制在该租户内。</p></div>
+<div><p>Microsoft: 单租户部署</p><p>内置的 Microsoft 提供者使用多租户的 <code>/common</code> 端点，并按设计接受来自任何 Microsoft 帐户的登录。如果您只想允许来自自己租户的用户，请使用 <a href="#自定义-oidc-提供者">自定义 OIDC 提供者</a> 及您特定租户的发行者 URL，这样可以保持发行者验证处于活动状态，并将登录限制在该租户内。</p></div>
 <h3 id="自定义-oidc-提供者">自定义 OIDC 提供者</h3>
 <p>对于自定义 OIDC 提供者（如 Keycloak、Authentik、Authelia 或单租户 Microsoft Entra 租户），使用以下设置：</p>
 <table>
@@ -151,7 +151,7 @@
 <p>PKCE 代码验证器在用户的会话中保持在重定向到提供者和回调之间，因此这不需要更改重定向 URI。</p>
 <h3 id="多树设置">多树设置</h3>
 <p>在多树服务器上，使用已链接到 Gramps Web 帐户的身份登录的用户将登录到该帐户的树，因此普通登录页面对他们有效。</p>
-<p>要使用 OIDC 身份创建一个 <em>新</em> 帐户，Gramps Web 需要知道它应该属于哪个树。因此，新用户必须从树的注册链接 (<code>/register/&lt;tree_id&gt;</code>，请参见 <a href="../../administration/users/#registration-link-multi-tree-setup-only">注册链接</a>) 或树的登录页面 (<code>/login/&lt;tree_id&gt;</code>) 开始。两者都提供配置的提供者。通过普通登录页面使用未知身份登录会被拒绝，并显示指向注册链接的消息。这需要 Gramps Web API 3.25.3 和 Gramps Web 26.11.2 或更高版本。</p>
+<p>要使用 OIDC 身份创建一个 <em>新</em> 帐户，Gramps Web 需要知道它应该属于哪个树。因此，新用户必须从树的注册链接 (<code>/register/&lt;tree_id&gt;</code>，请参见 <a href="../../administration/users/#注册链接仅限多树设置">注册链接</a>) 或树的登录页面 (<code>/login/&lt;tree_id&gt;</code>) 开始。两者都提供配置的提供者。通过普通登录页面使用未知身份登录会被拒绝，并显示指向注册链接的消息。这需要 Gramps Web API 3.25.3 和 Gramps Web 26.11.2 或更高版本。</p>
 <p>在后台，登录以以下方式开始：</p>
 <div class="expressive-code"><link rel="stylesheet" href="/_astro/ec.37f5r.css"><script type="module" src="/_astro/ec.0vx5m.js"></script><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="plaintext"><code><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">GET /api/oidc/login/?provider=&lt;id&gt;&amp;tree=&lt;tree_id&gt;</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="GET /api/oidc/login/?provider=<id>&amp;tree=<tree_id>"><div></div></button></div></figure></div>
 <p>其中 <code>tree</code> 是可选的，除非创建新帐户。传递不存在的树的 ID 会导致登录失败。在单树服务器上，<code>tree</code> 是可选的，但如果给出，它必须与配置的 <code>TREE</code> 匹配。</p>
@@ -217,7 +217,7 @@
 </tbody>
 </table>
 <h3 id="角色映射行为">角色映射行为</h3>
-<p>如果没有配置任何 <code>OIDC_GROUP_*</code> 设置，则角色映射关闭，角色在 Gramps Web 中手动管理；新 OIDC 帐户将被创建为禁用状态，并需要现有所有者或管理员的批准（请参见 <a href="#first-login-and-bootstrapping">首次登录和引导</a>）。</p>
+<p>如果没有配置任何 <code>OIDC_GROUP_*</code> 设置，则角色映射关闭，角色在 Gramps Web 中手动管理；新 OIDC 帐户将被创建为禁用状态，并需要现有所有者或管理员的批准（请参见 <a href="#首次登录和引导">首次登录和引导</a>）。</p>
 <p>一旦配置了角色映射，每次登录时：</p>
 <ul>
 <li>如果角色声明存在且用户属于映射的组，则他们将获得相应的角色。</li>
@@ -237,7 +237,7 @@
 </ul>
 <p>在冲突时会附加数字后缀。之后没有办法重命名 OIDC 创建的帐户的用户名；相比之下，完整名称和电子邮件地址在每次登录时都会刷新。</p>
 <p>OIDC 登录从不附加到恰好共享其电子邮件地址的现有本地帐户——这是故意的，因为通过电子邮件链接帐户是一个帐户接管向量。已经拥有本地帐户的用户在第一次通过 OIDC 登录时会获得第二个独立帐户，除非他们首先将提供者链接到他们的帐户。</p>
-<p>自 Gramps Web API 3.24 起，用户可以将 OIDC 身份链接到其现有帐户，并在 <a href="../../user-guide/settings/#linked-sign-in-methods">用户设置 &gt; 链接的登录方法</a> 下列出和取消链接。链接需要最近的登录，并通过用户自己的令牌确认，因此即使前端位于与 API 不同的来源上也能正常工作。一个身份只能属于一个帐户；要链接一个已经拥有自己帐户的身份，管理员首先需要删除该帐户（其编辑仍然保留，但修订历史不再显示其名称）。最后链接的身份只能使用帐户当前的密码取消链接，如果设置了 <code>OIDC_DISABLE_LOCAL_AUTH</code> 则根本无法取消链接。</p>
+<p>自 Gramps Web API 3.24 起，用户可以将 OIDC 身份链接到其现有帐户，并在 <a href="../../user-guide/settings/#关联的登录方法">用户设置 &gt; 链接的登录方法</a> 下列出和取消链接。链接需要最近的登录，并通过用户自己的令牌确认，因此即使前端位于与 API 不同的来源上也能正常工作。一个身份只能属于一个帐户；要链接一个已经拥有自己帐户的身份，管理员首先需要删除该帐户（其编辑仍然保留，但修订历史不再显示其名称）。最后链接的身份只能使用帐户当前的密码取消链接，如果设置了 <code>OIDC_DISABLE_LOCAL_AUTH</code> 则根本无法取消链接。</p>
 <p>只有在提供者将其标记为已验证（或完全省略 <code>email_verified</code> 声明）时，电子邮件地址才会被存储；否则，登录将继续而不存储电子邮件地址。由于电子邮件地址不必唯一（自 Gramps Web API 3.22 起），即使另一个帐户已经使用它，地址也会被存储。</p>
 <h2 id="oidc-注销">OIDC 注销</h2>
 <p>Gramps Web 支持 OIDC 提供者的单点注销 (SSO 注销)。<code>GET /api/oidc/logout/</code> 查找提供者的 <code>end_session_endpoint</code> 并将其作为 <code>logout_url</code> 返回；实际结束身份提供者会话的是 Gramps Web 前端导航浏览器到该 URL。 当提供者没有 <code>end_session_endpoint</code> 时，<code>logout_url</code> 为 <code>null</code>。</p>
@@ -253,8 +253,8 @@
 <p><strong>2. 浏览器在被发送到提供者后立即出现错误？</strong></p>
 <p>错误由身份提供者显示，在您登录之前。</p>
 <ul>
-<li><em>“重定向 URI 不匹配”</em>（或类似）：在提供者处注册的重定向 URI 必须完全匹配，包括方案、主机、端口和提供者 ID。请参见 <a href="#required-redirect-uris">必需的重定向 URI</a>。请注意，它是从 <code>BASE_URL</code> 构建的，因此错误的 <code>BASE_URL</code> 会导致错误的重定向 URI。</li>
-<li><em>PKCE 错误</em>（例如 <code>invalid_request</code>、“需要代码挑战” 或缺少 <code>code_challenge</code> 参数）：提供者要求 PKCE，但 Gramps Web 未发送。请转到下面的 <a href="#pkce-branch">PKCE 分支</a>。</li>
+<li><em>“重定向 URI 不匹配”</em>（或类似）：在提供者处注册的重定向 URI 必须完全匹配，包括方案、主机、端口和提供者 ID。请参见 <a href="#必需的重定向-uri">必需的重定向 URI</a>。请注意，它是从 <code>BASE_URL</code> 构建的，因此错误的 <code>BASE_URL</code> 会导致错误的重定向 URI。</li>
+<li><em>PKCE 错误</em>（例如 <code>invalid_request</code>、“需要代码挑战” 或缺少 <code>code_challenge</code> 参数）：提供者要求 PKCE，但 Gramps Web 未发送。请转到下面的 <a href="#pkce-分支">PKCE 分支</a>。</li>
 </ul>
 <p><strong>3. 提供者接受登录，但 Gramps Web 随后显示错误？</strong></p>
 <ul>
@@ -263,7 +263,7 @@
 <li><em>尝试次数过多</em>：登录和回调端点受到速率限制（每分钟 5 次请求）。等待一分钟后重试。</li>
 </ul>
 <p><strong>4. 登录成功但您看到 “帐户正在审核” 或无法执行任何操作？</strong></p>
-<p>新帐户在没有角色映射分配角色的情况下创建为禁用状态。请参见 <a href="#first-login-and-bootstrapping">首次登录和引导</a> 和 <a href="#role-mapping-behavior">角色映射行为</a>。管理员还可以在设置 &gt; 管理 &gt; 管理用户下激活帐户。</p>
+<p>新帐户在没有角色映射分配角色的情况下创建为禁用状态。请参见 <a href="#首次登录和引导">首次登录和引导</a> 和 <a href="#角色映射行为">角色映射行为</a>。管理员还可以在设置 &gt; 管理 &gt; 管理用户下激活帐户。</p>
 <h3 id="pkce-分支">PKCE 分支</h3>
 <p>Gramps Web 在登录开始时决定是否使用 PKCE（见 <a href="#pkce">PKCE</a>）。要找出您的设置发生了什么，请按顺序逐一回答以下问题：</p>
 <ol>
@@ -304,7 +304,7 @@
 </div></div><div class="ec-line"><div class="code"><span style="--0:#8B949E;--1:#5B636B"># Google OAuth</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">OIDC_GOOGLE_CLIENT_ID</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"your-google-client-id"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">OIDC_GOOGLE_CLIENT_SECRET</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"your-google-client-secret"</span></div></div><div class="ec-line"><div class="code">
 </div></div><div class="ec-line"><div class="code"><span style="--0:#8B949E;--1:#5B636B"># Microsoft OAuth</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">OIDC_MICROSOFT_CLIENT_ID</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"your-microsoft-client-id"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">OIDC_MICROSOFT_CLIENT_SECRET</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"your-microsoft-client-secret"</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="TREE=&quot;我的家谱&quot;BASE_URL=&quot;https://mytree.example.com&quot;SECRET_KEY=&quot;...&quot;  # 您的密钥USER_DB_URI=&quot;sqlite:////path/to/users.sqlite&quot;# 自定义提供者OIDC_ENABLED=TrueOIDC_ISSUER=&quot;https://auth.example.com/realms/myrealm&quot;OIDC_CLIENT_ID=&quot;gramps-web&quot;OIDC_CLIENT_SECRET=&quot;your-client-secret&quot;OIDC_NAME=&quot;公司 SSO&quot;# Google OAuthOIDC_GOOGLE_CLIENT_ID=&quot;your-google-client-id&quot;OIDC_GOOGLE_CLIENT_SECRET=&quot;your-google-client-secret&quot;# Microsoft OAuthOIDC_MICROSOFT_CLIENT_ID=&quot;your-microsoft-client-id&quot;OIDC_MICROSOFT_CLIENT_SECRET=&quot;your-microsoft-client-secret&quot;"><div></div></button></div></figure></div>
 <h3 id="pocket-id">Pocket ID</h3>
-<p>在 Pocket ID 中创建一个 OIDC 客户端，重定向 URI 为 <code>&lt;BASE_URL&gt;/api/oidc/callback/custom</code>（请参见 <a href="#required-redirect-uris">必需的重定向 URI</a>）。如果您为客户端启用 “要求 PKCE”，则无需额外的 Gramps Web 配置，因为 Pocket ID 在其发现文档中宣传 PKCE 支持。然后配置：</p>
+<p>在 Pocket ID 中创建一个 OIDC 客户端，重定向 URI 为 <code>&lt;BASE_URL&gt;/api/oidc/callback/custom</code>（请参见 <a href="#必需的重定向-uri">必需的重定向 URI</a>）。如果您为客户端启用 “要求 PKCE”，则无需额外的 Gramps Web 配置，因为 Pocket ID 在其发现文档中宣传 PKCE 支持。然后配置：</p>
 <div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="plaintext"><code><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">GRAMPSWEB_OIDC_ENABLED=True</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">GRAMPSWEB_OIDC_ISSUER=https://id.example.com</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">GRAMPSWEB_OIDC_CLIENT_ID=&lt;client id&gt;</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">GRAMPSWEB_OIDC_CLIENT_SECRET=&lt;client secret&gt;</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">GRAMPSWEB_OIDC_NAME=Pocket ID</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="GRAMPSWEB_OIDC_ENABLED=TrueGRAMPSWEB_OIDC_ISSUER=https://id.example.comGRAMPSWEB_OIDC_CLIENT_ID=<client id>GRAMPSWEB_OIDC_CLIENT_SECRET=<client secret>GRAMPSWEB_OIDC_NAME=Pocket ID"><div></div></button></div></figure></div>
 <h3 id="authelia">Authelia</h3>
 <p>Gramps Web 的社区制作 OIDC 设置指南可在 <a href="https://www.authelia.com/integration/openid-connect/clients/gramps/">官方 Authelia 文档网站</a> 上找到。</p>
