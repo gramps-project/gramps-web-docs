@@ -10,6 +10,7 @@ import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+import yaml
 from openai import OpenAI
 from dotenv import load_dotenv
 
@@ -162,6 +163,44 @@ Translated document in {target_lang_name}:"""
                 raise Exception(f"Translation failed after {max_retries} attempts: {e}")
 
 
+def fix_frontmatter(text):
+    """Make sure the YAML frontmatter of a translation is valid.
+
+    The model sometimes leaves a translated title or description unquoted
+    although the translation contains a colon (`description: Как …: …`),
+    which breaks the build. Such values are quoted; if the frontmatter is
+    still invalid, an exception is raised so the translation isn't saved.
+    """
+    if not text.startswith("---\n"):
+        return text
+    end = text.find("\n---", 4)
+    if end == -1:
+        raise ValueError("frontmatter is not closed")
+    lines = text[4:end].split("\n")
+
+    def valid(lines):
+        try:
+            return isinstance(yaml.safe_load("\n".join(lines)), dict)
+        except yaml.YAMLError:
+            return False
+
+    if not valid(lines):
+        for i, line in enumerate(lines):
+            key, sep, value = line.partition(":")
+            value = value.strip()
+            if not sep or key not in ("title", "description") or not value:
+                continue
+            try:
+                ok = isinstance(yaml.safe_load(f"{key}: {value}"), dict)
+            except yaml.YAMLError:
+                ok = False
+            if not ok:
+                lines[i] = f"{key}: '" + value.replace("'", "''") + "'"
+        if not valid(lines):
+            raise ValueError("invalid YAML frontmatter")
+    return "---\n" + "\n".join(lines) + text[end:]
+
+
 def translate_file(src_path, target_lang, force=False):
     """Translate a single Markdown file"""
     translation_config = CONFIG["translation"]
@@ -180,7 +219,7 @@ def translate_file(src_path, target_lang, force=False):
             content = f.read()
         
         print(f"   Translating to {target_lang}: {relative_path}")
-        translated = translate_with_openai(content, target_lang)
+        translated = fix_frontmatter(translate_with_openai(content, target_lang))
         
         dst_path.parent.mkdir(parents=True, exist_ok=True)
         with open(dst_path, "w", encoding="utf-8") as f:
