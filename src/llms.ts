@@ -45,8 +45,9 @@ const audiences: Record<string, string> = {
 const slugs = (items: NavItem[]): string[] =>
   items.flatMap((item) => (typeof item === 'string' ? [item] : item.slug ? [item.slug] : slugs(item.items ?? [])))
 
-/** The sections of the navigation with their English pages; the blog as a last section. */
-export async function sections(): Promise<{ label: string; audience?: string; pages: Page[] }[]> {
+/** The sections of the navigation with their English pages; the blog posts,
+ * newest first, as a last section marked as `blog`. */
+export async function sections(): Promise<{ label: string; audience?: string; blog?: boolean; pages: Page[] }[]> {
   const pages = new Map((await getCollection('docs', isEnglish)).map((page) => [page.id, page]))
   const page = (id: string) => {
     const found = pages.get(id)
@@ -57,7 +58,14 @@ export async function sections(): Promise<{ label: string; audience?: string; pa
     .filter((topic) => topic.id !== 'blog')
     .map((topic) => ({ label: topic.label.en, audience: audiences[topic.id], pages: slugs(topic.items).map(page) }))
   const posts = await getPosts()
-  result.push({ label: 'Blog', pages: posts.map((post) => page(post.path.slice(1, -1))) })
+  result.push({
+    // "Optional" is the section of llms.txt that can be skipped
+    label: 'Optional',
+    audience:
+      'Blog posts: news about past releases. They may be outdated – the documentation pages above describe the current version.',
+    blog: true,
+    pages: posts.map((post) => page(post.path.slice(1, -1))),
+  })
   return result
 }
 

@@ -9,12 +9,13 @@ export const GET: APIRoute = async ({ site }) => {
     intro,
     `Each page below is available as Markdown at the linked URL. The complete documentation in one file: ${new URL('/llms-full.txt', site)}`,
   ]
-  for (const { label, audience, pages } of await sections()) {
-    // blog posts are news, not documentation: the "Optional" section of llms.txt
-    const heading = `## ${label === 'Blog' ? 'Optional' : label}`
+  for (const { label, audience, blog, pages } of await sections()) {
+    const heading = `## ${label}`
     const list = pages.map(
       (page) =>
         `- [${page.data.title}](${markdownUrl(page, site!)})` +
+        // blog posts with their date, e.g. "(2026-11-18)"
+        (blog && page.data.date ? ` (${page.data.date.toISOString().slice(0, 10)})` : '') +
         (page.data.description ? `: ${page.data.description}` : '')
     )
     parts.push([heading, ...(audience ? [audience] : []), list.join('\n')].join('\n\n'))
