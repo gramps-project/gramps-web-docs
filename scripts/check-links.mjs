@@ -1,15 +1,13 @@
 // Checks the built site (dist/) for broken internal links and images:
-// every link to a page or file of the site must exist, and on the English
-// pages, links to a heading (#anchor) must point to an existing heading.
-// (Translated pages keep the English anchors while their headings get
-// translated ids, so anchors are not checked there.)
+// every link to a page or file of the site must exist, and links to a heading
+// (#anchor) must point to an existing heading. In the translations, the anchors
+// have been adapted to the translated headings by remap-anchors.mjs.
 //
 // Run after the build: npm run build && npm run check-links
 import { readdirSync, readFileSync, statSync, existsSync } from 'node:fs'
 import { join, posix, relative, sep } from 'node:path'
 
 const dist = new URL('../dist/', import.meta.url).pathname
-const LANG_PREFIX = /^\/[a-z]{2}\//
 
 function* htmlFiles(dir) {
   for (const name of readdirSync(dir)) {
@@ -49,7 +47,7 @@ for (const file of htmlFiles(dist)) {
       problems.push(`${page}: ${attr}="${ref}" – ${target} does not exist`)
       continue
     }
-    if (hash && targetFile.endsWith('.html') && !LANG_PREFIX.test(page)) {
+    if (hash && targetFile.endsWith('.html')) {
       if (!ids(targetFile).has(decodeURIComponent(hash))) {
         problems.push(`${page}: ${attr}="${ref}" – no heading #${hash} on ${target}`)
       }

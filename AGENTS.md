@@ -19,7 +19,7 @@ not here:
 npm install
 npm run dev      # live-reloading preview at http://localhost:4321/
 npm run build    # full build into dist/ (all languages, search index)
-npm run check-links   # after a build: fails on links/images that don't exist
+npm run check-links   # after a build: fails on links/images/anchors that don't exist
 ```
 
 The search only works in the full build (`npm run build && npm run preview`).
@@ -57,7 +57,9 @@ Images go in `public/` under the same path as the page that uses them, e.g.
   closed with `:::`), fenced code blocks with language hints, and tables. Match the tone and
   structure of existing pages.
 - Link between pages with relative URLs, e.g. `[search](../search/)` from `user-guide/chat.md` –
-  not with `.md` file names. Relative URLs keep working in every translation.
+  not with `.md` file names. Relative URLs keep working in every translation. Links to a section
+  use the English heading's anchor (`../lists/#advanced-filter`); in the translations,
+  `scripts/remap-anchors.mjs` (part of `npm run build`) points them to the translated heading.
   Keep line length reasonable; one sentence per line is fine.
 - Don't add marketing copy, tracking, or invented contact details.
 
