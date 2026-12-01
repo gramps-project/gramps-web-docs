@@ -1,5 +1,6 @@
 ---
 title: User system
+description: Which permissions each user role in Gramps Web has, and how server administrators manage users on the command line.
 ---
 
 Gramps Web is not meant to be exposed to the internet for public access, but only by authenticated users. User accounts can be created by the site owner via the command line or web interface, or by self-registration and subsequent approval by the site owner.

@@ -1,5 +1,6 @@
 ---
 title: Try out locally
+description: How to try out Gramps Web on your own computer with a single Docker command.
 ---
 
 To try out Gramps Web on your local computer (Linux, Mac, or Windows) without interfering with your Gramps Desktop installation, you can use Docker with the following command:

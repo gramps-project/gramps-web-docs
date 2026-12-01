@@ -1,5 +1,6 @@
 ---
 title: TrueNAS Setup
+description: How to install Gramps Web as a Docker Compose app on TrueNAS Community Edition 25.04 or later.
 ---
 
 This guide explains how to set up Gramps Web on TrueNAS Community Edition 25.04.

@@ -1,5 +1,6 @@
 ---
 title: First login
+description: How to choose your language and Home Person when you log in to Gramps Web for the first time.
 ---
 
 When logging in to Gramps Web for the first time, a Preferences form (labeled User Settings) will be displayed requiring the user to select a language for the frontend and a [Home Person](https://www.gramps-project.org/wiki/index.php/Gramps_Glossary#home_person). The Home Person selection can also be changed from the Home Page of the website.

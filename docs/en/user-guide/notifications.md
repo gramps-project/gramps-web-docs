@@ -1,5 +1,6 @@
 ---
 title: Notifications
+description: How to follow changes by other users and the progress of background tasks, such as imports and reports, in the notifications of Gramps Web.
 ---
 
 The bell in the top app bar opens the notifications. A badge on the bell shows the number of unread notifications. The menu lists running tasks and the latest notifications; **Show all** opens the full notification log. On small screens, the bell opens the log directly.

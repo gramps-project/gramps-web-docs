@@ -1,5 +1,6 @@
 ---
 title: Features
+description: 'Overview of the features of Gramps Web: interactive family tree charts, maps, timeline, AI assistant, DNA tools, collaboration, reports and data export.'
 ---
 
 Gramps Web is a web app for collaborative genealogy. It is built on [Gramps](https://gramps-project.org/), the open-source genealogy program, and works with the same data. You can run it on your own server or use a hosting provider.

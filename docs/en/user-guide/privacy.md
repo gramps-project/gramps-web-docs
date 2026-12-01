@@ -1,5 +1,6 @@
 ---
 title: Private records
+description: 'How private records work in Gramps Web: who can see them, how to mark records as private, and what to keep in mind.'
 ---
 
 Any record in the tree can be marked as private. Together with the [user roles](../../install_setup/users/#user-roles), this decides who sees what.

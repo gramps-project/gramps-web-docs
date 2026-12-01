@@ -1,5 +1,6 @@
 ---
 title: OIDC Authentication
+description: How to let users log in to Gramps Web with OpenID Connect providers such as Google, Microsoft, Keycloak, Authentik or Authelia, including role mapping.
 ---
 
 Gramps Web supports OpenID Connect (OIDC) authentication, allowing users to log in using external identity providers. This includes the built-in providers Google and Microsoft, as well as custom OIDC providers like Keycloak, Authentik, and Authelia.

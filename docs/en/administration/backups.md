@@ -1,5 +1,6 @@
 ---
 title: Back up and restore
+description: How tree owners create, download and restore backups of a family tree, including its settings and users, in Gramps Web.
 ---
 
 Tree owners can create, download, and restore backups of the tree in the **Backups** section of the [Administration settings](../settings/).

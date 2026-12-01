@@ -1,5 +1,6 @@
 ---
 title: Family Tree
+description: 'How to view and navigate the interactive family tree charts of Gramps Web: ancestor tree, descendant tree, hourglass graph, relationship graph and fan chart.'
 ---
 
 The Family Tree page is accessible from the sidebar and displays interactive charts centred on a selected person. Five chart types are available via tabs at the top of the page.

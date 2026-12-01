@@ -1,5 +1,6 @@
 ---
 title: 'Gramps Web development: overview'
+description: Overview of the two components of Gramps Web – the Python backend Gramps Web API and the JavaScript frontend – and how they are versioned.
 ---
 
 Gramps Web is a web application that consists of two components that are developed separately:

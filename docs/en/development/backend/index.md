@@ -1,5 +1,6 @@
 ---
 title: Gramps Web backend development
+description: Introduction to Gramps Web API, the Python backend of Gramps Web, and how to contribute to its development.
 ---
 
 The backend of Gramps Web is called [Gramps Web API](https://github.com/gramps-project/gramps-web-api/). In fact it is more than just an app backend: it provides a RESTful API to read and modify a Gramps database.

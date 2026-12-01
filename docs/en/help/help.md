@@ -1,5 +1,6 @@
 ---
 title: Get Help
+description: Where to ask questions about Gramps Web, how to report problems and how to suggest new features.
 ---
 
 If you run into issues or need help with Gramps Web, please pick one of the following options.

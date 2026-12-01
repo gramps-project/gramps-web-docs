@@ -1,5 +1,6 @@
 ---
 title: Administration Settings
+description: Where to find each tool of the Administration settings page of Gramps Web, available to tree owners and administrators.
 ---
 
 The **Settings > Administration** page is accessible via the user icon in the top app bar. It is only available to users with the Owner or Administrator role and provides tools for managing the family tree database.

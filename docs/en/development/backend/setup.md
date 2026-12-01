@@ -1,5 +1,6 @@
 ---
 title: Backend development setup
+description: How to set up a development environment for Gramps Web API with Docker, VS Code and dev containers, and how to run tasks and debug.
 ---
 
 This page lists the steps required to start developing [Gramps Web API](https://github.com/gramps-project/gramps-web-api/), the backend (server component) of Gramps Web.

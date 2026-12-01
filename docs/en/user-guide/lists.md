@@ -1,5 +1,6 @@
 ---
 title: Lists
+description: How to sort, filter, delete, tag and merge objects in the list views of Gramps Web, including advanced and saved filters.
 ---
 
 Every object type in Gramps Web has a list view: People, Families, Events, Places, Sources, Citations, Repositories, Notes, and Media. They all work the same way and share the same tools for sorting, filtering, and editing in bulk.

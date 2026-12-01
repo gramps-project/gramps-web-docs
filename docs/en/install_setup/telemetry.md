@@ -1,5 +1,6 @@
 ---
 title: Telemetry
+description: What anonymous telemetry data a Gramps Web server sends, why, and how to turn it off.
 ---
 
 Starting from Gramps Web API version 3.2.0, Gramps Web by default sends fully anonymized telemetry data every 24 hours to an analytics endpoint controlled by the Gramps Web team. This page contains information about the telemetry data collected, how it is used, and how to disable it if desired.

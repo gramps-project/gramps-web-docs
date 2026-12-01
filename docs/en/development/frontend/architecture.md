@@ -1,5 +1,6 @@
 ---
 title: Architecture
+description: 'Architecture of the Gramps Web frontend: web components, data flow and authentication.'
 ---
 
 ## Components

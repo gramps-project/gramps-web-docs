@@ -1,5 +1,6 @@
 ---
 title: Bookmarks
+description: How to bookmark people, families, places and other objects in Gramps Web for quick access.
 ---
 
 Bookmarks let you save links to frequently visited objects (people, families, places, sources, etc.) for quick access.

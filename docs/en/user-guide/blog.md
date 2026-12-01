@@ -1,5 +1,6 @@
 ---
 title: Use the built-in blog
+description: How to write and publish stories about your family history with the built-in blog of Gramps Web.
 ---
 
 The blog is meant for presenting stories about your family history research.

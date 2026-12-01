@@ -1,5 +1,6 @@
 ---
 title: Editing the Family Tree
+description: How to add parents, children, partners and siblings directly in the family tree chart of Gramps Web.
 ---
 
 The Ancestor Tree view offers a quick way to build and extend the structure of your family tree directly from the chart, without leaving the tree view.

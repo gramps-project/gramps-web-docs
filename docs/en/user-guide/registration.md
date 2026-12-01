@@ -1,5 +1,6 @@
 ---
 title: Registration
+description: How to register a new user account on a Gramps Web instance and get it enabled by the tree owner.
 ---
 
 In a single-tree installation, anybody can register a new account at a Gramps Web instance, but it will need to be enabled manually by a site owner before it can be used to log in.

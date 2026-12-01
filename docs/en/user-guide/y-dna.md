@@ -1,5 +1,6 @@
 ---
 title: Using Gramps Web for Y-DNA Analysis
+description: How Gramps Web determines a person's Y-DNA haplogroup from raw SNP data and shows their paternal line in the Y chromosome tree.
 ---
 
 :::note[Note]

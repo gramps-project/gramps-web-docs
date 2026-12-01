@@ -1,5 +1,6 @@
 ---
 title: Gramps Web Administrator's Guide
+description: 'What tree owners can do in the Gramps Web interface: create accounts, import data, manage users and change settings.'
 ---
 
 Whether you have set up your own instance of Gramps Web or signed up for a pre-installed one, the next step is to populate and manage your family tree database.

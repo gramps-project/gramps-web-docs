@@ -1,5 +1,6 @@
 ---
 title: Tag people in photos
+description: How to link people and other objects to regions of photos in Gramps Web, with automatic face detection.
 ---
 
 Gramps Web allows tagging people in photographs, similar to Gramps Desktop, linking the person and the media object. This is simplified by automated face detection.

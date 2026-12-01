@@ -1,5 +1,6 @@
 ---
 title: User Settings
+description: How to change your own account, password, sign-in methods, language, theme and family tree preferences in Gramps Web, and get an API token.
 ---
 
 User Settings are accessible via the user icon in the top app bar, then **User Settings**. The page is organized into collapsible sections. Changes take effect immediately unless noted otherwise.

@@ -1,5 +1,6 @@
 ---
 title: Synchronize Gramps Web and Gramps Desktop
+description: 'How to keep Gramps Desktop and Gramps Web in sync with the Gramps Web Sync addon: installation, usage and troubleshooting.'
 ---
 
 *Gramps Web Sync* is an addon for Gramps that synchronizes the Gramps database on your desktop computer with Gramps Web, including media files. Changes made on either side are carried over to the other, so you can work locally and on the web on the same family tree.

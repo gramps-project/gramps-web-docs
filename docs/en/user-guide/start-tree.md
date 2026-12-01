@@ -1,5 +1,6 @@
 ---
 title: Start a new tree
+description: 'A step-by-step guide to the first steps in an empty Gramps Web tree: adding yourself and your parents.'
 ---
 
 This page walks you through the first steps in an empty family tree: adding yourself, adding your parents, and seeing the result in the family tree chart. It takes about 15 minutes.

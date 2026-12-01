@@ -1,5 +1,6 @@
 ---
 title: Customizing the frontend
+description: How to change the behavior of the Gramps Web frontend with options in its config.js file.
 ---
 
 The Gramps Web frontend is a Javascript application that is deployed as a set of static HTML, CSS, and Javascript files. Normally, no special configuration is necessary for the frontend. However, some behaviour can be changed by setting appropriate options in the `config.js` file at the root of the distribution.

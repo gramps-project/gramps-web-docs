@@ -1,5 +1,6 @@
 ---
 title: Server Configuration
+description: How to configure the Gramps Web server with a configuration file or environment variables, with a list of all options and an example.
 ---
 
 Using the default Docker image, all necessary configuration can be made from the browser. However, depending on the deployment, it can be necessary to customize the server configuration.

@@ -1,5 +1,6 @@
 ---
 title: Using a PostgreSQL database
+description: How to store Gramps Web family trees, the user database and the search index in PostgreSQL instead of SQLite.
 ---
 
 By default, Gramps Web stores each family tree in its own SQLite database file. This needs no additional service, backups are as simple as copying files, and it works well for most installations, including ones [hosting multiple trees](../multi-tree/).

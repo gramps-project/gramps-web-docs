@@ -1,5 +1,6 @@
 ---
 title: External Search
+description: How to search for a person on external genealogy websites from Gramps Web, and how to add your own search engines.
 ---
 
 Gramps Web allows you to search for people on external genealogy websites directly from a person's detail page.

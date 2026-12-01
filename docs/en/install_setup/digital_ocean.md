@@ -1,5 +1,6 @@
 ---
 title: Gramps Web DigitalOcean 1-Click App
+description: How to deploy a self-hosted Gramps Web instance with the DigitalOcean 1-Click App.
 ---
 
 Instead of [setting up Gramps Web yourself](../deployment/), you can also use the [Gramps Web DigitalOcean 1-Click App](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy).  Digital Ocean hosts the Demo version of Gramps Web.

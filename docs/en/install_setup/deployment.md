@@ -1,5 +1,6 @@
 ---
 title: Deploying Gramps Web with Docker
+description: Step-by-step guide to self-hosting Gramps Web on your own server with Docker Compose.
 ---
 
 The most convenient option to host Gramps Web on your own server (or virtual server) is with Docker Compose.

@@ -1,5 +1,6 @@
 ---
 title: Tags
+description: How to create tags in Gramps Web, apply them to people and other objects, and filter by them.
 ---
 
 Tags are labels that can be applied to any object in the Gramps database – people, families, events, places, sources, citations, repositories, notes, and media. They are useful for grouping and filtering objects. Tags are stored in the Gramps family tree database and are shared across all users; they are also fully compatible with tags created in Gramps Desktop.

@@ -1,5 +1,6 @@
 ---
 title: Setup for hosting multiple trees
+description: How to host several separate family trees on one Gramps Web server, and how to add trees and users to them.
 ---
 
 By default, Gramps Web only allows accessing a single family tree database (&ldquo;tree&rdquo;), specified in the configuration file.

@@ -1,5 +1,6 @@
 ---
 title: Import media files
+description: How to upload the media files of an imported family tree to Gramps Web as a ZIP file, and how files are matched to media objects.
 ---
 
 If you have [imported a family tree](../import/) and need to upload the corresponding media files, use **Import Media Files** on the [Import page](../import/), below the family tree import. It expects a ZIP file containing the missing media files. The upload is only possible once the tree contains media objects, since the files are matched to existing media objects – a family tree file only refers to its media files, so import it first.

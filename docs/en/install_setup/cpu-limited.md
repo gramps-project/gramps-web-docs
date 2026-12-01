@@ -1,5 +1,6 @@
 ---
 title: Limit CPU and memory usage
+description: How to reduce the CPU and memory usage of a Gramps Web server by limiting the number of Gunicorn and Celery workers.
 ---
 
 In the recommended docker-based setup, Gramps Web uses [Gunicorn](https://gunicorn.org/) to serve the

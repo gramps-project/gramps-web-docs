@@ -1,5 +1,6 @@
 ---
 title: Frontend development setup
+description: How to set up a development environment for the Gramps Web frontend and run its development server.
 ---
 
 This page describes the steps needed to start with frontend development. 

@@ -1,5 +1,6 @@
 ---
 title: Search
+description: How to find people, places, sources and other records with the full-text search of Gramps Web, and the search syntax.
 ---
 
 The search page is accessible by clicking the magnifying glass icon in the top app bar, or by pressing the `s` [keyboard shortcut](../shortcuts/).

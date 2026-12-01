@@ -1,5 +1,6 @@
 ---
 title: Map
+description: How to explore the places of your family tree on the map of Gramps Web, with historical maps, custom overlays and a time slider.
 ---
 
 The Map page displays all places in your family tree as interactive markers on a geographic map. It is accessible from the sidebar.

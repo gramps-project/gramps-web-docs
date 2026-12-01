@@ -18,15 +18,18 @@ If you are proficient with git, you can clone the repository, make your changes 
 
 ## Adding new pages
 
-To add a new page to the documentation, create a new Markdown file in the `docs/en` directory, with the page title in the frontmatter:
+To add a new page to the documentation, create a new Markdown file in the `docs/en` directory, with the page title and a one-sentence summary of the page in the frontmatter:
 
 ```markdown
 ---
 title: Using the AI Assistant
+description: How to ask the AI assistant of Gramps Web questions about your family tree and let it propose changes.
 ---
 
 The **Assistant** view in Gramps Web …
 ```
+
+The description is shown by search engines and in `/llms.txt` and `/llms-full.txt`, the versions of the documentation for AI assistants, so it should say what the page answers.
 
 Then add it to `src/config/topics.mjs` under the appropriate section, by its path without `.md` (e.g. `user-guide/chat`). Make sure to follow the existing structure and formatting. If you add a new group to the navigation, please also add the translations of its label there, if you can.
 

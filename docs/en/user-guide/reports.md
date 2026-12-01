@@ -1,5 +1,6 @@
 ---
 title: Reports
+description: How to generate printable reports, such as ancestor and descendant reports or charts, from your family tree in Gramps Web.
 ---
 
 A report is a formatted, downloadable document generated from your family tree data. Reports are the same plugins available in Gramps Desktop – see the [Gramps Wiki page on Reports](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) for a full overview. The web interface runs the same report engine on the server and delivers the resulting file to your browser.

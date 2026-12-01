@@ -1,5 +1,6 @@
 ---
 title: Working with DNA matches
+description: How to enter, view and edit autosomal DNA match data in Gramps Web, and how to check relationship estimates against your tree.
 ---
 
 DNA matches are segments of DNA that agree between two individuals, identified by the presence of markers, so-called SNPs (the acronym for single nucleotide polymorphisms, pronounced &ldquo;snips&rdquo;).

@@ -1,5 +1,6 @@
 ---
 title: Using Gramps Web for DNA genealogy
+description: What autosomal, Y and mitochondrial DNA can tell you in genealogy, and what you need to work with autosomal DNA matches in Gramps Web.
 ---
 
 There are three branches of DNA genealogy dependending on the type of DNA used:

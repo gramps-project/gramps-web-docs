@@ -1,5 +1,6 @@
 ---
 title: Revision History
+description: How to view the history of all changes to your family tree in Gramps Web and undo them.
 ---
 
 The revision history view shows all edits that have been made to the family tree.

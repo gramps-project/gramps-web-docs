@@ -1,5 +1,6 @@
 ---
 title: Gramps Web frontend development
+description: Introduction to the Gramps Web frontend, a JavaScript single-page app built with Lit web components and Material Design.
 ---
 
 The [Gramps Web frontend](https://github.com/gramps-project/gramps-web) is written in Javascript and built using web components with [Lit](https://lit.dev/). This allows encapsulating functionality into reusable components.

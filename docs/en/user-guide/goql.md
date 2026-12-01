@@ -1,5 +1,6 @@
 ---
 title: Filter using the Gramps Object Query Language
+description: 'How to filter lists in Gramps Web with the Gramps Object Query Language (GOQL): syntax, fields and examples.'
 ---
 
 The [object list views](../lists/) (people, families, events, ...) and the [task list](../tasks/) have a filter field for expressions in the [Gramps Object Query Language](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL).

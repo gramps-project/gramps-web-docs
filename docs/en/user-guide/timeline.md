@@ -1,5 +1,6 @@
 ---
 title: Timeline
+description: How to browse all events of your family tree on the zoomable timeline of Gramps Web.
 ---
 
 :::note

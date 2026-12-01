@@ -1,5 +1,6 @@
 ---
 title: Customize the tree
+description: How tree owners change the name, colors, app title and home page of a Gramps Web tree for all users.
 ---
 
 Tree owners and administrators can adapt the name and look of the tree, as well as its home page, for all users. These settings are found in the **Tree settings** and **Customization** sections of the [Administration settings](../settings/).

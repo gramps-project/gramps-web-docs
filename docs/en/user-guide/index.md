@@ -1,5 +1,6 @@
 ---
 title: User Guide
+description: 'How to use Gramps Web: navigating the interface, the home page, and installing Gramps Web as an app.'
 ---
 
 This section documents the features available to users of Gramps Web.

@@ -1,5 +1,6 @@
 ---
 title: Using the AI Assistant
+description: How to ask the AI assistant of Gramps Web questions about your family tree and let it propose changes.
 ---
 
 The **Assistant** view in Gramps Web (if enabled in your installation) gives access to an AI assistant that answers questions about your family tree.

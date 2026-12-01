@@ -1,5 +1,6 @@
 ---
 title: Add media files
+description: How to add photos, documents and other media files to Gramps Web and link them to people and other objects, including text recognition (OCR).
 ---
 
 There are two ways to add a new media file (an image, audio file, video file, or any other file), and existing media files can be linked to new objects as they are created:

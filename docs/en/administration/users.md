@@ -1,5 +1,6 @@
 ---
 title: Manage Users
+description: How tree owners view, add, edit, delete and export user accounts and set their roles and AI chat permissions in Gramps Web.
 ---
 
 The user management interface is accessible via **Settings > Manage Users** (the user icon in the top app bar). It is only available to users with the Owner or Administrator role.

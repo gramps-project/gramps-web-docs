@@ -1,5 +1,6 @@
 ---
 title: How Gramps organizes data
+description: How Gramps and Gramps Web organize a family tree as linked people, families, events, places and sources, and how to enter dates.
 ---
 
 Gramps Web stores a family tree not as a chart, but as separate objects – people, families, events, places, sources, and so on – that are linked to each other. Once you know how these objects fit together, entering data becomes predictable: anything you want to link to has to exist first.

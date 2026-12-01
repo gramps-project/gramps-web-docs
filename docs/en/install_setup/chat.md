@@ -1,5 +1,6 @@
 ---
 title: Setting up AI chat
+description: How to set up the AI chat assistant of Gramps Web with a hosted or local large language model (OpenAI, Mistral, Ollama and others).
 ---
 
 :::note

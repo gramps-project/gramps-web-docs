@@ -1,5 +1,6 @@
 ---
 title: Chromosome Browser
+description: How to view the DNA segments a person shares with their matches in the chromosome browser of Gramps Web.
 ---
 
 The chromosome browser is a tool to visualize a person's DNA matches. It shows the DNA segments shared with other people in the tree as colored bars on the chromosomes.

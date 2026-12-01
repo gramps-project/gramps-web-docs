@@ -1,5 +1,6 @@
 ---
 title: How to contribute to Gramps Web
+description: 'Ways to contribute to Gramps Web: translating, answering questions in the forum, improving the documentation and developing the backend, frontend or sync addon.'
 ---
 
 Thanks for considering to contribute to Gramps Web! Depending on your skills and interests, there are many ways how you can help.

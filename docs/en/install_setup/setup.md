@@ -1,5 +1,6 @@
 ---
 title: Gramps Web Install / Setup
+description: 'How to choose a way to get Gramps Web: self-hosting on your own hardware or in the cloud, or signing up for a hosted instance.'
 ---
 
 This section deals with the installation and setup of Gramps Web, as well as other options to get started.

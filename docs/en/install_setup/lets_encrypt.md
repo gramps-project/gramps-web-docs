@@ -1,5 +1,6 @@
 ---
 title: Setting up HTTPS with Let's Encrypt and Docker Compose
+description: How to serve Gramps Web over HTTPS with an Nginx reverse proxy and automatic Let's Encrypt certificates in Docker Compose.
 ---
 
 When served to the public internet, Gramps Web **must** use HTTPS encryption.

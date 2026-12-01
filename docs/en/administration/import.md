@@ -1,5 +1,6 @@
 ---
 title: Import data
+description: How to import a family tree into Gramps Web from GEDCOM, Gramps XML or other genealogy programs, and how to solve common import problems.
 ---
 
 You can bring an existing family tree into Gramps Web by uploading a file exported from another genealogy program, from an online service, or from Gramps Desktop.

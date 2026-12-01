@@ -1,5 +1,6 @@
 ---
 title: Export data
+description: How to export a family tree from Gramps Web as Gramps XML, GEDCOM or other formats, and download all media files.
 ---
 
 The Export page lets you download the family tree data in various formats, as well as an archive of all media files.

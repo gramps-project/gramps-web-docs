@@ -1,5 +1,6 @@
 ---
 title: Check and verify data
+description: How to find and fix database errors and implausible data in a family tree with the Check and Repair and Verify the Data tools.
 ---
 
 The **Family Tree Processing** section of the [Administration settings](../settings/) contains two tools that check the family tree: one for technical problems in the database and one for implausible data.

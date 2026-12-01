@@ -1,5 +1,6 @@
 ---
 title: Manual queries
+description: How to send manual, authenticated queries to the Gramps Web API from the command line with HTTPie and jq.
 ---
 
 For backend and frontend development, it can be useful to send manual queries to the Gramps Web API. Using HTTPie and jq, this can be done conveniently including JWT authentication.

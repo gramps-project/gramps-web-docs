@@ -1,5 +1,6 @@
 ---
 title: Search index
+description: How the full-text search index of a Gramps Web tree is kept up to date, and how to rebuild it.
 ---
 
 The **Search index** section of the [Administration settings](../settings/) shows the state of the full-text search index and lets you rebuild it.
