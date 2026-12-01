@@ -31,6 +31,9 @@ services:
       - grampsweb
       - grampsweb_redis
     command: celery -A gramps_webapi.celery worker --loglevel=INFO --concurrency=2
+    # don't inherit the labels of grampsweb, e.g. Traefik routing labels, which would
+    # make the reverse proxy send web requests to the celery container as well
+    labels: []
 
   grampsweb_redis:
     image: docker.io/valkey/valkey:8-alpine
