@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ja" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Grampsがデータを整理する方法 | Gramps Web</title><link rel="canonical" href="https://www.grampsweb.org/ja/user-guide/data-model/"/><link rel="alternate" hreflang="en" href="https://www.grampsweb.org/user-guide/data-model/"/><link rel="alternate" hreflang="de" href="https://www.grampsweb.org/de/user-guide/data-model/"/><link rel="alternate" hreflang="fr" href="https://www.grampsweb.org/fr/user-guide/data-model/"/><link rel="alternate" hreflang="es" href="https://www.grampsweb.org/es/user-guide/data-model/"/><link rel="alternate" hreflang="zh-CN" href="https://www.grampsweb.org/zh/user-guide/data-model/"/><link rel="alternate" hreflang="vi" href="https://www.grampsweb.org/vi/user-guide/data-model/"/><link rel="alternate" hreflang="tr" href="https://www.grampsweb.org/tr/user-guide/data-model/"/><link rel="alternate" hreflang="ru" href="https://www.grampsweb.org/ru/user-guide/data-model/"/><link rel="alternate" hreflang="pt" href="https://www.grampsweb.org/pt/user-guide/data-model/"/><link rel="alternate" hreflang="ja" href="https://www.grampsweb.org/ja/user-guide/data-model/"/><link rel="alternate" hreflang="da" href="https://www.grampsweb.org/da/user-guide/data-model/"/><link rel="alternate" hreflang="fi" href="https://www.grampsweb.org/fi/user-guide/data-model/"/><link rel="alternate" hreflang="it" href="https://www.grampsweb.org/it/user-guide/data-model/"/><link rel="alternate" hreflang="uk" href="https://www.grampsweb.org/uk/user-guide/data-model/"/><link rel="alternate" hreflang="x-default" href="https://www.grampsweb.org/user-guide/data-model/"/><link rel="sitemap" href="/sitemap-index.xml"/><link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"/><meta name="generator" content="Astro v7.4.1"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Grampsがデータを整理する方法"/><meta property="og:type" content="article"/><meta property="og:url" content="https://www.grampsweb.org/ja/user-guide/data-model/"/><meta property="og:locale" content="ja"/><meta property="og:site_name" content="Gramps Web"/><meta name="twitter:card" content="summary_large_image"/><script>
+<!DOCTYPE html><html lang="ja" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Gramps がデータを整理する方法 | Gramps Web</title><link rel="canonical" href="https://www.grampsweb.org/ja/user-guide/data-model/"/><link rel="alternate" hreflang="en" href="https://www.grampsweb.org/user-guide/data-model/"/><link rel="alternate" hreflang="de" href="https://www.grampsweb.org/de/user-guide/data-model/"/><link rel="alternate" hreflang="fr" href="https://www.grampsweb.org/fr/user-guide/data-model/"/><link rel="alternate" hreflang="es" href="https://www.grampsweb.org/es/user-guide/data-model/"/><link rel="alternate" hreflang="zh-CN" href="https://www.grampsweb.org/zh/user-guide/data-model/"/><link rel="alternate" hreflang="vi" href="https://www.grampsweb.org/vi/user-guide/data-model/"/><link rel="alternate" hreflang="tr" href="https://www.grampsweb.org/tr/user-guide/data-model/"/><link rel="alternate" hreflang="ru" href="https://www.grampsweb.org/ru/user-guide/data-model/"/><link rel="alternate" hreflang="pt" href="https://www.grampsweb.org/pt/user-guide/data-model/"/><link rel="alternate" hreflang="ja" href="https://www.grampsweb.org/ja/user-guide/data-model/"/><link rel="alternate" hreflang="da" href="https://www.grampsweb.org/da/user-guide/data-model/"/><link rel="alternate" hreflang="fi" href="https://www.grampsweb.org/fi/user-guide/data-model/"/><link rel="alternate" hreflang="it" href="https://www.grampsweb.org/it/user-guide/data-model/"/><link rel="alternate" hreflang="uk" href="https://www.grampsweb.org/uk/user-guide/data-model/"/><link rel="alternate" hreflang="x-default" href="https://www.grampsweb.org/user-guide/data-model/"/><link rel="sitemap" href="/sitemap-index.xml"/><link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"/><meta name="generator" content="Astro v7.4.1"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Gramps がデータを整理する方法"/><meta property="og:type" content="article"/><meta property="og:url" content="https://www.grampsweb.org/ja/user-guide/data-model/"/><meta property="og:locale" content="ja"/><meta property="og:description" content="Gramps と Gramps Web が、リンクされた人物、家族、イベント、場所、資料として家系図を整理する方法と、日付の入力方法です。"/><meta property="og:site_name" content="Gramps Web"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Gramps と Gramps Web が、リンクされた人物、家族、イベント、場所、資料として家系図を整理する方法と、日付の入力方法です。"/><script>
 	(() => {
 		const storedTheme =
 			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
@@ -72,9 +72,9 @@
 	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh><a href="https://github.com/gramps-project/gramps-web" rel="me" class="sl-flex" data-astro-cid-n2mnl6yq><span class="sr-only" data-astro-cid-n2mnl6yq>GitHub</span><svg data-astro-cid-n2mnl6yq="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>テーマの選択</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>ダーク</option><option value="light" data-astro-cid-2z5xp7gb>ライト</option><option value="auto" selected data-astro-cid-2z5xp7gb>自動</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
 		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
 		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
-	})();</script><starlight-lang-select><label style="--sl-select-width: 7em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>言語の選択</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path fill-rule="evenodd" d="M8.516 3a.94.94 0 0 0-.941.94v1.15H2.94a.94.94 0 1 0 0 1.882h7.362a7.422 7.422 0 0 1-1.787 3.958 7.42 7.42 0 0 1-1.422-2.425.94.94 0 1 0-1.774.627 9.303 9.303 0 0 0 1.785 3.043 7.422 7.422 0 0 1-4.164 1.278.94.94 0 1 0 0 1.881 9.303 9.303 0 0 0 5.575-1.855 9.303 9.303 0 0 0 4.11 1.74l-.763 1.525a.968.968 0 0 0-.016.034l-1.385 2.77a.94.94 0 1 0 1.683.841l1.133-2.267h5.806l1.134 2.267a.94.94 0 0 0 1.683-.841l-1.385-2.769a.95.95 0 0 0-.018-.036l-3.476-6.951a.94.94 0 0 0-1.682 0l-1.82 3.639a7.423 7.423 0 0 1-3.593-1.256 9.303 9.303 0 0 0 2.27-5.203h1.894a.94.94 0 0 0 0-1.881H9.456V3.94A.94.94 0 0 0 8.516 3Zm6.426 11.794a1.068 1.068 0 0 1-.02.039l-.703 1.407h3.924l-1.962-3.924-1.24 2.478Z" clip-rule="evenodd"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="/user-guide/data-model/" data-astro-cid-2z5xp7gb>English</option><option value="/de/user-guide/data-model/" data-astro-cid-2z5xp7gb>Deutsch</option><option value="/fr/user-guide/data-model/" data-astro-cid-2z5xp7gb>Français</option><option value="/es/user-guide/data-model/" data-astro-cid-2z5xp7gb>Español</option><option value="/zh/user-guide/data-model/" data-astro-cid-2z5xp7gb>简体中文</option><option value="/vi/user-guide/data-model/" data-astro-cid-2z5xp7gb>Tiếng Việt</option><option value="/tr/user-guide/data-model/" data-astro-cid-2z5xp7gb>Türkçe</option><option value="/ru/user-guide/data-model/" data-astro-cid-2z5xp7gb>Русский</option><option value="/pt/user-guide/data-model/" data-astro-cid-2z5xp7gb>Português</option><option value="/ja/user-guide/data-model/" selected data-astro-cid-2z5xp7gb>日本語</option><option value="/da/user-guide/data-model/" data-astro-cid-2z5xp7gb>Dansk</option><option value="/fi/user-guide/data-model/" data-astro-cid-2z5xp7gb>Suomi</option><option value="/it/user-guide/data-model/" data-astro-cid-2z5xp7gb>Italiano</option><option value="/uk/user-guide/data-model/" data-astro-cid-2z5xp7gb>Українська</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-lang-select></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-7pllvep4><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="gw-two-columns gw-has-toc" data-astro-cid-sfifgsse><aside class="gw-toc print:hidden" data-astro-cid-sfifgsse><div class="gw-toc-inner" data-astro-cid-sfifgsse><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>目次<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>概要</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#基本要素" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>基本要素</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#人と家族" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>人と家族</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#イベント" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>イベント</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#共有オブジェクト場所とソース" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>共有オブジェクト：場所とソース</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#オブジェクトのページを編集する" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>オブジェクトのページを編集する</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#ホームパーソン" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>ホームパーソン</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#推奨される順序" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>推奨される順序</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#日付の入力" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>日付の入力</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">目次</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>概要</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#基本要素" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>基本要素</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#人と家族" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>人と家族</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#イベント" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>イベント</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#共有オブジェクト場所とソース" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>共有オブジェクト：場所とソース</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#オブジェクトのページを編集する" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>オブジェクトのページを編集する</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#ホームパーソン" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>ホームパーソン</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#推奨される順序" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>推奨される順序</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#日付の入力" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>日付の入力</span></a></li></ul></nav></starlight-toc><script type="module" src="/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-sfifgsse><main data-pagefind-body lang="ja" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>Grampsがデータを整理する方法</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><starlight-image-zoom data-astro-cid-uhbei7rv="true"><template data-astro-cid-uhbei7rv><dialog class="starlight-image-zoom-dialog" data-astro-cid-uhbei7rv><button aria-label="Unzoom image" class="starlight-image-zoom-control" data-astro-cid-uhbei7rv><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" data-astro-cid-uhbei7rv><use href="#starlight-image-zoom-icon-unzoom" data-astro-cid-uhbei7rv></use></svg></button><figure data-astro-cid-uhbei7rv></figure></dialog></template><svg xmlns="http://www.w3.org/2000/svg" style="display:none" data-astro-cid-uhbei7rv><symbol id="starlight-image-zoom-icon-zoom" viewBox="0 0 24 24" data-astro-cid-uhbei7rv><path d="M9.79 12.79 4 18.59V17a1 1 0 0 0-2 0v4a1 1 0 0 0 .08.38 1 1 0 0 0 .54.54A1 1 0 0 0 3 22h4a1 1 0 0 0 0-2H5.41l5.8-5.79a1 1 0 0 0-1.42-1.42ZM21.92 2.62a1 1 0 0 0-.54-.54A1 1 0 0 0 21 2h-4a1 1 0 0 0 0 2h1.59l-5.8 5.79a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0L20 5.41V7a1 1 0 0 0 2 0V3a1 1 0 0 0-.08-.38Z" data-astro-cid-uhbei7rv></path></symbol><symbol id="starlight-image-zoom-icon-unzoom" viewBox="0 0 24 24" data-astro-cid-uhbei7rv><path d="M21.71 2.29a1 1 0 0 0-1.42 0l-5.79 5.8V6.5a1 1 0 0 0-2 0v4a1 1 0 0 0 .08.38 1 1 0 0 0 .54.54 1 1 0 0 0 .38.08h4a1 1 0 0 0 0-2h-1.59l5.8-5.79a1 1 0 0 0 0-1.42ZM10.88 12.58a1 1 0 0 0-.38-.08h-4a1 1 0 0 0 0 2h1.59l-5.8 5.79a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l5.79-5.8v1.59a1 1 0 0 0 2 0v-4a1 1 0 0 0-.08-.38 1 1 0 0 0-.54-.54Z" data-astro-cid-uhbei7rv></path></symbol></svg></starlight-image-zoom><script type="module" src="/_astro/ImageZoom.astro_astro_type_script_index_0_lang.BMacvPKd.js"></script><div class="sl-markdown-content"><p>Gramps Webは、家系図をチャートとしてではなく、個々のオブジェクト – 人、家族、イベント、場所、ソースなど – として保存し、それらが互いにリンクされています。これらのオブジェクトがどのように組み合わさるかを理解すれば、データの入力は予測可能になります：リンクしたいものは最初に存在している必要があります。</p>
-<p>Gramps WebはGramps Desktopと同じデータモデルを使用しているため、このページのすべての内容は両方に適用されます。</p>
-<h2 id="基本要素">基本要素</h2>
+	})();</script><starlight-lang-select><label style="--sl-select-width: 7em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>言語の選択</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path fill-rule="evenodd" d="M8.516 3a.94.94 0 0 0-.941.94v1.15H2.94a.94.94 0 1 0 0 1.882h7.362a7.422 7.422 0 0 1-1.787 3.958 7.42 7.42 0 0 1-1.422-2.425.94.94 0 1 0-1.774.627 9.303 9.303 0 0 0 1.785 3.043 7.422 7.422 0 0 1-4.164 1.278.94.94 0 1 0 0 1.881 9.303 9.303 0 0 0 5.575-1.855 9.303 9.303 0 0 0 4.11 1.74l-.763 1.525a.968.968 0 0 0-.016.034l-1.385 2.77a.94.94 0 1 0 1.683.841l1.133-2.267h5.806l1.134 2.267a.94.94 0 0 0 1.683-.841l-1.385-2.769a.95.95 0 0 0-.018-.036l-3.476-6.951a.94.94 0 0 0-1.682 0l-1.82 3.639a7.423 7.423 0 0 1-3.593-1.256 9.303 9.303 0 0 0 2.27-5.203h1.894a.94.94 0 0 0 0-1.881H9.456V3.94A.94.94 0 0 0 8.516 3Zm6.426 11.794a1.068 1.068 0 0 1-.02.039l-.703 1.407h3.924l-1.962-3.924-1.24 2.478Z" clip-rule="evenodd"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="/user-guide/data-model/" data-astro-cid-2z5xp7gb>English</option><option value="/de/user-guide/data-model/" data-astro-cid-2z5xp7gb>Deutsch</option><option value="/fr/user-guide/data-model/" data-astro-cid-2z5xp7gb>Français</option><option value="/es/user-guide/data-model/" data-astro-cid-2z5xp7gb>Español</option><option value="/zh/user-guide/data-model/" data-astro-cid-2z5xp7gb>简体中文</option><option value="/vi/user-guide/data-model/" data-astro-cid-2z5xp7gb>Tiếng Việt</option><option value="/tr/user-guide/data-model/" data-astro-cid-2z5xp7gb>Türkçe</option><option value="/ru/user-guide/data-model/" data-astro-cid-2z5xp7gb>Русский</option><option value="/pt/user-guide/data-model/" data-astro-cid-2z5xp7gb>Português</option><option value="/ja/user-guide/data-model/" selected data-astro-cid-2z5xp7gb>日本語</option><option value="/da/user-guide/data-model/" data-astro-cid-2z5xp7gb>Dansk</option><option value="/fi/user-guide/data-model/" data-astro-cid-2z5xp7gb>Suomi</option><option value="/it/user-guide/data-model/" data-astro-cid-2z5xp7gb>Italiano</option><option value="/uk/user-guide/data-model/" data-astro-cid-2z5xp7gb>Українська</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-lang-select></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-7pllvep4><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="gw-two-columns gw-has-toc" data-astro-cid-sfifgsse><aside class="gw-toc print:hidden" data-astro-cid-sfifgsse><div class="gw-toc-inner" data-astro-cid-sfifgsse><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>目次<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>概要</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#基本構成要素" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>基本構成要素</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#人物と家族" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>人物と家族</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#イベント" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>イベント</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#共有オブジェクト場所と資料" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>共有オブジェクト：場所と資料</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#オブジェクトのページを編集する" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>オブジェクトのページを編集する</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#ホーム人物" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>ホーム人物</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#推奨される順序" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>推奨される順序</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#日付の入力" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>日付の入力</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">目次</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>概要</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#基本構成要素" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>基本構成要素</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#人物と家族" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>人物と家族</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#イベント" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>イベント</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#共有オブジェクト場所と資料" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>共有オブジェクト：場所と資料</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#オブジェクトのページを編集する" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>オブジェクトのページを編集する</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#ホーム人物" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>ホーム人物</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#推奨される順序" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>推奨される順序</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#日付の入力" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>日付の入力</span></a></li></ul></nav></starlight-toc><script type="module" src="/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-sfifgsse><main data-pagefind-body lang="ja" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>Gramps がデータを整理する方法</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><starlight-image-zoom data-astro-cid-uhbei7rv="true"><template data-astro-cid-uhbei7rv><dialog class="starlight-image-zoom-dialog" data-astro-cid-uhbei7rv><button aria-label="Unzoom image" class="starlight-image-zoom-control" data-astro-cid-uhbei7rv><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" data-astro-cid-uhbei7rv><use href="#starlight-image-zoom-icon-unzoom" data-astro-cid-uhbei7rv></use></svg></button><figure data-astro-cid-uhbei7rv></figure></dialog></template><svg xmlns="http://www.w3.org/2000/svg" style="display:none" data-astro-cid-uhbei7rv><symbol id="starlight-image-zoom-icon-zoom" viewBox="0 0 24 24" data-astro-cid-uhbei7rv><path d="M9.79 12.79 4 18.59V17a1 1 0 0 0-2 0v4a1 1 0 0 0 .08.38 1 1 0 0 0 .54.54A1 1 0 0 0 3 22h4a1 1 0 0 0 0-2H5.41l5.8-5.79a1 1 0 0 0-1.42-1.42ZM21.92 2.62a1 1 0 0 0-.54-.54A1 1 0 0 0 21 2h-4a1 1 0 0 0 0 2h1.59l-5.8 5.79a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0L20 5.41V7a1 1 0 0 0 2 0V3a1 1 0 0 0-.08-.38Z" data-astro-cid-uhbei7rv></path></symbol><symbol id="starlight-image-zoom-icon-unzoom" viewBox="0 0 24 24" data-astro-cid-uhbei7rv><path d="M21.71 2.29a1 1 0 0 0-1.42 0l-5.79 5.8V6.5a1 1 0 0 0-2 0v4a1 1 0 0 0 .08.38 1 1 0 0 0 .54.54 1 1 0 0 0 .38.08h4a1 1 0 0 0 0-2h-1.59l5.8-5.79a1 1 0 0 0 0-1.42ZM10.88 12.58a1 1 0 0 0-.38-.08h-4a1 1 0 0 0 0 2h1.59l-5.8 5.79a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l5.79-5.8v1.59a1 1 0 0 0 2 0v-4a1 1 0 0 0-.08-.38 1 1 0 0 0-.54-.54Z" data-astro-cid-uhbei7rv></path></symbol></svg></starlight-image-zoom><script type="module" src="/_astro/ImageZoom.astro_astro_type_script_index_0_lang.BMacvPKd.js"></script><div class="sl-markdown-content"><p>Gramps Web は、家系図を図としてではなく、人物、家族、イベント、場所、資料などの個別のオブジェクトとして保存し、それらを相互にリンクします。これらのオブジェクトがどのように関連しているかを理解すると、データ入力は予測しやすくなります。リンクしたいものは、まず存在していなければなりません。</p>
+<p>Gramps Web は Gramps Desktop と同じデータモデルを使用するため、このページの内容はどちらにも当てはまります。</p>
+<h2 id="基本構成要素">基本構成要素</h2>
 <table>
 <thead>
 <tr>
@@ -85,97 +85,97 @@
 </thead>
 <tbody>
 <tr>
-<td>人</td>
+<td>Person</td>
 <td>個人</td>
-<td>あなた、あなたの祖母</td>
+<td>あなた、祖母</td>
 </tr>
 <tr>
-<td>家族</td>
-<td>カップル、彼らの子供、またはその両方</td>
-<td>あなたの両親と彼らの子供</td>
+<td>Family</td>
+<td>カップル、その子ども、またはその両方</td>
+<td>あなたの両親とその子ども</td>
 </tr>
 <tr>
-<td>イベント</td>
-<td>発生した事象、日付と場所を伴う</td>
-<td>誕生、結婚、国勢調査、移民</td>
+<td>Event</td>
+<td>日付と場所を伴う出来事</td>
+<td>出生、結婚、国勢調査、移住</td>
 </tr>
 <tr>
-<td>場所</td>
-<td>地理的な位置</td>
+<td>Place</td>
+<td>地理的な場所</td>
 <td>村、教区、国</td>
 </tr>
 <tr>
-<td>ソース</td>
-<td>情報の文書またはコレクション</td>
-<td>教区の登録簿、国勢調査、書籍</td>
+<td>Source</td>
+<td>文書または情報の集合</td>
+<td>教区登録簿、国勢調査、書籍</td>
 </tr>
 <tr>
-<td>引用</td>
-<td>ソース内の特定の参照</td>
-<td>教区の登録簿のページ12、エントリー3</td>
+<td>Citation</td>
+<td>資料内の特定の参照先</td>
+<td>教区登録簿の 12 ページ、3 番の記載</td>
 </tr>
 <tr>
-<td>リポジトリ</td>
-<td>ソースが保管されている場所</td>
-<td>アーカイブ、図書館、ウェブサイト</td>
+<td>Repository</td>
+<td>資料の保管場所</td>
+<td>文書館、図書館、ウェブサイト</td>
 </tr>
 <tr>
-<td>ノート</td>
-<td>自由なテキスト</td>
-<td>転写、研究のメモ</td>
+<td>Note</td>
+<td>自由記述テキスト</td>
+<td>転記、調査メモ</td>
 </tr>
 <tr>
-<td>メディアオブジェクト</td>
+<td>Media object</td>
 <td>ファイル</td>
-<td>写真、スキャンした証明書</td>
+<td>写真、証明書のスキャン</td>
 </tr>
 </tbody>
 </table>
-<p>すべてのオブジェクトタイプはGramps Web内に独自のリストを持っています。詳細は<a href="../lists/">リスト</a>を参照してください。</p>
-<h2 id="人と家族">人と家族</h2>
-<p>親と子供は直接リンクされているのではなく、<strong>家族</strong>を通じてリンクされています。家族は最大2人のパートナーと任意の数の子供を持つことができます：</p>
+<p>Gramps Web では、各オブジェクトタイプにそれぞれ独自の一覧があります。<a href="../lists/">一覧</a> を参照してください。</p>
+<h2 id="人物と家族">人物と家族</h2>
+<p>親と子は互いに直接リンクされるのではなく、<strong>家族</strong>を介してリンクされます。家族には、最大 2 人のパートナーと任意の人数の子どもを登録できます。</p>
 <ul>
-<li>あなたの両親とあなたは、あなたが子供である家族を通じてリンクされています。</li>
-<li>あなたの兄弟姉妹は同じ家族の他の子供です。</li>
-<li>あなたとあなたの配偶者は別の家族を形成し、あなたはその家族のパートナーであり、子供たちと共に存在します。</li>
+<li>あなたの両親とあなたは、あなたが子どもとして属する家族を介してリンクされます。</li>
+<li>あなたの兄弟姉妹は、同じ家族に属する他の子どもです。</li>
+<li>あなたと配偶者は別の家族を形成し、その家族ではあなたたちがパートナーとして、子どもたちとともに登録されます。</li>
 </ul>
-<p>1人の人は1つの家族の子供であり、複数の家族のパートナーであることができます。各子供はそれぞれの親に対して、出生、養子、または継子などの関係を持ち、各家族には結婚や市民連合などの関係タイプがあります。</p>
-<p>これが、「親を追加する」ということが、人物を家族に子供として追加することを意味する理由です – これは<a href="../tree-edit/">ツリーチャート</a>があなたのために1ステップで行います。</p>
+<p>1 人の人物は、ある家族では子どもとして、複数の家族ではパートナーとして登録できます。各子どもには、それぞれの親との関係（出生、養子、継子など）があり、各家族には、結婚や民事上の結合などの関係タイプがあります。</p>
+<p>このため、人物に「親を追加する」とは、その人物を家族の子どもとして追加することを意味します。<a href="../tree-edit/">ツリーチャート</a> では、この操作を 1 ステップで実行できます。</p>
 <h2 id="イベント">イベント</h2>
-<p>誕生、死亡、または結婚は人のフィールドではなく、独自の<strong>イベント</strong>であり、タイプ、日付、場所、説明を持ちます。人々は<strong>役割</strong>を持ってイベントにリンクされています：誕生の人は「主役」という役割を持ち、他の誰かが同じイベントに証人としてリンクされることがあります。</p>
-<p>カップルに関するイベント（結婚など）は、どちらのパートナーにも属さず、家族に属します。イベントは複数の人によって共有されることもあります – たとえば、世帯全体をリストした国勢調査の記録などです – 人ごとに1回入力されるのではなく。</p>
-<p>これは編集に影響します。イベント自体 – そのタイプ、日付、場所、説明 – は、リンクされているすべての人にとって同じであるため、1人のページから共有イベントを編集すると、すべての人に対して変更されます。そのため、編集ダイアログでは他の参加者が最初にリストされ、フィールドは<strong>全員のために編集</strong>を選択した後にのみ編集可能になります。イベントへの1人のリンクに属するもの – 役割、引用、ノート、そしてその人にのみ適用される属性 – は、イベントのページの<strong>参加者</strong>タブで編集されます。そこで参加者を追加または削除することもできます。たとえば、代父母の役割や「印で署名された」というノートは、洗礼に対する代父母のリンクに属し、洗礼自体には属しません。</p>
-<h2 id="共有オブジェクト場所とソース">共有オブジェクト：場所とソース</h2>
-<p>場所、ソース、引用、リポジトリ、ノート、メディアオブジェクトはそれぞれ独立して存在し、他の任意の数のオブジェクトが同じものを参照できます。これにはいくつかの結果があります：</p>
+<p>出生、死亡、結婚は人物のフィールドではなく、タイプ、日付、場所、説明を持つ独立した <strong>イベント</strong> です。人物は <strong>役割</strong> によってイベントにリンクされます。出生した人物には「Primary」役割が設定され、別の人物が同じイベントに証人としてリンクされる場合もあります。</p>
+<p>結婚など、カップルに関係するイベントは、どちらか一方のパートナーではなく、家族に属します。また、国勢調査記録に世帯全体が記載されている場合のように、1 つのイベントを複数の人物で共有することもできます。この場合、人物ごとにイベントを 1 回ずつ入力する必要はありません。</p>
+<p>この仕組みは編集にも影響します。イベント自体（タイプ、日付、場所、説明）は、そのイベントにリンクされている全員に共通です。そのため、ある人物のページから共有イベントを編集すると、全員に対して変更されます。したがって編集ダイアログでは、まず他の参加者が一覧表示され、<strong>全員に対して編集</strong>を選択して初めてフィールドを編集できるようになります。1 人の人物とイベントとのリンクに属する情報（役割、およびその人物だけに適用される引用、メモ、属性）は、イベントのページの編集モードにある <strong>参加者</strong> タブで編集します。ここでは参加者の追加と削除もできます。たとえば、洗礼における代父母の役割や「印で署名した」というメモは、洗礼そのものではなく、代父母と洗礼とのリンクに属します。</p>
+<h2 id="共有オブジェクト場所と資料">共有オブジェクト：場所と資料</h2>
+<p>場所、資料、引用、リポジトリ、メモ、メディアオブジェクトは、それぞれ独立した存在です。また、他の任意の数のオブジェクトから同じものを参照できます。これには次のような影響があります。</p>
 <ul>
-<li><strong>一度作成し、何度も選択する。</strong> あなたの10人の先祖が生まれた村は1つの場所であり、10の出生イベントで選択されます。名前や座標を修正すると、その修正はすべての場所に適用されます。</li>
-<li><strong>選択する前に作成する。</strong> Gramps Webのフォームは、すでに存在する場所やソースを選択します。最初に**+**（追加）ボタンを使用して新しい場所またはソースを作成してください。</li>
-<li><strong>場所はネストされています。</strong> 場所はより大きな場所に含まれることがあります – 村は郡に、郡は国に – そのため、すべての村のために全階層を繰り返す必要はありません。</li>
-<li><strong>ソースと引用は別々です。</strong> ソースは教区登録簿全体であり、引用は事実を支持する特定のエントリーで、そのページ、日付、あなたの信頼度を含みます。多くの引用が同じソースを指すことができます。</li>
+<li><strong>1 回作成し、何度も選択します。</strong> 10 人の先祖が生まれた村は 1 つの場所として登録し、10 件の出生イベントで選択します。その名前や座標を修正すると、すべての場所に修正が適用されます。</li>
+<li><strong>選択する前に作成します。</strong> Gramps Web のフォームで選択できるのは、すでに存在する場所と資料です。上部アプリバーの <strong>+</strong>（追加）ボタンを使用して、まず新しい場所または資料を作成してください。</li>
+<li><strong>場所は入れ子にできます。</strong> 場所は、より大きな場所に含めることができます。たとえば、村を郡に、郡を国に含めることができます。そのため、村ごとに階層全体を繰り返し入力する必要はありません。</li>
+<li><strong>資料と引用は別個のものです。</strong> 資料は教区登録簿全体を指し、引用は事実を裏付ける特定の記載を指します。引用には、そのページ、日付、情報に対する信頼度を記録できます。1 つの資料を複数の引用から参照できます。</li>
 </ul>
-<p>もし誤って同じ場所やソースを2回作成してしまった場合は、<a href="../lists/#マージ">重複をマージする</a>ことができます。</p>
+<p>同じ場所または資料を誤って 2 回作成した場合は、<a href="../lists/#マージ">重複を統合</a> できます。</p>
 <h2 id="オブジェクトのページを編集する">オブジェクトのページを編集する</h2>
-<p>ソース、リポジトリ、またはメディアオブジェクトのページでは、編集モードでタイトルをクリックして変更します（メディアオブジェクトの場合は、その説明）。Enterを押すか、✓をクリックするか、他の場所をクリックして保存します；Escapeを押すか、✕をクリックしてキャンセルします。</p>
-<p>オブジェクトのページのほとんどのリストは、あなたが与えた順序を保持します。たとえば、イベント、名前、属性、住所、引用、または家族の子供などです。編集モードでは、行を選択し、上下ボタンで移動するか、ドラッグして新しい位置に移動します：マウスを使って行を押し、移動させます；タッチスクリーンでは、行を押し続けて持ち上げます。ドラッグ中にEscapeを押すとキャンセルされます。ギャラリー内のメディアも同様に再配置できます。詳細は<a href="../media/#プロフィール画像">プロフィール写真</a>を参照してください。</p>
-<h2 id="ホームパーソン">ホームパーソン</h2>
-<p>ホームパーソンは、家系図が始まる人物であり、レポートのデフォルトの出発点です。設定方法については<a href="../first-login/">初回ログイン</a>を参照してください。</p>
-<div><p>Gramps Desktopとは異なる</p><p>Gramps Desktopでは、ホームパーソンは家系図データベースに保存されるため、そのデータベースを開くすべての人にとって同じです。Gramps Webではこれを使用しません。代わりに、ホームパーソンはあなたのブラウザに保存され、各ツリーごとに別々です：他のユーザーと共有されず、別のブラウザやデバイスに移動することはありません。Gramps Desktopからツリーをインポートした後や、別のデバイスでGramps Webを使用する場合は、再度設定する必要があります。</p></div>
+<p>資料、リポジトリ、またはメディアオブジェクトのページでは、編集モードでタイトルをクリックして変更します（メディアオブジェクトの場合は説明を変更します）。Enter キーを押すか、✓ をクリックするか、別の場所をクリックすると保存されます。Escape キーを押すか、✕ をクリックするとキャンセルされます。</p>
+<p>オブジェクトのページにあるほとんどの一覧は、指定した順序を維持します。たとえば、イベント、名前、属性、住所、引用、または家族の子どもなどです。編集モードで行を選択し、上下のボタンで移動するか、新しい位置までドラッグします。マウスの場合は行を押して移動し、タッチスクリーンの場合は行が持ち上がるまで押し続けます。ドラッグ中に Escape キーを押すとキャンセルできます。ギャラリー内のメディアも同じ方法で並べ替えられます。<a href="../media/#プロフィール画像">プロフィール画像</a> を参照してください。</p>
+<h2 id="ホーム人物">ホーム人物</h2>
+<p>ホーム人物は、家系図チャートが開始する人物であり、レポートのデフォルトの開始人物です。設定方法については、<a href="../first-login/">初回ログイン</a> を参照してください。</p>
+<div><p>Gramps Desktop とは異なります</p><p>Gramps Desktop では、ホーム人物は家系図データベースに保存されるため、そのデータベースを開くすべてのユーザーで同じになります。Gramps Web ではホーム人物を使用しません。代わりに、ホーム人物はブラウザーに、ツリーごとに個別に保存されます。他のユーザーと共有されることはなく、別のブラウザーやデバイスに引き継がれることもありません。Gramps Desktop からツリーをインポートした後、または別のデバイスで Gramps Web を使用するときは、もう一度設定する必要があります。</p></div>
 <h2 id="推奨される順序">推奨される順序</h2>
-<p>新しい家族を手動で入力する際、この順序はフォーム間を行き来することを避けます：</p>
+<p>新しい家族を手動で入力するときは、次の順序にするとフォーム間を行き来せずに済みます。</p>
 <ol>
-<li><strong>場所とソース。</strong> 必要な場所を作成し、ソースを記録する場合は、作業中のソースを作成します。</li>
-<li><strong>人々。</strong> 生年月日と死亡日、場所を持つ人々を追加します。これは、家系図チャートの編集モードで最も早く行えます。家族を自動的に作成します – <a href="../start-tree/">新しいツリーを開始</a>と<a href="../tree-edit/">家系図の編集</a>を参照してください。</li>
-<li><strong>さらなるイベント。</strong> 家族を開いて（たとえば、人物の関係タブから）結婚を追加し、人物のページを開いて他のイベントを追加します。</li>
-<li><strong>引用。</strong> ソースがサポートする人物、イベント、または他のオブジェクトのソース引用タブで、新しい引用を追加し、ソースを選択してページを入力します。</li>
-<li><strong>ノートとメディア。</strong> 転写、写真、スキャンを添付します – <a href="../media/">メディアファイルを追加</a>を参照してください。</li>
+<li><strong>場所と資料。</strong> 必要な場所を作成し、資料を記録する場合は、使用する資料も作成します。</li>
+<li><strong>人物。</strong> 出生日、出生地、死亡日、死亡地を含む人物を追加します。家族を自動的に作成できるため、最も速い方法は家系図チャートの編集モードを使用することです。<a href="../start-tree/">新しいツリーを開始する</a> と <a href="../tree-edit/">家系図を編集する</a> を参照してください。</li>
+<li><strong>その他のイベント。</strong> 家族を開き（たとえば、人物の「関係」タブから開きます）、結婚を追加します。また、人物のページを開いてその他のイベントを追加します。</li>
+<li><strong>引用。</strong> 資料が裏付ける人物、イベント、その他のオブジェクトの「資料の引用」タブで、新しい引用を追加し、資料を選択してページを入力します。</li>
+<li><strong>メモとメディア。</strong> 転記、写真、スキャンを添付します。<a href="../media/">メディアファイルを追加する</a> を参照してください。</li>
 </ol>
 <h2 id="日付の入力">日付の入力</h2>
-<p>日付は、年、月、日を別々のフィールドとして入力され、日付ピッカーを使用しても入力できます。知らない部分は省略してください：年だけでも有効な日付です。
-正確な日を推測する代わりに、フィールドの上にあるチップを使って日付のタイプを選択することで、実際に知っていることを説明します。チップの下にあるヒントが選択したタイプを説明します：</p>
+<p>日付は年、月、日の個別のフィールドに入力します。日付ピッカーを使用して入力することもできます。わからない部分は省略してください。年だけでも有効な日付です。</p>
+<p>正確な日を推測する代わりに、フィールドの上にあるチップで日付のタイプを選択し、実際にわかっている内容を表してください。選択したタイプの説明は、チップの下に表示されます。</p>
 <table>
 <thead>
 <tr>
-<th>知っていること</th>
+<th>わかっていること</th>
 <th>タイプ</th>
 <th>例</th>
 </tr>
@@ -184,32 +184,32 @@
 <tr>
 <td>正確な日付、またはその一部</td>
 <td>通常</td>
-<td>1850年3月12日、または1850年だけ</td>
+<td>1850 年 3 月 12 日、または 1850 年のみ</td>
 </tr>
 <tr>
 <td>おおよその日付</td>
 <td>約</td>
-<td>約1850年</td>
+<td>1850 年頃</td>
 </tr>
 <tr>
-<td>限界</td>
+<td>境界</td>
 <td>前、後</td>
-<td>1900年以前</td>
+<td>1900 年より前</td>
 </tr>
 <tr>
-<td>日付が期間内のどこかにある</td>
+<td>日付がある期間内のどこかにある</td>
 <td>範囲</td>
-<td>1850年から1855年の間（「最も早い」と「最も遅い」フィールド）</td>
+<td>1850 年から 1855 年の間（「最も早い日付」と「最も遅い日付」フィールド）</td>
 </tr>
 <tr>
-<td>何かが期間にわたって続いた</td>
-<td>スパン</td>
-<td>1850年から1855年まで</td>
+<td>ある期間にわたって継続したこと</td>
+<td>期間</td>
+<td>1850 年から 1855 年まで</td>
 </tr>
 </tbody>
 </table>
-<p>スパンの場合、2つの日付のいずれか（「から」と「まで」）は空白のままにすることができるため、「1850年から」または「1855年まで」は1つの日付だけのスパンになります。</p>
-<p><strong>品質</strong>および<strong>カレンダー</strong>フィールドは<strong>詳細オプション</strong>の下にあり、日付がそれらのいずれかを使用する場合は自動的に開きます。品質は、日付に到達する方法を記録します：「推定」は推測によるもので、「計算」は他の情報から導き出された日付、たとえば死亡時の年齢から計算された出生年などです。</p>
-<div><p>約と推定の日付は前後50年をカバーします</p><p>Grampsが日付を比較する際、「約」というタイプの日付 – および品質が「推定」の日付 – は、指定された日付の50年前から50年後までの範囲として扱います。たとえば、1840年から1860年の間に生まれた人々をPeopleリストでフィルタリングすると、「約1880年」に生まれた人も見つかります。なぜなら、その日付は1830年から1930年までカバーされると見なされるからです。同様に、「前」と「後」は、日付の50年前または50年後までの範囲を持つと見なされます。</p><p>これは驚くべき結果をもたらす可能性があるため、「約」と「推定」は日付を絞り込むことができない場合にのみ使用してください。より短い期間がわかっている場合は、「1878年から1882年の間」のような範囲がより正確です。</p></div>
-<p>カレンダーを使用すると、元の記録で使用されたカレンダー（たとえば、ユリウス暦）で日付を入力でき、あなた自身で変換する必要はありません。</p>
+<p>期間の場合、2 つの日付（「開始」と「終了」）のどちらか一方を空にできます。そのため、「1850 年から」または「1855 年まで」は、日付が 1 つだけ設定された期間です。</p>
+<p><strong>精度</strong> と <strong>暦</strong> のフィールドは <strong>その他のオプション</strong> の下にあります。これらのいずれかを使用する日付では、その他のオプションが自動的に開きます。精度には、日付をどのように導き出したかを記録します。十分な根拠に基づく推測の場合は「推定」、他の情報から導き出した日付の場合は「計算済み」とします。たとえば、死亡時の年齢から出生年を計算した場合などです。</p>
+<div><p>「約」と推定日付は前後 50 年の範囲になります</p><p>Gramps は日付を比較するとき、タイプが「約」の日付と、精度が「推定」のすべての日付を、指定された日付の前後 50 年に及ぶ範囲として扱います。たとえば、1840 年から 1860 年の間に生まれた人物を人物一覧で絞り込むと、「1880 年頃」に生まれた人物も見つかります。これは、その日付が 1830 年から 1930 年までを対象とすると見なされるためです。同様に、「前」と「後」も、日付の前後 50 年まで及ぶものとして扱われます。</p><p>このため、予想外の結果になる場合があります。日付をそれ以上絞り込めない場合にのみ、「約」と「推定」を使用してください。より短い期間がわかっている場合は、「1878 年から 1882 年の間」のような範囲の方が正確です。</p></div>
+<p>暦を使用すると、ユリウス暦など、元の記録で使用されている暦の日付を、自分で変換せずに入力できます。</p>
 </div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k><a href="https://github.com/gramps-project/gramps-web-docs/edit/main/docs/en/user-guide/data-model.md" class="sl-flex print:hidden" data-astro-cid-qlekgd3o><svg data-astro-cid-qlekgd3o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.2em;" data-astro-cid-hkc32dio><path d="M22 7.24a1 1 0 0 0-.29-.71l-4.24-4.24a1 1 0 0 0-1.1-.22 1 1 0 0 0-.32.22l-2.83 2.83L2.29 16.05a1 1 0 0 0-.29.71V21a1 1 0 0 0 1 1h4.24a1 1 0 0 0 .76-.29l10.87-10.93L21.71 8c.1-.1.17-.2.22-.33a1 1 0 0 0 0-.24v-.14l.07-.05ZM6.83 20H4v-2.83l9.93-9.93 2.83 2.83L6.83 20ZM18.17 8.66l-2.83-2.83 1.42-1.41 2.82 2.82-1.41 1.42Z"/></svg>ページを編集</a></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3></div></footer></div></div></main></div></div></div></div></div></body></html>

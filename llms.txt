@@ -1,0 +1,122 @@
+# Gramps Web
+
+> Gramps Web is a free, open-source web app for collaborative genealogy. It runs on a server and is used in the browser; no desktop software is needed. It is built on Gramps, the open-source genealogy program, and works with the same family tree data, so it can optionally be used together with Gramps Desktop. Users self-host it, usually with Docker, or use a hosting provider.
+
+- The documentation is for users (User Guide), tree owners and administrators (Administration) and people who host Gramps Web on their own server (Install/Setup).
+- Gramps Web consists of a Python backend (Gramps Web API, https://github.com/gramps-project/gramps-web-api) and a JavaScript frontend (https://github.com/gramps-project/gramps-web).
+- Configuration is done with environment variables or a configuration file, as described on the Server Configuration page.
+
+Each page below is available as Markdown at the linked URL. The complete documentation in one file: https://www.grampsweb.org/llms-full.txt
+
+## Features
+
+What Gramps Web can do.
+
+- [Features](https://www.grampsweb.org/features.md): Overview of the features of Gramps Web: interactive family tree charts, maps, timeline, AI assistant, DNA tools, collaboration, reports and data export.
+
+## Install/Setup
+
+For whoever installs and runs the Gramps Web server (command line, Docker, configuration). Regular users and tree owners cannot do these things in the web interface.
+
+- [Gramps Web Install / Setup](https://www.grampsweb.org/install_setup/setup.md): How to choose a way to get Gramps Web: self-hosting on your own hardware or in the cloud, or signing up for a hosted instance.
+- [Try out locally](https://www.grampsweb.org/install_setup/quickstart.md): How to try out Gramps Web on your own computer with a single Docker command.
+- [Deploying Gramps Web with Docker](https://www.grampsweb.org/install_setup/deployment.md): Step-by-step guide to self-hosting Gramps Web on your own server with Docker Compose.
+- [Setting up HTTPS with Let's Encrypt and Docker Compose](https://www.grampsweb.org/install_setup/lets_encrypt.md): How to serve Gramps Web over HTTPS with an Nginx reverse proxy and automatic Let's Encrypt certificates in Docker Compose.
+- [Gramps Web DigitalOcean 1-Click App](https://www.grampsweb.org/install_setup/digital_ocean.md): How to deploy a self-hosted Gramps Web instance with the DigitalOcean 1-Click App.
+- [TrueNAS Setup](https://www.grampsweb.org/install_setup/truenas.md): How to install Gramps Web as a Docker Compose app on TrueNAS Community Edition 25.04 or later.
+- [User system](https://www.grampsweb.org/install_setup/users.md): Which permissions each user role in Gramps Web has, and how server administrators manage users on the command line.
+- [Server Configuration](https://www.grampsweb.org/install_setup/configuration.md): How to configure the Gramps Web server with a configuration file or environment variables, with a list of all options and an example.
+- [OIDC Authentication](https://www.grampsweb.org/install_setup/oidc.md): How to let users log in to Gramps Web with OpenID Connect providers such as Google, Microsoft, Keycloak, Authentik or Authelia, including role mapping.
+- [Setting up AI chat](https://www.grampsweb.org/install_setup/chat.md): How to set up the AI chat assistant of Gramps Web with a hosted or local large language model (OpenAI, Mistral, Ollama and others).
+- [Setup for hosting multiple trees](https://www.grampsweb.org/install_setup/multi-tree.md): How to host several separate family trees on one Gramps Web server, and how to add trees and users to them.
+- [Customizing the frontend](https://www.grampsweb.org/install_setup/frontend-config.md): How to change the behavior of the Gramps Web frontend with options in its config.js file.
+- [Update Gramps Web](https://www.grampsweb.org/install_setup/update.md): How to update a Docker Compose based Gramps Web installation to the latest version.
+- [Using a PostgreSQL database](https://www.grampsweb.org/install_setup/postgres.md): How to store Gramps Web family trees, the user database and the search index in PostgreSQL instead of SQLite.
+- [Hosting media files on S3](https://www.grampsweb.org/install_setup/s3.md): How to store the media files of a Gramps Web tree on Amazon S3 or a compatible object storage service.
+- [Limit CPU and memory usage](https://www.grampsweb.org/install_setup/cpu-limited.md): How to reduce the CPU and memory usage of a Gramps Web server by limiting the number of Gunicorn and Celery workers.
+- [Telemetry](https://www.grampsweb.org/install_setup/telemetry.md): What anonymous telemetry data a Gramps Web server sends, why, and how to turn it off.
+- [Gramps 5.2 upgrade guide](https://www.grampsweb.org/install_setup/v2.md): Steps for upgrading a Gramps Web installation and its family trees from Gramps 5.1 to Gramps 5.2.
+- [Gramps 6.0 upgrade guide](https://www.grampsweb.org/install_setup/v3.md): Steps for upgrading a Gramps Web installation and its family trees from Gramps 5.2 to Gramps 6.0.
+
+## Administration
+
+For tree owners and administrators, in the web interface: needs the Owner or Administrator role.
+
+- [Gramps Web Administrator's Guide](https://www.grampsweb.org/administration/admin.md): What tree owners can do in the Gramps Web interface: create accounts, import data, manage users and change settings.
+- [Create an account for the tree owner](https://www.grampsweb.org/administration/owner.md): How to create the first admin or tree owner account of a new Gramps Web instance, for single-tree and multi-tree setups.
+- [Import data](https://www.grampsweb.org/administration/import.md): How to import a family tree into Gramps Web from GEDCOM, Gramps XML or other genealogy programs, and how to solve common import problems.
+- [Import media files](https://www.grampsweb.org/administration/import-media.md): How to upload the media files of an imported family tree to Gramps Web as a ZIP file, and how files are matched to media objects.
+- [Export data](https://www.grampsweb.org/administration/export.md): How to export a family tree from Gramps Web as Gramps XML, GEDCOM or other formats, and download all media files.
+- [Back up and restore](https://www.grampsweb.org/administration/backups.md): How tree owners create, download and restore backups of a family tree, including its settings and users, in Gramps Web.
+- [Manage Users](https://www.grampsweb.org/administration/users.md): How tree owners view, add, edit, delete and export user accounts and set their roles and AI chat permissions in Gramps Web.
+- [Customize the tree](https://www.grampsweb.org/administration/customization.md): How tree owners change the name, colors, app title and home page of a Gramps Web tree for all users.
+- [Check and verify data](https://www.grampsweb.org/administration/check-repair.md): How to find and fix database errors and implausible data in a family tree with the Check and Repair and Verify the Data tools.
+- [Search index](https://www.grampsweb.org/administration/search-index.md): How the full-text search index of a Gramps Web tree is kept up to date, and how to rebuild it.
+- [Administration Settings](https://www.grampsweb.org/administration/settings.md): Where to find each tool of the Administration settings page of Gramps Web, available to tree owners and administrators.
+- [Synchronize Gramps Web and Gramps Desktop](https://www.grampsweb.org/administration/sync.md): How to keep Gramps Desktop and Gramps Web in sync with the Gramps Web Sync addon: installation, usage and troubleshooting.
+
+## User Guide
+
+For everyone using a family tree in the web interface. Adding data needs the Contributor role or higher, editing and deleting the Editor role or higher; some features need to be enabled on the server.
+
+- [User Guide](https://www.grampsweb.org/user-guide.md): How to use Gramps Web: navigating the interface, the home page, and installing Gramps Web as an app.
+- [Registration](https://www.grampsweb.org/user-guide/registration.md): How to register a new user account on a Gramps Web instance and get it enabled by the tree owner.
+- [First login](https://www.grampsweb.org/user-guide/first-login.md): How to choose your language and Home Person when you log in to Gramps Web for the first time.
+- [Start a new tree](https://www.grampsweb.org/user-guide/start-tree.md): A step-by-step guide to the first steps in an empty Gramps Web tree: adding yourself and your parents.
+- [How Gramps organizes data](https://www.grampsweb.org/user-guide/data-model.md): How Gramps and Gramps Web organize a family tree as linked people, families, events, places and sources, and how to enter dates.
+- [Search](https://www.grampsweb.org/user-guide/search.md): How to find people, places, sources and other records with the full-text search of Gramps Web, and the search syntax.
+- [Lists](https://www.grampsweb.org/user-guide/lists.md): How to sort, filter, delete, tag and merge objects in the list views of Gramps Web, including advanced and saved filters.
+- [Family Tree](https://www.grampsweb.org/user-guide/tree.md): How to view and navigate the interactive family tree charts of Gramps Web: ancestor tree, descendant tree, hourglass graph, relationship graph and fan chart.
+- [Timeline](https://www.grampsweb.org/user-guide/timeline.md): How to browse all events of your family tree on the zoomable timeline of Gramps Web.
+- [Map](https://www.grampsweb.org/user-guide/map.md): How to explore the places of your family tree on the map of Gramps Web, with historical maps, custom overlays and a time slider.
+- [Add media files](https://www.grampsweb.org/user-guide/media.md): How to add photos, documents and other media files to Gramps Web and link them to people and other objects, including text recognition (OCR).
+- [Tag people in photos](https://www.grampsweb.org/user-guide/tagging.md): How to link people and other objects to regions of photos in Gramps Web, with automatic face detection.
+- [Use the built-in blog](https://www.grampsweb.org/user-guide/blog.md): How to write and publish stories about your family history with the built-in blog of Gramps Web.
+- [Use the built-in task management](https://www.grampsweb.org/user-guide/tasks.md): How to plan, prioritize and document your genealogy research with the built-in task management of Gramps Web.
+- [Tags](https://www.grampsweb.org/user-guide/tags.md): How to create tags in Gramps Web, apply them to people and other objects, and filter by them.
+- [Private records](https://www.grampsweb.org/user-guide/privacy.md): How private records work in Gramps Web: who can see them, how to mark records as private, and what to keep in mind.
+- [Editing the Family Tree](https://www.grampsweb.org/user-guide/tree-edit.md): How to add parents, children, partners and siblings directly in the family tree chart of Gramps Web.
+- [Using Gramps Web for DNA genealogy](https://www.grampsweb.org/user-guide/dna.md): What autosomal, Y and mitochondrial DNA can tell you in genealogy, and what you need to work with autosomal DNA matches in Gramps Web.
+- [Working with DNA matches](https://www.grampsweb.org/user-guide/dna-matches.md): How to enter, view and edit autosomal DNA match data in Gramps Web, and how to check relationship estimates against your tree.
+- [Chromosome Browser](https://www.grampsweb.org/user-guide/chromosome-browser.md): How to view the DNA segments a person shares with their matches in the chromosome browser of Gramps Web.
+- [Using Gramps Web for Y-DNA Analysis](https://www.grampsweb.org/user-guide/y-dna.md): How Gramps Web determines a person's Y-DNA haplogroup from raw SNP data and shows their paternal line in the Y chromosome tree.
+- [Reports](https://www.grampsweb.org/user-guide/reports.md): How to generate printable reports, such as ancestor and descendant reports or charts, from your family tree in Gramps Web.
+- [Bookmarks](https://www.grampsweb.org/user-guide/bookmarks.md): How to bookmark people, families, places and other objects in Gramps Web for quick access.
+- [Recently Browsed Objects](https://www.grampsweb.org/user-guide/recent.md): How to return to recently viewed objects with the History page of Gramps Web.
+- [Revision History](https://www.grampsweb.org/user-guide/revisions.md): How to view the history of all changes to your family tree in Gramps Web and undo them.
+- [Filter using the Gramps Object Query Language](https://www.grampsweb.org/user-guide/goql.md): How to filter lists in Gramps Web with the Gramps Object Query Language (GOQL): syntax, fields and examples.
+- [Using the AI Assistant](https://www.grampsweb.org/user-guide/chat.md): How to ask the AI assistant of Gramps Web questions about your family tree and let it propose changes.
+- [External Search](https://www.grampsweb.org/user-guide/external-search.md): How to search for a person on external genealogy websites from Gramps Web, and how to add your own search engines.
+- [User Settings](https://www.grampsweb.org/user-guide/settings.md): How to change your own account, password, sign-in methods, language, theme and family tree preferences in Gramps Web, and get an API token.
+- [Using Keyboard Shortcuts](https://www.grampsweb.org/user-guide/shortcuts.md): How to navigate Gramps Web with keyboard shortcuts.
+- [Notifications](https://www.grampsweb.org/user-guide/notifications.md): How to follow changes by other users and the progress of background tasks, such as imports and reports, in the notifications of Gramps Web.
+
+## Developers
+
+For developers working on the code of Gramps Web.
+
+- [Gramps Web development: overview](https://www.grampsweb.org/development/dev.md): Overview of the two components of Gramps Web – the Python backend Gramps Web API and the JavaScript frontend – and how they are versioned.
+- [Gramps Web backend development](https://www.grampsweb.org/development/backend.md): Introduction to Gramps Web API, the Python backend of Gramps Web, and how to contribute to its development.
+- [Backend development setup](https://www.grampsweb.org/development/backend/setup.md): How to set up a development environment for Gramps Web API with Docker, VS Code and dev containers, and how to run tasks and debug.
+- [API specification](https://www.grampsweb.org/development/backend/api.md): Where to find the interactive OpenAPI (Swagger UI) specification of the Gramps Web API.
+- [Manual queries](https://www.grampsweb.org/development/backend/queries.md): How to send manual, authenticated queries to the Gramps Web API from the command line with HTTPie and jq.
+- [Gramps Web frontend development](https://www.grampsweb.org/development/frontend.md): Introduction to the Gramps Web frontend, a JavaScript single-page app built with Lit web components and Material Design.
+- [Frontend development setup](https://www.grampsweb.org/development/frontend/setup.md): How to set up a development environment for the Gramps Web frontend and run its development server.
+- [Architecture](https://www.grampsweb.org/development/frontend/architecture.md): Architecture of the Gramps Web frontend: web components, data flow and authentication.
+- [Translation](https://www.grampsweb.org/development/frontend/translation.md): How to translate Gramps Web into your language with Weblate.
+
+## Contribute
+
+How to help the Gramps Web project.
+
+- [How to contribute to Gramps Web](https://www.grampsweb.org/contribute/contribute.md): Ways to contribute to Gramps Web: translating, answering questions in the forum, improving the documentation and developing the backend, frontend or sync addon.
+
+## Get Help
+
+Where to get help with Gramps Web.
+
+- [Get Help](https://www.grampsweb.org/help/help.md): Where to ask questions about Gramps Web, how to report problems and how to suggest new features.
+
+## Optional
+
+- [November 2026: a fresh look, an AI assistant that edits your tree, and more](https://www.grampsweb.org/blog/2026/11/18/gramps-web-november-2026.md): A refreshed look, an AI assistant that can edit your tree, easier editing, and a server that needs a third of the memory.
