@@ -21,9 +21,9 @@ The addon checks two things about your server as soon as it connects, before any
 
 To apply changes to the remote database, you need an account with the role editor, owner, or administrator.
 
-### Storing your password (optional)
+### Staying signed in (optional)
 
-Install `keyring` (e.g. `sudo apt install python3-keyring` or `sudo dnf install python3-keyring`) to store the API password in your system's password manager. If the keyring cannot be used, the addon says so and carries on without it – you will simply be asked for your password each time.
+Install `keyring` (e.g. `sudo apt install python3-keyring` or `sudo dnf install python3-keyring`) so that the addon can keep you signed in, see [Connecting](#connecting). If the keyring cannot be used, the addon says so and carries on without it – you will simply be asked for your password each time.
 
 On the Gramps **Snap** package, the system keyring is blocked by confinement until you connect the interface once. The addon shows this command when it detects the situation:
 
@@ -46,16 +46,16 @@ A strip along the top of the window names the family tree you are synchronizing 
 
 ### Connecting
 
-If you have synchronized this family tree before and your password is stored, the addon connects as soon as it opens and goes straight to comparing. Otherwise it asks for the base URL of your Gramps Web instance (example: `https://mygrampsweb.com/`), your username, and your password.
+If you have synchronized this family tree before and stayed signed in, the addon connects as soon as it opens and goes straight to comparing. Otherwise it asks for the base URL of your Gramps Web instance (example: `https://mygrampsweb.com/`), your username, and your password.
 
-The URL and username are stored in plain text in your Gramps user directory. The password is stored in your system password manager only if you leave **Remember password** ticked; unticking it removes any password already stored for that server. If you enter an address beginning with `http://` rather than `https://`, the addon warns you as you type, because your password would be sent in clear text.
+The URL and username are stored in plain text in your Gramps user directory. If you leave **Stay signed in** ticked, the addon does not store your password: it creates a sync token for this computer, named "Gramps Web Sync on" followed by the computer's name, and stores that in your system password manager. The token can only read and change the family tree, not your account. You can see and revoke it in Gramps Web under *Settings ▸ Access tokens ▸ Desktop sync*, for example for a lost laptop; the addon then asks for your password again. Signing in again replaces this computer's previous token. Servers older than Gramps Web API 3.23 have no sync tokens, so there the password is stored instead. Unticking **Stay signed in** removes what is stored for that server. If you enter an address beginning with `http://` rather than `https://`, the addon warns you as you type, because your password would be sent in clear text.
 
 Each server you synchronize with is stored separately, together with its own record of when it was last synchronized, so you can alternate between two servers without disturbing either. Each entry also records which local family tree it was last synchronized from. The addon only connects on its own when that matches the tree you have open; otherwise it shows the connection details and waits for you to press *Connect*.
 
 Two actions are available while nothing is being written:
 
 - **Change server…**, on the top strip, returns to the connection details so you can point this tree at a different server. It interrupts a comparison in progress rather than making you wait for it to finish.
-- **Forget this server**, on the connection pane, removes the stored address, username and password, along with the record of when this tree last synchronized. The next synchronization then compares the two trees from scratch.
+- **Forget this server**, on the connection pane, removes the stored address, username and sync token or password, along with the record of when this tree last synchronized. The next synchronization then compares the two trees from scratch. The sync token stays valid on the server until you revoke it in Gramps Web, under *Settings ▸ Access tokens ▸ Desktop sync*.
 
 ### Reviewing the changes
 
