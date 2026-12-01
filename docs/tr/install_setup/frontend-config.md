@@ -1,10 +1,10 @@
 ---
-title: Ön Uç Özelleştirme
+title: Ön yüzü özelleştirme
 ---
 
-Gramps Web ön ucu, statik HTML, CSS ve Javascript dosyaları seti olarak dağıtılan bir Javascript uygulamasıdır. Normalde, ön uç için özel bir yapılandırma gerekli değildir. Ancak, bazı davranışlar, dağıtımın kökündeki `config.js` dosyasında uygun seçenekler ayarlanarak değiştirilebilir.
+Gramps Web ön yüzü, statik HTML, CSS ve Javascript dosyalarından oluşan bir set olarak dağıtılan bir Javascript uygulamasıdır. Normalde ön yüz için özel bir yapılandırma gerekmez. Ancak bazı davranışlar, dağıtımın kök dizinindeki `config.js` dosyasında uygun seçenekler ayarlanarak değiştirilebilir.
 
-Dosyanın aşağıdaki yapıya sahip olması gerekir:
+Dosya aşağıdaki yapıya sahip olmalıdır:
 
 ```javascript
 window.grampsjsConfig = {
@@ -14,12 +14,12 @@ window.grampsjsConfig = {
 
 Aşağıdaki seçenek anahtarları mevcuttur.
 
-Anahtar | Tür | Açıklama 
+Key |Type | Description 
 ----|-----|-----------
-`hideDNALink` | boolean | Eğer doğruysa, gezinme çubuğundaki DNA bağlantısını gizle.
-`hideRegisterLink` | boolean | Eğer doğruysa, giriş sayfasındaki kayıt bağlantısını gizle. Bu, çoklu ağaç dağıtımları için kullanılmalıdır.
-`loginRedirect` | string | Giriş yapılmadığında "giriş" veya "kayıt" sayfası dışındaki herhangi bir sayfaya gidildiğinde yönlendirilecek URL
-`mapBaseStyleLight` | string | Açık tema için temel harita MapLibre stil URL'si (varsayılan: `https://tiles.openfreemap.org/styles/liberty`)
-`mapBaseStyleDark` | string | Koyu tema için temel harita MapLibre stil URL'si (varsayılan: `https://tiles.openfreemap.org/styles/dark`)
-`mapOhmStyle` | string | OpenHistoricalMap örtüsü için MapLibre stil URL'si (varsayılan: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
-`mapWikidata` | boolean | Eğer yanlışsa, haritadan [Wikidata binalarını](../../user-guide/map/#wikidata-buildings) kaldır (varsayılan: doğru)
+`hideDNALink` | boolean | True ise gezinme çubuğundaki DNA bağlantısını gizler.
+`hideRegisterLink` | boolean | True ise oturum açma sayfasındaki kayıt bağlantısını gizler. Bu seçenek çoklu ağaç dağıtımları için kullanılmalıdır. Yalnızca bağlantıyı gizler; kayda izin vermemek için [sunucu yapılandırmasında](../configuration/) `REGISTRATION_DISABLED` değerini ayarlayın. Gramps Web API 3.26'dan itibaren bu değer bağlantıyı da gizler.
+`loginRedirect` | string | Oturum açılmamışken "login" veya "register" dışındaki herhangi bir sayfaya gidildiğinde yönlendirilecek URL
+`mapBaseStyleLight` | string | Açık temadaki temel harita için MapLibre stil URL'si (varsayılan: `https://tiles.openfreemap.org/styles/liberty`)
+`mapBaseStyleDark` | string | Koyu temadaki temel harita için MapLibre stil URL'si (varsayılan: `https://tiles.openfreemap.org/styles/dark`)
+`mapOhmStyle` | string | OpenHistoricalMap katmanı için MapLibre stil URL'si (varsayılan: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
+`mapWikidata` | boolean | False ise haritadaki [Wikidata binaları](../../user-guide/map/#wikidata-buildings) katmanını kaldırır (varsayılan: true)

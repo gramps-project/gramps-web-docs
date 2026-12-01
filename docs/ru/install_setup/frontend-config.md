@@ -1,8 +1,8 @@
 ---
-title: Настройка интерфейса
+title: Настройка фронтенда
 ---
 
-Веб-интерфейс Gramps — это приложение на Javascript, которое развертывается в виде набора статических файлов HTML, CSS и Javascript. Обычно для интерфейса не требуется специальная конфигурация. Однако некоторые параметры можно изменить, установив соответствующие опции в файле `config.js` в корне дистрибутива.
+Фронтенд Gramps Web представляет собой приложение на Javascript, развёрнутое в виде набора статических файлов HTML, CSS и Javascript. Обычно для фронтенда не требуется специальная настройка. Однако некоторые параметры поведения можно изменить, задав соответствующие опции в файле `config.js` в корне дистрибутива.
 
 Файл должен иметь следующую структуру:
 
@@ -12,14 +12,14 @@ window.grampsjsConfig = {
 }
 ```
 
-Существуют следующие ключи опций.
+Доступны следующие ключи опций.
 
-Ключ | Тип | Описание 
+Key |Type | Description 
 ----|-----|-----------
-`hideDNALink` | boolean | Если true, скрыть ссылку на ДНК в навигационной панели.
-`hideRegisterLink` | boolean | Если true, скрыть ссылку на регистрацию на странице входа. Это следует использовать для развертываний с несколькими деревьями.
-`loginRedirect` | string | URL для перенаправления, когда не выполнен вход и осуществляется навигация на любую страницу, кроме "входа" или "регистрации".
-`mapBaseStyleLight` | string | URL стиля MapLibre для базовой карты в светлой теме (по умолчанию: `https://tiles.openfreemap.org/styles/liberty`)
-`mapBaseStyleDark` | string | URL стиля MapLibre для базовой карты в темной теме (по умолчанию: `https://tiles.openfreemap.org/styles/dark`)
-`mapOhmStyle` | string | URL стиля MapLibre для наложения OpenHistoricalMap (по умолчанию: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
-`mapWikidata` | boolean | Если false, удалить слой [зданий Wikidata](../../user-guide/map/#wikidata-buildings) с карты (по умолчанию: true)
+`hideDNALink` | boolean | Если имеет значение true, скрывает ссылку DNA на панели навигации.
+`hideRegisterLink` | boolean | Если имеет значение true, скрывает ссылку регистрации на странице входа. Это следует использовать для развёртываний с несколькими деревьями. Опция только скрывает ссылку; чтобы запретить регистрацию, задайте `REGISTRATION_DISABLED` в [конфигурации сервера](../configuration/), которая начиная с Gramps Web API 3.26 также скрывает ссылку.
+`loginRedirect` | string | URL-адрес, на который выполняется перенаправление, если вы не вошли в систему и переходите на любую страницу, кроме "login" или "register"
+`mapBaseStyleLight` | string | URL-адрес стиля MapLibre для базовой карты в светлой теме (по умолчанию: `https://tiles.openfreemap.org/styles/liberty`)
+`mapBaseStyleDark` | string | URL-адрес стиля MapLibre для базовой карты в тёмной теме (по умолчанию: `https://tiles.openfreemap.org/styles/dark`)
+`mapOhmStyle` | string | URL-адрес стиля MapLibre для слоя OpenHistoricalMap (по умолчанию: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
+`mapWikidata` | boolean | Если имеет значение false, удаляет слой [зданий Wikidata](../../user-guide/map/#wikidata-buildings) с карты (по умолчанию: true)

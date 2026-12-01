@@ -2,9 +2,9 @@
 title: フロントエンドのカスタマイズ
 ---
 
-Gramps Web フロントエンドは、静的な HTML、CSS、および Javascript ファイルのセットとして展開される Javascript アプリケーションです。通常、フロントエンドには特別な設定は必要ありません。ただし、`config.js` ファイルの適切なオプションを設定することで、いくつかの動作を変更できます。このファイルは配布のルートにあります。
+Gramps Webのフロントエンドは、静的なHTML、CSS、JavaScriptファイルのセットとしてデプロイされるJavaScriptアプリケーションです。通常、フロントエンドに特別な設定は必要ありません。ただし、配布物のルートにある`config.js`ファイルで適切なオプションを設定することで、一部の動作を変更できます。
 
-ファイルは以下の構造を持つ必要があります。
+ファイルは次の構造にしてください。
 
 ```javascript
 window.grampsjsConfig = {
@@ -12,14 +12,14 @@ window.grampsjsConfig = {
 }
 ```
 
-以下のオプションキーが存在します。
+次のオプションキーが存在します。
 
-キー | タイプ | 説明 
+キー |型 | 説明 
 ----|-----|-----------
-`hideDNALink` | boolean | true の場合、ナビゲーションバーの DNA リンクを非表示にします。
-`hideRegisterLink` | boolean | true の場合、ログインページの登録リンクを非表示にします。これはマルチツリー展開に使用されるべきです。
-`loginRedirect` | string | ログインしていない状態で「login」または「register」以外のページに移動した場合にリダイレクトする URL
-`mapBaseStyleLight` | string | ライトテーマのベースマップ用の MapLibre スタイル URL (デフォルト: `https://tiles.openfreemap.org/styles/liberty`)
-`mapBaseStyleDark` | string | ダークテーマのベースマップ用の MapLibre スタイル URL (デフォルト: `https://tiles.openfreemap.org/styles/dark`)
-`mapOhmStyle` | string | OpenHistoricalMap オーバーレイ用の MapLibre スタイル URL (デフォルト: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
-`mapWikidata` | boolean | false の場合、地図から [Wikidata buildings](../../user-guide/map/#wikidata-buildings) レイヤーを削除します (デフォルト: true)
+`hideDNALink` | boolean | trueの場合、ナビゲーションバーのDNAリンクを非表示にします。
+`hideRegisterLink` | boolean | trueの場合、ログインページの登録リンクを非表示にします。これは、複数ツリーのデプロイメントで使用してください。リンクを非表示にするだけなので、登録を無効にするには、[サーバー設定](../configuration/)で`REGISTRATION_DISABLED`を設定してください。Gramps Web API 3.26以降では、この設定によってリンクも非表示になります。
+`loginRedirect` | string | ログインしていない状態で、「login」または「register」以外のページに移動したときのリダイレクト先URL
+`mapBaseStyleLight` | string | ライトテーマのベースマップに使用するMapLibreスタイルのURL（デフォルト: `https://tiles.openfreemap.org/styles/liberty`）
+`mapBaseStyleDark` | string | ダークテーマのベースマップに使用するMapLibreスタイルのURL（デフォルト: `https://tiles.openfreemap.org/styles/dark`）
+`mapOhmStyle` | string | OpenHistoricalMapオーバーレイに使用するMapLibreスタイルのURL（デフォルト: `https://www.openhistoricalmap.org/map-styles/main/main.json`）
+`mapWikidata` | boolean | falseの場合、[Wikidataの建物](../../user-guide/map/#wikidata-buildings)レイヤーを地図から削除します（デフォルト: true）

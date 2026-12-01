@@ -1,8 +1,8 @@
 ---
-title: Personalizando el frontend
+title: Personalización del frontend
 ---
 
-El frontend de Gramps Web es una aplicación de Javascript que se despliega como un conjunto de archivos estáticos de HTML, CSS y Javascript. Normalmente, no se necesita ninguna configuración especial para el frontend. Sin embargo, algunos comportamientos se pueden cambiar configurando las opciones adecuadas en el archivo `config.js` en la raíz de la distribución.
+El frontend de Gramps Web es una aplicación Javascript que se implementa como un conjunto de archivos estáticos HTML, CSS y Javascript. Normalmente, no es necesaria ninguna configuración especial para el frontend. Sin embargo, puedes cambiar algunos comportamientos estableciendo las opciones adecuadas en el archivo `config.js` en la raíz de la distribución.
 
 El archivo debe tener la siguiente estructura:
 
@@ -12,14 +12,14 @@ window.grampsjsConfig = {
 }
 ```
 
-Las siguientes claves de opción existen.
+Existen las siguientes claves de opciones.
 
-Clave | Tipo | Descripción 
+Key |Type | Description 
 ----|-----|-----------
-`hideDNALink` | booleano | Si es verdadero, oculta el enlace de ADN en la barra de navegación.
-`hideRegisterLink` | booleano | Si es verdadero, oculta el enlace de registro en la página de inicio de sesión. Esto debe usarse para implementaciones de múltiples árboles.
-`loginRedirect` | cadena | URL a la que redirigir cuando no se ha iniciado sesión y se navega a cualquier página que no sea "login" o "register"
-`mapBaseStyleLight` | cadena | URL de estilo MapLibre para el mapa base en tema claro (predeterminado: `https://tiles.openfreemap.org/styles/liberty`)
-`mapBaseStyleDark` | cadena | URL de estilo MapLibre para el mapa base en tema oscuro (predeterminado: `https://tiles.openfreemap.org/styles/dark`)
-`mapOhmStyle` | cadena | URL de estilo MapLibre para la superposición de OpenHistoricalMap (predeterminado: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
-`mapWikidata` | booleano | Si es falso, elimina la capa de [edificios de Wikidata](../../user-guide/map/#wikidata-buildings) del mapa (predeterminado: verdadero)
+`hideDNALink` | boolean | Si es true, oculta el enlace de ADN en la barra de navegación.
+`hideRegisterLink` | boolean | Si es true, oculta el enlace de registro en la página de inicio de sesión. Debes usarlo en implementaciones con varios árboles. Solo oculta el enlace; para impedir el registro, establece `REGISTRATION_DISABLED` en la [configuración del servidor](../configuration/), que desde Gramps Web API 3.26 también oculta el enlace.
+`loginRedirect` | string | URL a la que redirigir cuando no hayas iniciado sesión y navegues a cualquier página distinta de "login" o "register"
+`mapBaseStyleLight` | string | URL del estilo de MapLibre para el mapa base en el tema claro (predeterminado: `https://tiles.openfreemap.org/styles/liberty`)
+`mapBaseStyleDark` | string | URL del estilo de MapLibre para el mapa base en el tema oscuro (predeterminado: `https://tiles.openfreemap.org/styles/dark`)
+`mapOhmStyle` | string | URL del estilo de MapLibre para la superposición de OpenHistoricalMap (predeterminado: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
+`mapWikidata` | boolean | Si es false, elimina del mapa la capa de [edificios de Wikidata](../../user-guide/map/#wikidata-buildings) (predeterminado: true)
