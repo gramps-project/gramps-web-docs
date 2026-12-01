@@ -1,8 +1,9 @@
 ---
 title: Manuelle Abfragen
+description: So sendest du manuelle, authentifizierte Abfragen an die Gramps Web API über die Befehlszeile mit HTTPie und jq.
 ---
 
-Für die Backend- und Frontend-Entwicklung kann es nützlich sein, manuelle Abfragen an die Gramps-Web-API zu senden. Mit HTTPie und jq ist dies bequem einschließlich JWT-Authentifizierung möglich.
+Für die Backend- und Frontend-Entwicklung kann es nützlich sein, manuelle Abfragen an die Gramps Web API zu senden. Mit HTTPie und jq ist dies bequem einschließlich JWT-Authentifizierung möglich.
 
 ## Installation
 
@@ -12,17 +13,19 @@ HTTPie wird mit `pip` installiert:
 python3 -m pip install httpie
 ```
 
-Du benötigst HTTPie in Version 3.0.0 oder höher.
+Du benötigst HTTPie in Version 3.0.0 oder neuer.
 
-jq kann unter Ubuntu folgendermaßen installiert werden:
+jq kann unter Ubuntu über
 
 ```bash
 sudo apt install jq
 ```
 
+installiert werden.
+
 ## Abrufen eines Zugriffstokens
 
-Um ein Zugriffstoken abzurufen, frage den Token-Endpunkt ab. Vorausgesetzt, deine Entwicklungsinstanz läuft auf `localhost:5555`, kannst du den folgenden Befehl verwenden:
+Um ein Zugriffstoken abzurufen, frage den Token-Endpunkt ab. Wenn deine Entwicklungsinstanz auf `localhost:5555` läuft, kannst du den folgenden Befehl verwenden:
 
 ```bash
 http POST http://localhost:5555/api/token/ username=owner password=owner

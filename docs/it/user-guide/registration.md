@@ -1,33 +1,35 @@
 ---
 title: Registrazione
+description: Come registrare un nuovo account utente su un'istanza di Gramps Web e farlo abilitare dal proprietario dell'albero.
 ---
 
-In un'installazione a singolo albero, chiunque può registrare un nuovo account in un'istanza di Gramps Web, ma dovrà essere abilitato manualmente da un proprietario del sito prima di poter essere utilizzato per accedere.
+In un'installazione con un singolo albero, chiunque può registrare un nuovo account su un'istanza di Gramps Web, ma un proprietario del sito dovrà abilitarlo manualmente prima che possa essere utilizzato per effettuare l'accesso.
 
-In un'installazione a più alberi, gli utenti necessitano inoltre dell'ID dell'albero per registrarsi; in pratica, ciò significa che possono registrarsi utilizzando un link di registrazione condiviso dal proprietario dell'albero.
+In un'installazione con più alberi, gli utenti hanno inoltre bisogno dell'ID dell'albero per registrarsi; in pratica, questo significa che possono registrarsi utilizzando un link di registrazione condiviso dal proprietario dell'albero.
 
-## 1. Trova il modulo di registrazione
+## 1. Trovare il modulo di registrazione
 
-Nella pagina di accesso della home page di Gramps Web, di solito c'è un link "Registrati per un nuovo account".
+Nel modulo di accesso sulla home page di Gramps Web, di solito è presente un link "Registra un nuovo account".
 
-Se questo link è assente, la registrazione è disabilitata su questo server, oppure si tratta di un'installazione a più alberi di Gramps Web. In entrambi i casi, contatta il proprietario dell'albero, che può creare un account per te o inviarti un link di registrazione.
+Se questo link non è presente, la registrazione è disabilitata su questo server oppure si tratta di un'installazione di Gramps Web con più alberi. In entrambi i casi, contatta il proprietario dell'albero, che può creare un account per te o inviarti un link di registrazione.
 
-Se il server supporta l'accesso con un account esterno (come Google, Microsoft o il single sign-on della tua organizzazione), la pagina di registrazione offre anche queste opzioni. Scegliendo una di esse, viene creato il tuo account senza una password e senza la conferma dell'e-mail sottostante. A meno che il server non assegni i ruoli automaticamente, l'account deve comunque essere abilitato dal proprietario dell'albero (passo 4).
+Se il server supporta l'accesso con un account esterno (come Google, Microsoft o il single sign-on della tua organizzazione), anche queste opzioni sono disponibili nella pagina di registrazione. Scegliendone una, il tuo account verrà creato senza password e senza la conferma dell'e-mail descritta di seguito. A meno che il server non assegni automaticamente i ruoli, l'account dovrà comunque essere abilitato dal proprietario dell'albero (passaggio 4).
 
-Il proprietario dell'albero può trovare e copiare il link di registrazione sotto Impostazioni/Amministrazione.
+Il proprietario dell'albero può trovare e copiare il link di registrazione nella sezione Settings/Administration.
 
-## 2. Invia il modulo di registrazione
+## 2. Inviare il modulo di registrazione
 
-Il modulo di registrazione ha quattro campi obbligatori: nome utente, password, indirizzo e-mail e nome completo. Quando tutti e quattro i campi sono stati compilati, clicca su "invia" per avviare il processo di registrazione.
+Il modulo di registrazione contiene quattro campi obbligatori: nome utente, password, indirizzo e-mail e nome completo. Dopo aver compilato tutti e quattro i campi, fai clic su "submit" per avviare il processo di registrazione.
 
-## 3. Conferma l'indirizzo e-mail
 
-Dopo che il modulo è stato inviato, verrà inviata un'e-mail automatica all'indirizzo e-mail fornito contenente un link di conferma. Cliccando su di esso si aprirà una pagina di conferma.
+## 3. Confermare l'indirizzo e-mail
 
-Se l'e-mail di conferma non arriva (e hai controllato la cartella Spam), potrebbe essere che l'e-mail non sia stata configurata correttamente dall'amministratore del server Gramps Web.
+Dopo l'invio del modulo, all'indirizzo e-mail fornito verrà inviata un'e-mail automatica contenente un link di conferma dell'indirizzo e-mail. Facendo clic sul link, si aprirà una pagina di conferma.
 
-## 4. Abilita l'account
+Se l'e-mail di conferma non arriva (e hai controllato la cartella Spam), è possibile che l'e-mail non sia stata configurata correttamente dall'amministratore del server Gramps Web.
 
-Dopo che l'indirizzo e-mail è stato confermato, il proprietario dell'albero riceverà una notifica via e-mail e potrà abilitare il nuovo account utente andando nella sezione "Amministrazione utenti" nella pagina delle impostazioni (accessibile tramite l'icona utente nella barra superiore dell'app) e cambiando il ruolo dell'utente da "disabilitato" a uno degli [altri ruoli](../../install_setup/users/).
+## 4. Abilitare l'account
 
-Nota che il nuovo utente *non* riceverà una notifica automatica che il proprio account è stato abilitato, quindi è consigliabile che l'amministratore lo notifichi personalmente.
+Dopo la conferma dell'indirizzo e-mail, il proprietario dell'albero riceverà una notifica via e-mail e potrà abilitare il nuovo account utente accedendo alla sezione "User administration" nella pagina delle impostazioni (accessibile tramite l'icona utente nella barra superiore dell'app) e modificando il ruolo dell'utente da "disabled" a uno qualsiasi degli [altri ruoli](../../install_setup/users/).
+
+Tieni presente che il nuovo utente *non* riceverà una notifica automatica dell'avvenuta abilitazione dell'account; pertanto, è consigliabile che l'amministratore lo informi personalmente.

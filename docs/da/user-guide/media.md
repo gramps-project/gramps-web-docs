@@ -1,58 +1,59 @@
 ---
 title: Tilføj mediefiler
+description: Sådan tilføjer du fotos, dokumenter og andre mediefiler til Gramps Web og knytter dem til personer og andre objekter, herunder tekstgenkendelse (OCR).
 ---
 
-Der er to måder at tilføje en ny mediefil (et billede, lydfil, videofil eller enhver anden fil), og eksisterende mediefiler kan linkes til nye objekter, når de oprettes:
+Der er to måder at tilføje en ny mediefil på (et billede, en lydfil, en video eller enhver anden fil), og eksisterende mediefiler kan knyttes til nye objekter, når de oprettes:
 
 ## Tilføj en ny selvstændig mediefil
 
-For at tilføje en selvstændig mediefil, klik på + ikonet i den øverste app-bar og vælg "Medieobjekt".
+Hvis du vil tilføje en selvstændig mediefil, skal du klikke på ikonet + i den øverste applinje og vælge "Medieobjekt".
 
-Klik på "vælg en fil" for at vælge en fil fra din computer. På en mobil enhed vil klik på denne knap give dig mulighed for direkte at tage et billede med enhedens kamera.
+Klik på "vælg en fil" for at vælge en fil fra din computer. På en mobilenhed giver et klik på denne knap dig mulighed for at tage et foto direkte med enhedens kamera.
 
-Valgfrit,
+Valgfrit:
 
 - indtast en beskrivelse af mediefilen under "titel"
 - indtast en dato
-- indstil mediefilen som privat (hvilket gør den synlig kun for brugere med tilstrækkelig autorisation)
+- gør mediefilen privat (så den kun er synlig for brugere med tilstrækkelig autorisation)
 
 Klik på "tilføj" for at uploade filen og oprette medieobjektet.
 
-## Tilføj en ny mediefil og link den til et andet objekt
+## Tilføj en ny mediefil, og knyt den til et andet objekt
 
-Følgende objekttyper i Gramps kan have medieobjekter knyttet: personer, familier, begivenheder, steder, kilder og citater.
+Følgende objekttyper i Gramps kan have tilknyttede medieobjekter: personer, familier, begivenheder, steder, kilder og kildehenvisninger.
 
-I detaljevisningen af ethvert objekt, klik på den blå redigeringsknap i nederste højre hjørne (hvis du ikke kan se den, har din bruger ikke redigeringsrettigheder). Klik på "galleri"-fanen og klik på den blå + knap.
+I detaljevisningen for et objekt skal du klikke på den blå redigeringsknap nederst til højre (hvis du ikke kan se den, har din bruger ikke redigeringstilladelser). Klik på fanen "galleri", og klik på den blå +-knap.
 
-Et dialogvindue åbnes, der tilbyder de samme felter som beskrevet i den foregående sektion. Klik på "gem" for at uploade filen, tilføje et nyt medieobjekt og linke det til det viste objekt.
+Der åbnes en dialogboks, som indeholder de samme felter som beskrevet i det forrige afsnit. Klik på "gem" for at uploade filen, tilføje et nyt medieobjekt og knytte det til det viste objekt.
 
 ## Profilbilleder
 
-Det første billede i en persons galleri bruges som deres profilbillede. I redigeringstilstand er det markeret med et "Profilbillede" badge. For at bruge et andet billede, flyt det til den første position med pilknapperne på galleri-miniaturebillederne, eller træk det derhen: med musen, tryk på miniaturebilledet og flyt det; på en berøringsskærm, tryk og hold det, indtil det bliver løftet.
-Hvis en person endnu ikke har noget medie, viser redigeringstilstand en **Tilføj profilbillede** pladsholder i stedet. Klik på det for at uploade en ny mediefil eller vælge en eksisterende.
+Det første billede i en persons galleri bruges som personens profilbillede. I redigeringstilstand er det markeret med et "Profilbillede"-mærke. Hvis du vil bruge et andet billede, skal du flytte det til den første position ved hjælp af pileknapperne på galleriets miniaturebilleder eller trække det derhen: med musen skal du trykke på miniaturebilledet og flytte det; på en berøringsskærm skal du trykke på det og holde det nede, indtil det løftes.
+Hvis en person endnu ikke har nogen medier, viser redigeringstilstanden i stedet en pladsholder med teksten **Tilføj profilbillede**. Klik på den for at uploade en ny mediefil eller vælge en eksisterende.
 
-## Link eksisterende mediefiler, når du opretter et objekt
+## Knyt eksisterende mediefiler til et objekt under oprettelsen
 
-Når du opretter en ny person, familie, begivenhed, sted, kilde eller citat, har formularen en "Medie" sektion. Her kan du vælge en eller flere eksisterende medieobjekter, som er knyttet til det nye objekt, når du gemmer det.
+Når du opretter en ny person, familie, begivenhed, sted, kilde eller kildehenvisning, har formularen et afsnit med navnet "Medier". Her kan du vælge et eller flere eksisterende medieobjekter, som knyttes til det nye objekt, når du gemmer det.
 
-Når du opretter en person sammen med deres fødsels- og dødsbegivenheder, er de valgte medieobjekter kun knyttet til personen, ikke til begivenhederne.
+Når du opretter en person sammen med vedkommendes fødsels- og dødsbegivenheder, knyttes de valgte medieobjekter kun til personen, ikke til begivenhederne.
 
 ## Gennemse medier
 
-Medievisningen viser medieobjekterne som et galleri af miniaturebilleder eller som en liste; valget huskes i din browser. Ligesom de andre [listevisninger](../lists/) kan den sorteres (inklusive efter dato), filtreres og bruges til at vælge og slette medier i bulk.
+Medievisningen viser medieobjekterne som et galleri med miniaturebilleder eller som en liste; valget huskes i din browser. Ligesom de andre [listevisninger](../lists/) kan den sorteres (herunder efter dato), filtreres og bruges til at vælge og slette medier samlet.
 
-Klik på en flise i galleriet for at åbne mediet i lysboksen. Brug piletasterne, swipe, eller klik på pilknapperne for at træde igennem de filtrerede og sorterede resultater, på tværs af sider. **Detaljer** knappen i lysboksen åbner medieobjektets side. Klik på en række i liste-layoutet åbner medieobjektets side direkte.
+Hvis du klikker på en flise i galleriet, åbnes mediet i lightboxen. Brug piletasterne, stryg, eller klik på pileknapperne for at gå gennem de filtrerede og sorterede resultater på tværs af sider. Knappen **Detaljer** i lightboxen åbner medieobjektets side. Hvis du klikker på en række i listevisningen, åbnes medieobjektets side direkte.
 
-Videoer vises med et miniaturebillede og en afspilningsknap. Lyd- og videofiler kan afspilles på medieobjektets side, i lysboksen, i [blogindlæg](../blog/) og når de er indlejret i noter.
+Videoer vises med et miniaturebillede og en afspilningsknap. Lyd- og videofiler kan afspilles på medieobjektets side, i lightboxen, i [blogindlæg](../blog/) og når de indlejres i noter.
 
 ## Tekstgenkendelse (OCR)
 
-Hvis serveradministrator har aktiveret OCR-support, vises en "Tekstgenkendelse" knap under billedet i en medieobjekts detaljevisning.
+Hvis serveradministratoren har aktiveret OCR-understøttelse, vises knappen "Tekstgenkendelse" under billedet i et medieobjekts detaljevisning.
 
-Klik på "Tekstgenkendelse", vælg sproget for teksten vist i billedet, og klik derefter på "Kør". Billedet behandles med [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) og den genkendte tekst vises nedenfor.
+Klik på "Tekstgenkendelse", vælg sproget for teksten, der vises på billedet, og klik derefter på "Kør". Billedet behandles med [Tesseract OCR](https://github.com/tesseract-ocr/tesseract), og den genkendte tekst vises nedenfor.
 
-Hvis din bruger har redigeringsrettigheder, klik på "Gem som note" for at oprette en ny note (af typen "Transkript") indeholdende den genkendte tekst og linke den til medieobjektet.
+Hvis din bruger har redigeringstilladelser, skal du klikke på "Gem som note" for at oprette en ny note (af typen "Transskription"), der indeholder den genkendte tekst, og knytte den til medieobjektet.
 
 :::tip
-OCR-nøjagtighed afhænger i høj grad af billedkvalitet og det valgte sprog. Hvis resultatet ser forkert ud, så prøv et andet sprog – for eksempel kræver historiske tyske dokumenter ofte Fraktur-varianten frem for almindelig tysk.
+OCR-nøjagtigheden afhænger i høj grad af billedkvaliteten og det valgte sprog. Hvis resultatet ser forkert ud, kan du prøve et andet sprog – historiske tyske dokumenter kræver for eksempel ofte Fraktur-varianten i stedet for almindeligt tysk.
 :::

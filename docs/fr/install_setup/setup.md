@@ -1,43 +1,45 @@
 ---
-title: Installation / Configuration de Gramps Web
+title: Installation / configuration de Gramps Web
+description: 'Comment choisir une méthode pour utiliser Gramps Web : auto-hébergement sur votre propre matériel ou dans le cloud, ou inscription à une instance hébergée.'
 ---
 
-Cette section traite de l'installation et de la configuration de Gramps Web, ainsi que d'autres options pour commencer.
+Cette section traite de l’installation et de la configuration de Gramps Web, ainsi que des autres options pour commencer.
 
-## Commencer avec Gramps Web
+## Premiers pas avec Gramps Web
 
-Gramps Web est une application web qui fonctionne sur un serveur et est accessible via un navigateur web. Elle est destinée à être accessible aux utilisateurs authentifiés via Internet.
+Gramps Web est une application web qui s’exécute sur un serveur et à laquelle vous accédez via un navigateur web. Elle est conçue pour être rendue accessible à des utilisateurs authentifiés via Internet.
 
-Si vous souhaitez utiliser Gramps Web pour vos données de recherche généalogique, vous devez choisir l'une des options suivantes :
+Si vous souhaitez utiliser Gramps Web pour vos données de recherche généalogique, vous devez choisir l’une des options suivantes :
 
 1. Auto-héberger sur votre propre matériel
 2. Auto-héberger dans le cloud
-3. S'inscrire pour une instance hébergée
+3. Vous inscrire à une instance hébergée
 
-Bien que la première option vous offre une flexibilité et un contrôle maximaux, elle peut également être techniquement difficile.
+Bien que la première option vous offre un maximum de flexibilité et de contrôle, elle peut également être techniquement exigeante.
 
-:::note
-L'un des principaux principes de Gramps Web est de permettre aux utilisateurs de contrôler leurs propres données à tout moment, donc migrer des données d'une instance à une autre est simple. Ne vous inquiétez pas d'être bloqué après avoir choisi l'une des options !
+:::tip
+L’un des principes fondamentaux de Gramps Web est de vous laisser le contrôle de vos propres données à tout moment, de sorte que la migration des données d’une instance à une autre soit simple. Ne craignez pas d’être captif après avoir choisi l’une des options !
 :::
 
-## Auto-héberger sur votre propre matériel
+## Auto-hébergement sur votre propre matériel
 
-La manière la plus pratique d'auto-héberger Gramps Web est via Docker Compose. Nous fournissons également des images Docker pour l'architecture ARM, afin que vous puissiez exécuter Gramps Web sur un Raspberry Pi dans votre sous-sol.
+La manière la plus pratique d’auto-héberger Gramps Web est d’utiliser Docker Compose. Nous fournissons également des images Docker pour l’architecture ARM, afin que vous puissiez exécuter Gramps Web sur un Raspberry Pi dans votre sous-sol.
 
-Voir [Déployer avec Docker](../deployment/) pour les instructions d'installation.
+Consultez [Déployer avec Docker](../deployment/) pour obtenir les instructions de configuration.
 
-## Auto-héberger dans le cloud
 
-Installer Gramps Web peut être plus difficile que d'autres applications web simples et n'est pas compatible avec les fournisseurs d'hébergement "partagé" ordinaires. Vous pouvez vous inscrire pour un serveur virtuel et installer Gramps Web [manuellement](../deployment/).
+## Auto-hébergement dans le cloud
 
-Une option plus simple est d'utiliser une image cloud pré-installée. Un exemple est notre [application 1-click DigitalOcean](../digital_ocean/).
+L’installation de Gramps Web peut être plus complexe que celle d’autres applications web simples et n’est pas compatible avec les fournisseurs d’« hébergement mutualisé » ordinaires. Vous pouvez souscrire à un serveur virtuel et installer Gramps Web [manuellement](../deployment/).
 
-## S'inscrire pour une instance hébergée
+Une option plus simple consiste à utiliser une image cloud préinstallée. Un exemple est notre [application DigitalOcean en un clic](../digital_ocean/).
 
-Une instance hébergée de Gramps Web est le moyen le plus simple de commencer avec Gramps Web, car aucune installation ou configuration n'est requise.
+## Inscription à une instance hébergée
 
-Voici une liste de fournisseurs d'hébergement dédiés pour Gramps Web (la communauté open source de Gramps ne prend pas la responsabilité de leurs services) :
+Une instance Gramps Web hébergée est le moyen le plus simple de commencer à utiliser Gramps Web, puisqu’aucune installation ni configuration n’est requise.
 
-- Grampshub ([www.grampshub.com](https://www.grampshub.com)), proposé par l'un des principaux contributeurs de Gramps Web
+Voici une liste de fournisseurs d’hébergement dédiés à Gramps Web (la communauté open source de Gramps n’assume aucune responsabilité concernant leurs services) :
 
-Si vous utilisez une option hébergée pour Gramps Web, vous pouvez sauter le reste de cette section et passer directement à la section [Administration](../../administration/admin/).
+- Grampshub ([www.grampshub.com](https://www.grampshub.com)), proposé par l’un des principaux contributeurs de Gramps Web
+
+Si vous utilisez une option hébergée pour Gramps Web, vous pouvez ignorer le reste de cette section et passer directement à la section [Administration](../../administration/admin/).

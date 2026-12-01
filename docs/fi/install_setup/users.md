@@ -1,51 +1,52 @@
 ---
 title: Käyttäjäjärjestelmä
+description: Gramps Webin käyttäjäroolien käyttöoikeudet ja se, miten palvelimen ylläpitäjät hallitsevat käyttäjiä komentoriviltä.
 ---
 
-Gramps Web ei ole tarkoitettu julkiseksi internet-käyttöön, vaan vain todennetuille käyttäjille. Käyttäjätilit voidaan luoda sivuston omistajan toimesta komentoriviltä tai verkkoliittymästä, tai itse rekisteröitymällä ja sen jälkeen sivuston omistajan hyväksynnällä.
+Gramps Webiä ei ole tarkoitettu asetettavaksi internetiin julkista käyttöä varten, vaan ainoastaan todennettujen käyttäjien käyttöön. Sivuston omistaja voi luoda käyttäjätilejä komentoriviltä tai verkkokäyttöliittymästä, tai käyttäjät voivat rekisteröityä itse, minkä jälkeen sivuston omistaja hyväksyy heidät.
 
 ## Käyttäjäroolit
 
 Seuraavat käyttäjäroolit on tällä hetkellä määritelty.
 
-Rooli | Rooli-ID | Oikeudet
+Role | Role ID | Permissions
 -----|---------|------------
-Vieras | 0 | Näytä ei-yksityisiä objekteja
-Jäsen | 1 | Vieras + näytä yksityisiä objekteja
-Myöntäjä* | 2 | Jäsen + lisää objekteja
-Toimittaja | 3 | Myöntäjä + muokkaa ja poista objekteja
-Omistaja | 4 | Toimittaja + hallinnoi käyttäjiä
-Ylläpitäjä | 5 | Omistaja + muokkaa muita puita monipuu-asetuksessa
+Vieras | 0 | Ei-yksityisten kohteiden tarkasteleminen
+Jäsen | 1 | Vieras + yksityisten kohteiden tarkasteleminen
+Avustaja* | 2 | Jäsen + kohteiden lisääminen
+Muokkaaja | 3 | Avustaja + kohteiden muokkaaminen ja poistaminen
+Omistaja | 4 | Muokkaaja + käyttäjien hallinta
+Ylläpitäjä | 5 | Omistaja + muiden puiden muokkaaminen usean puun kokoonpanossa
 
-Se, onko tietue yksityinen, määritetään tietueittain, katso [Yksityiset tietueet](../../user-guide/privacy/). Mikään ei ole oletusarvoisesti yksityistä, ei edes elävät ihmiset.
+Se, onko tietue yksityinen, määritetään tietuekohtaisesti. Katso [Yksityiset tietueet](../../user-guide/privacy/). Mikään ei ole oletusarvoisesti yksityistä, eivät edes elossa olevat henkilöt.
 
-\* Huomaa, että "Myöntäjä" rooli on tällä hetkellä vain osittain tuettu; esim. perheobjekteja ei voida lisätä, koska ne merkitsevät perheenjäsenten taustalla olevien Gramps-henkilöobjektien muokkaamista. Suositellaan käyttämään muita rooleja aina kun mahdollista.
+\* Huomaa, että Avustaja-roolia tuetaan tällä hetkellä vain osittain. Esimerkiksi perhekohteita ei voi lisätä, koska niiden lisääminen edellyttäisi perheenjäsenten taustalla olevien Gramps-henkilökohteiden muokkaamista. Muita rooleja suositellaan käyttämään aina kun mahdollista.
 
-## AI-chatin käyttöoikeuden määrittäminen
+## Tekoälychatin käyttöoikeuksien määrittäminen
 
-Jos olet [määrittänyt AI-chatin](../chat/), näet täällä vaihtoehdon valita, mitkä käyttäjäryhmät saavat käyttää chat-ominaisuutta.
+Jos olet [määrittänyt tekoälychatin](../chat/), näet täällä vaihtoehdon, jolla voit valita, mitkä käyttäjäryhmät saavat käyttää chat-ominaisuutta.
 
 ## Käyttäjien hallinta
 
-Käyttäjiä voidaan hallita kahdella tavalla:
+Käyttäjiä voi hallita kahdella tavalla:
 
-- Omistajan oikeuksilla verkkoliittymän kautta
-- Komentorivillä palvelimella
+- Omistajan käyttöoikeuksilla verkkokäyttöliittymässä
+- Palvelimen komentoriviltä
 
-Omistajatili, joka tarvitaan ensimmäiseen pääsyyn verkkosovellukseen, voidaan lisätä onboarding-velhoon, joka käynnistyy automaattisesti, kun Gramps Webiin pääsee tyhjällä käyttäjädatalla.
+Omistajatili, jota tarvitaan verkkosovelluksen ensimmäiseen käyttöön, voidaan lisätä ohjatussa käyttöönottotoiminnossa, joka käynnistyy automaattisesti, kun Gramps Webiä käytetään tyhjän käyttäjätietokannan kanssa.
 
-### Käyttäjien hallinta komentorivillä
+### Käyttäjien hallinta komentoriviltä
 
-Kun käytetään [Docker Composea](../deployment/), peruskäsky on
+Kun käytät [Docker Composea](../deployment/), peruskomento on
 
 ```bash
 docker compose run grampsweb python3 -m gramps_webapi user COMMAND [ARGS]
 ```
 
-`COMMAND` voi olla `add`, `set-password` tai `delete`. Käytä `--help`-komentoa `[ARGS]`-osiossa näyttääksesi syntaksin ja mahdolliset konfigurointivaihtoehdot.
+`COMMAND` voi olla `add`, `set-password` tai `delete`. Käytä komentoa `--help` saadaksesi kohteelle `[ARGS]` syntaksin ja mahdolliset määritysasetukset.
 
-`set-password NAME` asettaa uuden salasanan olemassa olevalle käyttäjälle ilman, että vanhaa tarvitaan, esimerkiksi silloin kun kukaan ei voi enää kirjautua sisään ja sähköpostia ei ole asetettu salasanan palautuksia varten (Gramps Web API 3.26+). Se kysyy salasanaa kaksi kertaa näyttämättä sitä, jotta salasana ei päädy shell-historiaan. Kaikki käyttäjän istunnot lopetetaan.
+`set-password NAME` asettaa olemassa olevalle käyttäjälle uuden salasanan ilman vanhaa salasanaa. Tämä on hyödyllistä esimerkiksi silloin, kun kukaan ei enää voi kirjautua eikä sähköpostia ole määritetty salasanojen palauttamista varten (Gramps Web API 3.26+). Komento pyytää salasanaa kahdesti näyttämättä sitä, joten salasana ei päädy komentotulkin historiaan. Kaikki käyttäjän istunnot lopetetaan.
 
 ### Itse rekisteröityneiden käyttäjien hyväksyminen
 
-Kun käyttäjä rekisteröityy itse, hänelle ei myönnetä välitöntä pääsyä. Sähköposti lähetetään puun omistajalle uudesta käyttäjärekisteröinnistä, ja käyttäjälle lähetetään sähköpostipyyntö vahvistaa sähköpostiosoitteensa. Sähköpostiosoitteen onnistunut vahvistaminen muuttaa heidän roolinsa `unconfirmed`-tilasta `disabled`-tilaan. Kun käyttäjätili on jommassakummassa näistä kahdesta roolista, käyttäjä ei voi kirjautua sisään. Puun omistajan on tarkasteltava käyttäjän pyyntö ja myönnettävä käyttäjälle sopiva rooli ennen kuin he saavat kirjautua sisään.
+Kun käyttäjä rekisteröityy itse, hänelle ei myönnetä välitöntä käyttöoikeutta. Puun omistajalle lähetetään sähköpostiviesti uudesta käyttäjärekisteröinnistä, ja käyttäjälle lähetetään sähköpostipyyntö sähköpostiosoitteen vahvistamiseksi. Sähköpostiosoitteen onnistunut vahvistaminen muuttaa käyttäjän roolin arvosta `unconfirmed` arvoon `disabled`. Kun käyttäjätilillä on jompikumpi näistä kahdesta roolista, käyttäjä ei voi kirjautua sisään. Puun omistajan on tarkistettava käyttäjän pyyntö ja määritettävä käyttäjälle asianmukainen rooli, ennen kuin käyttäjä voi kirjautua sisään.

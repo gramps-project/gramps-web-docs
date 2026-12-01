@@ -1,61 +1,66 @@
 ---
-title: Birden Fazla Ağaç Barındırma Kurulumu
+title: Birden çok ağacı barındırma kurulumu
+description: Tek bir Gramps Web sunucusunda birden çok ayrı aile ağacını nasıl barındıracağınız ve bunlara nasıl ağaçlar ve kullanıcılar ekleyeceğiniz.
 ---
 
-Varsayılan olarak, Gramps Web yalnızca yapılandırma dosyasında belirtilen tek bir aile ağacı veritabanına (&ldquo;ağaç&rdquo;) erişime izin verir.
+Varsayılan olarak Gramps Web, yapılandırma dosyasında belirtilen tek bir aile ağacı veritabanına (“ağaç”) erişime izin verir.
 
-Ancak, Gramps Web API arka ucu 0.7.0 sürümünden itibaren, tek bir kurulumdan birden fazla ağaç sunmak da mümkündür. Ancak, her kullanıcı (şu anda) tek bir ağaca bağlıdır, bu nedenle bu kurulum, ağaçları kullanıcılar arasında paylaşmak için değil, birden fazla izole Gramps Web örneği barındırmak için uygundur.
+Ancak Gramps Web API arka ucunun 0.7.0 sürümünden itibaren, tek bir kurulumdan birden çok ağacı sunmak da mümkündür. Bununla birlikte her kullanıcı (şu anda) tek bir ağaca bağlıdır; bu nedenle bu kurulum, ağaçları kullanıcılar arasında paylaşmak için değil, birden çok yalıtılmış Gramps Web örneğini barındırmak için uygundur.
 
-## Çoklu ağaç desteğini etkinleştirin
+## Birden çok ağaç desteğini etkinleştirme
 
-Çoklu ağaç desteğini etkinleştirmek için, `TREE` yapılandırma seçeneği tek bir yıldız `*` olarak ayarlanmalıdır, örneğin bir yapılandırma dosyasında:
+Birden çok ağaç desteğini etkinleştirmek için `TREE` yapılandırma seçeneği tek bir yıldız işaretine `*` ayarlanmalıdır; örneğin bir yapılandırma dosyasında:
 
 ```python
 TREE = "*"
 ```
 
-Bu, sunucunun Gramps veritabanı dizinindeki tüm ağaçların erişilebilir olmasını sağlayacaktır (yeterli kullanıcı izinleri verildiğinde). Ağacın kimliği, alt dizinin adıdır. Mevcut ağaçları (isimler ve kimlikler) listelemek için aşağıdaki komutu kullanabilirsiniz:
+Bu, sunucunun Gramps veritabanı dizinindeki tüm ağaçları (yeterli kullanıcı izinleri olması koşuluyla) erişilebilir hale getirir. Ağacın kimliği, alt dizinin adıdır. Mevcut ağaçları (adlarını ve kimliklerini) aşağıdaki komutla listeleyebilirsiniz:
 
 ```bash
 python -m gramps_webapi --config /app/config/config.cfg tree list
 ```
 
-Ayrıca, medya dosyalarının ayrı alt klasörlerde saklandığından emin olmak için `MEDIA_PREFIX_TREE` yapılandırma seçeneğini `True` olarak ayarlamalısınız. Aksi takdirde, kullanıcılar izinleri olmayan bir ağaca ait medya dosyalarına erişebilir!
+Ayrıca, medya dosyalarının ayrı alt klasörlerde depolanmasını sağlamak için `MEDIA_PREFIX_TREE` yapılandırma seçeneğini `True` olarak ayarlamanız gerekir. Aksi takdirde kullanıcılar, erişim iznine sahip olmadıkları bir ağaca ait medya dosyalarına erişebilir!
 
-## Belirli bir ağaca kullanıcı hesabı ekleyin
+## Belirli bir ağaca kullanıcı hesabı ekleme
 
-Belirli bir ağaca bir kullanıcı eklemek için, kullanıcı ekleme komutuna `--tree TREEID` komut satırı seçeneğini ekleyin. Ayrıca, JSON yükünde `tree` özelliği ayarlanmış olarak `/users/` uç noktasına POST yapabilirsiniz.
+Belirli bir ağaca kullanıcı eklemek için, kullanıcı ekleme komutuna yalnızca `--tree TREEID` komut satırı seçeneğini ekleyin. Ayrıca JSON yükünde `tree` özelliğini ayarlayarak `/users/` uç noktasına POST isteği gönderebilirsiniz.
 
-Kullanıcı adlarının *tüm* ağaçlar arasında benzersiz olması gerekmektedir. E-posta adreslerinin benzersiz olması gerekmez (Gramps Web API 3.22'den itibaren), böylece aynı kişi, örneğin, tek bir e-posta adresi kullanarak birkaç ağaçta hesaplara sahip olabilir.
+Kullanıcı adlarının *tüm* ağaçlar genelinde benzersiz olması gerekir. E-posta adreslerinin benzersiz olması gerekmez (Gramps Web API 3.22 sürümünden itibaren); bu nedenle örneğin aynı kişi, tek bir e-posta adresini kullanarak birden çok ağaçta hesaplara sahip olabilir.
 
-## Yeni bir ağaç oluşturun
+## Yeni ağaç oluşturma
 
-Yeni bir ağaç oluşturmak için, Gramps CLI kullanmak yerine `/trees/` uç noktasına POST yapmanız önerilir. Bu, ağaç kimliği olarak bir UUIDv4 kullanacaktır, bu da ismin tahmin edilemeyeceği için ek güvenlik sağlar. Yeni oluşturulan ağaçlar, `NEW_DB_BACKEND` yapılandırma seçeneğinde ayarlanan veritabanı arka ucunu kullanır: SQLite (varsayılan) veya SharedPostgreSQL. Ayrıntılar için [PostgreSQL veritabanı kullanımı](../postgres/) sayfasına bakın.
+Yeni bir ağaç oluşturmak için Gramps CLI'yi kullanmak yerine `/trees/` uç noktasına POST isteği göndermeniz önerilir. Bu işlem, ağaç kimliği olarak UUIDv4 kullanır ve ad tahmin edilemeyeceği için ek güvenlik sağlar. Yeni oluşturulan ağaçlar, `NEW_DB_BACKEND` yapılandırma seçeneğinde ayarlanan veritabanı arka ucunu kullanır: SQLite (varsayılan) veya SharedPostgreSQL. Ayrıntılar için bkz. [PostgreSQL veritabanı kullanma](../postgres/).
+
 
 ## Yetkilendirme
 
-Yetkilendirmek için (bir token almak), yalnızca kullanıcı adı ve şifre gereklidir, çünkü her kullanıcı için ağaç kimliği bilindiğinden, bunu sağlamaya gerek yoktur.
+Yetkilendirme (bir belirteç alma) için, tek ağaç modunda olduğu gibi yalnızca kullanıcı adı ve parola gereklidir; her kullanıcı için ağaç kimliği bilindiğinden bunu sağlamanız gerekmez.
+
 
 ## Mevcut medya dosyalarını taşıma
 
-Mevcut bir Gramps Web örneğini çoklu ağaç desteğine geçirmek ve yerel medya dosyaları kullanıyorsanız, bunları yalnızca ağaç kimliği adıyla orijinal konumun bir alt klasörüne taşıyabilirsiniz.
+Mevcut bir Gramps Web örneğini birden çok ağaç desteğine taşımak istiyor ve yerel medya dosyalarını kullanıyorsanız, bu dosyaları ağaç kimliğini ad olarak kullanan, özgün konumun bir alt klasörüne taşımanız yeterlidir.
 
-Eğer S3 üzerinde barındırılan medya dosyaları kullanıyorsanız, `gramps-web-api` deposunun `scripts` dizininde sağlanan betiği kullanabilirsiniz:
+S3 üzerinde barındırılan medya dosyalarını kullanıyorsanız, `gramps-web-api` deposunun `scripts` dizininde sağlanan betiği kullanabilirsiniz:
 
 ```bash
 python scripts/s3_rename.py BUCKET_NAME TREE_ID
 ```
 
-Bu, ilgili erişim anahtarlarının zaten ortam değişkenleri olarak ayarlandığını varsayar.
+Bu işlem, ilgili erişim anahtarlarının ortam değişkenleri olarak zaten ayarlanmış olduğunu varsayar.
+
 
 ## Mevcut kullanıcı veritabanını taşıma
 
-Çoklu ağaç desteğini etkinleştirmek ve mevcut kullanıcıları yeniden kullanmak istiyorsanız, onları belirli bir ağaca atamanız gerekir. Bu amaçla sağlanan aşağıdaki komutu kullanabilirsiniz:
+Birden çok ağaç desteğini etkinleştirmek ve mevcut kullanıcıları yeniden kullanmak istiyorsanız, kullanıcıları belirli bir ağaca atamanız gerekir. Bu amaçla sağlanan aşağıdaki komutu kullanabilirsiniz:
 
 ```bash
 python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 ```
 
-## Ön yüzü özelleştirin
 
-Giriş sayfasından erişilebilen kayıt sayfası, çoklu ağaç kurulumunda çalışmaz, çünkü kayıt için bir ağaç belirtilmesi gerekir. Bu nedenle, [ön yüz yapılandırmasında](../frontend-config/) `hideRegisterLink` değerini `true` olarak ayarlamak tavsiye edilir.
+## Ön yüzü özelleştirme
+
+Oturum açma sayfasından erişilebilen kayıt sayfası, kayıt sırasında bir ağacın belirtilmesi gerektiğinden, birden çok ağaç kurulumunda çalışmaz. Bu nedenle [ön yüz yapılandırmasında](../frontend-config/) `hideRegisterLink` seçeneğini `true` olarak ayarlamanız önerilir.

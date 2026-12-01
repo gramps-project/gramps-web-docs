@@ -1,23 +1,24 @@
 ---
-title: Medya dosyalarını içe aktar
+title: Medya dosyalarını içe aktarma
+description: İçe aktarılan bir aile ağacının medya dosyalarının Gramps Web'e ZIP dosyası olarak nasıl yükleneceği ve dosyaların medya nesneleriyle nasıl eşleştirileceği.
 ---
 
-Eğer bir [ağaç içe aktardıysanız](../import/) ve ilgili medya dosyalarını yüklemeniz gerekiyorsa, **Medya Dosyalarını İçe Aktar** seçeneğini [İçe Aktarma sayfasında](../import/), aile ağacı içe aktarmasının altında kullanın. Eksik medya dosyalarını içeren bir ZIP dosyası bekler. Yükleme, ağaçta medya nesneleri bulunduğunda mümkündür, çünkü dosyalar mevcut medya nesneleriyle eşleştirilir – bir aile ağacı dosyası yalnızca kendi medya dosyalarına atıfta bulunur, bu yüzden önce onu içe aktarın.
+[Bir aile ağacını içe aktardıysanız](../import/) ve ilgili medya dosyalarını yüklemeniz gerekiyorsa, aile ağacı içe aktarma bölümünün altında, [İçe aktarma sayfasındaki](../import/) **Medya Dosyalarını İçe Aktar** seçeneğini kullanın. Bu seçenek, eksik medya dosyalarını içeren bir ZIP dosyası bekler. Dosyaların mevcut medya nesneleriyle eşleştirilmesi gerektiğinden, yükleme yalnızca ağaç medya nesnelerini içerdiğinde mümkündür; bir aile ağacı dosyası yalnızca medya dosyalarına başvurur, bu nedenle önce onu içe aktarın.
 
-Dosyalar, ağacınızdaki medya nesneleriyle iki şekilde eşleştirilir:
+Dosyalar, ağacınızdaki medya nesneleriyle iki yoldan biriyle eşleştirilir:
 
-- **Checksum ile.** Bir checksum'a sahip medya nesneleri için – Gramps Desktop'tan içe aktarılan ağaçlar için olduğu gibi – eşleşen checksum'a sahip dosya kullanılır, dosyanın adı veya ZIP dosyasındaki klasör yapısı dikkate alınmaz. Bu, Gramps veritabanındaki checksum'ların doğru olması durumunda çalışır; bu, kontrol ve onarım aracını çalıştırarak sağlanır.
-- **Yol veya dosya adı ile.** Bir checksum'a sahip olmayan medya nesneleri – GEDCOM içe aktarıldıktan sonra tipik olarak – medya nesnesinde saklanan göreli yol ile eşleştirilir. ZIP dosyasında bu yola sahip bir dosya yoksa, yalnızca dosya adı ile eşleştirilir, büyük ve küçük harf dikkate alınmaz (Gramps Web API 3.26'dan itibaren). Bu, `C:\Users\...\Family\grandpa.jpg` gibi diğer programlardan gelen mutlak yollar için de çalışır, bu yüzden tüm dosyaları ZIP dosyasına koyabilirsiniz. Bir dosya adı yalnızca ZIP dosyasında ve hala dosyası olmayan medya nesneleri arasında benzersizse kullanılır.
+- **Sağlama toplamına göre.** Gramps Desktop'tan içe aktarılan ağaçlarda olduğu gibi sağlama toplamına sahip medya nesneleri için, ZIP dosyasındaki adı veya klasör yapısı ne olursa olsun, eşleşen sağlama toplamına sahip dosya kullanılır. Bu yalnızca Gramps veritabanındaki sağlama toplamları doğruysa çalışır; denetleme ve onarma aracını çalıştırmak bunu garanti eder.
+- **Yola veya dosya adına göre.** Sağlama toplamı olmayan medya nesneleri (GEDCOM içe aktarmasından sonra tipik olarak görüldüğü üzere), medya nesnesinde depolanan göreli yola göre eşleştirilir. ZIP dosyasındaki hiçbir dosyanın bu yola sahip olmaması durumunda, büyük-küçük harf ayrımı yapılmadan yalnızca dosya adına göre eşleştirilir (Gramps Web API 3.26'dan itibaren). Bu yöntem, `C:\Users\...\Family\grandpa.jpg` gibi diğer programlardan alınan mutlak yollar için de çalışır; bu nedenle tüm dosyaları ZIP dosyasına yerleştirmeniz yeterlidir. Bir dosya adı yalnızca hem ZIP dosyasında hem de hâlâ dosyası bulunmayan medya nesneleri arasında benzersizse kullanılır.
 
-Yüklemeden sonra, kaç medya nesnesi için bir dosya bulunduğunu belirten bir sonuç görüntülenir ve ZIP dosyasında dosyası olmayanları, Gramps ID'leri ve saklanan yolları ile listeler. Bu listeyi eksik dosyaları bulmak için kullanın, ardından sadece bunlarla birlikte başka bir ZIP dosyası yükleyin – sunucuda zaten bulunan dosyalar etkilenmez.
+Yüklemeden sonra sonuç, kaç medya nesnesi için bir dosya bulunduğunu belirtir ve ZIP dosyasında dosyası bulunmayan medya nesnelerini Gramps kimlikleri ve depolanan yollarıyla listeler. Eksik dosyaları bulmak için bu listeyi kullanın, ardından yalnızca bunları içeren başka bir ZIP dosyası yükleyin; sunucuda zaten bulunan dosyalar etkilenmez.
 
-Farklı klasörlerde aynı dosya adına sahip birkaç medya nesnesi varsa, dosya adına göre eşleştirme onlara çalışmaz. Ya ZIP dosyasındaki saklanan yollardan klasör yapısını yeniden oluşturun ya da her şeyi önce Gramps Desktop'a içe aktarın; bu, mevcut medya dosyalarını içe aktarılan bir ağaçla ilişkilendirmek için daha fazla seçeneğe sahiptir, ardından [Gramps Desktop'tan Gelirken](../import/#coming-from-gramps-desktop) açıklandığı gibi Gramps Web'e geçin.
+Birden fazla medya nesnesi farklı klasörlerde aynı dosya adına sahipse, dosya adına göre eşleştirme bunlar için çalışmaz. ZIP dosyasında depolanan yollardaki klasör yapısını yeniden oluşturun veya mevcut medya dosyalarını içe aktarılan bir ağaçla ilişkilendirmek için daha fazla seçeneğe sahip olan Gramps Desktop'a önce her şeyi içe aktarın; ardından [Gramps Desktop'tan geçiş](../import/#coming-from-gramps-desktop) bölümünde açıklandığı şekilde Gramps Web'e geçin.
 
 ## Medya dosyası durumu
 
-[İdare ayarları](../settings/) bölümündeki **Veri** kısmı şunları gösterir:
+[Yönetim ayarlarının](../settings/) **Veriler** bölümünde şunlar gösterilir:
 
-- Ağaçtaki toplam medya nesnesi sayısı ve herhangi birinin checksum'unun eksik olup olmadığı
-- Sunucudan eksik olan ilişkili dosyası olan medya nesnelerinin sayısı
+- Ağaçtaki toplam medya nesnesi sayısı ve bunlardan herhangi birinin sağlama toplamının eksik olup olmadığı
+- İlişkili dosyası sunucuda eksik olan medya nesnelerinin sayısı
 
-Yeşil bir onay işareti her şeyin yolunda olduğunu gösterir. Problemler tespit edilirse, etkilenen nesnelere bağlantılar gösterilir. Eksik checksum'lar genellikle medya referanslarını içeren ancak gerçek dosyaları içermeyen bir format olan GEDCOM'dan veri içe aktarıldığında meydana gelir. Eksik dosyalar yukarıda açıklandığı gibi yüklenebilir.
+Yeşil bir onay işareti, her şeyin yolunda olduğunu gösterir. Sorunlar tespit edilirse etkilenen nesnelere bağlantılar gösterilir. Eksik sağlama toplamları genellikle veriler, medya başvurularını içeren ancak gerçek dosyaları içermeyen GEDCOM gibi bir biçimden içe aktarıldığında ortaya çıkar. Eksik dosyalar yukarıda açıklandığı şekilde yüklenebilir.

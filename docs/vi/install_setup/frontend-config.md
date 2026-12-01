@@ -1,8 +1,9 @@
 ---
 title: Tùy chỉnh frontend
+description: Cách thay đổi hành vi của frontend Gramps Web bằng các tùy chọn trong tệp config.js.
 ---
 
-Frontend Gramps Web là một ứng dụng Javascript được triển khai dưới dạng tập hợp các tệp HTML, CSS và Javascript tĩnh. Thông thường, frontend không cần cấu hình đặc biệt. Tuy nhiên, bạn có thể thay đổi một số hành vi bằng cách đặt các tùy chọn thích hợp trong tệp `config.js` tại thư mục gốc của bản phân phối.
+Frontend Gramps Web là một ứng dụng Javascript được triển khai dưới dạng một tập hợp các tệp HTML, CSS và Javascript tĩnh. Thông thường, frontend không cần cấu hình đặc biệt. Tuy nhiên, bạn có thể thay đổi một số hành vi bằng cách thiết lập các tùy chọn phù hợp trong tệp `config.js` ở thư mục gốc của bản phân phối.
 
 Tệp này phải có cấu trúc sau:
 
@@ -12,7 +13,7 @@ window.grampsjsConfig = {
 }
 ```
 
-Các khóa tùy chọn sau đây tồn tại.
+Các khóa tùy chọn sau đây hiện có.
 
 Key |Type | Description 
 ----|-----|-----------

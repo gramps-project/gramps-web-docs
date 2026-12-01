@@ -1,23 +1,24 @@
 ---
 title: Notificações
+description: Como acompanhar alterações feitas por outros usuários e o progresso de tarefas em segundo plano, como importações e relatórios, nas notificações do Gramps Web.
 ---
 
-O sino na barra superior do aplicativo abre as notificações. Um ícone no sino mostra o número de notificações não lidas. O menu lista tarefas em execução e as últimas notificações; **Mostrar tudo** abre o log completo de notificações. Em telas pequenas, o sino abre o log diretamente.
+O sino na barra superior do aplicativo abre as notificações. Um selo no sino mostra o número de notificações não lidas. O menu lista as tarefas em execução e as notificações mais recentes; **Mostrar todas** abre o registro completo de notificações. Em telas pequenas, o sino abre diretamente o registro.
 
-As notificações dizem respeito a:
+As notificações são sobre:
 
-- **Mudanças por outros usuários.** Quando outros usuários alteram a árvore enquanto você está usando o Gramps Web, uma notificação informa quem mudou o que, por exemplo, "Editar Pessoa" ou "12 alterações". Clique para abrir a alteração no [histórico de revisões](../revisions/). Mudanças que não têm um usuário do Gramps Web, como alterações feitas diretamente em um banco de dados compartilhado com o Gramps Desktop, são mostradas sem um nome. Isso está disponível apenas para usuários que podem ver o histórico de revisões (membros e acima).
-- **Tarefas em segundo plano** – como importações e exportações, geração de relatórios, reconhecimento de texto OCR, atualizações de banco de dados, exclusão ou edição de muitos objetos e reconstruções de índice de pesquisa – mostrando seu estado (por exemplo, pendente, iniciado, em progresso) e notificando você quando são concluídas ou falham.
-- **Erros** que ocorreram durante sua sessão – falhas em solicitações de API, erros em tarefas em segundo plano, falhas de salvamento ou erros a nível de navegador.
+- **Alterações feitas por outros usuários.** Quando outros usuários alteram a árvore enquanto você usa o Gramps Web, uma notificação informa quem alterou o quê, por exemplo, "Editar pessoa" ou "12 alterações". Clique nela para abrir a alteração no [histórico de revisões](../revisions/). Alterações que não têm um usuário do Gramps Web, como alterações feitas diretamente em um banco de dados compartilhado com o Gramps Desktop, são exibidas sem um nome. Isso está disponível apenas para usuários que podem ver o histórico de revisões (membros e níveis superiores).
+- **Tarefas em segundo plano** – como importações e exportações, geração de relatórios, reconhecimento de texto por OCR, atualizações do banco de dados, exclusão ou edição de muitos objetos e reconstruções do índice de pesquisa – mostrando o estado delas (por exemplo, pendente, iniciada, em andamento) e notificando você quando são concluídas ou falham.
+- **Erros** ocorridos durante sua sessão – solicitações de API malsucedidas, erros de tarefas em segundo plano, falhas ao salvar ou erros no nível do navegador.
 
-Exportações concluídas e arquivos de mídia podem ser baixados a partir de suas notificações, mesmo após você ter saído da [página de Exportação](../../administration/export/).
+Exportações concluídas e arquivos de mídia podem ser baixados a partir da notificação correspondente, mesmo depois que você sair da [página de exportação](../../administration/export/).
 
-Algumas notificações incluem detalhes estruturados, como a mensagem de erro de uma tarefa falhada. Clicar em tal entrada no log de notificações abre um diálogo com uma análise dos dados de erro e um botão **Copiar JSON**. Isso é útil ao relatar um bug, pois o JSON contém as informações exatas do erro do servidor.
+Algumas notificações incluem detalhes estruturados, como a mensagem de erro de uma tarefa malsucedida. Clicar em uma dessas entradas no registro de notificações abre uma caixa de diálogo com uma análise detalhada dos dados do erro e um botão **Copiar JSON**. Isso é útil ao relatar um erro, pois o JSON contém as informações exatas do erro fornecidas pelo servidor.
 
-Use **Limpar Tudo** no log de notificações para descartar todas as notificações.
+Use **Limpar tudo** no registro de notificações para dispensar todas as notificações.
 
-Tarefas que alteram toda a árvore, como uma importação, uma restauração, exclusão de todos os objetos ou reconstrução do índice de pesquisa, não podem ser executadas ao mesmo tempo. Se você iniciar uma enquanto outra está em execução, uma mensagem informa que outra tarefa já está em execução nesta árvore, e a tarefa em execução é mostrada com seu progresso.
+As tarefas que alteram toda a árvore, como uma importação, uma restauração, a exclusão de todos os objetos ou a reconstrução do índice de pesquisa, não podem ser executadas ao mesmo tempo. Se você iniciar uma enquanto outra estiver em execução, uma mensagem informará que outra tarefa já está em execução nessa árvore, e a tarefa em execução será exibida com seu progresso.
 
 :::note
-As notificações são armazenadas apenas na memória e são limpas quando você recarrega a página. O Gramps Web verifica alterações por outros usuários apenas enquanto está aberto, portanto, alterações feitas enquanto você estava ausente não são relatadas; veja [Histórico de Revisões](../revisions/) para essas.
+As notificações são armazenadas apenas na memória e são limpas quando você recarrega a página. O Gramps Web verifica se há alterações feitas por outros usuários somente enquanto está aberto; portanto, alterações feitas enquanto você estava ausente não são relatadas. Consulte o [Histórico de revisões](../revisions/) para ver essas alterações.
 :::

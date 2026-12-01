@@ -1,11 +1,12 @@
 ---
-title: Objets Consultés Récemment
+title: Objets consultés récemment
+description: Comment revenir aux objets récemment consultés avec la page Historique de Gramps Web.
 ---
 
-**Historique** dans la barre latérale ouvre la page Objets Consultés Récemment, qui liste les derniers objets que vous avez ouverts dans Gramps Web, avec les objets les plus récemment consultés en haut. Jusqu'à 20 objets sont mémorisés.
+**Historique** dans la barre latérale ouvre la page Objets consultés récemment, qui répertorie les derniers objets que vous avez ouverts dans Gramps Web, le plus récemment consulté apparaissant en haut. Jusqu’à 20 objets sont mémorisés.
 
-Ceci est utile pour naviguer rapidement vers une personne, une famille ou un autre objet que vous regardiez plus tôt dans votre session, sans avoir à le rechercher à nouveau.
+Cette fonctionnalité est utile pour revenir rapidement à une personne, une famille ou un autre objet que vous consultiez précédemment au cours de votre session, sans devoir effectuer une nouvelle recherche.
 
-Cliquez sur n'importe quelle entrée pour revenir à cet objet. Utilisez le bouton **Tout Effacer** pour réinitialiser la liste.
+Cliquez sur une entrée pour revenir à cet objet. Utilisez le bouton **Tout effacer** pour réinitialiser la liste.
 
-L'historique est stocké dans le stockage local du navigateur – il est spécifique à l'appareil et au navigateur actuels, et n'est pas partagé avec d'autres utilisateurs.
+L’historique est enregistré dans le stockage local du navigateur : il est propre à l’appareil et au navigateur actuels, et n’est pas partagé avec d’autres utilisateurs.

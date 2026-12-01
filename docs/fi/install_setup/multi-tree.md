@@ -1,61 +1,66 @@
 ---
-title: Monien puiden isännöinnin asetukset
+title: Useiden puiden isännöinti
+description: Kuinka isännöit useita erillisiä sukupuita yhdellä Gramps Web -palvelimella ja kuinka lisäät puita ja käyttäjiä niihin.
 ---
 
-Oletusarvoisesti Gramps Web sallii vain yhden perhepuun tietokannan (&ldquo;puu&rdquo;) käytön, joka on määritelty asetustiedostossa.
+Oletusarvoisesti Gramps Web sallii pääsyn vain yhteen sukupuutietokantaan (&ldquo;puuhun&rdquo;), joka määritetään asetustiedostossa.
 
-Kuitenkin Gramps Web API -taustajärjestelmän versiosta 0.7.0 alkaen on mahdollista palvella useita puita yhdestä asennuksesta. Kuitenkin jokainen käyttäjä on (tällä hetkellä) sidottu yhteen puuhun, joten tämä asetus ei sovellu puiden jakamiseen käyttäjien kesken, vaan useiden eristettyjen Gramps Web -instanssien isännöimiseen.
+Gramps Web API -taustajärjestelmän versiosta 0.7.0 alkaen yhdestä asennuksesta on kuitenkin mahdollista palvella myös useita puita. Kukin käyttäjä on kuitenkin (tällä hetkellä) yhdistetty yhteen puuhun, joten tämä määritys ei sovellu puiden jakamiseen käyttäjien kesken, vaan useiden eristettyjen Gramps Web -esiintymien isännöintiin.
 
-## Ota käyttöön monipuu-tuki
+## Monipuutuen käyttöönotto
 
-Ottaaksesi monipuu-tuen käyttöön, `TREE`-asetuksen on oltava asetettu yhdeksi asteriskiksi `*`, esimerkiksi asetustiedostossa:
+Ota monipuutuki käyttöön asettamalla `TREE`-määritysvaihtoehdoksi yksi tähti `*`, esimerkiksi asetustiedostossa:
 
 ```python
 TREE = "*"
 ```
 
-Tämä tekee kaikki puut palvelimen Gramps-tietokantahakemistossa saataville (olettaen riittävät käyttäjäoikeudet). Puun ID on alihakemiston nimi. Voit listata olemassa olevat puut (nimet ja ID:t) komennolla
+Tämä tekee kaikista palvelimen Gramps-tietokantahakemiston puista käytettävissä olevia (riittävien käyttäjäoikeuksien perusteella). Puun tunnus on alihakemiston nimi. Voit luetella olemassa olevat puut (nimet ja tunnukset) komennolla
 
 ```bash
 python -m gramps_webapi --config /app/config/config.cfg tree list
 ```
 
-Lisäksi sinun tulisi asettaa `MEDIA_PREFIX_TREE` -asetuksen arvo `True`, jotta media tiedostot tallennetaan erillisiin alihakemistoihin. Muuten käyttäjät voivat käyttää media tiedostoja, jotka kuuluvat puulle, johon heillä ei ole oikeuksia!
+Lisäksi sinun pitäisi asettaa `MEDIA_PREFIX_TREE`-määritysvaihtoehdoksi `True` varmistaaksesi, että mediatiedostot tallennetaan erillisiin alihakemistoihin. Muuten käyttäjät voivat käyttää mediatiedostoja, jotka kuuluvat puuhun, johon heillä ei ole käyttöoikeutta!
 
-## Lisää käyttäjätili tiettyyn puuhun
+## Käyttäjätilin lisääminen tiettyyn puuhun
 
-Lisätäksesi käyttäjän tiettyyn puuhun, lisää vain `--tree TREEID` komentorivivaihtoehto käyttäjän lisäämis -komentoon. Voit myös POSTATA `/users/` -päätepisteeseen, jossa `tree`-ominaisuus on asetettu JSON-kuormassa.
+Voit lisätä käyttäjän tiettyyn puuhun yksinkertaisesti lisäämällä `--tree TREEID`-komentorivivaihtoehdon käyttäjän lisäämiskomentoon. Voit myös tehdä POST-pyynnön `/users/`-päätepisteeseen ja asettaa `tree`-ominaisuuden JSON-hyötykuormassa.
 
-Käyttäjänimien on oltava ainutlaatuisia *kaikissa* puissa. Sähköpostiosoitteiden ei tarvitse olla ainutlaatuisia (Gramps Web API 3.22:sta alkaen), joten sama henkilö voi esimerkiksi olla tilejä useissa puissa käyttäen yhtä sähköpostiosoitetta.
+Käyttäjänimien on oltava yksilöllisiä *kaikissa* puissa. Sähköpostiosoitteiden ei tarvitse olla yksilöllisiä (Gramps Web API 3.22:sta alkaen), joten samalla henkilöllä voi esimerkiksi olla tilejä useissa puissa käyttäen yhtä sähköpostiosoitetta.
 
-## Luo uusi puu
+## Uuden puun luominen
 
-Uuden puun luomiseksi on suositeltavaa POSTATA `/trees/` -päätepisteeseen sen sijaan, että käyttäisit Gramps CLI:tä. Tämä käyttää UUIDv4:ää puun ID:nä, mikä lisää turvallisuutta, koska nimeä ei voi arvata. Uudelleen luodut puut käyttävät `NEW_DB_BACKEND` -asetuksessa määriteltyä tietokantataustaa: SQLite (oletusarvo) tai SharedPostgreSQL. Katso [PostgreSQL-tietokannan käyttö](../postgres/) lisätietoja varten.
+Uuden puun luomiseen suositellaan POST-pyynnön tekemistä `/trees/`-päätepisteeseen Gramps CLI:n käyttämisen sijaan. Tämä käyttää puun tunnuksena UUIDv4-tunnusta, mikä parantaa tietoturvaa, koska nimeä ei voi arvata. Uudet puut käyttävät `NEW_DB_BACKEND`-määritysvaihtoehdossa asetettua tietokantataustajärjestelmää: SQLitea (oletus) tai SharedPostgreSQL:ää. Lisätietoja on kohdassa [PostgreSQL-tietokannan käyttäminen](../postgres/).
 
-## Valtuuta
 
-Valtuuttaaksesi (hakeaksesi tokenin) tarvitset vain käyttäjänimen ja salasanan, kuten yksittäisen puun tilassa, koska puun ID tunnetaan jokaiselle käyttäjälle, joten sitä ei tarvitse antaa.
+## Valtuuttaminen
 
-## Siirrä olemassa olevat media tiedostot
+Valtuuttamiseen (tunnuksen hakemiseen) tarvitaan vain käyttäjänimi ja salasana, kuten yksipuutilassa, koska puun tunnus tunnetaan kunkin käyttäjän kohdalla, joten sitä ei tarvitse antaa.
 
-Jos haluat siirtää olemassa olevan Gramps Web -instanssin monipuu-tukeen ja käytät paikallisia media tiedostoja, voit yksinkertaisesti siirtää ne alkuperäisen sijainnin alihakemistoon, jonka nimi on puun ID.
 
-Jos käytät S3:lle isännöityjä media tiedostoja, voit käyttää `gramps-web-api`-varaston `scripts`-hakemistossa olevaa skriptiä:
+## Olemassa olevien mediatiedostojen siirtäminen
+
+Jos haluat siirtää olemassa olevan Gramps Web -esiintymän monipuutukeen ja käytät paikallisia mediatiedostoja, voit yksinkertaisesti siirtää ne alkuperäisen sijainnin alihakemistoon, jonka nimenä on puun tunnus.
+
+Jos käytät S3-palvelussa isännöityjä mediatiedostoja, voit käyttää `gramps-web-api`-repositorion `scripts`-hakemistossa olevaa komentosarjaa:
 
 ```bash
 python scripts/s3_rename.py BUCKET_NAME TREE_ID
 ```
 
-Oletetaan, että asiaankuuluvat pääsytunnukset on jo asetettu ympäristömuuttujiksi.
+Tämä edellyttää, että tarvittavat käyttöavaimet on jo asetettu ympäristömuuttujiksi.
 
-## Siirrä olemassa oleva käyttäjätietokanta
 
-Jos haluat ottaa käyttöön monipuu-tuen ja käyttää olemassa olevia käyttäjiä, sinun on määritettävä heidät tiettyyn puuhun. Voit käyttää seuraavaa komentoa tätä tarkoitusta varten,
+## Olemassa olevan käyttäjätietokannan siirtäminen
+
+Jos haluat ottaa monipuutuen käyttöön ja käyttää olemassa olevia käyttäjiä uudelleen, sinun on määritettävä heidät tiettyyn puuhun. Voit käyttää tähän tarkoitettua seuraavaa komentoa:
 
 ```bash
 python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 ```
 
-## Mukauta etupäätä
 
-Rekisteröintisivu, joka on saatavilla kirjautumissivulta, ei toimi monipuu-asetuksessa, koska puu on määritettävä rekisteröintiä varten. On siis suositeltavaa asettaa `hideRegisterLink` arvoksi `true` [etupään asetuksissa](../frontend-config/).
+## Käyttöliittymän mukauttaminen
+
+Kirjautumissivulta käytettävissä oleva rekisteröitymissivu ei toimi monipuuasetuksessa, koska rekisteröintiä varten on määritettävä puu. Siksi on suositeltavaa asettaa `hideRegisterLink` arvoon `true` [käyttöliittymän asetuksissa](../frontend-config/).

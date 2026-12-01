@@ -1,94 +1,100 @@
 ---
-title: TrueNAS-asennus
+title: TrueNASin käyttöönotto
+description: Gramps Webin asentaminen Docker Compose -sovelluksena TrueNAS Community Edition 25.04:ssä tai uudemmassa.
 ---
 
-Tämä opas selittää, kuinka Gramps Web asetetaan TrueNAS Community Edition 25.04:ssä.
+Tässä oppaassa kerrotaan, kuinka Gramps Web otetaan käyttöön TrueNAS Community Edition 25.04:ssä.
 
 :::caution
-Tämä opas on tarkoitettu TrueNAS Community Edition 25.04:lle tai uudemmille versioille, jotka esittelivät uuden Docker Compose -pohjaisen sovellusten järjestelmän. Se ei koske aikaisempia TrueNAS-versioita.
+Tämä opas on tarkoitettu TrueNAS Community Edition 25.04:lle tai uudemmalle, jossa otettiin käyttöön uusi Docker Compose -pohjainen sovellusjärjestelmä. Se ei koske TrueNASin aiempia versioita.
 :::
 
-## Esivaatimukset
+## Edellytykset
 
 - TrueNAS Community Edition 25.04 tai uudempi
-- Perustietämys TrueNASin verkkoliittymästä
-- Dataset Gramps Web -datan tallentamista varten
+- TrueNASin verkkokäyttöliittymän perusteiden tuntemus
+- Datasetti Gramps Webin tietojen tallentamista varten
 
 ## Yleiskatsaus
 
-TrueNAS Community Edition 25.04 esitteli uuden Docker Compose -pohjaisen sovellusten järjestelmän, joka korvasi aikaisemman Helm-kaavapohjaisen lähestymistavan. Tämä opas opastaa sinut luomaan mukautetun sovelluksen Gramps Webille Docker Composea käyttäen.
+TrueNAS Community Edition 25.04:ssä otettiin käyttöön uusi Docker Compose -pohjainen sovellusjärjestelmä, joka korvaa aiemman Helm chart -pohjaisen lähestymistavan. Tässä oppaassa käydään läpi mukautetun Gramps Web -sovelluksen luominen Docker Composen avulla.
 
 ## Vaihe 1: Valmistele tallennustila
 
-1. Siirry kohtaan **Datasets** TrueNASin verkkoliittymässä
-2. Luo uusi dataset Gramps Webille (esim. `grampsweb`). Huomaa tämän datasetin koko polku, esim. `/mnt/storage/grampsweb`, sillä tarvitset sitä myöhemmin.
+1. Siirry TrueNASin verkkokäyttöliittymässä kohtaan **Datasets**
+2. Luo uusi datasetti Gramps Webille (esim. `grampsweb`). Merkitse muistiin tämän datasetin koko polku, esimerkiksi `/mnt/storage/grampsweb`, sillä tarvitset sitä myöhemmin.
 
-Luo alikansioita eri komponentteja varten:
-- `users` - Käyttäjä tietokanta
-- `database` - Gramps tietokanta tiedosto(t)
-- `media` - Mediatiilaat
+Luo alihakemistot eri komponenteille:
+- `users` - Käyttäjätietokanta
+- `database` - Gramps-tietokantatiedosto(t)
+- `media` - Mediatiedostot
+
+
 
 ## Vaihe 2: Luo Docker Compose -sovellus
 
-1. Siirry kohtaan **Apps** TrueNASin verkkoliittymässä
-2. Napsauta **Discover Apps**
-3. Etsi "Gramps Web" ja napsauta sitä
-4. Napsauta "Install"
+1. Siirry TrueNASin verkkokäyttöliittymässä kohtaan **Apps**
+2. Napsauta kohtaa **Discover Apps**
+3. Hae hakusanalla ”Gramps Web” ja napsauta sitä
+4. Napsauta **Install**
 
-Tämä vie sinut sovelluksen konfigurointisivulle.
+Tämä vie sinut sovelluksen määrityssivulle.
 
 ## Vaihe 3: Määritä sovellus
 
-### Gramps Web -konfigurointi
+### Gramps Webin määritykset
 
-- **Aikavyöhyke:** Aseta paikalliseksi aikavyöhykkeeksi (esim. `Europe/Berlin`)
-- **Redis-salasana:** Aseta salasana Redisille. Tätä käytetään vain sovelluksen sisäisesti.
-- **Poista telemetria käytöstä:** jätä tämä ruutu valitsematta – katso [täältä lisätietoja](../telemetry/).
-- **Salainen avain:** on tärkeää, että asetat tämän vahvaksi, ainutlaatuiseksi arvoksi. Katso [palvelimen konfigurointi](../configuration/#existing-configuration-settings) ohjeita satunnaisen avaimen luomiseksi.
-- **Lisäympäristömuuttujat:** Sinun on asetettava kaikki lisä [konfigurointivaihtoehdot](../configuration/) ympäristömuuttujina, jotka alkavat `GRAMPSWEB_`. Tarkista [konfigurointidokumentaatio](../configuration/) tarkasti – esimerkiksi se, että boolean-arvot on asetettava `true` tai `false` (kaikki pienellä) ympäristömuuttujina, mikä on yleinen sudenkuoppa.
+- **Timezone:** Aseta paikallinen aikavyöhykkeesi (esim. `Europe/Berlin`)
+- **Redis password:** Aseta Redisille salasana. Sovellus käyttää tätä vain sisäisesti.
+- **Disable telemetry:** jätä tämä valintaruutu valitsematta – katso [lisätietoja täältä](../telemetry/).
+- **Secret key:** on erittäin tärkeää, että asetat tähän vahvan ja yksilöllisen arvon. Katso [palvelimen määritykset](../configuration/#existing-configuration-settings) ohjeista satunnaisen avaimen luomiseen.
+- **Additional Environment Variables:** Sinun on määritettävä kaikki ylimääräiset [määritysvaihtoehdot](../configuration/) ympäristömuuttujina, joiden etuliitteenä on `GRAMPSWEB_`. Tutustu [määritysohjeisiin](../configuration/) huolellisesti – esimerkiksi totuusarvot on ympäristömuuttujissa asetettava arvoiksi `true` tai `false` (kaikki pienillä kirjaimilla), mikä on yleinen sudenkuoppa.
 
-Aseta **vähintään** `GRAMPSWEB_BASE_URL` URL-osoitteeksi, josta Gramps Web -instanssisi on saavutettavissa – tämä on tarpeen asianmukaisen toiminnan varmistamiseksi.
+Aseta **ainakin** `GRAMPSWEB_BASE_URL` Gramps Web -esiintymäsi käyttöosoitteeksi – tämä on tarpeen asianmukaista toimintaa varten.
 
-Saatat myös haluta määrittää sähköpostikonfiguraation tässä vaiheessa, mikä on tarpeen esimerkiksi salasanan palautuksia varten. Relevantit ympäristömuuttujat ovat:
+Voit myös määrittää sähköpostiasetukset tässä vaiheessa, sillä niitä tarvitaan esimerkiksi salasanan palautuksiin. Asiaankuuluvat ympäristömuuttujat ovat:
 
 - `GRAMPSWEB_EMAIL_HOST`
 - `GRAMPSWEB_EMAIL_HOST_USER`
 - `GRAMPSWEB_EMAIL_HOST_PASSWORD`
 - `GRAMPSWEB_DEFAULT_FROM_EMAIL`
 
-Kaikkia konfigurointiasetuksia voidaan muuttaa myöhemmin napsauttamalla "Edit" TrueNAS Apps -liittymässä.
+Kaikkia määrityksiä voi muuttaa myöhemmin napsauttamalla TrueNASin Apps-käyttöliittymässä kohtaa ”Edit”.
 
-### Tallennuskonfigurointi
 
-- **Käyttäjätallennus:** Valitse polku `users`-hakemistoon, jonka loit aiemmin.
-- **Indeksitallennus:** Voit jättää oletusasetuksen "ixVolume (Dataset created automatically by the system)"
-- **Pienennöskuvavälimuisti:** Voit jättää oletusasetuksen "ixVolume (Dataset created automatically by the system)"
-- **Välimuisti:** Voit jättää oletusasetuksen "ixVolume (Dataset created automatically by the system)"
-- **Mediatallennus:** Valitse polku `media`-hakemistoon, jonka loit aiemmin.
-- **Gramps-tietokannan tallennus:** Valitse polku `database`-hakemistoon, jonka loit aiemmin.
+### Tallennustilan määritykset
 
-### Resurssien konfigurointi
+- **Users Storage**: Valitse aiemmin luomasi `users`-hakemiston polku.
+- **Index Storage**: Voit jättää oletusasetuksen ”ixVolume (Dataset created automatically by the system)”
+- **Thumbnail Cache Storage**: Voit jättää oletusasetuksen ”ixVolume (Dataset created automatically by the system)”
+- **Cache Storage**: Voit jättää oletusasetuksen ”ixVolume (Dataset created automatically by the system)”
+- **Media Storage**: Valitse aiemmin luomasi `media`-hakemiston polku.
+- **Gramps Database Storage**: Valitse aiemmin luomasi `database`-hakemiston polku.
 
-Suosittelemme, että varaat vähintään 2 CPU:ta ja 4096 MB RAM-muistia sujuvan toiminnan varmistamiseksi.
+### Resurssien määritykset
 
-## Vaihe 4: Pääsy Gramps Webiin
+Suosittelemme varaamaan vähintään 2 suoritinydintä ja 4096 Mt RAM-muistia sujuvan toiminnan varmistamiseksi.
 
-Kun sovellus on otettu käyttöön, voit käyttää Gramps Webiä napsauttamalla "Web UI" -painiketta TrueNAS Apps -liittymässä. Sinun pitäisi nähdä käyttöönotto-opas "Welcome to Gramps Web".
 
-Jos haluat sallia käyttäjien käyttää Gramps Web -liittymääsi, **älä** altista sovellusta suoraan internetiin, vaan siirry seuraavaan vaiheeseen.
+## Vaihe 4: Käytä Gramps Webiä
+
+Kun sovellus on otettu käyttöön, voit käyttää Gramps Webiä napsauttamalla TrueNASin Apps-käyttöliittymässä olevaa ”Web UI” -painiketta. Sinun pitäisi nähdä käyttöönottotoiminnon tervehdys ”Welcome to Gramps Web”.
+
+Jos haluat sallia käyttäjien käyttää Gramps Web -käyttöliittymääsi, **älä** altista sovellusta suoraan internetiin, vaan siirry seuraavaan vaiheeseen.
+
 
 ## Vaihe 5: Määritä käänteinen välityspalvelin
 
-Jotta voit turvallisesti altistaa Gramps Web -instanssisi käyttäjille, on suositeltavaa määrittää käänteinen välityspalvelin. Tämä mahdollistaa SSL/TLS-sertifikaattien hallinnan ja pääsyn hallinnan.
+Jotta voit altistaa Gramps Web -esiintymäsi käyttäjille turvallisesti, on suositeltavaa määrittää käänteinen välityspalvelin. Sen avulla voit hallita SSL/TLS-varmenteita ja käyttöoikeuksia.
 
-Helpoin vaihtoehto on käyttää virallista TrueNAS Nginx Proxy Manager -sovellusta. Etsi sovellusta TrueNAS Apps -liittymästä ja asenna se. Voit jättää kaikki asetukset oletusarvoihinsa, mutta suosittelemme, että asetat yhden lisäympäristömuuttujan: `DISABLE_IPV6` arvolla `true` välttääksesi mahdollisia IPv6:een liittyviä ongelmia.
+Helpoin vaihtoehto on käyttää virallista TrueNASin Nginx Proxy Manager -sovellusta. Hae sovellusta TrueNASin Apps-käyttöliittymässä ja asenna se. Voit jättää kaikki asetukset oletusarvoihinsa, mutta suosittelemme asettamaan yhden ylimääräisen ympäristömuuttujan: `DISABLE_IPV6`, jonka arvoksi asetetaan `true`, jotta mahdolliset IPv6-ongelmat vältetään.
 
-Kun se on otettu käyttöön, avaa Nginx Proxy Managerin verkkoliittymä ja luo uusi välityspalvelin seuraavilla asetuksilla:
+Kun käyttöönotto on valmis, avaa Nginx Proxy Managerin verkkokäyttöliittymä ja luo uusi välityspalvelin seuraavilla asetuksilla:
 
 - Scheme: `http`
 - Forward Hostname / IP: TrueNAS-palvelimesi isäntänimi (esim. `truenas`)
-- Forward Port: portti, joka on määritetty Gramps Web -sovelluksellesi (tarkista TrueNAS Apps -liittymästä tarkka portti)
-- "SSL"-välilehdellä, valitse "Force SSL"
-- "SSL Certificates" -kohdassa, valitse "Add SSL Certificate" > "Let's Encrypt" luodaksesi uuden Let's Encrypt -sertifikaatin verkkotunnuksellesi.
+- Forward Port: Gramps Web -sovelluksellesi määritetty portti (tarkista tarkka portti TrueNASin Apps-käyttöliittymästä)
+- Valitse SSL-välilehdellä ”Force SSL”
+- Valitse ”SSL Certificates” -kohdassa ”Add SSL Certificate” > ”Let's Encrypt” luodaksesi uuden Let's Encrypt -varmenteen verkkotunnuksellesi.
 
-Katso [Nginx Proxy Manager -dokumentaatio](https://nginxproxymanager.com/guide/) saadaksesi lisätietoja reitittimesi konfiguroinnista ja SSL-sertifikaattien hankkimisesta.
+Katso [Nginx Proxy Managerin dokumentaatiosta](https://nginxproxymanager.com/guide/) lisätietoja reitittimen määrittämisestä ja SSL-varmenteiden hankkimisesta.

@@ -1,13 +1,14 @@
 ---
 title: Ensimmäinen kirjautuminen
+description: Kuinka valitset kielesi ja kotihenkilösi, kun kirjaudut Gramps Webiin ensimmäisen kerran.
 ---
 
-Kun kirjaudut Gramps Webiin ensimmäistä kertaa, näytölle tulee Asetukset-lomake (nimeltään Käyttäjäasetukset), jossa käyttäjän on valittava kieli käyttöliittymälle ja [Kotihenkilö](https://www.gramps-project.org/wiki/index.php/Gramps_Glossary#home_person). Kotihenkilön valintaa voidaan myös muuttaa verkkosivuston etusivulta.
+Kun kirjaudut Gramps Webiin ensimmäisen kerran, näkyviin tulee Preferences-lomake (nimeltään User Settings), jossa sinun on valittava käyttöliittymän kieli ja [kotihenkilö](https://www.gramps-project.org/wiki/index.php/Gramps_Glossary#home_person). Kotihenkilön voi vaihtaa myös verkkosivuston etusivulta.
 
-Gramps Web -verkkosivuston käyttäjän kotihenkilö ei välttämättä ole sama henkilö, jonka sivuston omistaja valitsi Grampsissa työpöydälle – se on henkilökohtainen asetus, joka voi olla erilainen jokaiselle Gramps Webin käyttäjälle. Kotihenkilöä käytetään perhesuhteen ensimmäisessä näkymässä ja lähtökohtana useimmille Raporteille. Tyypillinen valinta olisi, että käyttäjä valitsee itsensä Kotihenkilöksi. Kun tehdään yhteistyötä toisen Puun jäsenen kanssa, nämä käyttäjät saattavat haluta asettaa yhteisen esi-isän Kotihenkilöksi. Tämä varmistaa yhteisen viitepisteen etäisissä suhteissa.
+Gramps Web -verkkosivuston käyttäjän kotihenkilön ei tarvitse olla sama henkilö, jonka verkkosivuston omistaja valitsi Gramps for Desktops -ohjelmassa – kyseessä on henkilökohtainen asetus, joka voi olla eri jokaisella Gramps Webin käyttäjällä. Kotihenkilöä käytetään sukupuun alkunäkymässä ja useimpien raporttien lähtökohtana. Tyypillinen valinta on asettaa itsensä kotihenkilöksi. Kun teet yhteistyötä toisen puun jäsenen kanssa, saatat haluta asettaa yhteisen esi-isän kotihenkilöksi. Näin kaukaisten sukulaisuussuhteiden tarkastelulle varmistetaan yhteinen lähtökohta.
 
-Valitaksesi henkilön Kotihenkilöksi, aloita kirjoittamalla Etunimi tai Sukunimi tekstikenttään, ja avautuu pudotusvalikko, jossa on osumia.
+Voit valita henkilön kotihenkilöksi alkamalla kirjoittaa etu- tai sukunimeä tekstikenttään, jolloin näkyviin tulee osumia sisältävä avattava luettelo.
 
-Jos puu on edelleen tyhjää, ketään ei ole vielä valittavissa. Tässä tapauksessa etusivulla näkyy **Aloita**-kortti, joka ohjaa toimittajia ensimmäisten vaiheiden läpi: ensin lisäämällä henkilö (tai tuomalla perhesuhteiden tiedosto), sitten yhdistämällä ihmisiä lisäämällä perhe. Ensimmäinen henkilö, jonka luot tyhjään puuhun, tulee automaattisesti Kotihenkilöksesi. Katso [Aloita uusi puu](../start-tree/) vaiheittaiselle ohjeelle.
+Jos puu on edelleen tyhjä, valittavia henkilöitä ei vielä ole. Tällöin etusivulla näkyy **Aloita**-kortti, joka ohjaa muokkaajia ensimmäisissä vaiheissa: ensin henkilön lisäämisessä (tai sukupuutiedoston tuomisessa) ja sen jälkeen henkilöiden yhdistämisessä lisäämällä perhe. Ensimmäisestä tyhjään puuhun luomastasi henkilöstä tulee automaattisesti kotihenkilösi. Katso vaiheittaiset ohjeet kohdasta [Aloita uusi puu](../start-tree/).
 
-Kieli- ja Kotihenkilöasetukset tallennetaan selaimen paikalliseen tallennustilaan, joten ne säilyvät tietyssä laitteessa. Kotihenkilö tallennetaan erikseen jokaiselle puulle.
+Kieli- ja kotihenkilöasetukset tallennetaan selaimen paikalliseen tallennustilaan, joten ne säilyvät tietyllä laitteella. Kotihenkilö tallennetaan erikseen jokaista puuta varten.

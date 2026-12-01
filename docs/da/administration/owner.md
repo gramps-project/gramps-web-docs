@@ -1,30 +1,31 @@
 ---
-title: Opret en konto for træejeren
+title: Opret en konto til treejeren
+description: Sådan opretter du den første administrator- eller treejerkonto for en ny Gramps Web-instans til opsætninger med ét eller flere træer.
 ---
 
-Før du kan begynde at bruge Gramps Web, skal du oprette en konto for træejeren. Hvis der ikke findes en brugerkonto for et givet træ, vises en formular til at oprette en konto. Formularen afhænger af serveropsætningen, der er til et enkelt træ eller til flere træer.
+Før du kan begynde at bruge Gramps Web, skal du oprette en konto til treejeren. Hvis der ikke findes nogen brugerkonto for et bestemt træ, vises en formular til oprettelse af en konto. Formularen afhænger af, om serveren er konfigureret til ét træ eller flere træer.
 
-## Enkelt-træ opsætning: opret admin konto
+## Opsætning med ét træ: opret administratorkonto
 
-På en server med enkelt-træ opsætning, når der endnu ikke findes nogen brugerkonto, viser åbning af Gramps Web en formular til at oprette en admin konto. Admin-brugeren vil både være ejer af det (enkle) træ og administrator af installationen. Formularen giver også mulighed for at indstille e-mailkonfigurationen, der er nødvendig for e-mailnotifikationer (f.eks. nulstilling af en brugers adgangskode). Hvis e-mailkonfigurationen allerede er blevet tilføjet via en konfigurationsfil eller miljøvariabler på serveren, kan denne del af formularen efterlades tom.
+På en server med en opsætning med ét træ vises der en formular til oprettelse af en administratorkonto, når der endnu ikke findes nogen brugerkonto. Administratorbrugeren er både ejer af det (enkelte) træ og administrator for installationen. Formularen giver også mulighed for at angive den e-mailkonfiguration, der er nødvendig for e-mailnotifikationer (f.eks. nulstilling af en brugeradgangskode). Hvis e-mailkonfigurationen allerede er blevet tilføjet via en konfigurationsfil eller miljøvariabler på serveren, kan denne del af formularen efterlades tom.
 
-Adgangskoden skal indtastes to gange; formularen kan kun indsendes, når begge indtastninger matcher.
+Adgangskoden skal indtastes to gange; formularen kan kun sendes, når begge indtastninger stemmer overens.
 
-Hvis instansen allerede er blevet opsat, viser åbning af formularens adresse en besked, der beder dig logge ind med en eksisterende konto i stedet.
+Hvis instansen allerede er blevet opsat, viser formularens adresse en meddelelse, der beder dig om at logge ind med en eksisterende konto i stedet.
 
-## Multi-træ opsætning: opret admin konto
+## Opsætning med flere træer: opret administratorkonto
 
-I en multi-træ opsætning vises den samme formular til at oprette en admin konto, hvis der ikke findes brugere *i noget træ*, dvs. når serveren lige er blevet oprettet.
+I en opsætning med flere træer vises den samme formular til oprettelse af en administratorkonto, hvis der ikke findes nogen brugere *i noget træ*, dvs. når serveren netop er blevet oprettet.
 
-## Multi-træ opsætning: opret træ ejer konto
+## Opsætning med flere træer: opret treejerkonto
 
-I en multi-træ opsætning er hver bruger knyttet til et enkelt træ. Selv hvis brugere allerede findes i andre træer, kan en træ ejer oprettes i webgrænsefladen, hvis der endnu ikke findes en ejer *for dette træ*.
+I en opsætning med flere træer er hver bruger knyttet til ét enkelt træ. Selv hvis der allerede findes brugere i andre træer, kan der oprettes en treejer i webgrænsefladen, hvis der endnu ikke findes nogen ejer *for dette træ*.
 
-Dog vil formularen til oprettelse af ejer ikke blive vist automatisk på Gramps Web-hjemmesiden, som er den samme for alle træer. I stedet kan den nås på `https://my-gramps-instance/firstrun/my-tree-id`, hvor `https://my-gramps-instance` er basisadressen for din Gramps Web-installation, og `my-tree-id` er ID'et for dit træ.
+Formularen til oprettelse af ejeren vises dog ikke automatisk på Gramps Webs startside, som er den samme for alle træer. I stedet kan den tilgås på `https://my-gramps-instance/firstrun/my-tree-id`, hvor `https://my-gramps-instance` er basisadressen for din Gramps Web-installation, og `my-tree-id` er ID'et for dit træ.
 
-En mulig arbejdsgang for en webadministrator til at oprette et nyt træ er at
+En mulig arbejdsgang for en webstedsadministrator til at oprette et nyt træ er at
 
-- Oprette et træ via REST API'en, og opnå træ-ID'et for det nye træ
-- Dele linket til formularen til oprettelse af ejer med det passende træ-ID med den potentielle træ ejer
+- Oprette et træ via REST API'et og hente træ-ID'et for det nye træ
+- Dele linket til formularen til oprettelse af ejeren med det relevante træ-ID med den kommende treejer
 
-Formularen til oprettelse af træ ejer er analog med formularen til oprettelse af admin, som beskrevet ovenfor, bortset fra at den ikke tillader ændring af e-mailkonfigurationen (hvilket kun er tilladt for administratorer).
+Formularen til oprettelse af treejeren svarer til formularen til oprettelse af administratoren, der er beskrevet ovenfor, bortset fra at den ikke giver mulighed for at ændre e-mailkonfigurationen (hvilket kun er tilladt for administratorer).

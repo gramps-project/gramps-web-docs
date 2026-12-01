@@ -1,80 +1,81 @@
 ---
 title: Sukupuu
+description: 'Gramps Webin interaktiivisten sukupuukaavioiden tarkasteleminen ja käyttäminen: esivanhempipuu, jälkeläispuu, tiimalasikaavio, sukulaisuussuhdekaavio ja viuhkakaavio.'
 ---
 
-Sukupuu-sivu on saatavilla sivupalkista ja se näyttää interaktiivisia kaavioita valitun henkilön ympärillä. Viisi kaaviotyyppiä on saatavilla sivun yläreunassa olevien välilehtien kautta.
+Sukuu-sivu on käytettävissä sivupalkista, ja siinä näytetään valittuun henkilöön keskitettyjä interaktiivisia kaavioita. Sivun yläreunan välilehtien kautta on käytettävissä viisi kaaviotyyppiä.
 
-## Aloittavan henkilön valitseminen
+## Aloitushenkilön valitseminen
 
-Kaikki kaaviot alkavat puussa tällä hetkellä valitusta henkilöstä (näkyy työkalupalkissa). Tällä hetkellä keskiössä oleva henkilö on korostettu varjostuksella. Käytä **Aloitus henkilö** -painiketta palataksesi kotiin henkilöön tai **Takaisin** -painiketta palataksesi aikaisemmin katsottuun henkilöön. Napsauttamalla henkilön korttia missä tahansa kaaviossa keskitetään kaavio uudelleen tälle henkilölle.
+Kaikki kaaviot alkavat henkilöstä, joka on parhaillaan valittuna puussa (näkyy työkalupalkissa). Keskellä parhaillaan oleva henkilö korostetaan varjostuksella. **Koti henkilö** -painikkeella voit siirtyä takaisin koti henkilöön tai **Takaisin**-painikkeella palata aiemmin tarkastelemaasi henkilöön. Kun napsautat henkilön korttia missä tahansa kaaviossa, kaavio keskitetään kyseiseen henkilöön.
 
-Jos koti henkilöä ei ole asetettu, sivu tarjoaa **Aseta koti henkilö** -painikkeen, jonka avulla voit etsiä ja valita yhden suoraan. Jos puussa ei vielä ole henkilöitä, Editor-roolin tai korkeamman tason käyttäjät näkevät sen sijaan **Uusi henkilö** -painikkeen – ensimmäinen henkilö, joka luodaan tyhjään puuhun, tulee automaattisesti koti henkilöksesi, joten kaavio näytetään heti.
+Jos koti henkilöä ei ole määritetty, sivulla on **Aseta koti henkilö** -painike, jolla voit etsiä henkilön ja valita sen suoraan. Jos puussa ei vielä ole henkilöitä, vähintään Muokkaaja-roolin käyttäjät näkevät sen sijaan **Uusi henkilö** -painikkeen – ensimmäisestä tyhjään puuhun luodusta henkilöstä tulee automaattisesti koti henkilösi, joten kaavio näytetään heti.
 
 ## Kaaviotyypit
 
-### Esivanhempien puu
+### Esivanhempipuu
 
-Sukupuu-kaavio, joka näyttää valitun henkilön esivanhemmat. Vanhemmat näkyvät vasemmalla (tai oikealla, riippuen asettelusta), isovanhemmat kauempana ja niin edelleen.
+Sukupuu, jossa näytetään valitun henkilön esivanhemmat. Vanhemmat näkyvät vasemmalla (tai oikealla asettelusta riippuen), isovanhemmat kauempana ja niin edelleen.
 
-### Jälkeläisten puu
+### Jälkeläispuu
 
 Näyttää valitun henkilön jälkeläiset – lapset, lapsenlapset ja niin edelleen.
 
 ### Tiimalasikaavio
 
-Yhdistää esivanhemmat valitun henkilön ylle ja jälkeläiset alle yhteen näkymään.
+Yhdistää valitun henkilön yläpuolella näkyvät esivanhemmat ja alapuolella näkyvät jälkeläiset yhteen näkymään.
 
-### Sukulaisuuskaavio
+### Sukulaisuussuhdekaavio
 
-Näyttää sukulaisuussuhteen kahden henkilön välillä. Valittu henkilö on yksi päätepiste; napsauta mitä tahansa muuta henkilöä kaaviossa asettaaksesi toisen päätepisteen ja näyttääksesi lyhyimmän sukulaisuussuhteen heidän välillään.
+Näyttää kahden henkilön välisen sukulaisuussuhdepolun. Valittu henkilö on toinen päätepiste; napsauta mitä tahansa muuta kaaviossa näkyvää henkilöä asettaaksesi toisen päätepisteen ja näyttääksesi lyhimmän sukulaisuussuhdepolun heidän välillään.
 
-Jokainen pari on yhdistetty pienellä perhesolmulla kahden kumppanin väliin. Vie hiiri sen päälle tai napsauta tai napauta sitä nähdäksesi perheen tiedot – kuten avioliitto päivämäärä ja paikka sekä lapset – poistumatta kaaviosta. **Avaa** -painike esikatselussa vie perhesivulle. Avioliitossa olevien parien solmulla on katkoviiva.
+Jokainen pari yhdistetään kumppanien välissä olevalla pienellä perhesolmulla. Vie hiiren osoitin sen päälle tai napsauta tai napauta sitä nähdäksesi perheen tiedot – kuten avioliiton päivämäärän ja paikan sekä lapset – poistumatta kaaviosta. Esikatselun **Avaa**-painike johtaa perheen sivulle. Avioliitossa olemattoman parin solmulla on katkoviivareunus.
 
 :::note
-Sama henkilö voi esiintyä useammin kuin kerran kaaviossa – esimerkiksi kun joku on ollut naimisissa useita kertoja ja esiintyy useissa perhe-yksiköissä polulla. Tämä on tarkoituksellista, ei virhe.
+Sama henkilö voi näkyä kaaviossa useammin kuin kerran – esimerkiksi kun joku on ollut naimisissa useita kertoja ja näkyy useissa polun varrella olevissa perheyksiköissä. Tämä on tarkoituksellista, ei virhe.
 :::
 
-### Tuulikaarikaavio
+### Viuhkakaavio
 
-Pyöreä sukupuu-kaavio. Esivanhemmat säteilevät ulospäin valitun henkilön ympäriltä keskellä.
+Pyöreä sukupuu. Esivanhemmat säteilevät ulospäin keskellä olevasta valitusta henkilöstä.
 
-Työkalupalkin **Väri** -painike värittää segmentit kunkin henkilön ominaisuuden mukaan: tapahtumien tai muistiinpanojen määrä, syntymävuosi, kuolinvuosi, ikä, sukunimi, uskonto tai esivanhempien esiintymistiheys (kuinka usein henkilö esiintyy kaaviossa). Sukunimen mukaan värittäminen käyttää henkilön syntymänimeä tai ensisijaista nimeä, jos syntymänimeä ei ole. Poistaaksesi värittämisen, tyhjennä valitun värin näyttävä siru.
+Työkalupalkin **Väri**-painike värittää segmentit kunkin henkilön ominaisuuden perusteella: tapahtumien tai muistiinpanojen määrä, syntymävuosi, kuolinvuosi, ikä, sukunimi, uskonto tai esivanhempien esiintymistiheys (kuinka usein henkilö näkyy kaaviossa). Sukunimen perusteella väritettäessä käytetään henkilön syntymänimen sukunimeä tai ensisijaisen nimen sukunimeä, jos syntymänimeä ei ole. Poista väritys tyhjentämällä valitun värin näyttävä tunniste.
 
-## Siirtyminen sukulaisiin ja oksien laajentaminen
+## Sukulaisten tarkasteleminen ja haarojen laajentaminen
 
-Esivanhempien puussa ja tuulikaarikaaviossa valitulla henkilöllä on nuolipainike, joka avaa heidän lastensa valikon. Jälkeläisten puussa se avaa sen sijaan heidän vanhempiensa valikon. Valitsemalla henkilön valikosta keskitetään kaavio heihin.
+Esivanhempipuussa ja viuhkakaaviossa valitulla henkilöllä on nuolipainike, joka avaa valikon hänen lapsistaan. Jälkeläispuussa se avaa sen sijaan hänen vanhempiensa valikon. Kun valitset henkilön valikosta, kaavio keskitetään häneen.
 
-Esivanhempien puussa, jälkeläisten puussa ja tiimalasikaaviossa kaavion reunoilla olevilla henkilöillä, joiden vanhempia tai lapsia ei näytetä, on nuoli sivulla, josta heidän oksansa jatkuu. Napsauttamalla sitä lisätään yksi sukupolvi tuohon oksaan, kun valittu henkilö pysyy samana. Tällä tavalla voit esimerkiksi tarkastella kaikkia isovanhempia ja sitten seurata vain yhtä linjaa taaksepäin. Laajennettu oksat palautetaan, kun valitset toisen henkilön tai vaihdat toiseen kaavioon.
+Esivanhempipuussa, jälkeläispuussa ja tiimalasikaaviossa kaavion reunalla olevilla henkilöillä, joiden vanhempia tai lapsia ei näytetä, on nuoli sillä puolella, jolla heidän haaransa jatkuu. Kun napsautat sitä, haaraan lisätään yksi sukupolvi lisää, mutta valittu henkilö pysyy samana. Näin voit esimerkiksi tarkastella kaikkia isovanhempia ja seurata sitten vain yhtä linjaa kauemmas taaksepäin. Laajennetut haarat palautetaan, kun valitset toisen henkilön tai vaihdat toiseen kaavioon.
 
-## Navigointikontrollit
+## Navigointisäätimet
 
-Kaikki kaaviotyypit jakavat työkalupalkin seuraavilla painikkeilla:
+Kaikissa kaaviotyypeissä on työkalupalkki, jossa on seuraavat painikkeet:
 
-- **Aloitus henkilö** – palaa koti henkilöön
-- **Takaisin** – palaa aikaisemmin keskitettyyn henkilöön
-- **Henkilön tiedot** – avaa tällä hetkellä keskitetyn henkilön täydellinen profiilisivu
-- **Asetukset** – avaa dialogin kaaviokohtaisia näyttöasetuksia varten (katso alla)
+- **Koti henkilö** – siirry takaisin koti henkilöön
+- **Takaisin** – palaa aiemmin keskitettynä olleeseen henkilöön
+- **Henkilön tiedot** – avaa parhaillaan keskitettynä olevan henkilön koko profiilisivu
+- **Asetukset** – avaa valintaikkunan kaaviokohtaisten näyttöasetusten muuttamista varten (katso jäljempänä)
 
-Kaikki kaaviot tukevat **pan** (napsauta ja vedä) ja **zoom** (vierityspyörä tai nipistys).
+Kaikissa kaavioissa voi **panoroida** (napsauta ja vedä) ja **zoomata** (vierityspyörällä tai nipistysliikkeellä).
 
 ## Kaavioasetukset
 
-**Asetukset**-dialogi (rataskuvake työkalupalkissa) antaa sinun säätää seuraavia vaihtoehtoja kaaviotyypistä riippuen:
+**Asetukset**-valintaikkunassa (työkalupalkin hammasratas-kuvake) voit säätää seuraavia asetuksia kaaviotyypin mukaan:
 
-- **Maksimi esivanhempien sukupolvet** – kuinka monta sukupolvea esivanhempia näytetään
-- **Maksimi jälkeläisten sukupolvet** – kuinka monta sukupolvea jälkeläisiä näytetään
-- **Maksimi erottelun aste** – sukulaisuuskaaviolle, maksimipituus polulle, jota etsitään. Korkeat arvot voivat tehdä kaaviosta hitaasti latautuvan suurilla puilla.
-- **Maksimi näytettävien kuvien määrä** – rajoittaa kaaviossa näytettäviä profiilikuvia suorituskyvyn vuoksi
-- **Nimen näyttömuoto** – ohjaa, miten nimet näytetään henkilöiden korteilla
+- **Esivanhempien enimmäismäärä sukupolvina** – näytettävien esivanhempien sukupolvien määrä
+- **Jälkeläisten enimmäismäärä sukupolvina** – näytettävien jälkeläisten sukupolvien määrä
+- **Sukulaisuuserojen enimmäismäärä** – Sukulaisuussuhdekaaviossa haettavan polun enimmäispituus. Suuret arvot voivat hidastaa kaavion latautumista suurissa puissa.
+- **Näytettävien kuvien enimmäismäärä** – rajoittaa kaaviossa suorituskyvyn parantamiseksi näytettävien profiilikuvien määrää
+- **Nimien näyttömuoto** – määrittää, miten nimet näytetään henkilökorteissa
 
-Napsauta **Nollaa** palauttaaksesi oletusasetukset tai **Sulje** ottaaksesi muutoksesi käyttöön.
+Palauta oletusasetukset napsauttamalla **Palauta** tai ota muutokset käyttöön napsauttamalla **Sulje**.
 
-Kaavioasetusten asetukset tallennetaan selaimen paikalliseen tallennustilaan, joten ne säilyvät istuntojen välillä samalla laitteella.
+Kaavioasetukset tallennetaan selaimen paikalliseen tallennustilaan, joten ne säilyvät istuntojen välillä samalla laitteella.
 
 ## Oletuskaaviotyyppi
 
-Kaaviotyyppi, joka näytetään, kun avaat Sukupuu-sivun ensimmäisen kerran, voidaan määrittää [Käyttäjäasetuksissa](../settings/). Valitsemasi oletus koskee kaikkia laitteitasi.
+Kun avaat Sukupuu-sivun ensimmäisen kerran, näytettävä kaaviotyyppi voidaan määrittää [Käyttäjäasetuksissa](../settings/). Valitsemasi oletus koskee kaikkia laitteitasi.
 
 ## Puun muokkaaminen
 
-Editor-roolin tai korkeamman tason käyttäjät voivat lisätä ja liittää henkilöitä suoraan esivanhempien puusta. Katso [Perheen puun muokkaaminen](../tree-edit/) lisätietoja varten.
+Vähintään Muokkaaja-roolin käyttäjät voivat lisätä henkilöitä ja linkittää heitä suoraan Esivanhempipuusta. Lisätietoja on kohdassa [Sukupuun muokkaaminen](../tree-edit/).

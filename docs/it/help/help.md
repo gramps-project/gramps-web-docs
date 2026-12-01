@@ -1,52 +1,54 @@
 ---
-title: Ottieni Aiuto
+title: Ottenere aiuto
+description: Dove porre domande su Gramps Web, come segnalare problemi e come suggerire nuove funzionalità.
 ---
 
-Se riscontri problemi o hai bisogno di aiuto con Gramps Web, ti preghiamo di scegliere una delle seguenti opzioni.
+Se riscontri problemi o hai bisogno di aiuto con Gramps Web, scegli una delle seguenti opzioni.
 
 <a class="gw-button" href="https://gramps.discourse.group/c/gramps-web/">Forum</a>
-<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Problemi backend</a>
-<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Problemi frontend</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Problemi del backend</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Problemi del frontend</a>
 
-Vedi di seguito alcune indicazioni su dove dirigerti per prima cosa.
+Di seguito trovi alcune indicazioni su dove rivolgerti per prima cosa.
 
 ## Porre domande
 
-Il forum ufficiale di Gramps Discourse ha una [categoria separata per Gramps Web](https://gramps.discourse.group/c/gramps-web/). Ti preghiamo di utilizzarla per porre qualsiasi domanda tu possa avere su Gramps Web, ad esempio
+Il forum ufficiale Gramps Discourse ha una [categoria separata per Gramps Web](https://gramps.discourse.group/c/gramps-web/). Usala per porre qualsiasi domanda tu possa avere su Gramps Web, ad esempio
 
-- Domande sull'uso di Gramps Web
+- Domande sull'utilizzo di Gramps Web
 - Domande sulla configurazione di Gramps Web
-- Risoluzione dei problemi di un'implementazione di Gramps Web
-- Idee per miglioramenti a Gramps Web
+- Risoluzione dei problemi relativi a un'installazione di Gramps Web
+- Idee per migliorare Gramps Web
 - ...
 
 ## Segnalare problemi
 
-Se incontri un problema che ritieni sia un bug in Gramps Web, ti preghiamo di segnalarlo tramite GitHub.
+Se riscontri un problema che ritieni essere un bug di Gramps Web, segnalalo tramite GitHub.
 
-Ci sono due repository GitHub separati per il codice utilizzato in Gramps Web, uno per l'interfaccia utente (“frontend”) e uno per il codice del server (“backend”):
+Esistono due repository GitHub distinti per il codice utilizzato in Gramps Web: uno per l'interfaccia utente (&ldquo;frontend&rdquo;) e uno per il codice del server (&ldquo;backend&rdquo;):
 
-- [Problemi frontend](https://github.com/gramps-project/gramps-web/issues)
-- [Problemi backend](https://github.com/gramps-project/gramps-web-api/issues)
+- [Problemi del frontend](https://github.com/gramps-project/gramps-web/issues)
+- [Problemi del backend](https://github.com/gramps-project/gramps-web-api/issues)
 
-Se non sei sicuro di dove segnalare un problema, non preoccuparti e scegli semplicemente uno dei due – i manutentori saranno in grado di trasferire il problema se necessario.
 
-In entrambi i casi, ti preghiamo di includere sempre le seguenti informazioni nella tua segnalazione:
+Se non sai con certezza dove aprire una segnalazione, non preoccuparti e scegli semplicemente uno dei due &ndash; i responsabili del progetto potranno trasferire la segnalazione, se necessario.
 
-- Dettagli sulla tua configurazione (ad es. un file docker-compose con valori sensibili oscurati, o se stai utilizzando una versione ospitata, come Grampshub, o un'immagine preconfigurata, come DigitalOcean)
-- Informazioni sulla versione. Per ottenerle, vai alla scheda "Informazioni di sistema" nella pagina delle impostazioni in Gramps Web e copia/incolla i valori nella casella, che dovrebbe apparire simile a questo:
+In ogni caso, includi sempre nella segnalazione le seguenti informazioni:
+
+- Dettagli sulla tua configurazione (ad esempio un file docker-compose con i valori sensibili oscurati, oppure indica se stai utilizzando una versione ospitata, come Grampshub, o un'immagine preconfigurata, come DigitalOcean)
+- Informazioni sulla versione. Per ottenerle, vai alla scheda "Informazioni di sistema" nella pagina Impostazioni di Gramps Web e copia/incolla i valori nella casella, che dovrebbe essere simile a questa:
 
 ```
 Gramps 5.1.6
 Gramps Web API 1.5.1
 Gramps.js 24.1.0
-locale: it
+locale: en
 multi-tree: false
 task queue: true
 ```
 
 ## Suggerire miglioramenti
 
-Per idee generali e discussioni su futuri miglioramenti, sentiti libero di aprire una discussione nel [forum](https://gramps.discourse.group/c/gramps-web/). Potresti anche voler controllare le pagine dei problemi (vedi i link sopra) se una particolare funzionalità è già pianificata o in fase di sviluppo.
+Per idee generali e discussioni sui miglioramenti futuri, sentiti libero di aprire una discussione nel [forum](https://gramps.discourse.group/c/gramps-web/). Potresti anche voler controllare le pagine delle segnalazioni (vedi i link sopra) per verificare se una determinata funzionalità è già pianificata o in fase di sviluppo.
 
-Per miglioramenti specifici con un ambito limitato, sentiti libero di aprire direttamente un problema con una richiesta di funzionalità nel repository GitHub frontend o backend appropriato.
+Per miglioramenti specifici e di portata limitata, sentiti libero di aprire direttamente una segnalazione con una richiesta di funzionalità nel repository Github appropriato, frontend o backend.

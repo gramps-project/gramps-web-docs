@@ -1,27 +1,28 @@
 ---
 title: Línea de tiempo
+description: Cómo explorar todos los eventos de tu árbol genealógico en la línea de tiempo ampliable de Gramps Web.
 ---
 
 :::note
-La vista de Línea de tiempo requiere una versión suficientemente reciente de la API de Gramps Web. Si tu servidor es más antiguo, el elemento **Línea de tiempo** está oculto en la barra lateral.
+La vista Línea de tiempo requiere una versión suficientemente reciente de la API de Gramps Web. Si tu servidor es antiguo, el elemento **Línea de tiempo** se oculta de la barra lateral.
 :::
 
-**Línea de tiempo** es un elemento de la barra lateral que muestra todos los eventos en tu árbol genealógico dispuestos cronológicamente en una línea de tiempo horizontal y ampliable.
+**Línea de tiempo** es un elemento de la barra lateral que muestra todos los eventos de tu árbol genealógico ordenados cronológicamente en una línea de tiempo horizontal y ampliable.
 
-## Navegando por la línea de tiempo
+## Explorar la línea de tiempo
 
-- Desplázate, arrastra o pellizca para moverte a través del tiempo; utiliza los botones de zoom (o la rueda del mouse/gesto de pellizco) para acercar y alejar.
-- A medida que te acercas, aparecen las etiquetas de los eventos; haz clic en un punto de evento para ver sus detalles (y los de cualquier otro evento en la misma fecha).
+- Desplázate, arrastra o pellizca para moverte por el tiempo; usa los botones de zoom (o la rueda del ratón o el gesto de pellizcar) para acercar y alejar la vista.
+- Al acercar la vista, aparecen las etiquetas de los eventos; haz clic en un punto de evento para ver sus detalles (y los de cualquier otro evento de la misma fecha).
 
 ## Filtrado
 
-Utiliza el campo de filtro para centrar la línea de tiempo en una **persona** o **lugar**:
+Usa el campo de filtro para centrar la línea de tiempo en una sola **persona** o **lugar**:
 
-- **Persona** – muestra solo los eventos vinculados a esa persona, incluidos los eventos de sus familias, como matrimonios. Un interruptor te permite alternar entre **Persona** (eventos de ese individuo solamente), **Antepasados** y **Descendientes** (eventos de todos sus antepasados/descendientes).
-- **Lugar** – muestra solo los eventos que tuvieron lugar allí.
+- **Persona**: muestra solo los eventos vinculados a esa persona, incluidos los eventos de sus familias, como los matrimonios. Un interruptor te permite cambiar entre **Persona** (solo los eventos de ese individuo), **Antepasados** y **Descendientes** (los eventos de todos sus antepasados o descendientes).
+- **Lugar**: muestra solo los eventos que tuvieron lugar allí.
 
-Limpia el chip de filtro para volver a la línea de tiempo completa.
+Borra la etiqueta del filtro para volver a la línea de tiempo completa.
 
-## Saltando a la línea de tiempo
+## Saltar a la línea de tiempo
 
-En la página de detalles de un evento o lugar, el botón **Mostrar en la línea de tiempo** abre la vista de Línea de tiempo desplazada y ampliada a la fecha de ese evento.
+En la página de detalles de un evento o lugar, el botón **Mostrar en la línea de tiempo** abre la vista Línea de tiempo desplazada y ampliada hasta la fecha de ese evento.

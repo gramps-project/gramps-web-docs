@@ -1,11 +1,12 @@
 ---
 title: Kullanıcı Ayarları
+description: Gramps Web'de kendi hesabınızı, parolanızı, oturum açma yöntemlerinizi, dilinizi, temanızı ve aile ağacı tercihlerinizi nasıl değiştireceğiniz ve bir API belirteci alacağınız.
 ---
 
-Kullanıcı Ayarları, üst uygulama çubuğundaki kullanıcı simgesi aracılığıyla erişilebilir, ardından **Kullanıcı Ayarları**. Sayfa, katlanabilir bölümler halinde düzenlenmiştir. Değişiklikler, aksi belirtilmedikçe hemen etkili olur.
+Kullanıcı Ayarlarına üst uygulama çubuğundaki kullanıcı simgesinden, ardından **Kullanıcı Ayarları** seçilerek erişebilirsiniz. Sayfa, daraltılabilir bölümler halinde düzenlenmiştir. Aksi belirtilmedikçe değişiklikler hemen geçerli olur.
 
 :::note
-Kullanıcı Ayarları'ndaki değişiklikler yalnızca kendi hesabınızı etkiler. Tüm ağaç kullanıcılarını etkileyen ayarlar, [Yönetim Ayarları](../../administration/settings/) altında yönetilmektedir.
+Kullanıcı Ayarlarındaki değişiklikler yalnızca kendi hesabınızı etkiler. Ağacın tüm kullanıcılarını etkileyen ayarlar [Yönetim Ayarları](../../administration/settings/) bölümünden yönetilir.
 :::
 
 ## Hesap
@@ -14,62 +15,62 @@ Profil bilgilerinizi, kimlik bilgilerinizi ve hesap güvenliğinizi kapsar.
 
 ### Kullanıcı bilgileri
 
-**kullanıcı adınızı** ve mevcut **kullanıcı rolünüzü** (örneğin, Misafir, Üye, Editör) gösterir. Bunlar yalnızca okunabilir.
+**Kullanıcı adınızı** ve mevcut **kullanıcı rolünüzü** (ör. Misafir, Üye, Düzenleyici) gösterir. Bunlar salt okunurdur.
 
-### E-posta değiştir
+### E-posta adresini değiştirme
 
-Yeni bir e-posta adresi girin ve hesabınıza bağlı adresi güncellemek için **Gönder** butonuna tıklayın. E-posta adresi, şifre sıfırlamaları ve (eğer yapılandırılmışsa) bildirimler için kullanılır.
+Yeni bir e-posta adresi girin ve hesabınızla ilişkilendirilen adresi güncellemek için **Gönder** seçeneğine tıklayın. E-posta adresi, parola sıfırlama ve (yapılandırılmışsa) bildirimler için kullanılır.
 
-### Şifre değiştir
+### Parolayı değiştirme
 
-Mevcut şifrenizi ve yeni bir şifre girin, ardından **Gönder** butonuna tıklayın. Mevcut cihazda oturumunuz açık kalır, diğer cihazlar ve tarayıcılardaki oturumlarınız 15 dakika içinde sona erer. Mevcut şifrenizi unuttuysanız, giriş sayfasındaki **Şifremi unuttum** bağlantısını kullanın.
+Mevcut parolanızı ve yeni bir parolayı girin, ardından **Gönder** seçeneğine tıklayın. Mevcut cihazınızda oturumunuz açık kalır; diğer cihazlar ve tarayıcılardaki oturumlarınız 15 dakika içinde sona erer. Mevcut parolanızı unuttuysanız bunun yerine giriş sayfasındaki **Parolamı unuttum** bağlantısını kullanın.
 
-Bu bölüm, sunucunun yalnızca bir dış sağlayıcı aracılığıyla oturum açmaya izin vermesi durumunda gizlidir (bkz. [OIDC kimlik doğrulaması](../../install_setup/oidc/)).
+Sunucu yalnızca harici bir sağlayıcı üzerinden oturum açmaya izin veriyorsa bu bölüm gizlenir (bkz. [OIDC kimlik doğrulaması](../../install_setup/oidc/)).
 
 ### Bağlı oturum açma yöntemleri
 
-Sunucunuz tek oturum açma (bkz. [OIDC kimlik doğrulaması](../../install_setup/oidc/)) sunuyorsa, bir sağlayıcıdan (örneğin, Google veya kuruluşunuzun girişi) bir hesabı Gramps Web hesabınıza bağlayabilirsiniz. Daha sonra o sağlayıcı ile oturum açabilir ve mevcut hesabınıza, rolünüz ve düzenlemeleriniz ile ulaşabilirsiniz. Bu bölüm yalnızca tek oturum açma etkinleştirildiğinde ve sunucu bağlantıyı desteklediğinde görünür (Gramps Web API 3.24 ve sonrası).
+Sunucunuz çoklu oturum açma özelliği sunuyorsa (bkz. [OIDC kimlik doğrulaması](../../install_setup/oidc/)), Google veya kuruluşunuzun oturum açma sistemi gibi bir sağlayıcıdaki hesabı Gramps Web hesabınıza bağlayabilirsiniz. Böylece bu sağlayıcıyla oturum açabilir ve rolünüz ile düzenlemeleriniz korunarak mevcut hesabınıza erişebilirsiniz. Bu bölüm yalnızca çoklu oturum açma etkin olduğunda ve sunucu bağlamayı desteklediğinde (Gramps Web API 3.24 ve sonrası) görünür.
 
-Bir hesabı bağlamak için **Bağla** ve sağlayıcının adını tıklayın, sağlayıcıda oturum açın ve ayarlarınıza geri yönlendirilirsiniz. Eğer yakın zamanda oturum açmadıysanız, önce tekrar oturum açmanız istenir.
+Bir hesabı bağlamak için **Şununla bağla** seçeneğine ve sağlayıcının adına tıklayın, sağlayıcıda oturum açın; ardından ayarlarınıza geri yönlendirilirsiniz. Yakın zamanda oturum açmadıysanız önce yeniden oturum açmanız istenir.
 
-Bir sağlayıcı hesabı yalnızca bir Gramps Web hesabına bağlanabilir. "Bu oturum açma zaten başka bir hesaba bağlı" mesajını görüyorsanız, başka bir yerde bağlıdır; örneğin, o sağlayıcı ile ilk oturum açtığınızda oluşturulan bir hesaba. Bir yönetici, o diğer hesabı silebilir; ardından onu kendi hesabınıza bağlayabilirsiniz.
+Bir sağlayıcı hesabı yalnızca bir Gramps Web hesabına bağlanabilir. “Bu oturum açma yöntemi zaten başka bir hesaba bağlı” mesajını görürseniz hesap başka bir yere, örneğin bu sağlayıcıyla ilk kez oturum açtığınızda oluşturulan bir hesaba bağlıdır. Bir yönetici bu diğer hesabı silebilir; ardından hesabı kendi hesabınıza bağlayabilirsiniz.
 
-Bir hesabı ayırmak için **Bağlantıyı kes** butonuna tıklayın. Eğer bu, son bağlı oturum açma yönteminizse, daha sonra hala oturum açabilmeniz için şifrenizi de girmeniz gerekir. Hesabınız tek oturum açma ile oluşturulduysa ve hiç şifre ayarlamadıysanız, önce bir şifre ayarlamak için giriş sayfasındaki **Şifremi unuttum** seçeneğini kullanın (bu, sunucunun e-posta göndermesini gerektirir). Sunucu yalnızca bir sağlayıcı aracılığıyla oturum açmaya izin veriyorsa, son bağlı hesap ayrılamaz.
+Bir hesabın bağlantısını kaldırmak için **Bağlantıyı kaldır** seçeneğine tıklayın. Bu son bağlı oturum açma yönteminizse, sonrasında yine oturum açabilmeniz için parolanızı da girmeniz gerekir. Hesabınız çoklu oturum açma yoluyla oluşturulduysa ve hiç parola belirlemediyseniz, önce bir parola belirlemek için giriş sayfasındaki **Parolamı unuttum** seçeneğini kullanın (bunun için sunucunun e-posta gönderebilmesi gerekir). Sunucu yalnızca bir sağlayıcı üzerinden oturum açmaya izin veriyorsa son bağlı hesabın bağlantısı kaldırılamaz.
 
 ## Görünüm
 
-Cihazınızda kaydedilen görüntü tercihlerini kontrol eder.
+Cihazınızda kaydedilen görüntüleme tercihlerini denetler.
 
 ### Dil
 
-Gramps Web arayüzü için dili seçin. Dil ayarı, tarayıcının yerel depolamasında saklanır ve yalnızca mevcut cihaza uygulanır.
+Gramps Web arayüzü için dili seçin. Dil ayarı tarayıcının yerel depolama alanında saklanır ve yalnızca mevcut cihaz için geçerlidir.
 
 ### Tema
 
-Aşağıdakiler arasında seçim yapın:
+Şunlar arasında seçim yapın:
 
-- **Sistem** – işletim sisteminin açık/karanlık tercihine uyar (varsayılan)
-- **Açık** – her zaman açık temayı kullan
-- **Karanlık** – her zaman karanlık temayı kullan
+- **Sistem** – işletim sisteminin açık/koyu tercihini izler (varsayılan)
+- **Açık** – her zaman açık temayı kullanır
+- **Koyu** – her zaman koyu temayı kullanır
 
-Tema ayarı, tarayıcının yerel depolamasında saklanır.
+Tema ayarı tarayıcının yerel depolama alanında saklanır.
 
-### Ağaç tercihleri
+### Aile ağacı tercihleri
 
 #### Varsayılan aile ağacı görünümü
 
-[Family Tree](../tree/) sayfasına gittiğinizde varsayılan olarak hangi grafik türünün açılacağını ayarlar. Seçenekler: Ata Ağacı, Soy Ağacı, Kum Saati Grafiği, İlişki Grafiği ve Fan Grafiği.
+[Aile Ağacı](../tree/) sayfasına gittiğinizde varsayılan olarak hangi grafik türünün açılacağını belirler. Seçenekler Atalar Ağacı, Torunlar Ağacı, Kum Saati Grafiği, İlişki Grafiği ve Yelpaze Grafiğidir.
 
-Bu tercih, tarayıcının yerel depolamasında saklanır.
+Bu tercih tarayıcının yerel depolama alanında saklanır.
 
 ## Geliştirici araçları
 
-### API jetonu
+### API belirteci
 
-Mevcut oturum jetonunuzu panoya kopyalar. Jeton, örneğin Gramps Web örneğinizin `/api/swagger-ui` adresinde sunduğu etkileşimli Swagger UI aracılığıyla REST API'sine doğrudan kimlik doğrulamak için kullanılabilir.
+Mevcut oturum belirtecinizi panoya kopyalar. Belirteç, REST API'de doğrudan kimlik doğrulaması yapmak için, örneğin Gramps Web örneğiniz tarafından `/api/swagger-ui` adresinde sunulan etkileşimli Swagger kullanıcı arayüzünde kullanılabilir.
 
-Oturumunuz zaten mevcut olan Swagger UI'yi yeni bir sekmede açmak için **Swagger'ı Başlat** butonuna tıklayın.
+Swagger kullanıcı arayüzünü yeni bir sekmede açmak ve oturumunuzu zaten kullanılabilir durumda bulundurmak için **Swagger'ı başlat** seçeneğine tıklayın.
 
 :::note
-Oturum jetonu kısa ömürlüdür. Swagger'da kullanmadan önce hemen kopyalayın, çünkü süresi dolabilir.
+Oturum belirtecinin ömrü kısadır. Swagger'da kullanmadan hemen önce kopyalayın; süresi dolabilir.
 :::

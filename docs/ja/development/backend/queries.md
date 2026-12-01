@@ -1,20 +1,21 @@
 ---
 title: 手動クエリ
+description: HTTPie と jq を使用して、コマンドラインから Gramps Web API に認証付きの手動クエリを送信する方法です。
 ---
 
-バックエンドおよびフロントエンド開発のために、Gramps Web APIに手動でクエリを送信することが便利です。HTTPieとjqを使用すると、JWT認証を含めて簡単に実行できます。
+バックエンドおよびフロントエンドの開発では、Gramps Web API に手動でクエリを送信すると便利な場合があります。HTTPie と jq を使用すると、JWT 認証を含めて簡単に実行できます。
 
 ## インストール
 
-HTTPieは`pip`でインストールします：
+HTTPie は `pip` でインストールします。
 
 ```bash
 python3 -m pip install httpie
 ```
 
-HTTPieのバージョンは3.0.0以上が必要です。
+HTTPie のバージョン 3.0.0 以降が必要です。
 
-jqはUbuntuで以下のコマンドを使用してインストールできます。
+Ubuntu では、jq を次のようにインストールできます。
 
 ```bash
 sudo apt install jq
@@ -22,25 +23,25 @@ sudo apt install jq
 
 ## アクセストークンの取得
 
-アクセストークンを取得するには、トークンエンドポイントにクエリを送信します。開発インスタンスが`localhost:5555`で実行されていると仮定すると、次のコマンドを使用できます。
+アクセストークンを取得するには、トークンエンドポイントにクエリを送信します。開発用インスタンスが `localhost:5555` で実行されている場合は、次のコマンドを使用できます。
 
 ```bash
 http POST http://localhost:5555/api/token/ username=owner password=owner
 ```
 
-出力としてJSONトークンが表示されます。
+JSON 形式のトークンが出力されます。
 
-jqを使用すると、アクセストークンを環境変数に保存することもできます：
+jq を使用すると、アクセストークンを環境変数に保存することもできます。
 
 ```bash
 export ACCESS_TOKEN=$(http POST http://localhost:5555/api/token/ \
   username=owner password=owner | jq -r '.access_token')
 ```
 
-このトークンを認証が必要なすべてのAPI呼び出しに使用できます。例えば：
+これで、認証が必要なすべての API 呼び出しでこのトークンを使用できます。たとえば、次のようにします。
 
 ```bash
 http -A bearer -a $ACCESS_TOKEN GET http://localhost:5555/api/metadata/
 ```
 
-デフォルトでは、アクセストークンは15分後に期限切れになることに注意してください。
+デフォルトでは、アクセストークンは 15 分後に有効期限が切れることに注意してください。

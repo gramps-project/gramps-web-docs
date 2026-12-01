@@ -1,7 +1,8 @@
 ---
-title: API spesifikasyonu
+title: API belirtimi
+description: Gramps Web API’sinin etkileşimli OpenAPI (Swagger UI) belirtiminin bulunabileceği yer.
 ---
 
-Etkileşimli API spesifikasyonu (Swagger UI), Gramps Web örneğiniz tarafından doğrudan `/api/swagger-ui` adresinde sunulmaktadır – örneğin `https://mygrampsweb.example.com/api/swagger-ui`.
+Etkileşimli API belirtimi (Swagger UI), Gramps Web örneğiniz tarafından doğrudan `/api/swagger-ui` adresinde sunulur; örneğin `https://mygrampsweb.example.com/api/swagger-ui`.
 
-Ayrıca, **Swagger'ı Başlat** butonunu kullanarak [Kullanıcı Ayarları](../../../user-guide/settings/) üzerinden de erişebilirsiniz; bu buton, oturum token'ınız önceden doldurulmuş olarak Swagger UI'yi açar.
+Ayrıca [Kullanıcı Ayarları](../../../user-guide/settings/) bölümünden **Swagger’ı Başlat** düğmesi aracılığıyla bu arayüze ulaşabilirsiniz. Bu düğme, Swagger UI’ı oturum belirteciniz önceden doldurulmuş şekilde açar.

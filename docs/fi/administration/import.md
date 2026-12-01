@@ -1,14 +1,15 @@
 ---
-title: Tuo dataa
+title: Tietojen tuominen
+description: Sukupuun tuominen Gramps Webiin GEDCOM-tiedostosta, Gramps XML -tiedostosta tai muista sukututkimusohjelmista sekä yleisten tuontiongelmien ratkaiseminen.
 ---
 
-Voit tuoda olemassa olevan sukupuusi Gramps Webiin lataamalla tiedoston, joka on viety toisesta sukututkimusohjelmasta, verkkopalvelusta tai Gramps Desktopista.
+Voit tuoda olemassa olevan sukupuun Gramps Webiin lataamalla tiedoston, joka on viety toisesta sukututkimusohjelmasta, verkkopalvelusta tai Gramps Desktopista.
 
-Tuonnilla on oma sivunsa, joka on käytettävissä puun omistajille ja ylläpitäjille. Avaa se valitsemalla **Tuo sukupuu** **Data**-osiossa [Hallintasettings](../settings/) (käyttäjäkuvake ylävalikkopalkissa ▸ Hallinta). Kun puu on vielä tyhjillään, **Tuo sukupuu** -painike "Aloita" -kortissa etusivulla, sukupuussa ja listoissa vie myös sinne.
+Tuonnilla on oma sivunsa, joka on puiden omistajien ja ylläpitäjien käytettävissä. Avaa se valitsemalla **Import Family Tree** **Data**-osiosta [hallinta-asetuksissa](../settings/) (yläpalkin käyttäjäkuvake ▸ Administration). Kun puu on vielä tyhjä, kotisivun, sukupuun ja luetteloiden "Get started" -kortin **Import Family Tree** -painike johtaa myös sinne.
 
-## Mikä tiedosto tulisi käyttää
+## Käytettävä tiedosto
 
-| Tulee | Vie puusi muodossa | Tiedostopääte |
+| Lähtöpaikka | Vie sukupuusi muodossa | Tiedostopääte |
 |---|---|---|
 | Toinen sukututkimusohjelma tai verkkopalvelu | GEDCOM | `.ged` |
 | Gramps Desktop | Gramps XML | `.gramps` |
@@ -17,102 +18,102 @@ Tuonnilla on oma sivunsa, joka on käytettävissä puun omistajille ja ylläpit�
 | Taulukkolaskentaohjelma | Gramps CSV | `.csv` |
 | Osoitekirja | vCard | `.vcf` |
 
-GEDCOM on yleinen vaihtoformaatti, jonka lähes jokainen sukututkimusohjelma ja verkkopalvelu voi viedä. Etsi ohjelmastasi tai verkkosivustolta "Vie" tai "Lataa" -vaihtoehto ja valitse GEDCOM, jos sinulle tarjotaan useita formaatteja. Grampsin Wiki-sivulla [Tuo toisesta sukututkimusohjelmasta](https://www.gramps-project.org/wiki/index.php/Import_from_another_genealogy_program) on huomautuksia erityisistä ohjelmista.
+GEDCOM on yleinen tiedonsiirtomuoto, jonka lähes kaikki sukututkimusohjelmat ja verkkopalvelut voivat viedä. Etsi ohjelmasta tai verkkosivustolta vaihtoehto "Export" tai "Download" ja valitse GEDCOM, jos tarjolla on useita muotoja. Gramps Wikin sivulla [Import from another genealogy program](https://www.gramps-project.org/wiki/index.php/Import_from_another_genealogy_program) on tietoja tietyistä ohjelmista.
 
-Jos käytät Gramps Desktopia, valitse Gramps XML (`.gramps`) GEDCOMin sijaan. Se sisältää kaikki Grampsin tiedot ilman hävikkiä, ja online- ja offline-puusi säilyttävät samat tunnisteet, joten ne voidaan [synkronoida](../sync/). Katso [Tulee Gramps Desktopista](#coming-from-gramps-desktop) alla.
+Jos käytät Gramps Desktopia, valitse GEDCOMin sijaan Gramps XML (`.gramps`). Se sisältää kaikki Grampsin tiedot ilman häviöitä, ja verkko- ja offline-puusi säilyttävät samat tunnisteet, joten ne voidaan [synkronoida](../sync/). Katso alla oleva kohta [Gramps Desktopista tulevat tiedot](#coming-from-gramps-desktop).
 
-## Tuo sukupuutiedosto
+## Sukupuutiedoston tuominen
 
-1. Avaa Tuo-sivu kuten yllä on kuvattu.
-2. "Tuo sukupuu" -kohdassa valitse tiedostosi ja napsauta **Tuo**. Latauksen edistyminen näkyy.
-3. Tiedosto luetaan ensin, ja "Vahvista tuonti" -dialogi näyttää, kuinka monta objektia se sisältää (ihmisiä, perheitä, tapahtumia, paikkoja jne.), sekä tuojan [raportin](#the-import-report), jos sellainen on. Mikään ei ole vielä lisätty puuhusi. Tarkista, että laskelmat näyttävät uskottavilta, ja napsauta sitten **Tuo** jatkaaksesi tai **Peruuta** keskeyttääksesi ilman muutoksia. Jos puusi sisältää jo ihmisiä, dialogi varoittaa, että saman tiedon tuominen uudelleen luo kaksoiskappaleita.
-4. Tuo tapahtuu taustalla, ja edistymisindikaattori näkyy. Kun tiedot on tuotu, hakemisto päivitetään, mikä voi kestää hetken suurelle puulle. Jos tuonti epäonnistuu, syy näkyy.
-5. Jos puulla ei vielä ole kotihenkilöä, sinulle tarjotaan mahdollisuus valita yksi.
+1. Avaa tuontisivu edellä kuvatulla tavalla.
+2. Valitse tiedosto kohdassa "Import Family Tree" ja napsauta **Import**. Latauksen eteneminen näytetään.
+3. Tiedosto luetaan ensin, ja "Confirm Import" -valintaikkunassa näytetään, kuinka monta objektia se sisältää (henkilöitä, perheitä, tapahtumia, paikkoja ja niin edelleen) sekä tuojan [raportti](#the-import-report), jos sellainen on. Mitään ei ole vielä lisätty sukupuuhusi. Tarkista, että määrät vaikuttavat uskottavilta, ja jatka napsauttamalla **Import** tai keskeytä ilman muutoksia napsauttamalla **Cancel**. Jos puussasi on jo henkilöitä, valintaikkuna varoittaa, että samojen tietojen tuominen uudelleen luo kaksoiskappaleita.
+4. Tuonti suoritetaan taustalla ja etenemisilmaisin näytetään. Kun tiedot on tuotu, hakemisto päivitetään, mikä voi suuressa puussa kestää jonkin aikaa. Jos tuonti epäonnistuu, syy näytetään.
+5. Jos puussa ei vielä ole kotihenkilöä, sinua pyydetään valitsemaan sellainen.
 
-Kun tuonti on valmis, tarkista tulos: vertaa ihmisten määrää **Tilastot**-paneelissa etusivulla vanhan ohjelmasi lukumäärään ja avaa perhe, jonka tunnet hyvin, nähdäksesi, että vanhemmat, lapset, päivämäärät ja paikat ovat tulleet odotetusti. Jos tiedosto viittaa valokuviin tai muihin mediafileihin, lisää ne seuraavaksi [Tuo mediafilejä](../import-media/) samalla sivulla.
+Kun tuonti on valmis, tarkista tulos: vertaa kotisivun **Statistics**-paneelissa näkyvää henkilömäärää vanhassa ohjelmassasi näkyvään määrään ja avaa hyvin tuntemasi perhe varmistaaksesi, että vanhemmat, lapset, päivämäärät ja paikat siirtyivät odotetusti. Jos tiedosto viittaa valokuviin tai muihin mediatiedostoihin, lisää ne seuraavaksi saman sivun kohdassa [Import Media Files](../import-media/).
 
 :::caution
-Tavallinen tuonti on täysin lisäysperusteinen: se luo aina uusia objekteja eikä koskaan päivitä tai poista olemassa olevia, edes objekteilta, jotka jo ovat puussasi saman Gramps ID:n tai käsittelyn alla. Saman tiedoston tuominen kahdesti – tai tiedoston tuominen, joka osuu jo puussa oleviin tietoihin – luo kaksoiskappaleita jokaisesta vastaavasta objektista sen sijaan, että se yhdistäisi tai ohittaisi sen.
+Tavallinen tuonti on pelkästään lisäävä: se luo aina uusia objekteja eikä koskaan päivitä tai poista olemassa olevia objekteja, vaikka puussasi olisi jo objekteja, joilla on sama Gramps-tunnus tai kahva. Saman tiedoston tuominen kahdesti – tai sellaisen tiedoston tuominen, joka sisältää samoja tietoja kuin puussa jo olevat tiedot – luo jokaisesta vastaavasta objektista kaksoiskappaleen sen sijaan, että objektit yhdistettäisiin tai ohitettaisiin.
 
-Jos sinun tarvitsee tuoda muutoksia, jotka on tehty muualla puuhun, joka on jo tuotu, käytä sen sijaan [Palauta varmuuskopiosta](../backups/#restore-from-backup), joka korvasi puun vastaamaan ladattua tiedostoa sen sijaan, että lisäisi siihen. Tämä vaatii Gramps XML -tiedoston tai Gramps Web -varmuuskopion.
+Jos sinun on tuotava muualla tehtyjä muutoksia puuhun, joka on jo tuotu, käytä sen sijaan toimintoa [Restore from Backup](../backups/#restore-from-backup). Se korvaa puun vastaamaan ladattua tiedostoa sen sijaan, että lisäisi siihen tietoja. Tämä edellyttää Gramps XML -tiedostoa tai Gramps Web -varmuuskopiota.
 :::
 
 ## Tuontiraportti
 
-Tuoja raportoi, mitä se ei voinut tuoda täysin, esimerkiksi GEDCOM-rivejä, joita se ei ymmärtänyt, viittauksia tiedostoista puuttuville rekistereille tai vanhentuneelle tiedostomuodolle. Raportti näkyy **Raportti**-kohdassa sekä vahvistusdialogissa että tuonnin jälkeen. Lue se ennen vahvistamista: se selittää usein ongelmia, joita muuten huomaisit vasta myöhemmin puussa.
+Tuojat ilmoittavat, mitä ne eivät pystyneet tuomaan kokonaan, esimerkiksi GEDCOM-riveistä, joita ne eivät ymmärtäneet, tiedostosta puuttuvista tietueviittauksista tai vanhentuneesta tiedostomuodosta. Raportti näytetään kohdassa **Report** sekä vahvistusikkunassa että tuonnin jälkeen. Lue se ennen vahvistamista: se selittää usein ongelmat, jotka muuten huomaisit vasta myöhemmin puussa.
 
-Ei jokainen viesti ole ongelma – monet GEDCOM-tiedostot sisältävät ohjelmakohtaisia tietoja, jotka raportoidaan mutta pidetään, katso [Ohjelmakohtaiset tiedot](#program-specific-data). Käytä raportin vieressä olevia painikkeita kopioidaksesi sen tai ladata se tekstimuotoisena tiedostona, esimerkiksi pyytääksesi apua [foorumissa](../../help/help/).
+Kaikki viestit eivät ole ongelmia – monet GEDCOM-tiedostot sisältävät ohjelmakohtaisia tietoja, jotka ilmoitetaan mutta säilytetään; katso [Ohjelmakohtaiset tiedot](#program-specific-data). Raportin vieressä olevilla painikkeilla voit kopioida raportin tai ladata sen tekstitiedostona esimerkiksi pyytääksesi apua [foorumilla](../../help/help/).
 
 ## Käyttökiintiöt
 
-Palvelimen ylläpitäjä voi asettaa rajoja puullesi (katso [Palvelimen kokoonpano](../../install_setup/configuration/)). **Data**-osion yläosassa näkyy nykyinen käyttö suhteessa näihin rajoihin:
+Palvelimen ylläpitäjä voi asettaa puullesi rajoituksia (katso [Palvelimen määritykset](../../install_setup/configuration/)). **Data**-osion yläosassa näytetään nykyinen käyttö suhteessa näihin rajoituksiin:
 
-- **Ihmiset** – henkilöobjektien määrä puussa verrattuna määritettyyn maksimiin (∞, jos rajoittamaton)
-- **Media tallennus** – ladattujen mediafilejen kokonaiskoko verrattuna määritettyyn tallennuskiintiöön (∞, jos rajoittamaton)
+- **People** – puun henkilöobjektien määrä suhteessa määritettyyn enimmäismäärään (∞, jos rajoittamaton)
+- **Media storage** – ladattujen mediatiedostojen kokonaiskoko suhteessa määritettyyn tallennuskiintiöön (∞, jos rajoittamaton)
 
-Tuo, joka ylittää ihmisten määrän rajan, hylätään kokonaisuudessaan.
+Jos tuonti ylittäisi henkilömäärän rajan, koko tuonti hylätään.
 
 ## GEDCOM-tiedostot
 
-Sekä GEDCOM 5.5.1 että GEDCOM 7 -tiedostoja voidaan tuoda. On muutamia asioita, joista on syytä olla tietoinen.
+Sekä GEDCOM 5.5.1- että GEDCOM 7 -tiedostoja voidaan tuoda. Huomioi seuraavat asiat.
 
 ### Merkkikoodaus
 
-GEDCOM 5.5.1 -tiedosto ilmoittaa merkkikoodauksensa otsikossaan. UTF-8, UTF-16, ANSEL ja Windows (ANSI) -koodaukset ovat tuettuja. Jos aksentteja tai muita erikoismerkkejä sisältävät nimet näyttävät olevan sekaisin tuonnin jälkeen (esimerkiksi `MÃ¼ller` sen sijaan, että olisi `Müller`), tiedosto on todennäköisesti viety eri koodauksella kuin se ilmoittaa. Vie tiedosto uudelleen vanhasta ohjelmastasi, valitsemalla UTF-8, jos se tarjoaa vaihtoehdon, ja [aloita alusta](#starting-over).
+GEDCOM 5.5.1 -tiedosto ilmoittaa merkkikoodauksensa otsakkeessa. UTF-8-, UTF-16-, ANSEL- ja Windows (ANSI) -koodauksia tuetaan. Jos aksenttimerkkejä tai muita erikoismerkkejä sisältävät nimet näyttävät tuonnin jälkeen vääristyneiltä (esimerkiksi `MÃ¼ller` eikä `Müller`), tiedosto on todennäköisesti viety eri koodauksella kuin mitä siinä ilmoitetaan. Vie tiedosto uudelleen vanhasta ohjelmastasi ja valitse UTF-8, jos ohjelma tarjoaa vaihtoehdon, ja [aloita alusta](#starting-over).
 
-GEDCOM 7 -tiedostot on aina koodattava UTF-8-muodossa; muut tiedostot hylätään "Virheellinen GEDCOM-tiedosto" -virheellä.
+GEDCOM 7 -tiedostojen on aina oltava UTF-8-koodattuja; muut tiedostot hylätään virheellä "Invalid GEDCOM file".
 
 ### Ohjelmakohtaiset tiedot
 
-Monet ohjelmat lisäävät omia laajennuksiaan GEDCOMiin, joita muut ohjelmat eivät ymmärrä. Gramps ei hiljaa hylkää tällaisia tietoja: rivit, joita se ei voi tulkita, kerätään "GEDCOM-tuonti" -tyyppiseen muistiinpanoon, joka liitetään henkilöön, perheeseen tai muuhun objektiin, johon ne kuuluvat. Tarkista nämä muistiinpanot nähdäksesi, onko mitään tärkeää jäänyt tulematta.
+Monet ohjelmat lisäävät GEDCOMiin omia laajennuksiaan, joita muut ohjelmat eivät ymmärrä. Gramps ei poista tällaisia tietoja huomaamatta: rivit, joita se ei pysty tulkitsemaan, kerätään "GEDCOM import" -tyyppiseen muistiinpanoon, joka liitetään henkilöön, perheeseen tai muuhun asiaankuuluvaan objektiin. Tarkista nämä muistiinpanot nähdäksesi, jäikö jotain tärkeää siirtymättä.
 
-### Mediafilet
+### Mediatiedostot
 
-GEDCOM-tiedosto sisältää viittauksia mediafileihin (kuten valokuviin tai skannattuihin asiakirjoihin), mutta ei itse tiedostoja. Tuonnin jälkeen mediaobjektit ovat olemassa puussasi, mutta niiden tiedostot puuttuvat, mikä näkyy [Mediafilejen tila](../import-media/#media-file-status) -kohdassa. Lisätäksesi tiedostot, katso [Tuo mediafilejä](../import-media/).
+GEDCOM-tiedosto sisältää viittauksia mediatiedostoihin (kuten valokuviin tai skannattuihin asiakirjoihin), mutta ei itse tiedostoja. Tuonnin jälkeen mediaobjektit ovat puussasi, mutta niiden tiedostot puuttuvat. Tämä näytetään kohdassa [Media file status](../import-media/#media-file-status). Tiedostojen lisäämisestä kerrotaan kohdassa [Import media files](../import-media/).
 
-## Tulee Gramps Desktopista
+## Gramps Desktopista tulevat tiedot
 
-Jos käytät Gramps Desktopia, on kaksi vaihetta, joilla voit valmistella tietokannan varmistaaksesi, että kaikki toimii sujuvasti seuraavassa.
+Jos käytät Gramps Desktopia, tietokantasi valmistelemiseksi on kaksi vaihetta, jotta kaikki toimii myöhemmin sujuvasti.
 
 1. Tarkista ja korjaa tietokanta
-    - Valinnainen: luo tietokannan varmuuskopio viemällä se Gramps XML:ään
-    - Suorita [Tarkista ja korjaa tietokanta -työkalu](https://gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Check_and_Repair_Database). Tämä korjaa joitakin sisäisiä epäjohdonmukaisuuksia, jotka voisivat aiheuttaa ongelmia Gramps Webissä.
-2. Muunna mediapolut suhteellisiksi
-    - Käytä Gramps Media Manageria [muuntaaksesi kaikki mediapolut absoluuttisista suhteellisiksi](https://gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Convert_paths_from_relative_to_absolute). Huomaa, että vaikka suhteellisilla poluilla, kaikki mediafilet Grampsin mediahakemistosi ulkopuolella eivät toimi kunnolla synkronoitaessa Gramps Webin kanssa.
+    - Valinnainen: luo tietokannan varmuuskopio viemällä se Gramps XML -muodossa
+    - Suorita [Check and repair database tool](https://gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Check_and_Repair_Database). Tämä korjaa joitakin sisäisiä epäjohdonmukaisuuksia, jotka voivat aiheuttaa ongelmia Gramps Webissä.
+2. Muunna medialinkit suhteellisiksi
+    - Käytä Gramps Media Manageria [muuntaaksesi kaikki medialinkit absoluuttisista suhteellisiksi](https://gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Convert_paths_from_relative_to_absolute). Huomaa, että suhteellisia linkkejä käytettäessäkin Grampsin mediakansion ulkopuolella olevat mediatiedostot eivät toimi oikein, kun tietoja synkronoidaan Gramps Webin kanssa.
 
-Vie sitten sukupuusi Gramps XML:ään (`.gramps`), tuo se yllä kuvatulla tavalla ja [lataa mediafilet](../import-media/). Jatkaaksesi työskentelyä samalla puulla tietokoneellasi ja verkossa, käytä [Gramps Web Sync -lisäosaa](../sync/).
+Vie sitten sukupuusi Gramps XML -muodossa (`.gramps`), tuo se edellä kuvatulla tavalla ja [lataa mediatiedostosi](../import-media/). Jos haluat jatkaa saman puun käsittelyä tietokoneellasi ja verkossa, käytä [Gramps Web Sync -lisäosaa](../sync/).
 
 ### Miksi Gramps XML -pakettia ei tueta?
 
-Vaikka Gramps XML (`.gramps`) on suosituin formaatti tietojen tuomiseen, Gramps XML *pakettia* (`.gpkg`) ei tueta Gramps Webissä. Tämä johtuu siitä, että mediafilejen tuonti- ja vientimenettelyt eivät ole soveltuvia käytettäväksi verkkopalvelimella.
+Vaikka Gramps XML (`.gramps`) on suositeltu tietojen tuontimuoto, Gramps XML *package* (`.gpkg`) ei ole Gramps Webin tukema. Tämä johtuu siitä, että mediatiedostojen tuonti- ja vientirutiinit eivät sovellu käytettäviksi verkkopalvelimella.
 
 ## Yleiset ongelmat
 
-**"Tuettu formaatti".** Vain yllä luetellut tiedostopäätteet [voivat olla tuotu](#which-file-to-use). Jos ohjelmasi tai verkkopalvelusi antoi sinulle ZIP-arkiston, pura se ja lataa sisällä oleva `.ged`-tiedosto.
+**"Unsupported format".** Vain [yllä](#which-file-to-use) luetellut tiedostopäätteet voidaan tuoda. Jos ohjelmasi tai verkkopalvelusi toimitti ZIP-arkiston, pura se ja lataa sen sisältä löytyvä `.ged`-tiedosto.
 
-**Kaikki näkyy kaksinkertaisena.** Sama tiedosto on tuotu kahdesti. Koska tuonnit eivät koskaan yhdistä, [aloita alusta](#starting-over).
+**Kaikki näkyy kahdesti.** Sama tiedosto tuotiin kahdesti. Koska tuonnit eivät yhdistä tietoja, [aloita alusta](#starting-over).
 
-**Sekaannuttavat erikoismerkit.** Katso [Merkkikoodaus](#character-encoding).
+**Vääristyneet erikoismerkit.** Katso kohta [Merkkikoodaus](#character-encoding).
 
-**Valokuvat puuttuvat.** Katso [Tuo mediafilejä](../import-media/).
+**Valokuvat puuttuvat.** Katso kohta [Mediatiedostojen tuominen](../import-media/).
 
-### Aloita alusta
+### Aloittaminen alusta
 
-Jos tuonti meni pieleen tai haluat korjata jotain vanhassa ohjelmassasi ja tuoda uudelleen, tyhjennä ensin puu käyttämällä [Poista kaikki objektit](#delete-all-objects), ja tuo sitten korjattu tiedosto. Huomaa, että tämä myös poistaa kaikki muutokset, joita olet tehnyt Gramps Webissä tuonnin jälkeen.
+Jos tuonti meni pieleen tai haluat korjata jotain vanhassa ohjelmassasi ja tuoda tiedot uudelleen, tyhjennä ensin puu toiminnolla [Delete all objects](#delete-all-objects) ja tuo sitten korjattu tiedosto. Huomaa, että tämä poistaa myös kaikki Gramps Webissä tuonnin jälkeen tekemäsi muutokset.
 
-### Poista kaikki objektit
+### Kaikkien objektien poistaminen
 
 :::danger
-Objektien poistaminen on **palautumaton**. Tee [varmuuskopio](../backups/) ennen jatkamista.
+Objektien poistaminen on **peruuttamatonta**. Tee [varmuuskopio](../backups/) ennen jatkamista.
 :::
 
-**Poista kaikki objektit** löytyy [Hallintasettings](../settings/) **Vaaravyöhykkeeltä**. Napsauttamalla **Poista** avautuu dialogi, jossa voit valita poistettavat:
+**Delete all objects** löytyy [hallinta-asetusten](../settings/) **Danger Zone** -osiosta. Kun napsautat **Delete**, avautuvassa valintaikkunassa voit valita poistettavaksi:
 
-- **Kaikki objektit** – tyhjentää puun kokonaan
-- **Erityiset objektityypit** – esimerkiksi vain tapahtumat tai vain mediaobjektit
+- **All objects** – tyhjentää puun kokonaan
+- **Specific object types** – esimerkiksi vain tapahtumat tai vain mediaobjektit
 
-Sinua pyydetään kirjautumaan uudelleen vahvistaaksesi toiminnon. Poisto tapahtuu taustatehtävänä, ja edistymisindikaattori näkyy.
+Sinua pyydetään todentamaan henkilöllisyytesi uudelleen (kirjautumaan uudelleen) toiminnon vahvistamiseksi. Poisto suoritetaan taustatehtävänä ja etenemisilmaisin näytetään.
 
 :::caution
-Vain osan objektityypeistä poistaminen (eikä kaikkia objekteja kerralla) voi kestää hyvin pitkään suurilla puilla, sillä palvelimen on tarkistettava ja päivitettävä kaikki suhteet objektien välillä.
+Vain joidenkin objektityyppien poistaminen (kaikkien objektien poistamisen sijaan kerralla) voi kestää erittäin kauan suurissa puissa, koska palvelimen on tarkistettava ja päivitettävä kaikki objektien väliset suhteet.
 :::

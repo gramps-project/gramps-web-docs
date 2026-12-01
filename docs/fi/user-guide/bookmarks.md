@@ -1,25 +1,26 @@
 ---
 title: Kirjanmerkit
+description: Kuinka lisäät Gramps Webissä ihmisiä, perheitä, paikkoja ja muita kohteita kirjanmerkkeihin, jotta voit käyttää niitä nopeasti.
 ---
 
-Kirjanmerkit antavat sinun tallentaa linkkejä usein vierailluille kohteille (ihmiset, perheet, paikat, lähteet jne.) nopeaa pääsyä varten.
+Kirjanmerkkien avulla voit tallentaa usein käyttämiesi kohteiden (ihmisten, perheiden, paikkojen, lähteiden jne.) linkkejä nopeaa käyttöä varten.
 
 ## Kirjanmerkkien lisääminen ja poistaminen
 
-Jokaisella kohteen tietosivulla on kirjanmerkkikuvake (kirjanmerkin ääriviiva) ylätyökalupalkissa. Napsauta sitä tallentaaksesi kohteen kirjanmerkiksi – kuvake muuttuu täytetyksi kirjanmerkiksi. Napsauta sitä uudelleen poistaaksesi kirjanmerkin.
+Jokaisella kohteen tietosivulla on kirjanmerkkikuvake (kirjanmerkin ääriviiva) yläreunan työkalupalkissa. Napsauta sitä lisätäksesi kohteen kirjanmerkkeihin – kuvakkeesta tulee täytetty kirjanmerkki. Napsauta sitä uudelleen poistaaksesi kirjanmerkin.
 
-## Kirjanmerkkien tarkastelu
+## Kirjanmerkkien tarkasteleminen
 
-**Kirjanmerkit**-sivulle pääsee sivupalkista, ja se listaa kaikki tallennetut kohteesi. Napsauta mitä tahansa merkintää siirtyäksesi kyseisen kohteen tietosivulle.
+**Kirjanmerkit**-sivulle pääset sivupalkista, ja sillä luetellaan kaikki kirjanmerkkeihin lisäämäsi kohteet. Napsauta mitä tahansa merkintää siirtyäksesi kyseisen kohteen tietosivulle.
 
 ## Käyttötapaukset
 
-Tyypillinen käyttötapaus on tallentaa kirjanmerkki henkilölle tai perheelle, jota parhaillaan tutkit, jotta voit nopeasti palata heihin ilman hakua. Voit myös tallentaa kirjanmerkkejä tärkeille lähteille tai paikoille, joihin viittaat usein.
+Tyypillinen käyttötapaus on lisätä parhaillaan tutkimasi henkilö tai perhe kirjanmerkkeihin, jotta voit palata nopeasti heidän tietoihinsa ilman hakua. Voit myös lisätä kirjanmerkkeihin usein käyttämiäsi keskeisiä lähteitä tai paikkoja.
 
 ## Tallennus
 
-Kirjanmerkit tallennetaan selaimen paikalliseen tallennustilaan, joka on rajattu nykyiseen puuhun. Ne ovat laite- ja selainkohtaisia, eivätkä ne synkronoidu laitteiden välillä tai jaa muiden käyttäjien kanssa.
+Kirjanmerkit tallennetaan selaimen paikalliseen tallennustilaan nykyisen puun yhteydessä. Ne ovat laite- ja selainkohtaisia, eikä niitä synkronoida eri laitteiden välillä tai jaeta muiden käyttäjien kanssa.
 
 :::note
-Gramps Web -kirjanmerkit ovat itsenäisiä Gramps Desktopin kirjanmerkeistä. Ne eivät tallennu Gramps-tietokantaan eivätkä näy Gramps Desktopissa, ja päinvastoin.
+Gramps Webin kirjanmerkit ovat erillisiä Gramps Desktopin kirjanmerkeistä. Niitä ei tallenneta Gramps-tietokantaan, eivätkä ne näy Gramps Desktopissa – eivätkä Gramps Desktopin kirjanmerkit vastaavasti näy Gramps Webissä.
 :::

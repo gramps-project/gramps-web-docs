@@ -1,7 +1,8 @@
 ---
 title: Gramps Web フロントエンド開発
+description: Lit Web コンポーネントと Material Design で構築された JavaScript シングルページアプリである Gramps Web フロントエンドの概要です。
 ---
 
-[Gramps Web フロントエンド](https://github.com/gramps-project/gramps-web)は、Javascriptで書かれており、[Lit](https://lit.dev/)を使用してウェブコンポーネントで構築されています。これにより、機能を再利用可能なコンポーネントにカプセル化することができます。
+[Gramps Web フロントエンド](https://github.com/gramps-project/gramps-web) は Javascript で記述され、[Lit](https://lit.dev/) を使用した Web コンポーネントで構築されています。これにより、機能を再利用可能なコンポーネントにカプセル化できます。
 
-フロントエンドは、モバイルファーストの体験を持つプログレッシブシングルページウェブアプリとして設計されています。マテリアルデザインの外観と感触を実現するために、[Material Web Components](https://github.com/material-components/material-web)を多用しています。
+フロントエンドは、モバイルファーストのユーザー体験を備えたプログレッシブなシングルページ Web アプリとして設計されています。Material Design のルックアンドフィールを実現するために、[Material Web Components](https://github.com/material-components/material-web) を多用しています。

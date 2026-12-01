@@ -1,40 +1,42 @@
 ---
 title: Få hjælp
+description: Hvor du kan stille spørgsmål om Gramps Web, hvordan du rapporterer problemer, og hvordan du foreslår nye funktioner.
 ---
 
-Hvis du støder på problemer eller har brug for hjælp med Gramps Web, så vælg en af de følgende muligheder.
+Hvis du oplever problemer eller har brug for hjælp til Gramps Web, kan du vælge en af følgende muligheder.
 
 <a class="gw-button" href="https://gramps.discourse.group/c/gramps-web/">Forum</a>
-<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Backend problemer</a>
-<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Frontend problemer</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Problemer med backend</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Problemer med frontend</a>
 
-Se nedenfor for nogle retningslinjer om, hvor du skal starte.
+Se nedenfor for vejledning om, hvor du først bør henvende dig.
 
-## Stille spørgsmål
+## Stil spørgsmål
 
-Det officielle Gramps Discourse forum har en [separat kategori for Gramps Web](https://gramps.discourse.group/c/gramps-web/). Brug det til at stille eventuelle spørgsmål, du måtte have om Gramps Web, for eksempel
+Det officielle Gramps Discourse-forum har en [særskilt kategori for Gramps Web](https://gramps.discourse.group/c/gramps-web/). Brug den til at stille spørgsmål, du måtte have om Gramps Web, for eksempel
 
 - Spørgsmål om brugen af Gramps Web
 - Spørgsmål om konfigurationen af Gramps Web
-- Fejlfinding af en deployment af Gramps Web
-- Ideer til forbedringer af Gramps Web
+- Fejlfinding i forbindelse med en installation af Gramps Web
+- Idéer til forbedringer af Gramps Web
 - ...
 
-## Rapportere problemer
+## Rapportér problemer
 
-Hvis du støder på et problem, som du mener er en fejl i Gramps Web, bedes du rapportere det via GitHub.
+Hvis du støder på et problem, som du mener er en fejl i Gramps Web, skal du rapportere det via GitHub.
 
-Der er to separate GitHub-repositorier for koden, der bruges i Gramps Web, et til brugergrænsefladen (“frontend”) og et til serverkoden (“backend”):
+Der er to separate GitHub-repositorier til den kode, der bruges i Gramps Web: ét til brugergrænsefladen (&ldquo;frontend&rdquo;) og ét til serverkoden (&ldquo;backend&rdquo;):
 
-- [Frontend problemer](https://github.com/gramps-project/gramps-web/issues)
-- [Backend problemer](https://github.com/gramps-project/gramps-web-api/issues)
+- [Problemer med frontend](https://github.com/gramps-project/gramps-web/issues)
+- [Problemer med backend](https://github.com/gramps-project/gramps-web-api/issues)
 
-Hvis du er usikker på, hvor du skal indgive et problem, så bekymre dig ikke og vælg blot en af de to – vedligeholderne vil være i stand til at overføre problemet, hvis det er nødvendigt.
 
-I begge tilfælde bedes du altid inkludere følgende oplysninger i din rapport:
+Hvis du er usikker på, hvor du skal oprette en sag, skal du ikke bekymre dig, men blot vælge et af de to &ndash; vedligeholderne kan overføre sagen, hvis det er nødvendigt.
 
-- Oplysninger om din opsætning (f.eks. en docker-compose fil med følsomme værdier redigeret, eller om du bruger en hosted version, såsom Grampshub, eller et forudkonfigureret billede, såsom DigitalOcean)
-- Versionsoplysninger. For at få det, gå til fanen "Systeminformation" på indstillingssiden i Gramps Web og kopier/indsæt værdierne i boksen, som skal se nogenlunde sådan ud:
+Uanset hvad skal du altid medtage følgende oplysninger i din rapport:
+
+- Oplysninger om din opsætning (f.eks. en docker-compose-fil med følsomme værdier fjernet, eller om du bruger en hostet version som Grampshub eller et forudkonfigureret image som DigitalOcean)
+- Versionsoplysninger. For at få dem skal du gå til fanen "System information" på siden Indstillinger i Gramps Web og kopiere/indsætte værdierne i feltet, som bør se nogenlunde sådan ud:
 
 ```
 Gramps 5.1.6
@@ -45,8 +47,8 @@ multi-tree: false
 task queue: true
 ```
 
-## Forslå forbedringer
+## Foreslå forbedringer
 
-For generelle ideer og diskussioner om fremtidige forbedringer, er du velkommen til at åbne en diskussion i [forumet](https://gramps.discourse.group/c/gramps-web/). Du kan også tjekke issuesiderne (se links ovenfor) for at se, om en bestemt funktion allerede er planlagt eller er under udvikling.
+Hvis du har generelle idéer eller ønsker at diskutere fremtidige forbedringer, er du velkommen til at oprette en diskussion i [forummet](https://gramps.discourse.group/c/gramps-web/). Du kan også undersøge problemsiderne (se links ovenfor) for at se, om en bestemt funktion allerede er planlagt eller under udvikling.
 
-For specifikke forbedringer med et begrænset omfang, er du velkommen til direkte at åbne et issue med en funktionsanmodning i det relevante frontend- eller backend-Github-repositorium.
+Hvis du har forslag til specifikke forbedringer med et begrænset omfang, er du velkommen til direkte at oprette en sag med en funktionsanmodning i det relevante frontend- eller backend-GitHub-repositorium.

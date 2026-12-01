@@ -1,40 +1,42 @@
 ---
 title: 获取帮助
+description: 了解在哪里询问有关 Gramps Web 的问题、如何报告问题以及如何建议新功能。
 ---
 
-如果您在使用 Gramps Web 时遇到问题或需要帮助，请选择以下选项之一。
+如果您在使用 Gramps Web 时遇到问题或需要帮助，请从以下选项中选择一个。
 
 <a class="gw-button" href="https://gramps.discourse.group/c/gramps-web/">论坛</a>
 <a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">后端问题</a>
 <a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">前端问题</a>
 
-请参阅以下内容以获取有关首先该去哪里的一些指导。
+请参阅以下指南，了解您应首先前往何处。
 
-## 提问
+## 提出问题
 
-官方的 Gramps Discourse 论坛有一个 [Gramps Web 的单独类别](https://gramps.discourse.group/c/gramps-web/)。请使用它来询问您可能对 Gramps Web 的任何问题，例如
+官方 Gramps Discourse 论坛为 Gramps Web 设有[单独的分类](https://gramps.discourse.group/c/gramps-web/)。如果您对 Gramps Web 有任何疑问，例如：
 
 - 关于 Gramps Web 使用的问题
 - 关于 Gramps Web 配置的问题
-- Gramps Web 部署的故障排除
-- 关于 Gramps Web 改进的想法
+- Gramps Web 部署故障排查
+- 关于改进 Gramps Web 的想法
 - ...
 
 ## 报告问题
 
-如果您遇到您认为是 Gramps Web 中的错误的问题，请通过 GitHub 报告。
+如果您遇到的问题看起来像是 Gramps Web 中的错误，请通过 GitHub 报告。
 
-Gramps Web 使用的代码有两个独立的 GitHub 存储库，一个用于用户界面（“前端”），一个用于服务器代码（“后端”）：
+Gramps Web 使用的代码分布在两个独立的 GitHub 存储库中，一个用于用户界面（&ldquo;前端&rdquo;），另一个用于服务器代码（&ldquo;后端&rdquo;）：
 
 - [前端问题](https://github.com/gramps-project/gramps-web/issues)
 - [后端问题](https://github.com/gramps-project/gramps-web-api/issues)
 
-如果您不确定在哪里提交问题，请不要担心，只需选择其中一个 - 维护者会在必要时转移问题。
 
-在任何情况下，请始终在您的报告中包含以下信息：
+如果您不确定应在哪里提交问题，请不要担心，任选其中一个即可 &ndash; 如有必要，维护人员可以转移该问题。
 
-- 有关您设置的详细信息（例如，带有敏感值已编辑的 docker-compose 文件，或您是否使用托管版本，例如 Grampshub，或预配置的映像，例如 DigitalOcean）
-- 版本信息。要获取它，请转到 Gramps Web 设置页面上的“系统信息”选项卡，并复制/粘贴框中的值，应该类似于以下内容：
+无论在哪个存储库中提交，请始终在报告中包含以下信息：
+
+- 关于您环境配置的详细信息（例如，已删去敏感值的 docker-compose 文件，或者说明您使用的是托管版本（如 Grampshub）还是预配置镜像（如 DigitalOcean））
+- 版本信息。要获取这些信息，请前往 Gramps Web 设置页面中的“系统信息”选项卡，然后复制/粘贴框中的值，其格式应类似于以下内容：
 
 ```
 Gramps 5.1.6
@@ -45,8 +47,8 @@ multi-tree: false
 task queue: true
 ```
 
-## 建议增强功能
+## 建议改进
 
-对于关于未来改进的一般想法和讨论，请随时在 [论坛](https://gramps.discourse.group/c/gramps-web/) 中开启讨论。您也可以查看问题页面（见上面的链接），以了解某个特定功能是否已经计划或正在开发中。
+对于未来改进的一般想法和讨论，您可以随时在[论坛](https://gramps.discourse.group/c/gramps-web/)中发起讨论。您也可以查看问题页面（参见上面的链接），确认某项功能是否已经计划开发或正在开发中。
 
-对于范围有限的特定增强功能，请随时在适当的前端或后端 GitHub 存储库中直接打开一个功能请求问题。
+对于范围有限的具体改进，您可以直接在相应的前端或后端 Github 存储库中提交功能请求问题。

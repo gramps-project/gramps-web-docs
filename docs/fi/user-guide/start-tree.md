@@ -1,64 +1,65 @@
 ---
-title: Aloita uusi sukupuu
+title: Aloita uusi puu
+description: 'Vaiheittainen opas tyhjän Gramps Web -puun ensimmäisiin vaiheisiin: itsesi ja vanhempiesi lisääminen.'
 ---
 
-Tällä sivulla käydään läpi ensimmäiset askeleet tyhjällä sukupuulla: itsesi lisääminen, vanhempiesi lisääminen ja tuloksen näkeminen sukupuu-kaaviossa. Tämä vie noin 15 minuuttia.
+Tällä sivulla käydään läpi tyhjän sukupuun ensimmäiset vaiheet: itsesi ja vanhempiesi lisääminen sekä tuloksen tarkasteleminen sukupuun kaaviossa. Tähän kuluu noin 15 minuuttia.
 
-Jos sinulla on jo sukupuu jossain muussa sukututkimusohjelmassa tai Gramps Desktopissa, sinun ei tarvitse syöttää sitä uudelleen käsin – katso sen sijaan [Tietojen tuonti](../../administration/import/).
+Jos sinulla on jo sukupuu toisessa sukututkimusohjelmassa tai Gramps Desktopissa, sinun ei tarvitse syöttää sitä uudelleen käsin – katso sen sijaan kohtaa [Tietojen tuonti](../../administration/import/).
 
 :::note
-Henkilöiden lisääminen vaatii Editor-roolin tai korkeamman. Puun omistajalla on aina se. Katso [Käyttäjäjärjestelmä](../../install_setup/users/) kaikista rooleista.
+Henkilöiden lisääminen edellyttää muokkaajan roolia tai sitä korkeampaa roolia. Puun omistajalla on aina tämä oikeus. Katso kaikki roolit kohdasta [Käyttäjäjärjestelmä](../../install_setup/users/).
 :::
 
 ## 1. Luo paikka
 
-Grampsissa paikka luodaan kerran ja sitten valitaan jokaiselle tapahtumalle, joka tapahtui siellä – esimerkiksi useiden sisarusten syntymät samassa kaupungissa. Tämän vuoksi paikan on oltava olemassa ennen kuin voit valita sen jonkun syntymäpaikaksi.
+Grampsissa paikka luodaan kerran, minkä jälkeen se valitaan jokaiselle siellä tapahtuneelle tapahtumalle – esimerkiksi useiden sisarusten syntymille samassa kaupungissa. Siksi paikan on oltava olemassa, ennen kuin voit valita sen jonkun syntymäpaikaksi.
 
-Luo paikka, jossa synnyit:
+Luo syntymäpaikkasi seuraavasti:
 
-1. Napsauta **+** (Lisää) -painiketta ylävalikossa ja valitse **Paikka**.
-2. Syötä paikan **Nimi** ja valinnaisesti sen **Tyyppi** (kuten kaupunki tai kylä).
-3. Valinnaisesti napsauta **Valitse kartalta** asettaaksesi sen koordinaatit, jotta paikka näkyy [kartalla](../map/).
+1. Napsauta yläreunan sovelluspalkissa **+** (Lisää) -painiketta ja valitse **Paikka**.
+2. Anna paikan **Nimi** ja halutessasi myös sen **Tyyppi** (kuten kaupunki tai kylä).
+3. Voit halutessasi napsauttaa **Valitse kartalta** asettaaksesi paikan koordinaatit, jolloin paikka näkyy [kartalla](../map/).
 4. Napsauta **Lisää**.
 
-Luo vanhempiesi syntymäpaikat samalla tavalla. Jos et vielä tiedä paikkaa, voit ohittaa sen – voit lisätä sen myöhemmin.
+Luo vanhempiesi syntymäpaikat samalla tavalla. Jos et vielä tiedä jotakin paikkaa, ohita se – voit lisätä sen myöhemmin.
 
 ## 2. Lisää itsesi
 
-Palaa etusivulle. Kun puu on tyhjillään, se näyttää **Aloita**-kortin. Napsauta **Uusi henkilö** avataksesi lomakkeen uudelle henkilölle:
+Palaa etusivulle. Kun puu on tyhjä, siinä näkyy **Aloita**-kortti. Avaa uuden henkilön lomake napsauttamalla **Uusi henkilö**:
 
 - **Nimi** – etunimesi ja sukunimesi
 - **Sukupuoli**
-- **Syntymäaika** – katso [Päivämäärien syöttäminen](#entering-dates) alla
+- **Syntymäaika** – katso alla oleva kohta [Päivämäärien syöttäminen](#entering-dates)
 - **Syntymäpaikka** – napsauta **Valitse olemassa oleva paikka** ja etsi luomasi paikka
 
-Jätä kuoleman kentät tyhjiksi ja napsauta **Lisää**. Uuden henkilön sivu avautuu.
+Jätä kuolemaan liittyvät kentät tyhjiksi ja napsauta **Lisää**. Uuden henkilön sivu avautuu.
 
-Ensimmäinen henkilö, joka luodaan tyhjään puuhun, tulee automaattisesti olemaan **Koti-henkilösi**: henkilö, josta sukupuu-kaavio alkaa. Voit valita toisen Koti-henkilön milloin tahansa etusivulla.
+Tyhjään puuhun ensimmäisenä luodusta henkilöstä tulee automaattisesti **kotihenkilösi**: henkilö, josta sukupuun kaavio alkaa. Voit valita toisen kotihenkilön milloin tahansa etusivulla.
 
 ### Päivämäärien syöttäminen
 
-Päivämäärä syötetään erillisinä vuosina, kuukausina ja päivinä. Jos tiedät vain vuoden, täytä vain vuosi. Epävarmoille päivämäärille, muuta päivämäärän tyyppiä – esimerkiksi "noin" tai "ennen" – sen sijaan, että arvaisit tarkkaa päivää.
+Päivämäärä syötetään erillisiin vuosi-, kuukausi- ja päiväkenttiin. Jos tiedät vain vuoden, täytä ainoastaan vuosi. Jos päivämäärä on epävarma, vaihda päivämäärän tyyppi esimerkiksi muotoon ”noin” tai ”ennen” sen sijaan, että arvaisit tarkan päivän.
 
 ## 3. Lisää vanhempasi
 
-1. Napsauta **Sukupuu** sivupalkissa. Kaavio näyttää sinut Koti-henkilönä.
-2. Napsauta kynäpainiketta oikeassa alakulmassa kytkeäksesi muokkaustilan päälle.
-3. Napsauta pientä **+**-painiketta kortissasi. **Lisää perheenjäsen** -dialogi avautuu.
-4. **Isä**-kohdan vieressä napsauta **+**-ikonia luodaksesi uuden henkilön, täytä lomake kuten ennenkin ja tallenna. Isäsi näkyy kaaviossa, jo linkitettynä sinuun.
-5. Toista **Äiti**-kohdassa.
+1. Napsauta sivupalkissa **Sukupuu**. Kaaviossa näkyy sinut kotihenkilönä.
+2. Ota muokkaustila käyttöön napsauttamalla oikeassa alakulmassa olevaa kynäpainiketta.
+3. Napsauta kortissasi olevaa pientä **+**-painiketta. **Lisää perheenjäsen** -valintaikkuna avautuu.
+4. Napsauta **Isä**-kohdan vieressä olevaa **+**-kuvaketta luodaksesi uuden henkilön, täytä lomake kuten aiemmin ja tallenna. Isäsi näkyy kaaviossa, ja hänet on jo yhdistetty sinuun.
+5. Toista sama **Äiti**-kohdassa.
 
-**Linkki**-ikoni jokaisen suhteen vieressä yhdistää henkilön, joka jo on olemassa puussasi, sen sijaan että luot uuden.
+Kunkin suhteen vieressä oleva **linkki**-kuvake yhdistää puussasi jo olevan henkilön sen sijaan, että loisi uuden henkilön.
 
-Samaan tapaan napsauta **+** mitä tahansa korttia kaaviossa lisätäksesi kyseisen henkilön vanhemmat, lapset tai puolison. Jokainen muutos tallennetaan heti. Poistu muokkaustilasta napsauttamalla sulkemispainiketta ylävalikossa.
+Voit samalla tavalla lisätä kyseisen henkilön vanhemmat, lapset tai puolison napsauttamalla kaavion minkä tahansa kortin **+**-painiketta. Jokainen muutos tallennetaan heti. Poistu muokkaustilasta napsauttamalla yläreunan sovelluspalkissa olevaa sulkemispainiketta.
 
-## 4. Katso tulos
+## 4. Tarkastele tulosta
 
-Kaavio näyttää nyt sinut vanhempiesi kanssa. Kokeile muita kaaviotyyppejä sivun yläosassa olevista välilehdistä – esimerkiksi Fan Chart – ja napsauta kenen tahansa henkilön korttia keskittääksesi kaavion heihin. Katso [Sukupuu](../tree/) kaikista kaavioista ja vaihtoehdoista.
+Kaaviossa näkyvät nyt sinä ja vanhempasi. Kokeile sivun yläreunassa olevien välilehtien muita kaaviotyyppejä – esimerkiksi viuhkakaaviota – ja keskitä kaavio henkilöön napsauttamalla hänen korttiaan. Katso kohdasta [Sukupuu](../tree/) lisätietoja kaikista kaavioista ja vaihtoehdoista.
 
-## Seuraavat askeleet
+## Seuraavat vaiheet
 
-- **Ymmärrä rakenne.** Katso [Kuinka Gramps järjestää tietoa](../data-model/) siitä, miten ihmiset, perheet, tapahtumat, paikat ja lähteet liittyvät toisiinsa.
-- **Lisää lisää yksityiskohtia.** Avaa henkilön sivu – esimerkiksi **Henkilötiedot**-painikkeella kaavio työkalupalkissa – lisätäksesi lisää tapahtumia, muistiinpanoja, lähteitä ja muuta. Katso [Muokkaaminen puunäkymässä](../tree-edit/) siitä, mitä voidaan tehdä suoraan kaaviossa.
-- **Lisää valokuvia ja asiakirjoja.** Katso [Lisää mediasisältöjä](../media/).
-- **Kutsu perheesi.** Sukulaisilla on oltava oma tili puussasi; katso [Hallitse käyttäjiä](../../administration/users/) ja [Rekisteröinti](../registration/).
+- **Ymmärrä rakenne.** Katso kohdasta [Miten Gramps järjestää tiedot](../data-model/), miten henkilöt, perheet, tapahtumat, paikat ja lähteet liittyvät toisiinsa.
+- **Lisää tietoja.** Avaa henkilön sivu – esimerkiksi kaavion työkalupalkin **Henkilön tiedot** -painikkeella – lisätäksesi tapahtumia, muistiinpanoja, lähteitä ja muuta. Katso kohdasta [Muokkaaminen puunäkymässä](../tree-edit/), mitä voit tehdä suoraan kaaviossa.
+- **Lisää valokuvia ja asiakirjoja.** Katso kohta [Lisää mediatiedostoja](../media/).
+- **Kutsu perheesi.** Sukulaisesi tarvitsevat oman tilin puussasi; katso kohdat [Käyttäjien hallinta](../../administration/users/) ja [Rekisteröityminen](../registration/).

@@ -1,44 +1,45 @@
 ---
 title: Eksportér data
+description: Sådan eksporterer du et slægtstræ fra Gramps Web som Gramps XML, GEDCOM eller andre formater og downloader alle mediefiler.
 ---
 
-Eksport-siden lader dig downloade familie trædata i forskellige formater, samt et arkiv af alle mediefiler.
+På eksportsiden kan du downloade slægtstræsdata i forskellige formater samt et arkiv med alle mediefiler.
 
-## Eksportér familie træet som Gramps XML
+## Eksportér slægtstræet som Gramps XML
 
-For at få en kopi af familie trædata, åbn Eksport-siden i Gramps Web og vælg Gramps XML-formatet. Klik på **Generér** for at oprette filen, og **Download** når den er klar. For et stort træ kan det tage lidt tid at generere filen; du kan forlade siden i mellemtiden og downloade filen senere fra dens indgang i [notifikationer](../../user-guide/notifications/).
+Hvis du vil hente en kopi af slægtstræsdataene, skal du åbne eksportsiden i Gramps Web og vælge formatet Gramps XML. Klik på **Generér** for at oprette filen og på **Download**, når den er klar. For et stort træ kan det tage et stykke tid at generere filen; du kan forlade siden imens og downloade filen senere fra dens post i [notifikationerne](../../user-guide/notifications/).
 
-Bemærk, at hvis din Gramps Web-bruger ikke har tilladelse til at se private optegnelser, vil eksporten ikke indeholde nogen private optegnelser.
+Bemærk, at hvis din Gramps Web-bruger ikke har tilladelse til at se private poster, vil eksporten ikke indeholde private poster.
 
-## Tag backup af dit familie træ
+## Sikkerhedskopiér dit slægtstræ
 
-For komplette sikkerhedskopier af træet – inklusive dets indstillinger og brugere – se [Tag backup og gendan](../backups/). En Gramps XML-eksport kan fungere som en backup af familie trædataene alene og kan gendannes via [Gendan fra backup](../backups/#restore-from-backup).
+Se [Sikkerhedskopiér og gendan](../backups/) for komplette sikkerhedskopier af træet – inklusive dets indstillinger og brugere. En Gramps XML-eksport kan kun fungere som sikkerhedskopi af slægtstræsdataene og kan gendannes via [Gendan fra sikkerhedskopi](../backups/#restore-from-backup).
 
-## Del dit familie træ med brugere af andre slægtsforskningsprogrammer
+## Del dit slægtstræ med brugere af andre slægtsforskningsprogrammer
 
-Når deling af genealogiske data som Gramps XML ikke er en mulighed, kan du også eksportere en GEDCOM-fil. Bemærk, at dette ikke er velegnet som en backup af dit Gramps Web-træ.
+Når deling af slægtsforskningsdata som Gramps XML ikke er en mulighed, kan du også eksportere en GEDCOM-fil. Bemærk, at dette ikke er egnet som sikkerhedskopi af dit Gramps Web-træ.
 
-## Tag backup af dine mediefiler
+## Sikkerhedskopiér dine mediefiler
 
-For at tage backup af dine mediefiler kan du oprette og downloade et ZIP-arkiv af alle mediefiler på Eksport-siden.
+Hvis du vil sikkerhedskopiere dine mediefiler, kan du oprette og downloade et ZIP-arkiv med alle mediefiler på eksportsiden.
 
-Bemærk, at dette, især for store træer, kan være en kostbar operation for serveren og kun bør gøres, hvis det er absolut nødvendigt. Af denne grund er antallet af mediearkiver, der kan oprettes, begrænset (som standard til én pr. time). Hvis du når grænsen, vises fejlmeddelelsen.
+Bemærk, at dette især for store træer kan være en ressourcekrævende handling for serveren og kun bør udføres, hvis det er absolut nødvendigt. Derfor er antallet af mediearkiver, der kan oprettes, begrænset (som standard til ét i timen). Hvis du når grænsen, vises det i fejlmeddelelsen.
 
-En bedre mulighed for regelmæssigt at tage backup af dine mediefiler er at bruge [Gramps Web Sync-tilføjelsen](../sync/) (som i sig selv ikke er en backup-løsning) og oprette inkrementelle sikkerhedskopier på din lokale computer.
+En bedre mulighed for regelmæssigt at sikkerhedskopiere dine mediefiler er at bruge [Gramps Web Sync-tilføjelsen](../sync/) (som ikke selv er en sikkerhedskopieringsløsning) og oprette trinvise sikkerhedskopier på din lokale computer.
 
-I begge tilfælde, hvis din Gramps Web-bruger ikke har tilladelse til at se private optegnelser, vil eksporten ikke indeholde filer af private medieobjekter.
+I begge tilfælde vil eksporten ikke indeholde filer fra private medieobjekter, hvis din Gramps Web-bruger ikke har tilladelse til at se private poster.
 
-## Flyt til en anden Gramps Web-forekomst
+## Flyt til en anden Gramps Web-instans
 
-Gramps Web låser dig ikke til en specifik udbyder, og du kan altid flytte til en anden Gramps Web-forekomst uden at miste data og uden at have direkte adgang til nogen af serverne.
+Gramps Web binder dig ikke til en bestemt udbyder, og du kan altid flytte til en anden Gramps Web-instans uden at miste data og uden at have direkte adgang til nogen af serverne.
 
-For at opnå en fuld migration, følg disse trin (forudsat at du har ejerrettigheder til træet):
+Følg disse trin for at gennemføre en fuld migrering (forudsat at du har tilladelser som træejer):
 
-1. Gå til Eksport-siden og eksportér dit træ som en Gramps XML (`.gramps`) fil. Hvis du bruger [Sync-tilføjelsen](../sync/), kan du også generere eksporten i Gramps desktop.
-2. På Eksport-siden, generer og download et mediearkiv. Hvis du bruger [Sync-tilføjelsen](../sync/), kan du også blot ZIP'e din lokale Gramps mediemappe.
-3. Gå til Indstillinger > Administration > Administrer brugere og klik på knappen "Eksportér brugeroplysninger". Det vil downloade en JSON-fil.
-4. I den nye Gramps Web-forekomst, åbn [Import-siden](../import/). Importér den `.gramps` fil, der blev eksporteret i trin 1.
-5. På Import-siden i den nye Gramps Web-forekomst, upload mediearkivet (ZIP) under [Importér mediefiler](../import-media/).
-6. Gå til Indstillinger > Administration > Administrer brugere i den nye Gramps Web-forekomst. Klik på knappen "Importér brugerkonti" og upload JSON-filen downloadet i trin 3.
+1. Gå til eksportsiden, og eksportér dit træ som en Gramps XML-fil (`.gramps`). Hvis du bruger [Sync-tilføjelsen](../sync/), kan du også generere eksporten i Gramps desktop.
+2. Generér og download et mediearkiv på eksportsiden. Hvis du bruger [Sync-tilføjelsen](../sync/), kan du også blot ZIP-komprimere din lokale Gramps-medie-mappe.
+3. Gå til Indstillinger > Administration > Administrér brugere, og klik på knappen "Eksportér brugeroplysninger". Der downloades en JSON-fil.
+4. Åbn [importsiden](../import/) i den nye Gramps Web-instans. Importér filen `.gramps`, der blev eksporteret i trin 1.
+5. Upload mediearkivet (ZIP) på importsiden i den nye Gramps Web-instans under [Importér mediefiler](../import-media/).
+6. Gå til Indstillinger > Administration > Administrér brugere i den nye Gramps Web-instans. Klik på knappen "Importér brugerkonti", og upload JSON-filen, der blev downloadet i trin 3.
 
-Bemærk, at mens dine brugerkonti vil blive migreret, skal alle dine brugere sætte nye adgangskoder ved at bruge linket "glemt adgangskode", da adgangskoder gemmes i krypteret form og ikke kan eksporteres.
+Bemærk, at selvom dine brugerkonti bliver migreret, skal alle dine brugere angive nye adgangskoder ved at bruge linket "glemt adgangskode", da adgangskoder gemmes i krypteret form og ikke kan eksporteres.

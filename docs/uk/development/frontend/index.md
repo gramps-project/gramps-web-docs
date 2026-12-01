@@ -1,7 +1,8 @@
 ---
-title: Розробка веб-інтерфейсу Gramps
+title: Розробка фронтенду Gramps Web
+description: Вступ до фронтенду Gramps Web — односторінкового застосунку JavaScript, створеного за допомогою вебкомпонентів Lit і Material Design.
 ---
 
-Веб-інтерфейс [Gramps Web](https://github.com/gramps-project/gramps-web) написаний на Javascript і створений з використанням веб-компонентів з [Lit](https://lit.dev/). Це дозволяє інкапсулювати функціональність у повторно використовувані компоненти.
+[Фронтенд Gramps Web](https://github.com/gramps-project/gramps-web) написано мовою Javascript і створено з використанням вебкомпонентів [Lit](https://lit.dev/). Це дає змогу інкапсулювати функціональність у компоненти, які можна повторно використовувати.
 
-Веб-інтерфейс спроектований як прогресивний односторінковий веб-додаток з орієнтацією на мобільні пристрої. Він активно використовує [Material Web Components](https://github.com/material-components/material-web) для вигляду та відчуття Material Design.
+Фронтенд розроблено як прогресивний односторінковий вебзастосунок із підходом mobile-first. У ньому широко використовуються [вебкомпоненти Material](https://github.com/material-components/material-web), щоб забезпечити вигляд і зручність використання в стилі Material Design.

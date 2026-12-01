@@ -1,27 +1,28 @@
 ---
 title: Zaman Çizelgesi
+description: Gramps Web'in yakınlaştırılabilir zaman çizelgesinde aile ağacınızdaki tüm olaylara nasıl göz atacağınız.
 ---
 
 :::note
-Zaman Çizelgesi görünümü, yeterince güncel bir Gramps Web API sürümü gerektirir. Sunucunuz eskiyse, **Zaman Çizelgesi** öğesi yan menüden gizlenir.
+Zaman Çizelgesi görünümü, yeterince güncel bir Gramps Web API sürümü gerektirir. Sunucunuz daha eskiyse, **Zaman Çizelgesi** öğesi kenar çubuğunda gizlenir.
 :::
 
-**Zaman Çizelgesi**, aile ağacınızdaki tüm olayları yatay, yakınlaştırılabilir bir zaman çizelgesinde kronolojik olarak gösteren bir yan menü öğesidir.
+**Zaman Çizelgesi**, aile ağacınızdaki tüm olayları yatay ve yakınlaştırılabilir bir zaman çizelgesinde kronolojik olarak gösteren bir kenar çubuğu öğesidir.
 
-## Zaman Çizelgesinde Gezinme
+## Zaman çizelgesine göz atma
 
-- Zaman içinde hareket etmek için kaydırın, sürükleyin veya sıkıştırın; yakınlaştırmak ve uzaklaştırmak için yakınlaştırma düğmelerini (veya fare tekerleğinizi/sıkıştırma hareketinizi) kullanın.
-- Yakınlaştırdıkça, olay etiketleri görünür hale gelir; bir olay noktasına tıklayarak ayrıntılarını (ve aynı tarihteki diğer olayların ayrıntılarını) görebilirsiniz.
+- Zaman içinde ilerlemek için kaydırın, sürükleyin veya iki parmağınızla sıkıştırma hareketi yapın; yakınlaştırıp uzaklaştırmak için yakınlaştırma düğmelerini (veya farenizin tekerleğini/iki parmakla sıkıştırma hareketini) kullanın.
+- Yakınlaştırdıkça olay etiketleri görünür; ayrıntılarını (ve aynı tarihteki diğer olayların ayrıntılarını) görmek için bir olay noktasına tıklayın.
 
 ## Filtreleme
 
-Zaman çizelgesini tek bir **kişi** veya **yer** üzerine odaklamak için filtre alanını kullanın:
+Zaman çizelgesini tek bir **kişi** veya **yer** üzerinde yoğunlaştırmak için filtre alanını kullanın:
 
-- **Kişi** – yalnızca o kişiyle bağlantılı olayları gösterir, ailelerinin olayları, örneğin evlilikler de dahil. Bir anahtar, **Kişi** (yalnızca o bireyin olayları), **Ata** ve **Torun** (tüm atalarının/torunlarının olayları) arasında geçiş yapmanıza olanak tanır.
+- **Kişi** – evlilikler gibi, bu kişiyle bağlantılı olayları ve kişinin ailelerindeki olayları gösterir. Bir geçiş düğmesi, **Kişi** (yalnızca ilgili kişinin olayları), **Atalar** ve **Altsoy** (tüm atalarının/altsoylarının olayları) arasında geçiş yapmanızı sağlar.
 - **Yer** – yalnızca orada gerçekleşen olayları gösterir.
 
-Tam zaman çizelgesine geri dönmek için filtre çipini temizleyin.
+Tam zaman çizelgesine dönmek için filtre çipini temizleyin.
 
-## Zaman Çizelgesine Atlama
+## Zaman çizelgesine atlama
 
-Bir olayın veya yerin ayrıntı sayfasında, **Zaman Çizelgesinde Göster** düğmesi, o olayın tarihine kaydırılmış ve yakınlaştırılmış Zaman Çizelgesi görünümünü açar.
+Bir olayın veya yerin ayrıntı sayfasında bulunan **Zaman çizelgesinde göster** düğmesi, Zaman Çizelgesi görünümünü söz konusu olayın tarihine kaydırıp yakınlaştırarak açar.

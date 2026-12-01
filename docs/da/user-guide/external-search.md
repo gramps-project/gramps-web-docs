@@ -1,5 +1,6 @@
 ---
-title: Ekstern Søgning
+title: Ekstern søgning
+description: Sådan søger du efter en person på eksterne slægtsforskningswebsteder fra Gramps Web, og hvordan du tilføjer dine egne søgemaskiner.
 ---
 
 Gramps Web giver dig mulighed for at søge efter personer på eksterne slægtsforskningswebsteder direkte fra en persons detaljeside.
@@ -7,27 +8,27 @@ Gramps Web giver dig mulighed for at søge efter personer på eksterne slægtsfo
 
 ## Udførelse af en ekstern søgning
 
-For at søge efter en person på eksterne websteder:
+Sådan søger du efter en person på eksterne websteder:
 
-1. Åbn detaljevisningen af en person.
+1. Åbn detaljevisningen for en person.
 2. Klik på knappen til ekstern søgning.
-3. Et popup-vindue vises med links til forskellige slægtsforskningswebsteder, såsom CompGen, FamilySearch og Ancestry.
-4. Klik på et link for at åbne søgeresultatsiden på det pågældende websted, forudfyldt med personens navn, fødsels/dødssteder og andre relevante oplysninger.
+3. Der vises et pop op-vindue med links til forskellige slægtsforskningswebsteder, såsom CompGen, FamilySearch og Ancestry.
+4. Hvis du klikker på et link, åbnes siden med søgeresultater på det pågældende websted, udfyldt på forhånd med personens navn, føde-/dødssteder og andre relevante oplysninger.
 
-## Tilpasning af muligheder for ekstern søgning
+## Tilpasning af indstillinger for ekstern søgning
 
-Du kan tilpasse, hvilke eksterne søgewebsteder der vises i popup-vinduet.
+Du kan tilpasse, hvilke eksterne søgewebsteder der vises i pop op-vinduet.
 
-1. I popup-vinduet til ekstern søgning skal du klikke på tandhjulsikonet øverst for at gå ind i redigeringstilstand.
-2. Vælg eller fravælg de websteder, du ønsker at vise eller skjule.
+1. Klik på tandhjulsknappen øverst i pop op-vinduet til ekstern søgning for at gå til redigeringstilstand.
+2. Vælg eller fravælg de websteder, du vil vise eller skjule.
 3. Gem dine ændringer.
 
 ## Tilføjelse af en brugerdefineret søgemaskine
 
 Du kan tilføje nye eksterne søgewebsteder med brugerdefinerede parametre.
 
-1. I popup-vinduet til ekstern søgning skal du klikke på tandhjulsikonet øverst for at gå ind i redigeringstilstand.
-2. Klik på knappen "+ Tilføj brugerdefineret søgemaskine".
-3. En sektion vises med felter til "Navn" og "Søge-URL". Indtast webstedets navn og URL med søgbare parametre, såsom `https://example.com/search?name={{name_given}}_{{name_surname}}&place={{birth_place}}`.
-4. Klik på knappen "Tilføj" for at inkludere den nye søgemaskine i listen.
-5. Den nye søgemaskine vil blive gemt og kan tilpasses senere.
+1. Klik på tandhjulsknappen øverst i pop op-vinduet til ekstern søgning for at gå til redigeringstilstand.
+2. Klik på knappen "+ Add custom search engine".
+3. Der vises et afsnit med felter til "Name" og "Search URL". Angiv webstedets navn og URL'en med søgbare parametre, f.eks. `https://example.com/search?name={{name_given}}_{{name_surname}}&place={{birth_place}}`.
+4. Klik på knappen "Add" for at medtage den nye søgemaskine på listen.
+5. Den nye søgemaskine gemmes og kan tilpasses senere.

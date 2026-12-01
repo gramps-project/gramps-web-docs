@@ -1,83 +1,82 @@
 ---
-title: Lavorare con i match del DNA
+title: Lavorare con le corrispondenze del DNA
+description: Come inserire, visualizzare e modificare i dati delle corrispondenze del DNA autosomico in Gramps Web e come confrontare le stime delle relazioni con il tuo albero.
 ---
 
-I match del DNA sono segmenti di DNA che concordano tra due individui, identificati dalla presenza di marcatori, i cosiddetti SNP (l'acronimo per polimorfismi a singolo nucleotide, pronunciato “snips”).
+Le corrispondenze del DNA sono segmenti di DNA che coincidono tra due individui, identificati dalla presenza di marcatori, i cosiddetti SNP (l'acronimo di polimorfismi a singolo nucleotide, pronunciato &ldquo;snips&rdquo;).
 
-Per ottenere questi dati, è necessario avere accesso a un test del DNA caricato su un database di corrispondenza che consente di visualizzare i dati di corrispondenza dei segmenti di DNA (ad es. MyHeritage, Gedmatch, FamilytreeDNA). Gramps Web non esegue la corrispondenza stessa, poiché ha solo accesso ai dati che carichi.
+Per ottenere questi dati, devi avere accesso a un test del DNA caricato in un database di corrispondenze che consenta di visualizzare i dati delle corrispondenze tra segmenti di DNA (ad es. MyHeritage, Gedmatch, FamilytreeDNA). Gramps Web non esegue direttamente le corrispondenze, poiché ha accesso solo ai dati che carichi.
 
-## Inserimento dei dati di corrispondenza del DNA
+## Inserimento dei dati delle corrispondenze del DNA
 
-Per inserire i dati di corrispondenza del DNA, hai bisogno di [permessi di modifica](../../install_setup/users/) poiché i dati sono memorizzati come una nota nel database di Gramps. La vista DNA, accessibile dal menu principale, fornisce un modo conveniente per inserire questi dati nel formato corretto.
+Per inserire i dati delle corrispondenze del DNA, devi disporre delle [autorizzazioni di modifica](../../install_setup/users/), poiché i dati vengono memorizzati come nota nel database di Gramps. La vista del DNA, accessibile dal menu principale, offre un modo pratico per inserire questi dati nel formato corretto.
 
-Per inserire un nuovo match, fai clic sul pulsante + nell'angolo in basso a destra. Nella finestra di dialogo che si apre, seleziona i due individui. Nota che la “Prima persona” e la “Seconda persona” vengono trattate in modo diverso: il match è memorizzato come un'associazione dalla prima alla seconda persona. Solo la prima persona sarà selezionabile per la vista di corrispondenza del DNA e il browser dei cromosomi. Tipicamente, la prima persona è quella di cui hai accesso al test del DNA e la seconda persona è un parente più lontano.
+Per inserire una nuova corrispondenza, fai clic sul pulsante + nell'angolo inferiore destro. Nella finestra di dialogo che si apre, seleziona i due individui. Tieni presente che il &ldquo;Primo individuo&rdquo; e il &ldquo;Secondo individuo&rdquo; vengono trattati in modo diverso: la corrispondenza viene memorizzata come un'associazione dal primo al secondo individuo. Solo il primo individuo sarà selezionabile nella vista delle corrispondenze del DNA e nel browser dei cromosomi. In genere, il primo individuo è quello al cui test del DNA hai accesso e il secondo individuo è un parente più lontano.
 
-Se la seconda persona non è nel database, devi crearla prima utilizzando il pulsante “Crea persona” nell'angolo in alto a destra dell'interfaccia utente. Una volta creata la persona, puoi tornare alla vista di corrispondenza del DNA e selezionare la persona appena creata.
+Se il secondo individuo non è presente nel database, devi prima crearlo utilizzando il pulsante &ldquo;Crea individuo&rdquo; nell'angolo superiore destro dell'interfaccia utente. Dopo aver creato l'individuo, puoi tornare alla vista delle corrispondenze del DNA e selezionare l'individuo appena creato.
 
-Successivamente, incolla i dati grezzi nel campo di testo. I dati dovrebbero essere una tabella di corrispondenze separata da virgole o tabulazioni, contenente tipicamente il numero del cromosoma, la posizione di inizio e fine del match, il numero di SNP nel match e la lunghezza del match in centimorgani (cM). Puoi anche trascinare e rilasciare un file con i dati di corrispondenza nel campo di testo.
+Successivamente, incolla i dati grezzi nel campo di testo. I dati devono essere una tabella di corrispondenze separata da virgole o tabulazioni, che in genere contiene il numero del cromosoma, la posizione iniziale e finale della corrispondenza, il numero di SNP nella corrispondenza e la lunghezza della corrispondenza in unità di centimorgan (cM). Puoi anche trascinare un file con i dati delle corrispondenze nel campo di testo.
 
 Un esempio minimo di tale tabella è:
 
 ```csv
-Cromosoma,Posizione di Inizio,Posizione di Fine,Centimorgani,SNP
+Chromosome,Start Location,End Location,Centimorgans,SNPs
 6,6358001,18115715,19.6,7424
 7,150135758,154205894,10.9,2816
 ```
 
-Se il formato è valido, un'anteprima viene mostrata sotto il campo di testo come una tabella.
+Se il formato è valido, sotto il campo di testo viene mostrata un'anteprima sotto forma di tabella. 
 
-Infine, fai clic sul pulsante “Salva” per memorizzare il match nel database.
+Infine, fai clic sul pulsante &ldquo;Salva&rdquo; per memorizzare la corrispondenza nel database.
 
-## Visualizzazione dei dati di corrispondenza del DNA
+## Visualizzazione dei dati delle corrispondenze del DNA
 
-La vista di corrispondenza del DNA ha un menu a discesa che consente di selezionare ciascuna persona nel database che ha un match del DNA associato. Una volta selezionata una persona, i suoi match vengono elencati in una tabella: il nome del match, la loro relazione con la persona selezionata, la lunghezza totale del DNA condiviso in centimorgani (cM), il numero di segmenti condivisi e la lunghezza del segmento più grande di questi.
+La vista delle corrispondenze del DNA dispone di un menu a discesa che consente di selezionare ogni individuo del database con una corrispondenza del DNA associata. Dopo aver selezionato un individuo, le sue corrispondenze vengono elencate in una tabella: il nome della corrispondenza, la relazione con l'individuo selezionato, la lunghezza totale del DNA condiviso in centimorgan (cM), il numero di segmenti condivisi e la lunghezza del più grande di questi segmenti.
 
-Per i match già collocati nell'albero, la colonna della relazione mostra la relazione registrata nell'albero (determinata automaticamente dal database di Gramps). Per i match che non sono correlati alla persona selezionata nell'albero, mostra la relazione stimata dal DNA condiviso, contrassegnata con "≈".
+Per le corrispondenze già collocate nell'albero, la colonna della relazione mostra la relazione registrata nell'albero (determinata automaticamente dal database di Gramps). Per le corrispondenze che non sono imparentate con l'individuo selezionato nell'albero, mostra la relazione stimata in base al DNA condiviso, contrassegnata con "≈".
 
-Cliccando su un match si apre la sua pagina, con un riepilogo del DNA condiviso, la [stima della relazione](#relationship-estimate), un grafico della relazione nell'albero e l'elenco dei segmenti. Ogni segmento mostra se è sul lato paterno o materno. Il lato può essere inserito manualmente (fornendo un `P` per paterno o `M` per materno in una colonna chiamata `Lato` nei dati grezzi) o determinato automaticamente dall'antenato comune più recente. Il pulsante di download accanto ai segmenti li salva come file CSV nel formato accettato dalla finestra di dialogo di corrispondenza.
+Facendo clic su una corrispondenza si apre la relativa pagina, con un riepilogo del DNA condiviso, la [stima della relazione](#relationship-estimate), un grafico della relazione nell'albero e l'elenco dei segmenti. Ogni segmento indica se si trova sul ramo paterno o materno. Il ramo può essere inserito manualmente (fornendo una `P` per paterno o una `M` per materno in una colonna denominata `Side` nei dati grezzi) oppure determinato automaticamente in base all'antenato comune più recente. Il pulsante di download accanto ai segmenti li salva come file CSV nel formato accettato dalla finestra di dialogo delle corrispondenze.
 
 ## Stima della relazione
 
-Il DNA condiviso non è prova di una relazione specifica: la quantità di DNA che due parenti condividono varia molto e le diverse relazioni si sovrappongono. Gramps Web mostra quindi un intervallo di relazioni possibili con le loro probabilità, calcolate dal numero e dalla lunghezza dei segmenti condivisi (richiede Gramps Web API 3.26 o versioni successive).
+Il DNA condiviso non è una prova di una relazione specifica: la quantità di DNA condivisa da due parenti varia molto e relazioni diverse si sovrappongono. Gramps Web mostra quindi un intervallo di possibili relazioni con le relative probabilità, calcolate in base al numero e alla lunghezza dei segmenti condivisi (richiede Gramps Web API 3.26 o versione successiva).
 
-Le relazioni sono raggruppate per *grado*:
+Le relazioni sono raggruppate in base al loro *grado*:
 
-- **Genitore o figlio** e **Fratello/sorella pieno** sono mostrati da soli.
-- **Parente di grado 2** include fratelli, nonni e nipoti, e zie, zii, nipoti e nipoti.
-- **Parente di grado 3** include cugini di primo grado, bisnonni, prozie e prozii, e mezzi zii e zie.
-- Ogni grado ulteriore è circa una generazione più lontana, ad esempio, i cugini di primo grado una volta rimossi sono di grado 4 e i cugini di secondo grado sono di grado 5. Il grado 9 e oltre sono raggruppati come "9+".
+- **Genitore o figlio** e **Fratello o sorella germano** vengono mostrati separatamente.
+- **Parente di grado 2** include fratellastri, nonni e nipoti, nonché zii, zie e nipoti.
+- **Parente di grado 3** include cugini di primo grado, bisnonni, prozii e prozie, nonché zii e zie acquisiti tramite un solo genitore.
+- Ogni grado successivo corrisponde all'incirca a una generazione in più di distanza; ad esempio, i cugini di primo grado una volta rimossi sono di grado 4 e i cugini di secondo grado sono di grado 5. Il grado 9 e quelli successivi vengono raggruppati come "9+".
 
-Le relazioni con lo stesso grado condividono in media circa la stessa quantità di DNA, quindi il DNA da solo non può distinguerle. Usa le età delle persone per decidere tra di loro: un parente di grado 2 di 30 anni di un 60enne è più probabile che sia un nipote piuttosto che un nonno.
+Le relazioni dello stesso grado condividono in media all'incirca la stessa quantità di DNA, quindi il solo DNA non può distinguerle. Usa l'età delle persone per scegliere tra loro: un parente di grado 2 di 30 anni rispetto a una persona di 60 anni è più probabilmente una nipote che una nonna.
 
-L stima è più affidabile per i parenti stretti. Per relazioni lontane, i match condividono solo pochi segmenti e le probabilità si distribuiscono su diversi gradi.
+La stima è più affidabile per i parenti stretti. Per le relazioni lontane, le corrispondenze condividono solo pochi segmenti e le probabilità si distribuiscono su diversi gradi.
 
-### Controllare l'albero rispetto al DNA
+### Verifica dell'albero rispetto al DNA
 
-Se il match è collocato nell'albero, Gramps Web verifica se il DNA condiviso si adatta alla relazione registrata lì. Se il DNA è molto improbabile per quella relazione, un'icona di avviso viene mostrata nella tabella dei match e un avviso sulla pagina del match. Il numero tra parentesi, ad esempio "1 : 500", confronta quanto è probabile che il DNA sia per la relazione registrata con quanto è probabile per la relazione più probabile.
+Se la corrispondenza è collocata nell'albero, Gramps Web verifica se il DNA condiviso è compatibile con la relazione registrata. Se il DNA è molto improbabile per quella relazione, nella tabella delle corrispondenze viene mostrata un'icona di avviso e nella pagina della corrispondenza viene visualizzato un avviso. Il numero tra parentesi, ad es. "1 : 500", confronta la probabilità del DNA per la relazione registrata con quella per la relazione più probabile.
 
-Un avviso è un motivo per esaminare più attentamente, non prova di un errore. Le cause comuni sono:
+Un avviso è un motivo per esaminare più attentamente la situazione, non una prova di errore. Le cause comuni sono:
 
-- un errore nell'albero, come un genitore sbagliato,
-- una paternità attribuita erroneamente, ad es. un'adozione sconosciuta o un padre biologico diverso,
-- dati di corrispondenza incompleti, ad esempio se solo i segmenti sopra una soglia alta sono stati copiati dal servizio di test,
-- relazioni attraverso più di una linea, ad es. persone correlate sia attraverso la madre che attraverso il padre ("collasso del pedigree"), che condividono più DNA del previsto.
+- un errore nell'albero, ad esempio un genitore errato;
+- una genitorialità attribuita erroneamente, ad esempio un'adozione sconosciuta o un padre biologico diverso;
+- dati delle corrispondenze incompleti, ad esempio se dal servizio di test sono stati copiati solo i segmenti al di sopra di una soglia elevata;
+- relazioni attraverso più di una linea, ad esempio persone imparentate sia tramite la madre sia tramite il padre ("collasso del pedigree"), che condividono più DNA del previsto.
 
-Le relazioni che non sono per nascita, come attraverso un'adozione, non vengono controllate.
+Le relazioni non biologiche, come quelle attraverso un'adozione, non vengono verificate.
 
-## Modifica di un match
+## Modifica di una corrispondenza
 
-Per modificare un match, apri la sua pagina e fai clic sul pulsante di modifica, oppure premi `e`. Nota che puoi cambiare i dati grezzi, ma non gli individui associati al match: devi eliminare il match e crearne uno nuovo se desideri cambiare gli individui.
+Per modificare una corrispondenza, apri la relativa pagina e fai clic sul pulsante di modifica oppure premi `e`. Tieni presente che puoi modificare i dati grezzi, ma non gli individui associati alla corrispondenza: se vuoi cambiare gli individui, devi eliminare la corrispondenza e crearne una nuova.
 
-## Match privati
+## Corrispondenze private
 
-Le finestre di dialogo per aggiungere e modificare un match hanno un interruttore **Privato**. Un match privato, inclusi i suoi segmenti, è nascosto agli utenti che non possono visualizzare i record privati. I match privati sono contrassegnati con un lucchetto per tutti gli altri. Vedi [Record privati](../privacy/) per ulteriori informazioni sulla privacy.
+Le finestre di dialogo per aggiungere e modificare una corrispondenza dispongono di un'opzione **Privata**. Una corrispondenza privata, inclusi i relativi segmenti, è nascosta agli utenti che non possono visualizzare i record privati. Le corrispondenze private sono contrassegnate da un lucchetto per tutti gli altri utenti. Consulta [Record privati](../privacy/) per maggiori informazioni sulla privacy.
 
-## Lavorare con i dati di corrispondenza in Gramps Desktop
+## Utilizzo dei dati delle corrispondenze in Gramps Desktop
 
-I dati di corrispondenza del DNA sono memorizzati come una nota nel database di Gramps. Il formato è compatibile con il 
-[DNA Segment Map Addon](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
-disponibile per Gramps Desktop. La sua pagina wiki contiene ulteriori dettagli su come ottenere i dati, come interpretarli e come inserire i dati in Gramps.
+I dati delle corrispondenze del DNA vengono memorizzati come nota nel database di Gramps. Il formato è compatibile con l'[estensione Mappa dei segmenti del DNA](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet) disponibile per Gramps Desktop. La relativa pagina wiki contiene maggiori dettagli su come ottenere i dati, come interpretarli e come inserirli in Gramps.
 
 :::note
-Gramps Web API v2.8.0 ha introdotto alcune modifiche per accettare un'ampia gamma di dati di corrispondenza del DNA grezzi, che non sono ancora disponibili nell'Addon di Gramps Desktop. L'Addon di Gramps Desktop sarà aggiornato in futuro per supportare gli stessi formati.
+Gramps Web API v2.8.0 ha introdotto alcune modifiche per accettare una gamma più ampia di dati grezzi delle corrispondenze del DNA, non ancora disponibile nell'estensione di Gramps Desktop. L'estensione di Gramps Desktop verrà aggiornata in futuro per supportare gli stessi formati.
 :::

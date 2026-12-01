@@ -1,9 +1,10 @@
 ---
-title: Gramps Web -järjestelmänvalvojan opas
+title: Gramps Webin ylläpitäjän opas
+description: 'Mitä puun omistajat voivat tehdä Gramps Web -käyttöliittymässä: luoda tilejä, tuoda tietoja, hallita käyttäjiä ja muuttaa asetuksia.'
 ---
 
-Olitpa sitten asentanut oman Gramps Web -instanssin tai rekisteröitynyt esiasennettuun, seuraava vaihe on täyttää ja hallita perhepuusi tietokantaa.
+Oletpa määrittänyt oman Gramps Web -instanssisi tai rekisteröitynyt valmiiksi asennettuun instanssiin, seuraava vaihe on sukupuutietokannan täyttäminen ja hallinta.
 
-Tässä osiossa keskitytään hallinnollisiin tehtäviin, joita suorittavat **puun omistajat**. Yleensä jokaisella perhepuutietokannalla on yksi puun omistaja (vaikka puun omistajana voit myös luoda muita puun omistaja -tilejä).
+Tässä osiossa keskitytään **puiden omistajien** suorittamiin hallintatehtäviin. Yleensä kullakin sukupuutietokannalla on yksi puun omistaja (puun omistajana voit kuitenkin myös luoda muita puun omistajien tilejä).
 
-Tämä osio käsittelee vain toimintoja, joita voidaan suorittaa verkkoliittymästä. Komentorivityökalujen tai palvelimen konfiguroinnin osalta katso edellinen osio [Asennus](../../install_setup/setup/).
+Tässä osiossa käsitellään vain toimintoja, jotka voidaan suorittaa verkkokäyttöliittymästä. Komentorivityökaluista tai palvelimen määrityksistä saat lisätietoja edellisestä osiosta [Asennus](../../install_setup/setup/).

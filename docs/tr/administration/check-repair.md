@@ -1,28 +1,29 @@
 ---
-title: Verileri Kontrol Et ve Doğrula
+title: Verileri denetleme ve doğrulama
+description: Aile ağacındaki veritabanı hatalarını ve tutarsız verileri Check and Repair ile Verify the Data araçlarını kullanarak bulma ve düzeltme.
 ---
 
-**Aile Ağacı İşleme** bölümü [Yönetim ayarları](../settings/) iki aracı içerir: biri veritabanındaki teknik problemleri kontrol eder, diğeri ise mantıksız verileri kontrol eder.
+[Administration settings](../settings/) içindeki **Family Tree Processing** bölümü, aile ağacını denetleyen iki araç içerir: biri veritabanındaki teknik sorunlar, diğeri ise tutarsız veriler içindir.
 
-## Veritabanını Kontrol Et ve Onar
+## Veritabanını denetleme ve onarma
 
-Bu araç, Gramps veritabanındaki iç tutarsızlıkları kontrol eder ve düzeltebildiklerini onarır – Gramps Masaüstü'ndeki [Veritabanını Kontrol Et ve Onar aracı](https://www.gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Check_and_Repair_Database) ile benzerlik gösterir.
+Bu araç, Gramps veritabanını dahili tutarsızlıklar açısından denetler ve düzeltebildiklerini düzeltir; Gramps Desktop'taki [Check and Repair Database tool](https://www.gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Check_and_Repair_Database) ile benzer şekilde çalışır.
 
-**Kontrol Et ve Onar** butonuna tıklayın ve ilerleme göstergesinin tamamlanmasını bekleyin. Sonuç butonun altında gösterilir:
+**Check and Repair** seçeneğine tıklayın ve ilerleme göstergesinin tamamlanmasını bekleyin. Sonuç, düğmenin altında gösterilir:
 
-- Eğer hata bulunmazsa, bir onay mesajı görüntülenir.
-- Eğer hatalar bulunursa, uygulanan düzeltmelerin özeti gösterilir.
+- Hiçbir hata bulunmazsa bir onay mesajı görüntülenir.
+- Hatalar bulunursa uygulanan düzeltmelerin özeti gösterilir.
 
-Bu aracı, veritabanı tutarsızlıklarından kaynaklanabilecek beklenmedik hatalar veya davranışlarla karşılaşırsanız çalıştırın; örneğin, nesneler arasında eksik ilişkiler gibi.
+Nesneler arasındaki ilişkilerin eksik olması gibi veritabanı tutarsızlıklarından kaynaklanabilecek beklenmeyen hatalar veya davranışlarla karşılaşırsanız bu aracı çalıştırın.
 
-## Verileri Doğrula
+## Verileri doğrulama
 
-[Veritabanını Kontrol Et ve Onar](#check-and-repair-database) *teknik* tutarsızlıkları ararken, bu araç *mantıksız* verileri arar – Gramps Masaüstü'ndeki [Verileri Doğrula aracı](https://gramps-project.org/wiki/index.php/Gramps_5.0_Wiki_Manual_-_Tools#Verify_the_Data) ile benzerlik gösterir. İmkansız olmayan ancak ikinci bir bakış açısını gerektirecek kadar olası olmayan durumları raporlar; örneğin, 12 yaşında bir anne veya 130 yaşında yaşayan bir kişi.
+[Check and Repair Database](#check-and-repair-database) *teknik* tutarsızlıkları ararken bu araç, Gramps Desktop'taki [Verify the Data tool](https://gramps-project.org/wiki/index.php/Gramps_5.0_Wiki_Manual_-_Tools#Verify_the_Data) ile benzer şekilde *tutarsız* verileri arar. Bir annenin 12 yaşında olması veya 130 yıl yaşamış bir kişinin bulunması gibi imkânsız olmayan, ancak ikinci kez incelenmeye değer ölçüde olasılık dışı durumları bildirir.
 
-**Seçenekler** altında, testlerin kullandığı eşikleri ayarlayabilirsiniz – maksimum yaş, evlenmek veya çocuk sahibi olmak için minimum ve maksimum yaş, maksimum çocuk sayısı vb. – ayrıca eksik veya belirsiz tarihleri tahmin edip etmeyeceğinizi ve 31 Şubat gibi geçersiz tarihleri rapor edip etmeyeceğinizi de ayarlayabilirsiniz. Değiştirdiğiniz seçenekler, bir sonraki çalıştırma için tarayıcınızda hatırlanır; **Sıfırla** varsayılan ayarları geri getirir.
+**Options** altında testlerin kullandığı eşikleri (en yüksek yaş, evlenmek veya çocuk sahibi olmak için minimum ve maksimum yaş, en yüksek çocuk sayısı vb.) ve eksik veya kesin olmayan tarihlerin tahmin edilip edilmeyeceğini ya da 31 Şubat gibi geçersiz tarihlerin raporlanıp raporlanmayacağını ayarlayabilirsiniz. Değiştirdiğiniz seçenekler bir sonraki çalıştırma için tarayıcınızda saklanır; **Reset** varsayılan ayarları geri yükler.
 
-Başlamak için **Verileri Doğrula** butonuna tıklayın. Kontrol, arka planda bir görev olarak çalışır ve bulgular daha sonra **Veri Doğrulama Sonuçları** altında listelenir. Bu araç tarafından hiçbir şey değiştirilmez: sadece bulduğu şeyleri rapor eder.
+Başlatmak için **Verify the Data** seçeneğine tıklayın. Denetim bir arka plan görevi olarak çalışır ve bulgular daha sonra **Data Verification Results** altında listelenir. Bu araç hiçbir şeyi değiştirmez; yalnızca bulduğu durumları bildirir.
 
 :::note
-Bir bulgu, bir hatanın kanıtı değildir. Uzun yaşamlar ve büyük yaş farkları meydana gelebilir, bu nedenle sonuçları düzeltilecek şeyler listesi yerine kontrol edilecek şeyler listesi olarak değerlendirin.
+Bir bulgu, bir hatanın kanıtı değildir. Uzun yaşamlar ve büyük yaş farkları gerçekten meydana gelebilir; bu nedenle sonuçları düzeltilecek şeylerin listesi olarak değil, denetlenecek şeylerin listesi olarak değerlendirin.
 :::

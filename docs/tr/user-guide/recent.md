@@ -1,11 +1,12 @@
 ---
 title: Son Görüntülenen Nesneler
+description: Gramps Web'in Geçmiş sayfasıyla son görüntülenen nesnelere nasıl dönüleceği.
 ---
 
-**Geçmiş** yan menüsünde, Gramps Web'de açtığınız son nesneleri listeleyen Son Görüntülenen Nesneler sayfasını açar; en son görüntülenenler en üstte yer alır. En fazla 20 nesne hatırlanır.
+Kenar çubuğundaki **Geçmiş**, Gramps Web'de açtığınız son nesneleri listeleyen Son Görüntülenen Nesneler sayfasını açar. En son görüntülenen nesne en üstte olacak şekilde en fazla 20 nesne hatırlanır.
 
-Bu, oturumunuzda daha önce baktığınız bir kişi, aile veya başka bir nesneye hızlıca geri dönmek için faydalıdır; tekrar aramak zorunda kalmazsınız.
+Bu özellik, oturumunuz sırasında daha önce incelediğiniz bir kişiye, aileye veya başka bir nesneye yeniden arama yapmanıza gerek kalmadan hızlıca dönmenizi sağlar.
 
-O nesneye geri dönmek için herhangi bir girişe tıklayın. Listeyi sıfırlamak için **Tümünü Temizle** butonunu kullanın.
+O nesneye dönmek için herhangi bir girdiye tıklayın. Listeyi sıfırlamak için **Tümünü Temizle** düğmesini kullanın.
 
-Geçmiş, tarayıcının yerel depolamasında saklanır – bu, mevcut cihaz ve tarayıcıya özeldir ve diğer kullanıcılarla paylaşılmaz.
+Geçmiş, tarayıcının yerel depolama alanında saklanır; yalnızca mevcut cihaz ve tarayıcıya özeldir ve diğer kullanıcılarla paylaşılmaz.

@@ -1,30 +1,31 @@
 ---
-title: Ağaç sahibi için bir hesap oluşturun
+title: Ağaç sahibi için hesap oluşturma
+description: Tek ağaçlı ve çok ağaçlı kurulumlarda yeni bir Gramps Web örneğinin ilk yöneticisi veya ağaç sahibi hesabının nasıl oluşturulacağı.
 ---
 
-Gramps Web'i kullanmaya başlamadan önce, ağaç sahibi için bir hesap oluşturmanız gerekir. Belirli bir ağaç için kullanıcı hesabı yoksa, bir hesap oluşturmak için bir form gösterilecektir. Form, sunucunun tek ağaç veya çoklu ağaç için yapılandırılmasına bağlıdır.
+Gramps Web'i kullanmaya başlamadan önce ağaç sahibi için bir hesap oluşturmanız gerekir. Belirli bir ağaç için kullanıcı hesabı yoksa hesap oluşturmanız için bir form görüntülenir. Form, sunucu kurulumunun tek ağaçlı veya birden çok ağaçlı olmasına bağlı olarak değişir.
 
-## Tek ağaç yapılandırması: yönetici hesabı oluşturun
+## Tek ağaçlı kurulum: yönetici hesabı oluşturma
 
-Tek ağaç yapılandırmasına sahip bir sunucuda, henüz hiçbir kullanıcı hesabı yoksa, Gramps Web'i açmak bir yönetici hesabı oluşturmak için bir form gösterir. Yönetici kullanıcı, (tek) ağacın sahibi ve kurulumun yöneticisi olacaktır. Form ayrıca e-posta bildirimleri için gerekli e-posta yapılandırmasını ayarlamaya da olanak tanır (örneğin, bir kullanıcı parolasını sıfırlama). E-posta yapılandırması, sunucuda bir yapılandırma dosyası veya ortam değişkenleri aracılığıyla zaten eklenmişse, formun bu kısmı boş bırakılabilir.
+Tek ağaçlı kuruluma sahip bir sunucuda, henüz kullanıcı hesabı yoksa Gramps Web'i açtığınızda yönetici hesabı oluşturma formu görüntülenir. Yönetici kullanıcı, hem (tek) ağacın sahibi hem de kurulumun yöneticisi olur. Form ayrıca e-posta bildirimleri (ör. kullanıcı parolasını sıfırlama) için gereken e-posta yapılandırmasını ayarlamanıza olanak tanır. E-posta yapılandırması sunucuda bir yapılandırma dosyası veya ortam değişkenleri aracılığıyla zaten eklenmişse formun bu bölümü boş bırakılabilir.
 
 Parola iki kez girilmelidir; form yalnızca her iki giriş eşleştiğinde gönderilebilir.
 
-Örnek zaten yapılandırılmışsa, formun adresini açmak, mevcut bir hesapla giriş yapmanızı isteyen bir mesaj gösterir.
+Örnek zaten kurulmuşsa formun adresini açtığınızda bunun yerine mevcut bir hesapla giriş yapmanızı isteyen bir mesaj görüntülenir.
 
-## Çoklu ağaç yapılandırması: yönetici hesabı oluşturun
+## Çok ağaçlı kurulum: yönetici hesabı oluşturma
 
-Çoklu ağaç yapılandırmasında, eğer *herhangi bir ağaçta* kullanıcı yoksa, yani sunucu yeni oluşturulmuşsa, yönetici hesabı oluşturmak için aynı form gösterilecektir.
+Çok ağaçlı bir kurulumda, *herhangi bir ağaçta* hiç kullanıcı yoksa, yani sunucu yeni oluşturulduğunda, yönetici hesabı oluşturma formu görüntülenir.
 
-## Çoklu ağaç yapılandırması: ağaç sahibi hesabı oluşturun
+## Çok ağaçlı kurulum: ağaç sahibi hesabı oluşturma
 
-Çoklu ağaç yapılandırmasında, her kullanıcı tek bir ağaç ile ilişkilidir. Diğer ağaçlarda kullanıcılar mevcut olsa bile, eğer *bu ağaç için* henüz bir sahibi yoksa, web arayüzünde bir ağaç sahibi oluşturulabilir.
+Çok ağaçlı bir kurulumda her kullanıcı tek bir ağaca bağlıdır. Başka ağaçlarda kullanıcılar zaten mevcut olsa bile, *bu ağaç için* henüz sahibi yoksa web arayüzünde bir ağaç sahibi oluşturulabilir.
 
-Ancak, ağaç sahibi oluşturma formu, tüm ağaçlar için aynı olan Gramps Web ana sayfasında otomatik olarak gösterilmeyecektir. Bunun yerine, `https://my-gramps-instance/firstrun/my-tree-id` adresinden erişilebilir; burada `https://my-gramps-instance`, Gramps Web kurulumunuzun temel adresi ve `my-tree-id` ağaç ID'nizdir.
+Ancak sahibi oluşturma formu, tüm ağaçlar için aynı olan Gramps Web ana sayfasında otomatik olarak görüntülenmez. Bunun yerine forma `https://my-gramps-instance/firstrun/my-tree-id` adresinden ulaşılabilir; burada `https://my-gramps-instance`, Gramps Web kurulumunuzun temel adresi, `my-tree-id` ise ağacınızın kimliğidir.
 
-Bir site yöneticisinin yeni bir ağaç oluşturmak için olası bir iş akışı şunlardır:
+Bir site yöneticisinin yeni bir ağaç oluşturması için olası bir iş akışı şöyledir:
 
-- REST API aracılığıyla bir ağaç oluşturun ve yeni ağacın ID'sini alın
-- İlgili ağaç ID'si ile ağaç sahibi oluşturma formunun bağlantısını potansiyel ağaç sahibi ile paylaşın
+- REST API aracılığıyla bir ağaç oluşturup yeni ağacın ağaç kimliğini alma
+- Uygun ağaç kimliğini içeren sahibi oluşturma formunun bağlantısını ilgili ağaç sahibine paylaşma
 
-Ağaç sahibi oluşturma formu, yukarıda açıklanan yönetici oluşturma formuna benzer, tek farkı e-posta yapılandırmasını değiştirmeye izin vermemesidir (bu yalnızca yöneticiler için mümkündür).
+Ağaç sahibi oluşturma formu, yukarıda açıklanan yönetici oluşturma formuna benzer; ancak yalnızca yöneticilerin değiştirmesine izin verilen e-posta yapılandırmasının değiştirilmesine izin vermez.

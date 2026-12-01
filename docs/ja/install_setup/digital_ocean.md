@@ -1,49 +1,50 @@
 ---
 title: Gramps Web DigitalOcean 1-Click App
+description: DigitalOcean 1-Click Appを使用してセルフホスト型Gramps Webインスタンスをデプロイする方法です。
 ---
 
-[Gramps Web を自分でセットアップする](../deployment/)代わりに、[Gramps Web DigitalOcean 1-Click App](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy)も使用できます。Digital Ocean は Gramps Web のデモ版をホストしています。
+[Gramps Webを自分でセットアップする](../deployment/)代わりに、[Gramps Web DigitalOcean 1-Click App](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy)を使用することもできます。DigitalOceanはGramps Webのデモ版をホストしています。
 
-<a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="DigitalOcean Referral Badge" /></a>
+<a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="DigitalOcean紹介バッジ" /></a>
 
-セットアップ手順の一環として、DigitalOcean のアカウントを作成し、使用する「droplet」（仮想マシン）の有料プランを選択する必要があります。
+セットアップ手順の一環として、DigitalOceanのアカウントを作成し、使用する「droplet」（仮想マシン）の有料プランを選択する必要があります。
 
-これは、現在のところ、自分のハードウェアを使用せずに、SSL で保護された独自のセルフホスト型 Gramps Web インスタンスをデプロイする最も簡単な方法と言えるでしょう。
+これは現在、自分のハードウェアを使用せずに、SSLで保護された独自のセルフホスト型Gramps Webインスタンスをデプロイする最も簡単な方法と言えるでしょう。
 
 :::note
-DigitalOcean のホスティングサービスに対して料金を支払う必要があることに注意してください。Gramps オープンソースプロジェクトでは、有料サポートを提供していません。
+DigitalOceanのホスティングサービスに料金を支払う必要があることに注意してください。Grampsオープンソースプロジェクトでは、有料サポートを提供していません。
 :::
 
-## 手順 1: DigitalOcean アカウントを作成する
+## 手順1：DigitalOceanアカウントを作成する
 
-まだアカウントをお持ちでない場合は、[DigitalOcean](https://www.digitalocean.com/) でアカウントを作成してください。
+まだアカウントをお持ちでない場合は、[DigitalOcean](https://www.digitalocean.com/)でアカウントを作成してください。
 
-## 手順 2: droplet を作成する
+## 手順2：dropletを作成する
 
-- [Gramps Web 1-Click App](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy) に移動し、「Create Gramps Web Droplet」をクリックしてください。
-- RAM が 2 GB 以上のプランを選択してください。
-- droplet の認証を設定してください。
-- 「Create Droplet」をクリックしてください。
+- [Gramps Web 1-Click App](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy)に移動し、「Create Gramps Web Droplet」をクリックしてください。
+- RAMが少なくとも2 GBあるプランを選択してください。
+- dropletの認証を設定してください
+- 「Create Droplet」をクリックしてください
 
-## 手順 3: ドメイン名を設定する
+## 手順3：ドメイン名を設定する
 
-ドメイン名（またはサブドメイン）が必要です。ドメインを所有している場合は、そのドメインを droplet の IP アドレスに向けてください。それ以外の場合は、[DuckDNS](https://www.duckdns.org/) などの無料サービスを使用できます。
+ドメイン名（またはサブドメイン）が必要です。ドメインを所有している場合は、dropletのIPアドレスを指すように設定してください。それ以外の場合は、[DuckDNS](https://www.duckdns.org/)などの無料サービスを使用できます。
 
-## 手順 4: droplet にログインする
+## 手順4：dropletにログインする
 
-droplet に SSH 接続してください。「Welcome to the Gramps Web DigitalOcean 1-click app setup!」というメッセージが表示されるはずです。表示されない場合は、数分待ってからもう一度試してください（インストールがまだ完了していない可能性があります）。
+dropletにSSH接続してください。「Welcome to the Gramps Web DigitalOcean 1-click app setup!」というメッセージが表示されるはずです。表示されない場合は、数分待ってから再度お試しください（インストールがまだ完了していない可能性があります）。
 
-セットアップスクリプトで、ドメイン名（例: `mygrampswebinstance.duckdns.org`）とメールアドレス（Let's Encrypt 証明書に必要です）の入力を求められます。必要に応じて、パスワードのリセットなど、Gramps Web がメール送信に使用する SMTP 設定の入力も求められます。これを省略するには、SMTP ホストを空のままにしてください。
+セットアップスクリプトによって、ドメイン名（例：`mygrampswebinstance.duckdns.org`）とメールアドレス（Let's Encrypt証明書に必要）の入力を求められます。必要に応じて、パスワードのリセットなど、Gramps Webがメール送信に使用するSMTP設定も入力できます。これを省略する場合は、SMTPホストを空のままにしてください。
 
-完了したら、バックグラウンドでセットアップが完了するまで待ってください。
+これが完了したら、バックグラウンドでセットアップが完了するまで待ってください
 
-## 手順 5: Gramps Web を起動する
+## 手順5：Gramps Webを起動する
 
-これで、Gramps Web インスタンスが有効な SSL 証明書とともにドメインのルートでアクセス可能になり、初回実行アシスタントが表示されるはずです。
+これで、ドメインのルートからGramps Webインスタンスにアクセスできるようになっているはずです。有効なSSL証明書が設定され、初回実行アシスタントが表示されます。
 
 ## 後から設定を変更する
 
-セットアップスクリプトは、ベース URL とメール設定を、`GRAMPSWEB_` をプレフィックスとする[設定オプション](../configuration/)としてファイル `/root/letsencrypt.env` に保存します。例:
+セットアップスクリプトは、ベースURLとメール設定を、`GRAMPSWEB_`を接頭辞とする[設定オプション](../configuration/)としてファイル`/root/letsencrypt.env`に保存します。例：
 
 ```
 GRAMPSWEB_EMAIL_HOST=smtp.example.com
@@ -51,7 +52,7 @@ GRAMPSWEB_EMAIL_PORT=587
 GRAMPSWEB_EMAIL_USE_STARTTLS=true
 ```
 
-設定を追加または変更するには、droplet 上でこのファイルを編集し、次のコマンドで変更を適用してください。
+設定を追加または変更するには、droplet上でこのファイルを編集し、次のコマンドで変更を適用してください。
 
 ```bash
 cd /opt/grampsweb && docker compose up -d

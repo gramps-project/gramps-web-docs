@@ -1,25 +1,26 @@
 ---
-title: Signets
+title: Favoris
+description: Comment ajouter aux favoris des personnes, des familles, des lieux et d’autres objets dans Gramps Web pour y accéder rapidement.
 ---
 
-Les signets vous permettent d'enregistrer des liens vers des objets fréquemment visités (personnes, familles, lieux, sources, etc.) pour un accès rapide.
+Les favoris vous permettent d’enregistrer des liens vers des objets fréquemment consultés (personnes, familles, lieux, sources, etc.) afin d’y accéder rapidement.
 
-## Ajout et suppression de signets
+## Ajouter et supprimer des favoris
 
-Chaque page de détail d'objet a une icône de signet (contour de signet) dans la barre d'outils supérieure. Cliquez dessus pour ajouter le signet à l'objet – l'icône devient un signet rempli. Cliquez à nouveau pour supprimer le signet.
+Chaque page de détails d’un objet comporte une icône de favori (contour de signet) dans la barre d’outils supérieure. Cliquez dessus pour ajouter l’objet aux favoris : l’icône devient un signet plein. Cliquez à nouveau dessus pour supprimer le favori.
 
-## Affichage des signets
+## Afficher les favoris
 
-La page **Signets** est accessible depuis la barre latérale et liste tous vos objets enregistrés en signet. Cliquez sur n'importe quelle entrée pour naviguer vers la page de détail de cet objet.
+La page **Favoris** est accessible depuis la barre latérale et répertorie tous les objets que vous avez ajoutés aux favoris. Cliquez sur une entrée pour accéder à la page de détails de l’objet correspondant.
 
-## Cas d'utilisation
+## Cas d’utilisation
 
-Un cas d'utilisation typique est de mettre en signet la personne ou la famille que vous recherchez actuellement afin de pouvoir y revenir rapidement sans avoir à chercher. Vous pouvez également mettre en signet des sources ou des lieux clés que vous consultez souvent.
+Vous pouvez notamment ajouter aux favoris la personne ou la famille que vous êtes en train de rechercher, afin d’y revenir rapidement sans effectuer de recherche. Vous pouvez également ajouter aux favoris les sources ou les lieux auxquels vous vous référez souvent.
 
 ## Stockage
 
-Les signets sont stockés dans le stockage local du navigateur, limités à l'arbre actuel. Ils sont spécifiques à l'appareil et au navigateur que vous utilisez et ne sont pas synchronisés entre les appareils ni partagés avec d'autres utilisateurs.
+Les favoris sont stockés dans le stockage local du navigateur et associés à l’arbre actuel. Ils sont spécifiques à l’appareil et au navigateur que vous utilisez, et ne sont pas synchronisés entre les appareils ni partagés avec d’autres utilisateurs.
 
 :::note
-Les signets de Gramps Web sont indépendants des signets dans Gramps Desktop. Ils ne sont pas stockés dans la base de données de Gramps et n'apparaîtront pas dans Gramps Desktop, et vice versa.
+Les favoris de Gramps Web sont indépendants des favoris de Gramps Desktop. Ils ne sont pas stockés dans la base de données Gramps et n’apparaîtront pas dans Gramps Desktop, et inversement.
 :::

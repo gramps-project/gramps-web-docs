@@ -1,21 +1,22 @@
 ---
-title: Browser dei Cromosomi
+title: Browser dei cromosomi
+description: Come visualizzare i segmenti di DNA che una persona condivide con le proprie corrispondenze nel browser dei cromosomi di Gramps Web.
 ---
 
-Il browser dei cromosomi è uno strumento per visualizzare i corrispondenti del DNA di una persona. Mostra i segmenti di DNA condivisi con altre persone nell'albero come barre colorate sui cromosomi.
+Il browser dei cromosomi è uno strumento per visualizzare le corrispondenze del DNA di una persona. Mostra i segmenti di DNA condivisi con altre persone dell'albero come barre colorate sui cromosomi.
 
-Puoi trovarlo sotto la scheda “Browser dei Cromosomi” nella vista DNA.
+Puoi trovarlo nella scheda &ldquo;Browser dei cromosomi&rdquo; della vista DNA.
 
-Per ciascun cromosoma, la barra superiore (azzurra chiaro) rappresenta la copia ereditata dal padre, la barra inferiore (rossa chiaro) quella ereditata dalla madre. I segmenti condivisi sono mostrati come barre colorate sopra di queste. I segmenti il cui lato (paterno o materno) non è noto sono mostrati in una traccia separata tra i due. Dove i segmenti di diversi corrispondenti si sovrappongono, vengono disegnati in corsie separate e più sottili, in modo che ogni segmento rimanga visibile.
+Per ogni cromosoma, la barra superiore (azzurro chiaro) rappresenta la copia ereditata dal padre, mentre quella inferiore (rosso chiaro) rappresenta la copia ereditata dalla madre. I segmenti condivisi vengono mostrati come barre colorate sovrapposte a queste. I segmenti il cui lato (paterno o materno) non è noto vengono mostrati in una traccia separata tra le due. Quando i segmenti di più corrispondenze si sovrappongono, vengono disegnati in corsie separate e più sottili, in modo che ogni segmento rimanga visibile.
 
-Cliccando sul nome di un corrispondente nella legenda, vengono mostrati solo i segmenti condivisi di questa persona.
+Facendo clic sul nome di una corrispondenza nella legenda, vengono mostrati solo i segmenti condivisi con questa persona.
 
 ## Raggruppamento per antenati comuni
 
-Sopra la legenda, puoi passare tra la colorazione dei segmenti per **Corrispondenti** e per **Antenati comuni**. Con gli antenati comuni, i corrispondenti che discendono dagli stessi antenati comuni più recenti con la persona selezionata condividono un colore e una riga nella legenda. Questo mostra a colpo d'occhio quali parti dei cromosomi sono state ereditate da quale coppia ancestrale – un segmento di un altro corrispondente che si sovrappone a quelli di un gruppo sullo stesso lato proviene probabilmente dagli stessi antenati, il che aiuta a collocare un nuovo corrispondente sconosciuto.
+Sopra la legenda puoi scegliere se colorare i segmenti in base alle **Corrispondenze** o agli **Antenati comuni**. Con gli antenati comuni, le corrispondenze che discendono dagli stessi antenati comuni più recenti della persona selezionata condividono un colore e una riga nella legenda. Questo mostra a colpo d'occhio quali parti dei cromosomi sono state ereditate da quale coppia ancestrale: un segmento di un'altra corrispondenza che si sovrappone a quelli di un gruppo sullo stesso lato probabilmente proviene dagli stessi antenati, aiutandoti a collocare una nuova corrispondenza sconosciuta.
 
-I gruppi sono ordinati per la relazione più stretta prima. I corrispondenti senza antenati comuni noti sono raggruppati sotto "Sconosciuto". Un corrispondente che è imparentato attraverso più linee è raggruppato per la più vicina.
+I gruppi sono ordinati iniziando dalla relazione più stretta. Le corrispondenze senza antenati comuni noti sono raggruppate sotto "Sconosciuto". Una corrispondenza che è imparentata attraverso più linee viene raggruppata in base a quella più vicina.
 
 ## Salvataggio del grafico
 
-Per salvare il grafico, clicca sul pulsante di download accanto al selettore di persone. Viene scaricato un file SVG con uno sfondo bianco e la legenda, inclusi i centimorgani totali condivisi di ciascun corrispondente. Se un corrispondente o un gruppo è selezionato nella legenda, solo quello è incluso.
+Per salvare il grafico, fai clic sul pulsante di download accanto al selettore della persona. Viene scaricato un file SVG con sfondo bianco e la legenda, inclusi i centimorgan condivisi totali di ogni corrispondenza. Se nella legenda è selezionata una corrispondenza o un gruppo, viene incluso solo quello.

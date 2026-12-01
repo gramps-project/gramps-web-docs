@@ -1,37 +1,39 @@
 ---
 title: Tunnisteet
+description: Kuinka luot tunnisteita Gramps Webissä, käytät niitä henkilöihin ja muihin kohteisiin sekä suodatat niiden perusteella.
 ---
 
-Tunnisteet ovat etikettejä, joita voidaan soveltaa mihin tahansa objektiin Gramps-tietokannassa – ihmisiin, perheisiin, tapahtumiin, paikkoihin, lähteisiin, viittauksiin, arkistoihin, muistiinpanoihin ja mediaan. Ne ovat hyödyllisiä objektien ryhmittelyssä ja suodattamisessa. Tunnisteet tallennetaan Gramps-perhesuhteiden tietokantaan ja ne ovat kaikkien käyttäjien käytettävissä; ne ovat myös täysin yhteensopivia Gramps Desktopissa luotujen tunnisteiden kanssa.
+Tunnisteet ovat nimikkeitä, joita voidaan käyttää mihin tahansa Gramps-tietokannan kohteeseen – henkilöihin, perheisiin, tapahtumiin, paikkoihin, lähteisiin, viitteisiin, arkistoihin, muistiinpanoihin ja mediaan. Ne ovat hyödyllisiä kohteiden ryhmittelyssä ja suodattamisessa. Tunnisteet tallennetaan Gramps-sukutietokantaan, ja ne ovat kaikkien käyttäjien yhteisiä. Ne ovat myös täysin yhteensopivia Gramps Desktopissa luotujen tunnisteiden kanssa.
+
 
 ## Tunnisteiden hallinta
 
-Tunnisteita hallitaan **Tunnisteet**-osiossa [Hallintasetuksissa](../../administration/settings/#tags), joka on saatavilla vain omistaja- tai ylläpitäjäroolissa oleville käyttäjille. Se näyttää kaikki olemassa olevat tunnisteet ja mahdollistaa:
+Tunnisteita hallitaan [Hallinta-asetusten](../../administration/settings/#tags) **Tunnisteet**-osiossa, joka on käytettävissä vain käyttäjille, joilla on omistajan tai ylläpitäjän rooli. Osiossa näkyvät kaikki olemassa olevat tunnisteet, ja voit:
 
-- **Luo** uusi tunniste **Uusi tunniste** -painikkeella
-- **Nimeä** tunniste uudelleen muokkaus (kynä) kuvaketta käyttäen
-- **Vaihda tunnisteen väri** värivalitsimella
-- **Poista** tunniste poistoikonia käyttäen
+- **Luoda** uuden tunnisteen **Uusi tunniste** -painikkeella
+- **Nimetä** tunnisteen uudelleen muokkauskuvakkeella (kynä)
+- **Vaihtaa tunnisteen väriä** värivalitsimella
+- **Poistaa** tunnisteen poistokuvakkeella
 
 :::note
-Tunnisteen poistaminen poistaa sen kaikista objekteista, joihin se oli sovellettu.
+Tunnisteen poistaminen poistaa sen kaikista kohteista, joihin sitä on käytetty.
 :::
 
-## Tunnisteiden soveltaminen objekteihin
+## Tunnisteiden käyttäminen kohteissa
 
-Tunnisteita voidaan soveltaa tai poistaa objektista sen yksityiskohtasivulla muokkaustilassa. Jos haluat merkitä useita objekteja kerralla, valitse ne luettelosta ja käytä **Lisää tunniste** tai **Poista tunniste** -toimintoa, katso [Luettelot](../lists/#tags-and-privacy).
+Voit lisätä tunnisteita kohteeseen tai poistaa niitä kohteesta sen tietosivulla muokkaustilassa. Jos haluat merkitä useita kohteita kerralla, valitse ne luettelosta ja käytä **Lisää tunniste**- tai **Poista tunniste** -toimintoa. Katso [Luettelot](../lists/#tags-and-privacy).
 
-Tunnisteet näkyvät luetteloiden **Tunnisteet**-sarakkeessa sekä hakutuloksissa, kirjanmerkeissä ja historiassa. Jos luettelo ei näytä saraketta, ota se käyttöön sarakevalitsimessa.
+Tunnisteet näkyvät luetteloiden **Tunnisteet**-sarakkeessa sekä hakutuloksissa, kirjanmerkeissä ja historiassa. Jos luettelossa ei näy saraketta, ota se käyttöön sarakevalitsimessa.
 
-## Suodattaminen tunnisteen mukaan
+## Suodattaminen tunnisteen perusteella
 
-Kaikilla [objektin luettelon sivuilla](../lists/) (Ihmiset, Perheet, Tapahtumat, Paikat, Lähteet, Viittaukset, Arkistot, Muistiinpanot, Media) on tunnistesuodatin. Käytä sitä näyttämään vain ne objektit, joihin on sovellettu tiettyä tunnistetta.
+Kaikilla [kohteiden luettelosivuilla](../lists/) (Henkilöt, Perheet, Tapahtumat, Paikat, Lähteet, Viitteet, Arkistot, Muistiinpanot, Media) on tunnistesuodatin. Sen avulla voit näyttää vain kohteet, joihin on lisätty tietty tunniste.
 
-## Erityiset tunnisteet
+## Erityistunnisteet
 
-Kaksi tunnistetta on erityistä merkitystä Gramps Webissä:
+Kahdella tunnisteella on Gramps Webissä erityinen merkitys:
 
-- **`Blog`** – mikä tahansa lähde, johon on merkitty `Blog`, käsitellään blogikirjoituksena ja se näkyy [Blogi](../blog/) -näkymässä
-- **`ToDo`** – mikä tahansa muistiinpano, johon on merkitty `ToDo`, käsitellään tutkimustehtävänä ja se näkyy [Tehtävät](../tasks/) -näkymässä
+- **`Blog`** – mitä tahansa `Blog`-tunnisteella merkittyä lähdettä käsitellään blogikirjoituksena, ja se näkyy [Blogi](../blog/) -näkymässä
+- **`ToDo`** – mitä tahansa `ToDo`-tunnisteella merkittyä muistiinpanoa käsitellään tutkimustehtävänä, ja se näkyy [Tehtävät](../tasks/) -näkymässä
 
-Nämä tunnisteet luodaan automaattisesti, kun käytät ensimmäistä kertaa Blogi- tai Tehtävät-ominaisuuksia. Niiden nimeäminen uudelleen tai poistaminen rikkoo vastaavaa ominaisuutta.
+Nämä tunnisteet luodaan automaattisesti, kun käytät Blogi- tai Tehtävät-toimintoja ensimmäisen kerran. Niiden uudelleennimeäminen tai poistaminen rikkoo vastaavan toiminnon.

@@ -1,44 +1,45 @@
 ---
-title: Viedä data
+title: Tietojen vienti
+description: Kuinka viet sukupuun Gramps Webistä Gramps XML-, GEDCOM- tai muissa muodoissa ja lataat kaikki mediatiedostot.
 ---
 
-Vientisivulla voit ladata sukupuu-dataa eri muodoissa sekä arkiston kaikista mediatiedostoista.
+Vienti-sivulla voit ladata sukupuun tiedot eri muodoissa sekä kaikkien mediatiedostojen arkiston.
 
-## Vie sukupuu Gramps XML -muodossa
+## Sukupuun vienti Gramps XML -muodossa
 
-Saadaksesi kopion sukupuu-datasta, avaa Vientisivu Gramps Webissä ja valitse Gramps XML -muoto. Napsauta **Generoi** luodaksesi tiedoston ja **Lataa** kun se on valmis. Suuren puun kohdalla tiedoston luominen voi kestää jonkin aikaa; voit jättää sivun sillä välin ja ladata tiedoston myöhemmin sen ilmoituksesta [ilmoitukset](../../user-guide/notifications/).
+Saat kopion sukupuun tiedoista avaamalla Gramps Webin Vienti-sivun ja valitsemalla Gramps XML -muodon. Luo tiedosto napsauttamalla **Luo** ja lataa se, kun se on valmis, napsauttamalla **Lataa**. Suuren puun tapauksessa tiedoston luominen voi kestää jonkin aikaa. Voit poistua sivulta siksi aikaa ja ladata tiedoston myöhemmin sen kohdasta [ilmoitukset](../../user-guide/notifications/).
 
-Huomaa, että jos Gramps Web -käyttäjälläsi ei ole lupaa nähdä yksityisiä tietoja, vienti ei sisällä mitään yksityisiä tietoja.
+Huomaa, että jos Gramps Web -käyttäjälläsi ei ole oikeutta tarkastella yksityisiä tietueita, vienti ei sisällä yksityisiä tietueita.
 
 ## Varmuuskopioi sukupuusi
 
-Sukupuun täydellisiä varmuuskopioita – mukaan lukien sen asetukset ja käyttäjät – katso [Varmuuskopioi ja palauta](../backups/). Gramps XML -vienti voi toimia vain sukupuu-datan varmuuskopiona ja se voidaan palauttaa [Palauta varmuuskopiosta](../backups/#restore-from-backup) -toiminnon kautta.
+Jos haluat varmuuskopioida puun kokonaan – mukaan lukien sen asetukset ja käyttäjät – katso [Varmuuskopiointi ja palautus](../backups/). Gramps XML -vienti voi toimia vain sukupuun tietojen varmuuskopiona, ja sen voi palauttaa [Palauta varmuuskopiosta](../backups/#restore-from-backup) -toiminnolla.
 
 ## Jaa sukupuusi muiden sukututkimusohjelmien käyttäjien kanssa
 
-Kun sukututkimustietojen jakaminen Gramps XML -muodossa ei ole vaihtoehto, voit myös viedä GEDCOM-tiedoston. Huomaa, että tämä ei sovellu Gramps Web -puusi varmuuskopioksi.
+Kun sukututkimustietojen jakaminen Gramps XML -muodossa ei ole mahdollista, voit myös viedä GEDCOM-tiedoston. Huomaa, että se ei sovellu Gramps Web -puusi varmuuskopioksi.
 
-## Varmuuskopioi mediakansiosi
+## Varmuuskopioi mediatiedostosi
 
-Varmuuskopioidaksesi mediakansiosi voit luoda ja ladata ZIP-arkiston kaikista mediakansioista Vientisivulla.
+Voit varmuuskopioida mediatiedostosi luomalla ja lataamalla kaikkien mediatiedostojen ZIP-arkiston Vienti-sivulla.
 
-Huomaa, että erityisesti suurten puiden kohdalla tämä voi olla kallis operaatio palvelimelle ja se tulisi tehdä vain, jos se on ehdottoman välttämätöntä. Tästä syystä luotavien mediakansioiden määrä on rajoitettu (oletuksena yksi tunnissa). Jos saavutat rajan, virheilmoitus näyttää sen.
+Huomaa, että tämä voi etenkin suurten puiden kohdalla kuormittaa palvelinta paljon, ja se tulisi tehdä vain, jos se on ehdottoman välttämätöntä. Tästä syystä luotavien media-arkistojen määrää on rajoitettu (oletuksena yhteen tunnissa). Jos saavutat rajan, virheilmoitus kertoo siitä.
 
-Parempi vaihtoehto varmuuskopioida mediakansiosi säännöllisesti on käyttää [Gramps Web Sync -lisäosaa](../sync/) (joka itsessään ei ole varmuuskopioratkaisu) ja luoda inkrementaalisia varmuuskopioita paikalliselle tietokoneellesi.
+Parempi tapa varmuuskopioida mediatiedostosi säännöllisesti on käyttää [Gramps Web Sync -lisäosaa](../sync/) (joka ei itsessään ole varmuuskopiointiratkaisu) ja luoda paikallisella tietokoneellasi asteittaisia varmuuskopioita.
 
-Molemmissa tapauksissa, jos Gramps Web -käyttäjälläsi ei ole lupaa nähdä yksityisiä tietoja, vienti ei sisällä yksityisten mediakohteiden tiedostoja.
+Molemmissa tapauksissa, jos Gramps Web -käyttäjälläsi ei ole oikeutta tarkastella yksityisiä tietueita, vienti ei sisällä yksityisiin mediaobjekteihin liittyviä tiedostoja.
 
 ## Siirry toiseen Gramps Web -instanssiin
 
-Gramps Web ei lukitse sinua tiettyyn palveluntarjoajaan, ja voit aina siirtyä toiseen Gramps Web -instanssiin menettämättä mitään tietoja, eikä sinulla ole suoraa pääsyä kummallekaan palvelimelle.
+Gramps Web ei sido sinua tiettyyn palveluntarjoajaan, ja voit aina siirtyä toiseen Gramps Web -instanssiin menettämättä tietoja tai tarvitsematta suoraa pääsyä kumpaankaan palvelimeen.
 
-Täydellisen siirron saavuttamiseksi seuraa näitä vaiheita (olettaen, että sinulla on puun omistajan oikeudet):
+Suorita täydellinen siirto seuraavien ohjeiden mukaan (olettaen, että sinulla on puun omistajan oikeudet):
 
-1. Siirry Vientisivulle ja vie puusi Gramps XML (`.gramps`) -tiedostona. Jos käytät [Sync-lisäosaa](../sync/), voit myös luoda viennin Grampsin työpöytäversiossa.
-2. Vientisivulla luo ja lataa mediakansio. Jos käytät [Sync-lisäosaa](../sync/), voit myös yksinkertaisesti pakata paikallisen Gramps-mediakansiosi ZIP-muotoon.
-3. Siirry Asetukset > Hallinta > Hallitse käyttäjiä ja napsauta "Vie käyttäjätiedot" -painiketta. Se lataa JSON-tiedoston.
-4. Uudessa Gramps Web -instanssissa avaa [Tuontisivu](../import/). Tuo vaiheessa 1 viety `.gramps` -tiedosto.
-5. Uuden Gramps Web -instanssin Tuontisivulla lataa mediakansio (ZIP) [Tuo mediakansioita](../import-media/) -kohdassa.
-6. Siirry Asetukset > Hallinta > Hallitse käyttäjiä uudessa Gramps Web -instanssissa. Napsauta "Tuo käyttäjätilit" -painiketta ja lataa vaiheessa 3 ladattu JSON-tiedosto.
+1. Siirry Vienti-sivulle ja vie puusi Gramps XML (`.gramps`) -tiedostona. Jos käytät [Sync-lisäosaa](../sync/), voit luoda viennin myös Gramps-työpöytäsovelluksessa.
+2. Luo ja lataa media-arkisto Vienti-sivulla. Jos käytät [Sync-lisäosaa](../sync/), voit myös yksinkertaisesti pakata paikallisen Gramps-mediakansiosi ZIP-tiedostoksi.
+3. Siirry kohtaan Asetukset > Hallinta > Hallitse käyttäjiä ja napsauta "Vie käyttäjätiedot" -painiketta. JSON-tiedosto ladataan.
+4. Avaa uuden Gramps Web -instanssin [Tuonti-sivu](../import/). Tuo vaiheessa 1 viety `.gramps`-tiedosto.
+5. Lataa uuden Gramps Web -instanssin Tuonti-sivulla media-arkisto (ZIP) kohdassa [Tuo mediatiedostot](../import-media/).
+6. Siirry uuden Gramps Web -instanssin kohtaan Asetukset > Hallinta > Hallitse käyttäjiä. Napsauta "Tuo käyttäjätilit" -painiketta ja lataa vaiheessa 3 ladattu JSON-tiedosto.
 
-Huomaa, että vaikka käyttäjätilisi siirretään, kaikkien käyttäjiesi on asetettava uudet salasanat käyttämällä "unohtunut salasana" -linkkiä, koska salasanat tallennetaan salattuna eikä niitä voida viedä.
+Huomaa, että vaikka käyttäjätilisi siirretään, kaikkien käyttäjien on asetettava uudet salasanat käyttämällä "Unohditko salasanasi?" -linkkiä, koska salasanat tallennetaan salatussa muodossa eikä niitä voi viedä.

@@ -1,33 +1,34 @@
 ---
 title: Báo cáo
+description: Cách tạo báo cáo có thể in, chẳng hạn như báo cáo hoặc biểu đồ tổ tiên và hậu duệ, từ cây gia phả của bạn trong Gramps Web.
 ---
 
-Báo cáo là một tài liệu định dạng, có thể tải xuống được tạo ra từ dữ liệu cây gia đình của bạn. Các báo cáo giống như các plugin có sẵn trong Gramps Desktop – xem [trang Wiki Gramps về Báo cáo](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) để có cái nhìn tổng quan đầy đủ. Giao diện web chạy cùng một công cụ báo cáo trên máy chủ và cung cấp tệp kết quả đến trình duyệt của bạn.
+Báo cáo là một tài liệu được định dạng và có thể tải xuống, được tạo từ dữ liệu cây gia phả của bạn. Báo cáo là các plugin giống như những plugin có trong Gramps Desktop – xem [trang Gramps Wiki về Báo cáo](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) để biết tổng quan đầy đủ. Giao diện web chạy cùng công cụ báo cáo trên máy chủ và gửi tệp kết quả đến trình duyệt của bạn.
 
-Các báo cáo có thể truy cập từ thanh bên.
+Bạn có thể truy cập báo cáo từ thanh bên.
 
-## Các loại báo cáo
+## Danh mục báo cáo
 
-Trang Báo cáo liệt kê tất cả các báo cáo có sẵn được nhóm theo loại:
+Trang Báo cáo liệt kê tất cả báo cáo hiện có, được nhóm theo danh mục:
 
-- **Báo cáo văn bản** – tài liệu tường thuật hoặc bảng như danh sách tổ tiên, báo cáo con cháu và lịch sinh nhật. Các định dạng đầu ra bao gồm PDF, ODT/OpenDocument, RTF, HTML và các định dạng khác.
-- **Báo cáo đồ họa** – biểu đồ và sơ đồ như cây tổ tiên và biểu đồ quạt. Các định dạng đầu ra bao gồm PDF, SVG, PNG và các định dạng khác.
-- **Cây** – sơ đồ cây gia đình.
-- **Sách** – sách báo cáo nhiều chương kết hợp một số báo cáo văn bản và đồ họa thành một tài liệu duy nhất.
-- **Trang web** – trình tạo trang web tĩnh tạo ra một bộ đầy đủ các trang HTML từ cây của bạn.
+- **Báo cáo văn bản** – các tài liệu dạng tường thuật hoặc dạng bảng, chẳng hạn như danh sách tổ tiên, báo cáo hậu duệ và lịch sinh nhật. Các định dạng đầu ra bao gồm PDF, ODT/OpenDocument, RTF, HTML và các định dạng khác.
+- **Báo cáo đồ họa** – các biểu đồ và sơ đồ, chẳng hạn như cây tổ tiên và biểu đồ hình quạt. Các định dạng đầu ra bao gồm PDF, SVG, PNG và các định dạng khác.
+- **Cây** – các sơ đồ cây gia đình.
+- **Sách** – các sách báo cáo gồm nhiều chương, kết hợp một số báo cáo văn bản và đồ họa thành một tài liệu duy nhất.
+- **Trang web** – các trình tạo website tĩnh, tạo ra một tập hợp đầy đủ các trang HTML từ cây gia phả của bạn.
 
-Các báo cáo hiển thị phụ thuộc vào các plugin báo cáo Gramps nào được cài đặt trên máy chủ.
+Các báo cáo được hiển thị phụ thuộc vào những plugin báo cáo Gramps được cài đặt trên máy chủ.
 
-## Chạy một báo cáo
+## Chạy báo cáo
 
-Nhấp vào một báo cáo để mở trang tùy chọn của nó, trang này hiển thị:
+Nhấp vào một báo cáo để mở trang tùy chọn của báo cáo, trong đó hiển thị:
 
 - **Mô tả** – nội dung của báo cáo
 - **Tác giả** và **Phiên bản** của plugin
-- **Tùy chọn** – các cài đặt cụ thể cho báo cáo như người bắt đầu, số thế hệ, định dạng đầu ra, kích thước trang và các tham số khác
+- **Tùy chọn** – các cài đặt dành riêng cho báo cáo, chẳng hạn như người bắt đầu, số thế hệ, định dạng đầu ra, kích thước trang và các tham số khác
 
 Điều chỉnh các tùy chọn theo nhu cầu, sau đó nhấp vào **Tạo**. Báo cáo được tạo trên máy chủ và tệp kết quả sẽ tự động được tải xuống trình duyệt của bạn.
 
-:::note
-Hầu hết các báo cáo mặc định là **người nhà trong cơ sở dữ liệu** – người nhà được thiết lập trong cơ sở dữ liệu Gramps, có thể khác với cài đặt người nhà cá nhân của bạn trong trình duyệt. Nếu báo cáo đề cập đến người không đúng, hãy thay đổi tùy chọn người trong cài đặt của báo cáo.
+:::tip
+Hầu hết báo cáo mặc định sử dụng **người gốc của cơ sở dữ liệu** – người gốc được thiết lập trong cơ sở dữ liệu Gramps, có thể khác với cài đặt người gốc cá nhân của bạn trong trình duyệt. Nếu báo cáo bao quát không đúng người, hãy thay đổi tùy chọn người trong phần cài đặt của báo cáo.
 :::

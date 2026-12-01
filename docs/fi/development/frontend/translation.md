@@ -1,7 +1,8 @@
 ---
-title: Käännös
+title: Kääntäminen
+description: Kuinka käännät Gramps Webin omalle kielellesi Weblaten avulla.
 ---
 
-Gramps Web hyödyntää yhteisön tarjoamia Gramps Desktopin käännöksiä yli 40 kielelle. Lisämerkkijonot, joita tarvitaan vain Web-sovelluksessa, käännetään Weblaten kautta.
+Gramps Web hyödyntää yhteisön yli 40 kielelle tarjoamia Gramps Desktopin käännöksiä. Ainoastaan Web-sovellusta varten tarvittavat lisämerkkijonot käännetään Weblaten avulla.
 
-Osallistuaksesi, seuraa [ohjeita Grampsin Wikissä](https://gramps-project.org/wiki/index.php/Translating_Gramps_using_Weblate) aloittaaksesi Weblaten käytön Grampsille. Kun olet kirjautunut sisään, voit alkaa kääntää merkkijonoja sekä Gramps Desktopille että Gramps Webille.
+Osallistuaksesi noudata [Gramps Wikissä olevia ohjeita](https://gramps-project.org/wiki/index.php/Translating_Gramps_using_Weblate), niin pääset alkuun Grampsin Weblaten käytössä. Kun olet tunnistautunut, voit alkaa kääntää merkkijonoja sekä Gramps Desktopia että Gramps Webiä varten.

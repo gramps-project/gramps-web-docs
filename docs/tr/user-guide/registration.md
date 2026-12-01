@@ -1,33 +1,35 @@
 ---
 title: Kayıt
+description: Bir Gramps Web örneğinde yeni kullanıcı hesabının nasıl kaydedileceği ve soy ağacı sahibi tarafından nasıl etkinleştirileceği.
 ---
 
-Tek ağaç kurulumunda, herkes Gramps Web örneğinde yeni bir hesap kaydedebilir, ancak bu hesabın kullanılabilmesi için site sahibi tarafından manuel olarak etkinleştirilmesi gerekir.
+Tek ağaçlı bir kurulumda herkes bir Gramps Web örneğinde yeni bir hesap kaydedebilir; ancak hesap, oturum açmak için kullanılmadan önce site sahibi tarafından manuel olarak etkinleştirilmelidir.
 
-Çoklu ağaç kurulumunda, kullanıcıların kaydolmak için ayrıca ağaç kimliğine ihtiyaçları vardır; pratikte bu, ağaç sahibi tarafından paylaşılan bir kayıt bağlantısı kullanarak kaydolabilecekleri anlamına gelir.
+Çok ağaçlı bir kurulumda kullanıcıların kayıt olmak için ayrıca ağaç kimliğine ihtiyacı vardır; pratikte bu, ağaç sahibi tarafından paylaşılan bir kayıt bağlantısını kullanarak kayıt olabilecekleri anlamına gelir.
 
-## 1. Kayıt formunu bul
+## 1. Kayıt formunu bulun
 
-Gramps Web'in ana sayfasındaki giriş formunda genellikle "Yeni hesap kaydet" bağlantısı bulunur.
+Gramps Web ana sayfasındaki oturum açma formunda genellikle "Yeni hesap kaydet" bağlantısı bulunur.
 
-Bu bağlantı yoksa, ya bu sunucuda kayıt devre dışı bırakılmıştır ya da bu bir Gramps Web çoklu ağaç kurulumudur. Her iki durumda da, sizin için bir hesap oluşturabilecek veya size bir kayıt bağlantısı gönderebilecek ağaç sahibi ile iletişime geçin.
+Bu bağlantı yoksa ya bu sunucuda kayıt devre dışıdır ya da bu bir Gramps Web çok ağaçlı kurulumudur. Her iki durumda da sizin için bir hesap oluşturabilecek veya size bir kayıt bağlantısı gönderebilecek olan ağaç sahibiyle iletişime geçin.
 
-Eğer sunucu, bir dış hesapla (örneğin Google, Microsoft veya kuruluşunuzun tek oturum açma sistemi) giriş yapmayı destekliyorsa, kayıt sayfası bunları da sunar. Birini seçmek, hesabınızı şifresiz ve aşağıdaki e-posta onayı olmadan oluşturur. Sunucu rolleri otomatik olarak atamıyorsa, hesap yine de ağaç sahibi tarafından etkinleştirilmelidir (adım 4).
+Sunucu harici bir hesapla (Google, Microsoft veya kuruluşunuzun tek oturum açma sistemi gibi) oturum açmayı destekliyorsa kayıt sayfası bu seçenekleri de sunar. Bunlardan birini seçtiğinizde hesabınız parola olmadan ve aşağıda açıklanan e-posta doğrulaması yapılmadan oluşturulur. Sunucu rolleri otomatik olarak atamadığı sürece hesabın yine de ağaç sahibi tarafından etkinleştirilmesi gerekir (4. adım).
 
-Ağaç sahibi, kayıt bağlantısını Ayarlar/Yönetim altında bulup kopyalayabilir.
+Ağaç sahibi kayıt bağlantısını Ayarlar/Yönetim bölümünde bulup kopyalayabilir.
 
-## 2. Kayıt formunu gönder
+## 2. Kayıt formunu gönderin
 
-Kayıt formunun dört zorunlu alanı vardır: kullanıcı adı, şifre, e-posta adresi ve tam ad. Tüm dört alan doldurulduğunda, kayıt sürecini başlatmak için "gönder" butonuna tıklayın.
+Kayıt formunda dört zorunlu alan bulunur: kullanıcı adı, parola, e-posta adresi ve tam ad. Dört alanın tamamı doldurulduğunda kayıt işlemini başlatmak için "gönder" seçeneğine tıklayın.
 
-## 3. E-posta adresini onayla
 
-Form gönderildikten sonra, sağlanan e-posta adresine bir e-posta onay bağlantısı içeren otomatik bir e-posta gönderilecektir. Bağlantıya tıklamak, bir onay sayfasını açar.
+## 3. E-posta adresini doğrulayın
 
-Eğer onay e-postası gelmezse (ve Spam klasörünüzü kontrol ettiyseniz), e-posta Gramps Web sunucu yöneticisi tarafından doğru bir şekilde yapılandırılmamış olabilir.
+Form gönderildikten sonra, sağlanan e-posta adresine bir e-posta doğrulama bağlantısı içeren otomatik bir e-posta gönderilir. Bu bağlantıya tıkladığınızda bir doğrulama sayfası açılır.
 
-## 4. Hesabı etkinleştir
+Doğrulama e-postası ulaşmazsa (ve Spam klasörünüzü kontrol ettiyseniz), Gramps Web sunucu yöneticisi e-postayı doğru şekilde yapılandırmamış olabilir.
 
-E-posta adresi onaylandıktan sonra, ağaç sahibi bir e-posta bildirimi alacak ve ayarlar sayfasındaki "Kullanıcı yönetimi" bölümüne giderek yeni kullanıcı hesabını "devre dışı" durumundan [diğer rollere](../../install_setup/users/) değiştirebilir.
+## 4. Hesabı etkinleştirin
 
-Yeni kullanıcının hesabının etkinleştirildiğine dair otomatik bir bildirim almayacağını unutmayın, bu nedenle yöneticinin onları kişisel olarak bilgilendirmesi önerilir.
+E-posta adresi doğrulandıktan sonra ağaç sahibi bir e-posta bildirimi alır ve ayarlar sayfasındaki (üst uygulama çubuğundaki kullanıcı simgesi aracılığıyla erişilebilen) "Kullanıcı yönetimi" bölümüne gidip kullanıcı rolünü "devre dışı" durumundan [diğer rollerden](../../install_setup/users/) herhangi birine değiştirerek yeni kullanıcı hesabını etkinleştirebilir.
+
+Yeni kullanıcının hesabının etkinleştirildiğine dair otomatik bir bildirim *almayacağını* unutmayın; bu nedenle yöneticinin kullanıcıyı kişisel olarak bilgilendirmesi tavsiye edilir.

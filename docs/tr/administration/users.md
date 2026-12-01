@@ -1,79 +1,81 @@
 ---
-title: Kullanıcıları Yönet
+title: Kullanıcıları Yönetme
+description: Gramps Web'de ağaç sahiplerinin kullanıcı hesaplarını görüntüleme, ekleme, düzenleme, silme ve dışa aktarma; ayrıca rollerini ve yapay zekâ sohbeti izinlerini ayarlama yöntemleri.
 ---
 
-Kullanıcı yönetim arayüzü **Ayarlar > Kullanıcıları Yönet** (üst uygulama çubuğundaki kullanıcı simgesi) üzerinden erişilebilir. Sadece Sahip veya Yöneticilik rolüne sahip kullanıcılara açıktır.
+Kullanıcı yönetimi arayüzüne **Ayarlar > Kullanıcıları Yönet** (üst uygulama çubuğundaki kullanıcı simgesi) üzerinden erişebilirsiniz. Bu arayüz yalnızca Sahip veya Yönetici rolüne sahip kullanıcılar tarafından kullanılabilir.
 
 ## Kullanıcı rolleri
 
-Mevcut kullanıcı rolleri ve izinleri hakkında tam bir açıklama için [Kullanıcı sistemi](../../install_setup/users/) sayfasına bakın. Misafirler ile üyeler arasındaki ana fark, misafirlerin [özel kayıtları](../../user-guide/privacy/) görememesidir, bu nedenle rolü, özel olarak işaretlediğiniz şeyle birlikte seçin.
+Mevcut kullanıcı rollerinin ve izinlerinin tam açıklaması için [Kullanıcı sistemi](../../install_setup/users/) bölümüne bakın. Konuklar ile üyeler arasındaki temel fark, konukların [gizli kayıtları](../../user-guide/privacy/) görememesidir; bu nedenle rolü, hangi öğeleri gizli olarak işaretlediğinizle birlikte seçin.
 
-## Kullanıcıları Görüntüle ve Filtrele
+## Kullanıcıları görüntüleme ve filtreleme
 
-Kullanıcıları yönet sayfası, aşağıdaki sütunlarla birlikte tüm kayıtlı kullanıcı hesaplarının bir tablosunu gösterir:
+Kullanıcıları yönetme sayfasında, kayıtlı tüm kullanıcı hesaplarının aşağıdaki sütunları içeren bir tablosu gösterilir:
 
-- **Kullanıcı Adı** – giriş adı
-- **Tam Ad** – görüntü adı
+- **Kullanıcı adı** – oturum açma adı
+- **Tam Ad** – görüntülenen ad
 - **E-posta** – kullanıcının e-posta adresi
-- **Rol** – atanan rol (Misafir, Üye, Katkıda Bulunan, Editör, Sahip veya Yönetici)
-- **Hesap Kaynağı** – "Şifre" (yerel hesap) veya bir dış kimlik sağlayıcısının adı (örneğin OIDC kullanırken)
+- **Rol** – atanmış rol (Konuk, Üye, Katkıda Bulunan, Editör, Sahip veya Yönetici)
+- **Hesap Kaynağı** – "Password" (yerel hesap) veya harici bir kimlik sağlayıcının adı (ör. OIDC kullanılırken)
 
-Listeyi filtrelemek için tablonun üstündeki arama alanını ve rol açılır menüsünü kullanın. Tüm filtreleri sıfırlamak için filtre temizleme butonuna tıklayın.
+Listeyi filtrelemek için tablonun üst kısmındaki arama alanını ve rol açılır menüsünü kullanın. Tüm filtreleri sıfırlamak için filtre temizleme düğmesine tıklayın.
 
-## Bir Kullanıcıyı Düzenle
+## Kullanıcı düzenleme
 
-Herhangi bir satırdaki düzenle (kalem) simgesine tıklayarak düzenleme penceresini açın. Kullanıcının:
+Düzenleme iletişim kutusunu açmak için herhangi bir satırdaki düzenleme (kalem) simgesine tıklayın. Kullanıcının aşağıdaki bilgilerini değiştirebilirsiniz:
 
-- Tam adını
-- E-posta adresini
-- Rolünü
+- Tam ad
+- E-posta adresi
+- Rol
 
-değiştirebilirsiniz.
+Bu, **yeni kendi kendine kayıt olmuş bir kullanıcıyı etkinleştirmenin** temel yoludur: rolünü *devre dışı* durumundan herhangi bir etkin role (ör. Üye veya Editör) değiştirin.
 
-Bu, **yeni kendine kayıtlı bir kullanıcıyı etkinleştirmenin** birincil yoludur: rolünü *devre dışı* durumdan herhangi bir aktif role (örneğin Üye veya Editör) değiştirin.
+Gramps Web API 3.22 sürümünden itibaren e-posta adreslerinin benzersiz olması gerekmez; bu nedenle birden fazla hesap aynı adresi paylaşabilir.
 
-E-posta adreslerinin benzersiz olması gerekmez (Gramps Web API 3.22'den itibaren), bu nedenle birkaç hesap aynı adresi paylaşabilir.
-
-Bir kullanıcıyı devre dışı bırakmak veya şifresini değiştirmek, tüm oturumlarını 15 dakika içinde sonlandırır.
+Bir kullanıcıyı devre dışı bırakmak veya parolasını değiştirmek, kullanıcının tüm oturumlarını 15 dakika içinde sonlandırır.
 
 :::note
-Sahipler, daha yüksek bir role sahip kullanıcıları düzenleyemez, şifrelerini değiştiremez veya silemez, örneğin site yöneticisi. Aynı role sahip kullanıcılar, örneğin bir ağacın iki sahibi, birbirlerini yönetebilir.
+Sahipler, site yöneticisi gibi daha yüksek role sahip kullanıcıları düzenleyemez, parolalarını değiştiremez veya silemez. Aynı role sahip kullanıcılar, örneğin bir ağacın iki sahibi, birbirlerini yönetebilir.
 :::
 
-## Kullanıcıyı Manuel Olarak Ekle
+## Manuel olarak kullanıcı ekleme
 
-Tablonun üstündeki **kullanıcı ekle** (kişi ekle) simgesine tıklayarak yeni bir kullanıcı hesabı oluşturun. Diyalogda kullanıcı adını, tam adını, e-posta adresini, şifreyi ve rolü doldurun ve **Kaydet** butonuna tıklayın.
+Yeni bir kullanıcı hesabını kendi kendine kayıt olması gerekmeden doğrudan oluşturmak için tablonun üzerindeki **kullanıcı ekle** (kişi ekle) simgesine tıklayın. İletişim kutusuna kullanıcı adını, tam adı, e-posta adresini, parolayı ve rolü girin ve **Kaydet** düğmesine tıklayın.
 
-## Bir Kullanıcıyı Sil
+## Kullanıcı silme
 
-Herhangi bir satırdaki sil (çöp kutusu) simgesine tıklayın ve onay penceresini onaylayın. Bu işlem geri alınamaz.
+Herhangi bir satırdaki silme (çöp kutusu) simgesine tıklayın ve iletişim kutusunu onaylayın. Bu işlem geri alınamaz.
 
 :::note
-Bir ağacın yönetiminden kimsenin kalmamasını önlemek için, kendi rolünüzü Sahip'in altına düşüremez veya kendi hesabınızı silemezsiniz eğer ağacın tek Sahibi veya Yöneticisiyseniz. Öncelikle başka bir kullanıcıyı Sahip olarak terfi ettirin. Bir yönetici, başka bir kullanıcının ağacının son sahibini değiştirebilir veya kaldırabilir, çünkü yeni birini atayabilir.
+Bir ağacın onu yönetebilecek hiç kimse olmadan kalmasını önlemek için, Sahip veya Yönetici rolüne sahip tek kişi sizseniz kendi rolünüzü Sahip seviyesinin altına düşüremez veya kendi hesabınızı silemezsiniz. Önce başka bir kullanıcıyı Sahip rolüne yükseltin. Bir yönetici, yeni bir sahip atayabildiği için başka bir kullanıcının ağacındaki son sahibin rolünü yine de değiştirebilir veya bu kişiyi kaldırabilir.
 :::
 
-## Kullanıcı Hesaplarını Dışa Aktarma ve İçe Aktarma
+## Kullanıcı hesaplarını dışa ve içe aktarma
 
-Bu butonlar, [farklı bir Gramps Web örneğine geçiş yaparken](../export/) kullanışlıdır.
+Bu düğmeler, [farklı bir Gramps Web örneğine geçiş yaparken](../export/) kullanışlıdır.
 
-- **Kullanıcı detaylarını dışa aktar** (indirme simgesi) – tüm kullanıcı hesaplarını (şifreler olmadan, çünkü şifreler şifreli biçimde saklanır) içeren bir JSON dosyası indirir.
-- **Kullanıcı hesaplarını içe aktar** (grup ekle simgesi) – toplu olarak kullanıcı hesapları oluşturmak için daha önce dışa aktarılmış bir JSON dosyasını yükler. Tüm içe aktarılan kullanıcılar, şifreler aktarılmadığı için "Şifremi unuttum" bağlantısı aracılığıyla yeni bir şifre belirlemek zorundadır.
+- **Kullanıcı ayrıntılarını dışa aktar** (indirme simgesi) – tüm kullanıcı hesaplarını içeren bir JSON dosyası indirir (parolalar şifrelenmiş biçimde saklandığından parolalar dahil edilmez).
+- **Kullanıcı hesaplarını içe aktar** (grup ekle simgesi) – kullanıcı hesaplarını toplu olarak oluşturmak için daha önce dışa aktarılmış bir JSON dosyasını yükler. Parolalar aktarılamadığından, içe aktarılan tüm kullanıcıların "Parolamı unuttum" bağlantısı aracılığıyla yeni bir parola belirlemesi gerekir.
 
-## Kayıt Bağlantısı (çoklu-ağaç kurulumu için yalnızca)
+## Kayıt bağlantısı (yalnızca çok ağaçlı kurulum)
 
-Çoklu-ağaç kurulumunda, yeni kullanıcılar için kayıt bağlantısı kullanıcıları yönet sayfasının üst kısmında gösterilir. Bu bağlantıyı kopyalayabilir ve hesabını ağacınıza kaydetmek için davet etmek istediğiniz kişilerle paylaşabilirsiniz.
+Çok ağaçlı bir kurulumda, yeni kullanıcılar için kayıt bağlantısı kullanıcıları yönetme sayfasının üst kısmında gösterilir. Bu bağlantıyı kopyalayabilir ve ağacınızda bir hesap açmaya davet etmek istediğiniz kişilerle paylaşabilirsiniz.
 
 :::note
-Tek ağaç kurulumunda, giriş sayfasında genel bir "Kayıt Ol" bağlantısı vardır; ağaç başına kayıt bağlantısı yalnızca çoklu-ağaç kurulumlarında gereklidir.
+Tek ağaçlı bir kurulumda oturum açma sayfasında genel bir "Kayıt ol" bağlantısı bulunur; ağaca özel kayıt bağlantısı yalnızca çok ağaçlı kurulumlarda gereklidir.
 :::
 
-## AI sohbet izinleri
+## Yapay zekâ sohbeti izinleri
 
-Eğer sunucuda AI sohbet etkinleştirildiyse, sayfanın üst kısmındaki bir açılır menü, hangi kullanıcı rollerinin sohbet özelliğini kullanabileceğini kontrol etmenizi sağlar:
+Sunucuda yapay zekâ sohbeti etkinleştirilmişse sayfanın üst kısmındaki açılır menü, sohbet özelliğini kullanmasına izin verilen kullanıcı rollerini denetlemenizi sağlar:
 
-- Herkes (misafirler dahil)
+- Herkes (konuklar dahil)
 - Üye ve üzeri
 - Katkıda Bulunan ve üzeri
 - Editör ve üzeri
-- Sadece sahipler ve yöneticiler
+- Yalnızca sahipler ve yöneticiler
 - Hiç kimse (tüm kullanıcılar için sohbeti devre dışı bırak)
+
+
+Translated document in Turkish:

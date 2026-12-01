@@ -1,14 +1,15 @@
 ---
-title: Gramps Webin päivitys
+title: Päivitä Gramps Web
+description: Docker Compose -pohjaisen Gramps Web -asennuksen päivittäminen uusimpaan versioon.
 ---
 
-Jos käytät yhtä Docker Composeen perustuvaa asennusmenetelmää, Gramps Webin päivittäminen uusimpaan versioon on yksinkertaista. Siirry kansioon, jossa `docker-compose.yml` sijaitsee, ja suorita seuraavat komennot
+Jos käytät jotakin Docker Composeen perustuvaa asennustapaa, Gramps Webin päivittäminen uusimpaan versioon on helppoa. Suorita seuraavat komennot kansiossa, jossa `docker-compose.yml` sijaitsee
 
 ```bash
 docker compose pull
 docker compose up -d
 ```
 
-Pienissä versiomuutoksissa [Gramps Web API](https://github.com/gramps-project/gramps-web-api) -sovelluksessa tämä on kaikki, mitä tarvitaan. Seuraa kuitenkin [Gramps Web API:n julkaisumuistiinpanoja](https://github.com/gramps-project/gramps-web-api/releases), sillä voi olla rikkomisia aiheuttavia muutoksia, jotka vaativat lisähuomiota tai konfiguraatiomuutoksia.
+[Gramps Web API](https://github.com/gramps-project/gramps-web-api) -ohjelmiston pienempien versiopäivitysten kohdalla tämä riittää. Seuraa kuitenkin [Gramps Web API:n julkaisutietoja](https://github.com/gramps-project/gramps-web-api/releases), sillä muutokset voivat rikkoa yhteensopivuuden ja edellyttää lisätoimenpiteitä tai määritysten muuttamista.
 
-Huomaa, että oletusarvoinen `grampsweb:latest` docker-kuva yhdistää aina API:n uusimman version ja frontendin uusimman version. Jos haluat päivittää kaksi komponenttia erikseen - mikä on mahdollista - tarvitaan monimutkaisempi asennus kuin mitä tässä on kuvattu.
+Huomaa, että oletusarvoinen `grampsweb:latest`-Docker-kuva yhdistää aina API:n uusimman version ja käyttöliittymän uusimman version. Jos haluat päivittää nämä kaksi komponenttia erikseen – mikä on mahdollista – tarvitset tässä kuvattua monimutkaisemman asennuksen.

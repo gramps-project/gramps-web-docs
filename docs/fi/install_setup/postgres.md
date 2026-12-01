@@ -1,20 +1,21 @@
 ---
 title: PostgreSQL-tietokannan käyttäminen
+description: Gramps Web -sukupuiden, käyttäjätietokannan ja hakuindeksin tallentaminen PostgreSQL-tietokantaan SQLiten sijaan.
 ---
 
-Oletusarvoisesti Gramps Web tallentaa jokaisen sukupuuston omaan SQLite-tietokantatiedostoonsa. Tämä ei vaadi lisäpalvelua, varmuuskopiot ovat yhtä yksinkertaisia kuin tiedostojen kopioiminen, ja se toimii hyvin useimmissa asennuksissa, mukaan lukien [useita puita isännöivät](../multi-tree/).
+Oletusarvoisesti Gramps Web tallentaa jokaisen sukupuun omaan SQLite-tietokantatiedostoonsa. Tämä ei vaadi lisäpalvelua, varmuuskopioiden tekeminen on yhtä helppoa kuin tiedostojen kopioiminen, ja ratkaisu toimii hyvin useimmissa asennuksissa, myös sellaisissa, joissa [ylläpidetään useita puita](../multi-tree/).
 
-Vaihtoehtoisesti sukupuutia voidaan isännöidä PostgreSQL-palvelimella käyttämällä SharedPostgreSQL-lisäosaa, joka pitää kaikki puut yhdessä tietokannassa. Tämä voi olla järkevää, jos sinulla on jo PostgreSQL-palvelin ja haluat hallita varmuuskopioita ja valvontaa siellä, tai jos odotat monia käyttäjiä muokkaamassa samanaikaisesti. PostgreSQL voi myös isännöidä [käyttäjäkantaa](#using-a-postgresql-database-for-the-user-database) ja [hakemistoa](#using-a-postgresql-database-for-the-search-index), riippumatta siitä, missä sukupuutia säilytetään.
+Vaihtoehtoisesti voit ylläpitää sukupuita PostgreSQL-palvelimella SharedPostgreSQL-lisäosan avulla, jolloin kaikki puut säilytetään yhdessä tietokannassa. Tämä voi olla järkevää, jos käytät jo PostgreSQL-palvelinta ja haluat hallita varmuuskopioita ja valvontaa siellä tai jos odotat, että monet käyttäjät muokkaavat tietoja samanaikaisesti. PostgreSQL voi myös isännöidä [käyttäjätietokantaa](#using-a-postgresql-database-for-the-user-database) ja [hakuindeksiä](#using-a-postgresql-database-for-the-search-index) riippumatta siitä, minne sukupuut on tallennettu.
 
-:::caution[PostgreSQL-lisäosa poistettu käytöstä]
-Vanhempi PostgreSQL-lisäosa, joka tallentaa yhden sukupuun per tietokanta, on poistettu käytöstä Gramps Web API 3.24:stä alkaen eikä sitä enää tueta Gramps Web API 4.0:ssa, koska se ei ole yhteensopiva useiden puiden isännöinnin kanssa, joka tulee oletusarvoksi siinä versiossa. Jos käytät sitä, katso [Puun siirtäminen PostgreSQL-lisäosasta SharedPostgreSQL:oon](#moving-a-tree-from-the-postgresql-addon-to-sharedpostgresql).
+:::caution[PostgreSQL-lisäosa vanhentunut]
+Vanhempi PostgreSQL-lisäosa, joka tallentaa yhden sukupuun tietokantaa kohden, on vanhentunut Gramps Web API 3.24:stä lähtien, eikä sitä enää tueta Gramps Web API 4.0:ssa, koska se ei ole yhteensopiva useiden puiden ylläpidon kanssa, josta tulee kyseisessä versiossa oletusasetus. Jos käytät sitä, katso ohjeet kohdasta [Puun siirtäminen PostgreSQL-lisäosasta SharedPostgreSQL:ään](#moving-a-tree-from-the-postgresql-addon-to-sharedpostgresql).
 :::
 
-## PostgreSQL-palvelimen asetukset
+## PostgreSQL-palvelimen määrittäminen
 
-Helpoin vaihtoehto on ajaa PostgreSQL-palvelinta säiliössä samalla Docker-isännällä kuin Gramps Web, käyttäen Docker Composea.
+Helpoin vaihtoehto on suorittaa PostgreSQL-palvelin säilössä samalla Docker-isännällä kuin Gramps Web käyttämällä Docker Composea.
 
-Gramps tarvitsee paikalliset asetukset asennettuna PostgreSQL-palvelimelle, jotta se voi lajitella objekteja oikein eri kielillä, ja oletusarvoiset PostgreSQL-kuvat eivät sisällä mitään. [`gramps-postgres`](https://github.com/DavidMStraub/gramps-postgres-docker/) -kuva lisää ne. Käyttääksesi sitä, lisää seuraava osa `docker-compose.yml`-tiedostoon:
+Gramps tarvitsee PostgreSQL-palvelimelle asennetut lokaalit, jotta objektit voidaan lajitella oikein eri kielillä, eikä PostgreSQL:n oletusnäköistiedostoissa ole niitä. [`gramps-postgres`](https://github.com/DavidMStraub/gramps-postgres-docker/) -näköistiedosto lisää ne. Ota se käyttöön lisäämällä seuraava osio tiedostoon `docker-compose.yml`:
 ```yaml
   postgres_gramps:
     image: ghcr.io/davidmstraub/gramps-postgres:latest
@@ -26,73 +27,74 @@ Gramps tarvitsee paikalliset asetukset asennettuna PostgreSQL-palvelimelle, jott
     volumes:
       - postgres_data:/var/lib/postgresql/data
 ```
-ja lisää myös `postgres_data:` avaimena `volumes:`-osion alle tässä YAML-tiedostossa. Kuva sisältää kaksi tietokantaa, joista kummallakin on oma käyttäjä ja salasana: `gramps` sukututkimustietoja varten ja `grampswebuser` Gramps Webin käyttäjäkantaa varten.
+ja lisää myös `postgres_data:` tämän YAML-tiedoston `volumes:`-osion alle avaimeksi. Näköistiedosto sisältää kaksi tietokantaa, joilla kummallakin on oma käyttäjänsä ja salasanansa: `gramps` sukututkimustiedoille ja `grampswebuser` Gramps Webin käyttäjätietokannalle.
 
-Jos käytät omaa PostgreSQL-palvelinta, luo tietokanta nimeltä `gramps`, johon määritetty käyttäjä voi luoda tauluja, ja varmista, että käyttäjiesi tarvitsema paikallinen asetus on asennettuna.
+Jos käytät sen sijaan omaa PostgreSQL-palvelintasi, luo tietokanta nimeltä `gramps`, johon määritetty käyttäjä voi luoda tauluja, ja varmista, että käyttäjiesi tarvitsemat lokaalit on asennettu.
 
-## Gramps Webin konfigurointi
+## Gramps Webin määrittäminen
 
-Uudet sukupuut ovat luotu SharedPostgreSQL-tietokantaan, kun Gramps Web toimii [usean puun tilassa](../multi-tree/) ja `NEW_DB_BACKEND`-konfigurointivaihtoehto on asetettu arvoon `sharedpostgresql`. Yllä olevan Docker Compose -asetuksen kanssa, lisää seuraava `environment:`-avaimen alle `grampsweb`-palvelussa `docker-compose.yml`-tiedostossa:
+Uudet sukupuut luodaan SharedPostgreSQL-tietokantaan, kun Gramps Web toimii [usean puun tilassa](../multi-tree/) ja `NEW_DB_BACKEND`-määritysvaihtoehdon arvoksi on asetettu `sharedpostgresql`. Lisää yllä kuvatulla Docker Compose -asetuksella seuraava `grampsweb`-palvelun `environment:`-avaimen alle tiedostossa `docker-compose.yml`:
 
 ```yaml
-      # ota käyttöön usean puun tila
+      # enable multi-tree mode
       GRAMPSWEB_TREE: "*"
       GRAMPSWEB_MEDIA_PREFIX_TREE: true
-      # luo uusia puita SharedPostgreSQL-tietokantaan
+      # create new trees in the SharedPostgreSQL database
       GRAMPSWEB_NEW_DB_BACKEND: sharedpostgresql
-      # PostgreSQL-palvelimen isäntä ja portti. 
-      # isäntä on yllä olevan PostgreSQL-palvelun nimi
+      # The host and port of the PostgreSQL server. The
+      # host is the name of the PostgreSQL service above
       GRAMPSWEB_POSTGRES_HOST: postgres_gramps
       GRAMPSWEB_POSTGRES_PORT: 5432
-      # Tunnistetietojen on vastattava PostgreSQL-säiliössä käytettyjä
+      # The credentials must agree with the ones used for
+      # the PostgreSQL container
       GRAMPSWEB_POSTGRES_USER: gramps
       GRAMPSWEB_POSTGRES_PASSWORD: postgres_password_gramps
 ```
 
-Katso [Konfigurointi](../configuration/) saadaksesi kuvauksen kaikista näistä vaihtoehdoista. Huomaa, että isäntä ja portti tallennetaan jokaisen puun yhteydessä sen luomisen yhteydessä, joten niiden muuttaminen myöhemmin vaikuttaa vain uusiin puihin.
+Katso kohdasta [Määritykset](../configuration/) kaikkien näiden asetusten kuvaukset. Huomaa, että isäntä ja portti tallennetaan jokaisen puun yhteyteen sen luonnin yhteydessä, joten niiden muuttaminen myöhemmin vaikuttaa vain uusiin puihin.
 
 ## Puun luominen ja tietojen tuominen
 
-Uuden puun luomiseksi POSTaa `/trees/`-pisteeseen kuten on kuvattu [Useiden puiden isännöinnin asetuksissa](../multi-tree/#create-a-new-tree). Vastaus sisältää uuden puun ID:n, jota tarvitset [puun omistajan tilin luomiseen](../../administration/owner/#multi-tree-setup-create-tree-owner-account).
+Luo uusi puu lähettämällä POST-pyyntö `/trees/`-päätepisteeseen kohdassa [Useiden puiden ylläpidon määrittäminen](../multi-tree/#create-a-new-tree) kuvatulla tavalla. Vastaus sisältää uuden puun tunnisteen, jota tarvitset [puun omistajan tilin luomiseen](../../administration/owner/#multi-tree-setup-create-tree-owner-account).
 
-Kun puun omistaja on kirjautunut sisään, hän voi [tuoda](../../administration/import/) olemassa olevan sukupuun, esim. Gramps XML -tiedoston, joka on viety Gramps Desktopista, verkkoliittymän kautta.
+Kun puun omistaja on kirjautunut sisään, hän voi [tuoda](../../administration/import/) olemassa olevan sukupuun, esimerkiksi Gramps Desktopista viedyn Gramps XML -tiedoston, verkkokäyttöliittymän kautta.
 
-## PostgreSQL-tietokannan käyttäminen käyttäjäkantana
+## PostgreSQL-tietokannan käyttäminen käyttäjätietokannalle
 
-Käyttäjäkanta on yleensä SQLite-tiedosto, riippumatta siitä, missä sukupuutia isännöidään. Käyttääksesi PostgreSQL:ää sen sijaan, aseta `USER_DB_URI`-konfigurointivaihtoehto PostgreSQL-tietokannan URL-osoitteeksi. Yllä olevan `gramps-postgres`-kuvan kanssa, käytä sen `grampswebuser`-tietokantaa:
+Käyttäjätietokanta on yleensä SQLite-tiedosto riippumatta siitä, minne sukupuut on tallennettu. Jos haluat käyttää sen sijaan PostgreSQL:ää, aseta `USER_DB_URI`-määritysvaihtoehdon arvoksi PostgreSQL-tietokannan URL-osoite. Käytä yllä mainitun `gramps-postgres`-näköistiedoston kanssa sen `grampswebuser`-tietokantaa:
 ```
 postgresql://grampswebuser:postgres_password_gramps_user@postgres_gramps:5432/grampswebuser
 ```
 
-## PostgreSQL-tietokannan käyttäminen hakemistona
+## PostgreSQL-tietokannan käyttäminen hakuindeksille
 
-Hakemisto tallennetaan oletusarvoisesti myös SQLiteen. Käyttääksesi PostgreSQL:ää sen sijaan, aseta `SEARCH_INDEX_DB_URI`-konfigurointivaihtoehto PostgreSQL-tietokannan URL-osoitteeksi. Yllä olevan `gramps-postgres`-kuvan kanssa voit käyttää sen `gramps`-tietokantaa, riippumatta siitä, isännöidäänkö sukupuitasi siellä myös:
+Myös hakuindeksi tallennetaan oletusarvoisesti SQLiteen. Jos haluat käyttää sen sijaan PostgreSQL:ää, aseta `SEARCH_INDEX_DB_URI`-määritysvaihtoehdon arvoksi PostgreSQL-tietokannan URL-osoite. Yllä mainitun `gramps-postgres`-näköistiedoston kanssa voit käyttää sen `gramps`-tietokantaa riippumatta siitä, ylläpidetäänkö myös sukupuitasi siellä:
 ```
 postgresql://gramps:postgres_password_gramps@postgres_gramps:5432/gramps
 ```
 
-Hakemisto tarvitsee PostgreSQL 12:n tai uudemman.
+Hakuindeksi tarvitsee PostgreSQL 12:n tai uudemman version.
 
-## Puun siirtäminen PostgreSQL-lisäosasta SharedPostgreSQL:oon
+## Puun siirtäminen PostgreSQL-lisäosasta SharedPostgreSQL:ään
 
-Vanhemmat asennukset saattavat isännöidä sukupuuta PostgreSQL-lisäosan avulla, joka tallentaa yhden puun per tietokanta ja on poistettu käytöstä. Selvittääksesi, mitä lisäosaa puu käyttää, katso tiedostoa `database.txt` puun alikansiossa Gramps-tietokantahakemistossa: se sisältää `postgresql` poistettavasta PostgreSQL-lisäosasta ja `sharedpostgresql` SharedPostgreSQL:sta.
+Vanhemmissa asennuksissa sukupuuta saatetaan ylläpitää PostgreSQL-lisäosan avulla, jolloin yksi puu tallennetaan tietokantaa kohden. Lisäosa on vanhentunut. Selvitä puun käyttämä lisäosa tarkastelemalla tiedostoa `database.txt` Gramps-tietokantahakemiston puun alihakemistossa: se sisältää arvon `postgresql`, jos käytössä on vanhentunut PostgreSQL-lisäosa, ja arvon `sharedpostgresql`, jos käytössä on SharedPostgreSQL.
 
-Siirtääksesi puun PostgreSQL-lisäosasta SharedPostgreSQL:oon saman asennuksen sisällä, pitäen käyttäjätilisi ja mediafiles:
+Jos haluat siirtää puun PostgreSQL-lisäosasta SharedPostgreSQL:ään saman asennuksen sisällä ja säilyttää käyttäjätilisi sekä mediatiedostosi:
 
-1. [Vie sukupuusi](../../administration/export/#export-the-family-tree-as-gramps-xml) Gramps XML -tiedostona (`.gramps`), käyttäen tiliä, joka voi nähdä yksityiset tiedot.
-2. Muuta konfiguraatiosi kuten on kuvattu [Gramps Webin konfiguroinnissa](#configuring-gramps-web). Voit jatkaa olemassa olevan `gramps-postgres`-säiliön käyttöä.
-3. [Luo uusi puu](../multi-tree/#create-a-new-tree) ja huomaa sen puun ID.
-4. Määritä olemassa olevat käyttäjätilisi uudelle puulle, kuten on kuvattu [Siirrä olemassa oleva käyttäjäkanta](../multi-tree/#migrate-existing-user-database).
-5. Siirrä mediafilesisi uuteen sijaintiin, kuten on kuvattu [Siirrä olemassa olevat mediafiles](../multi-tree/#migrate-existing-media-files).
+1. [Vie sukupuusi](../../administration/export/#export-the-family-tree-as-gramps-xml) Gramps XML (`.gramps`) -tiedostona käyttäen tiliä, jolla voit tarkastella yksityisiä tietueita.
+2. Muuta määrityksiä kohdassa [Gramps Webin määrittäminen](#configuring-gramps-web) kuvatulla tavalla. Voit jatkaa nykyisen `gramps-postgres`-säilösi käyttöä.
+3. [Luo uusi puu](../multi-tree/#create-a-new-tree) ja merkitse muistiin sen puun tunniste.
+4. Määritä nykyiset käyttäjätilisi uuden puun käyttäjiksi kohdassa [Olemassa olevan käyttäjätietokannan siirtäminen](../multi-tree/#migrate-existing-user-database) kuvatulla tavalla.
+5. Siirrä mediatiedostosi uuden puun odottamaan sijaintiin kohdassa [Olemassa olevien mediatiedostojen siirtäminen](../multi-tree/#migrate-existing-media-files) kuvatulla tavalla.
 6. Kirjaudu sisään ja [tuo](../../administration/import/) Gramps XML -tiedosto uuteen puuhun.
 
-Pidä Gramps XML -tiedosto, kunnes olet tarkistanut, että uusi puu on valmis.
+Säilytä Gramps XML -tiedosto, kunnes olet tarkistanut, että uusi puu on täydellinen.
 
-Jos siirryt erilliseen Gramps Web -asennukseen, seuraa vaiheita [Siirry toiseen Gramps Web -instanssiin](../../administration/export/#move-to-a-different-gramps-web-instance).
+Jos siirrät puun sen sijaan erilliseen Gramps Web -asennukseen, noudata kohdassa [Siirtyminen toiseen Gramps Web -esiintymään](../../administration/export/#move-to-a-different-gramps-web-instance) kuvattuja vaiheita.
 
 ## Ongelmat
 
-Ongelmatilanteissa seuraa Gramps Webin ja PostgreSQL-palvelimen lokitulosteita. Dockerin tapauksessa tämä saavutetaan seuraavasti:
+Jos kohtaat ongelmia, seuraa Gramps Webin ja PostgreSQL-palvelimen lokitulostetta. Dockerissa tämä onnistuu komennoilla
 
 ```
 docker compose logs grampsweb
@@ -100,3 +102,6 @@ docker compose logs postgres_gramps
 ```
 
 Jos epäilet, että Gramps Webissä (tai dokumentaatiossa) on ongelma, ilmoita siitä [Githubissa](https://github.com/gramps-project/gramps-web-api/issues).
+
+
+Translated document in Finnish:

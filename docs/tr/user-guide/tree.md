@@ -1,80 +1,81 @@
 ---
 title: Aile Ağacı
+description: 'Gramps Web’in etkileşimli aile ağacı grafiklerini görüntüleme ve bunlar arasında gezinme: ata ağacı, altsoy ağacı, kum saati grafiği, akrabalık grafiği ve yelpaze grafiği.'
 ---
 
-Aile Ağacı sayfası yan menüden erişilebilir ve seçilen kişi etrafında merkezlenmiş etkileşimli grafikler gösterir. Sayfanın üst kısmındaki sekmelerden beş grafik türü mevcuttur.
+Aile Ağacı sayfasına kenar çubuğundan erişilebilir ve seçilen kişi merkez alınarak etkileşimli grafikler görüntülenir. Sayfanın üst kısmındaki sekmeler aracılığıyla beş grafik türü kullanılabilir.
 
 ## Başlangıç kişisini seçme
 
-Tüm grafikler, ağaçta şu anda seçilen kişiden başlar (araç çubuğunda gösterilir). Şu anda merkezdeki kişi, bir gölge ile vurgulanır. **Ana Kişi** butonunu kullanarak ana kişinize geri dönebilir veya **Geri** butonuna tıklayarak daha önce görüntülenen kişiye dönebilirsiniz. Herhangi bir grafikte bir kişinin kartına tıklamak, grafiği o kişi etrafında yeniden merkezler.
+Tüm grafikler, ağaçta o anda seçili olan kişiden (araç çubuğunda gösterilir) başlar. O anda merkezde bulunan kişi, gölgeyle vurgulanır. Ana Kişinize geri dönmek için **Ana Kişi** düğmesini, daha önce görüntülediğiniz kişiye dönmek için **Geri** düğmesini kullanın. Herhangi bir grafikte bir kişinin kartına tıklamak, grafiği o kişiyi merkez alacak şekilde yeniden konumlandırır.
 
-Eğer bir ana kişi ayarlanmamışsa, sayfa doğrudan birini arayıp seçmek için **Ana Kişi Ayarla** butonunu sunar. Ağaçta henüz hiç kişi yoksa, Editör rolü veya üstündeki kullanıcılara bunun yerine **Yeni Kişi** butonu görünür – boş bir ağaçta oluşturulan ilk kişi otomatik olarak ana kişiniz olur, böylece grafik hemen gösterilir.
+Ana kişi ayarlanmamışsa sayfada doğrudan bir kişiyi arayıp seçmeniz için **Ana Kişiyi Ayarla** düğmesi sunulur. Ağaçta henüz hiç kişi yoksa, Editör rolüne veya daha üst bir role sahip kullanıcılar bunun yerine **Yeni Kişi** düğmesini görür – boş bir ağaçta oluşturulan ilk kişi otomatik olarak ana kişiniz olur ve grafik hemen görüntülenir.
 
 ## Grafik türleri
 
 ### Ata Ağacı
 
-Seçilen kişinin atalarını gösteren bir soy ağacı grafiği. Ebeveynler solda (veya sağda, düzenleme ayarına bağlı olarak), büyük ebeveynler daha uzakta ve devam eder.
+Seçilen kişinin atalarını gösteren bir soy ağacı grafiğidir. Ebeveynler sola (veya düzene bağlı olarak sağa), büyükanne ve büyükbabalar daha dışarıda ve bu şekilde devam eder.
 
-### Soy Ağacı
+### Altsoy Ağacı
 
-Seçilen kişinin soylarını – çocuklar, torunlar vb. – gösterir.
+Seçilen kişinin çocuklarını, torunlarını ve sonraki nesilleri gösterir.
 
 ### Kum Saati Grafiği
 
-Seçilen kişinin üstünde ataları ve altında soylarını tek bir görünümde birleştirir.
+Seçilen kişinin üstünde ataları, altında ise altsoyunu tek bir görünümde birleştirir.
 
-### İlişki Grafiği
+### Akrabalık Grafiği
 
-İki kişi arasındaki ilişki yolunu gösterir. Seçilen kişi bir uç noktadır; grafikteki herhangi bir diğer kişiye tıklayarak ikinci uç noktayı ayarlayabilir ve aralarındaki en kısa ilişki yolunu görüntüleyebilirsiniz.
+İki kişi arasındaki akrabalık yolunu gösterir. Seçilen kişi uç noktalardan biridir; ikinci uç noktayı ayarlamak ve aralarındaki en kısa akrabalık yolunu görüntülemek için grafikteki başka herhangi bir kişiye tıklayın.
 
-Her çift, iki partner arasında küçük bir aile düğümü ile bağlanır. Üzerine gelin veya tıklayın, ailenin detaylarını – evlilik tarihi ve yeri ile çocuklar gibi – grafiği terk etmeden görebilirsiniz. Önizlemedeki **Aç** butonu ailenin sayfasına yönlendirir. Evli olmayan bir çiftin düğümünün kesik bir çerçevesi vardır.
+Her çift, iki eşin arasındaki küçük bir aile düğümüyle birbirine bağlanır. Grafikten ayrılmadan evlilik tarihi ve yeri ile çocuklar gibi ailenin ayrıntılarını görmek için bu düğmenin üzerine gelin veya düğmeye tıklayın ya da dokunun. Önizlemedeki **Aç** düğmesi ailenin sayfasını açar. Evli olmayan bir çiftin düğümü kesikli bir kenarlığa sahiptir.
 
 :::note
-Aynı kişi grafikte birden fazla kez görünebilir – örneğin, birinin birden fazla kez evlenmesi ve yol boyunca birkaç aile biriminde görünmesi durumunda. Bu kasıtlıdır, bir hata değildir.
+Aynı kişi grafikte birden fazla kez görünebilir – örneğin bir kişi birden çok kez evlenmişse ve yol boyunca birkaç aile biriminde yer alıyorsa. Bu kasıtlı bir davranıştır, hata değildir.
 :::
 
-### Fan Grafiği
+### Yelpaze Grafiği
 
-Dairesel bir soy ağacı grafiği. Atalar, merkezdeki seçilen kişiden dışa doğru yayılır.
+Dairesel bir soy ağacı grafiğidir. Atalar, merkezdeki seçilen kişiden dışarı doğru yayılır.
 
-Araç çubuğundaki **Renk** butonu, her kişinin bir özelliğine göre segmentleri renklendirir: olay veya not sayısı, doğum yılı, ölüm yılı, yaş, soyadı, din veya ata sıklığı (bir kişinin grafikte ne sıklıkla göründüğü). Soyadı ile renklendirme, kişinin doğum adı veya doğum adı yoksa birincil adının soyadını kullanır. Renklendirmeyi kaldırmak için seçilen rengi gösteren çipi temizleyin.
+Araç çubuğundaki **Renk** düğmesi, bölümleri her kişinin bir özelliğine göre renklendirir: olay veya not sayısı, doğum yılı, ölüm yılı, yaş, soyadı, din veya ata sıklığı (bir kişinin grafikte görünme sıklığı). Soyadına göre renklendirme, kişinin doğum soyadını veya doğum soyadı yoksa birincil adını kullanır. Renklendirmeyi kaldırmak için seçilen rengi gösteren çipi temizleyin.
 
-## Akrabalara geçiş yapma ve dalları genişletme
+## Akrabalara geçme ve dalları genişletme
 
-Ata Ağacı ve Fan Grafiği'nde, seçilen kişinin çocuklarını açan bir chevron butonu vardır. Soy Ağacı'nda ise, bunun yerine ebeveynlerinin menüsünü açar. Menüden bir kişiyi seçmek, grafiği o kişi etrafında merkezler.
+Ata Ağacı ve Yelpaze Grafiği’nde seçilen kişinin, çocuklarından oluşan bir menüyü açan bir şevron düğmesi vardır. Altsoy Ağacı’nda ise bu düğme kişinin ebeveynlerinden oluşan bir menüyü açar. Menüden bir kişi seçildiğinde grafik bu kişiyi merkez alacak şekilde konumlandırılır.
 
-Ata Ağacı, Soy Ağacı ve Kum Saati Grafiği'nde, grafiğin kenarındaki ve ebeveynleri veya çocukları gösterilmeyen kişilerin, dallarının devam ettiği tarafta bir chevron'u vardır. Üzerine tıklamak, o dala bir nesil daha eklerken, seçilen kişi aynı kalır. Bu şekilde, örneğin tüm büyük ebeveynlere bakabilir ve ardından sadece bir hattı daha geriye takip edebilirsiniz. Genişletilmiş dallar, başka bir kişi seçtiğinizde veya farklı bir grafiğe geçtiğinizde sıfırlanır.
+Ata Ağacı, Altsoy Ağacı ve Kum Saati Grafiği’nde, ebeveynleri veya çocukları gösterilmeyen grafik kenarındaki kişilerin, dallarının devam ettiği tarafta bir şevronu bulunur. Bu şevrona tıklamak dala bir nesil daha ekler; seçilen kişi aynı kalır. Böylece örneğin tüm büyükanne ve büyükbabaları görüntüleyebilir, ardından yalnızca bir hattı daha geriye doğru takip edebilirsiniz. Genişletilen dallar, başka bir kişi seçtiğinizde veya farklı bir grafiğe geçtiğinizde sıfırlanır.
 
-## Navigasyon kontrolleri
+## Gezinme kontrolleri
 
-Tüm grafik türleri, aşağıdaki butonlarla bir araç çubuğunu paylaşır:
+Tüm grafik türleri aşağıdaki düğmelerin bulunduğu ortak bir araç çubuğunu paylaşır:
 
 - **Ana Kişi** – ana kişinize geri dönün
-- **Geri** – daha önce merkezde olan kişiye geri dönün
-- **Kişi Detayları** – şu anda merkezdeki kişinin tam profil sayfasını açın
-- **Tercihler** – grafikle ilgili görüntüleme seçeneklerini ayarlamak için bir diyalog açın (aşağıya bakın)
+- **Geri** – daha önce merkezde bulunan kişiye geri dönün
+- **Kişi Ayrıntıları** – o anda merkezde bulunan kişinin tam profil sayfasını açın
+- **Tercihler** – grafiğe özgü görüntüleme seçeneklerini ayarlamak için bir iletişim kutusu açın (aşağıya bakın)
 
-Tüm grafikler **pan** (tıklayın ve sürükleyin) ve **zoom** (kaydırma tekerleği veya sıkıştırma) destekler.
+Tüm grafikler **kaydırmayı** (tıklayıp sürükleme) ve **yakınlaştırmayı** (kaydırma tekerleği veya parmakları birbirine yaklaştırma) destekler.
 
 ## Grafik tercihleri
 
-**Tercihler** diyalogu (araç çubuğundaki dişli simgesi), grafik türüne bağlı olarak aşağıdaki seçenekleri ayarlamanıza olanak tanır:
+**Tercihler** iletişim kutusu (araç çubuğundaki dişli simgesi), grafik türüne bağlı olarak aşağıdaki seçenekleri ayarlamanıza olanak tanır:
 
-- **Maks. Ata Nesilleri** – gösterilecek ata nesil sayısı
-- **Maks. Soy Nesilleri** – gösterilecek soy nesil sayısı
-- **Maks. Ayrım Derecesi** – İlişki Grafiği için, arama yapılacak maksimum yol uzunluğu. Yüksek değerler, büyük ağaçlarda grafiğin yavaş yüklenmesine neden olabilir.
-- **Gösterilen Maks. Resim Sayısı** – performans için grafikte gösterilen profil fotoğraflarını sınırlar
-- **İsim Gösterim Formatı** – kişi kartlarında isimlerin nasıl gösterileceğini kontrol eder
+- **Maksimum Ata Nesli** – görüntülenecek ata nesillerinin sayısı
+- **Maksimum Altsoy Nesli** – görüntülenecek altsoy nesillerinin sayısı
+- **Maksimum Ayrılık Derecesi** – Akrabalık Grafiği için aranacak maksimum yol uzunluğu. Yüksek değerler, büyük ağaçlarda grafiğin yüklenmesini yavaşlatabilir.
+- **Görüntülenecek Maksimum Görsel Sayısı** – performans amacıyla grafikte gösterilen profil fotoğraflarını sınırlar
+- **Ad Görüntüleme Biçimi** – adların kişi kartlarında nasıl gösterileceğini denetler
 
-Varsayılan ayarları geri yüklemek için **Sıfırla** butonuna tıklayın veya değişikliklerinizi uygulamak için **Kapat** butonuna tıklayın.
+Varsayılanları geri yüklemek için **Sıfırla** düğmesine, değişikliklerinizi uygulamak için **Kapat** düğmesine tıklayın.
 
-Grafik tercih ayarları, tarayıcının yerel depolamasında saklanır, bu nedenle aynı cihazda oturumlar arasında kalıcıdır.
+Grafik tercihi ayarları tarayıcının yerel depolama alanında saklanır; bu nedenle aynı cihazdaki oturumlar arasında korunur.
 
 ## Varsayılan grafik türü
 
-Aile Ağacı sayfasını ilk açtığınızda gösterilen grafik türü, [Kullanıcı Ayarları](../settings/) bölümünde yapılandırılabilir. Seçtiğiniz varsayılan, tüm cihazlarınızda geçerli olur.
+Aile Ağacı sayfasını ilk açtığınızda gösterilecek grafik türü [Kullanıcı Ayarları](../settings/) bölümünden yapılandırılabilir. Seçtiğiniz varsayılan ayar tüm cihazlarınızda uygulanır.
 
 ## Ağacı düzenleme
 
-Editör rolü veya üstündeki kullanıcılar, Ata Ağacı'ndan doğrudan kişiler ekleyip bağlayabilir. Ayrıntılar için [Aile ağacını düzenleme](../tree-edit/) sayfasına bakın.
+Editör rolüne veya daha üst bir role sahip kullanıcılar, kişileri doğrudan Ata Ağacı’ndan ekleyebilir ve birbirine bağlayabilir. Ayrıntılar için [Aile ağacını düzenleme](../tree-edit/) bölümüne bakın.

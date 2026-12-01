@@ -1,39 +1,40 @@
 ---
-title: Identifier des personnes sur les photos
+title: Identifier des personnes sur des photos
+description: Comment associer des personnes et d’autres objets à des zones de photos dans Gramps Web, avec détection automatique des visages.
 ---
 
-Gramps Web permet de taguer des personnes sur des photographies, de manière similaire à Gramps Desktop, en liant la personne et l'objet média. Cela est simplifié par la détection automatique des visages.
+Gramps Web permet d’identifier des personnes sur des photographies, comme dans Gramps Desktop, en associant la personne et l’objet multimédia. La détection automatique des visages simplifie cette opération.
 
-Une région d'une image peut être liée non seulement à une personne, mais aussi à une famille, un événement, un lieu, une source ou une citation – par exemple, un bâtiment sur une photo, ou une citation sur une page numérisée. Un objet peut avoir plusieurs régions dans la même image, par exemple sur une page d'album avec plus d'une photo de la même personne.
+Une zone d’une image peut être associée non seulement à une personne, mais également à une famille, un événement, un lieu, une source ou une citation – par exemple un bâtiment sur une photo ou une citation sur une page numérisée. Un objet peut comporter plusieurs zones dans la même image, par exemple sur une page d’album contenant plusieurs photos de la même personne.
 
-## Lier une région
+## Associer une zone
 
-Pour lier une région d'une image à un objet, suivez ces étapes :
+Pour associer une zone d’une image à un objet, procédez comme suit :
 
-- Ouvrez la vue détaillée de l'objet média, par exemple en cliquant sur "afficher les détails" dans l'aperçu plein écran.
-- Cliquez sur le bouton bleu d'édition dans le coin inférieur droit. Si vous ne voyez pas ce bouton, votre utilisateur n'a pas les permissions d'édition.
-- Superposé à l'image, vous verrez des cases avec des bordures en pointillés correspondant aux visages détectés. Cliquez sur une case pour la sélectionner.
-- Pour dessiner une région vous-même, cliquez sur le
+- Ouvrez la vue détaillée de l’objet multimédia, par exemple en cliquant sur « afficher les détails » dans l’aperçu en plein écran.
+- Cliquez sur le bouton bleu de modification dans l’angle inférieur droit. Si ce bouton ne s’affiche pas, vous ne disposez pas des autorisations de modification.
+- Des cadres à bordure en pointillés correspondant aux visages détectés s’affichent par-dessus l’image. Cliquez sur un cadre pour le sélectionner.
+- Pour dessiner vous-même une zone, cliquez plutôt sur le bouton
 <svg style="width:24px;height:24px;top:6px;position:relative;opacity:0.6;" viewBox="0 0 24 24">
     <path fill="currentColor" d="M13,17H17V13H19V17H23V19H19V23H17V19H13V17M11,17V19H9V17H11M7,17V19H5V17H7M19,9V11H17V9H19M19,5V7H17V5H19M15,5V7H13V5H15M11,5V7H9V5H11M7,5V7H5V5H7M7,13V15H5V13H7M7,9V11H5V9H7Z" />
 </svg>
-bouton et faites glisser un rectangle sur l'image. Le dessin fonctionne également sur les écrans tactiles.
-- Cliquez sur le bouton "Lier" et sélectionnez une personne, une famille, un événement, un lieu, une source ou une citation existante.
+et faites glisser un rectangle sur l’image. Le dessin fonctionne également sur les écrans tactiles.
+- Cliquez sur le bouton « Associer » et sélectionnez une personne, une famille, un événement, un lieu, une source ou une citation existante.
 
-Les régions liées sont affichées avec une bordure solide et une étiquette avec le nom de l'objet lié et l'icône de son type. Dans la vue plein écran de l'image, cliquer sur une région liée ouvre l'objet lié.
+Les zones associées sont affichées avec une bordure continue et une étiquette indiquant le nom de l’objet associé ainsi que l’icône correspondant à son type. Dans la vue plein écran de l’image, cliquer sur une zone associée ouvre l’objet associé.
 
-## Éditer une région
+## Modifier une zone
 
-En mode édition, cliquez sur une région liée pour la sélectionner. Ensuite, vous pouvez :
+En mode modification, cliquez sur une zone associée pour la sélectionner. Vous pouvez ensuite :
 
-- **déplacer** la région en la faisant glisser, ou **redimensionner** la région avec ses quatre poignées d'angle. Le changement est enregistré lorsque vous relâchez le bouton de la souris ou retirez votre doigt.
-- la lier à un **autre objet** avec le bouton "Lier".
-- **supprimer** la région avec le
+- la **déplacer** en la faisant glisser ou la **redimensionner** à l’aide de ses quatre poignées d’angle. La modification est enregistrée lorsque vous relâchez le bouton de la souris ou retirez votre doigt.
+- l’associer à un **autre objet** à l’aide du bouton « Associer ».
+- la **supprimer** à l’aide du bouton
 <svg style="width:24px;height:24px;top:6px;position:relative;opacity:0.6;" viewBox="0 0 24 24">
     <path fill="currentColor" d="M19,4H15.5L14.5,3H9.5L8.5,4H5V6H19M6,19A2,2 0 0,0 8,21H16A2,2 0 0,0 18,19V7H6V19Z" />
 </svg>
-bouton, après confirmation. Cela supprime le lien entre l'objet et l'image, mais pas l'objet lui-même.
+après confirmation. Cela supprime l’association entre l’objet et l’image, mais pas l’objet lui-même.
 
-Appuyez sur Échap, ou cliquez sur le bouton "Effacer la sélection" pour effacer la sélection et quitter le mode de dessin.
+Appuyez sur Échap ou cliquez sur le bouton « Effacer la sélection » pour effacer la sélection et quitter le mode de dessin.
 
-Les régions peuvent également être utilisées avec le clavier : appuyez sur Tab pour naviguer entre elles et sur Entrée ou Espace pour en sélectionner une en mode édition, ou pour ouvrir l'objet lié dans la vue plein écran.
+Les zones peuvent également être utilisées avec le clavier : appuyez sur Tabulation pour passer de l’une à l’autre et sur Entrée ou Espace pour en sélectionner une en mode modification, ou pour ouvrir l’objet associé dans la vue plein écran.

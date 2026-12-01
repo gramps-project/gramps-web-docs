@@ -1,13 +1,14 @@
 ---
 title: Arama dizini
+description: Bir Gramps Web ağacının tam metin arama dizininin nasıl güncel tutulduğu ve nasıl yeniden oluşturulacağı.
 ---
 
-**Arama dizini** bölümü, [Yönetim ayarları](../settings/) tam metin arama dizininin durumunu gösterir ve onu yeniden oluşturmanıza olanak tanır.
+[Administration settings](../settings/) bölümündeki **Arama dizini** kısmı, tam metin arama dizininin durumunu gösterir ve dizini yeniden oluşturmanıza olanak tanır.
 
-## Arama dizinini yönet
+## Arama dizinini yönetme
 
-Gramps Web, veriler değiştiğinde otomatik olarak güncellenen bir tam metin arama dizini sürdürmektedir. Durum göstergesi, şu anda kaç nesnenin dizinlendiğini ve toplam nesne sayısını gösterir.
+Gramps Web, tam metin arama dizinini normalde veriler her değiştiğinde otomatik olarak günceller. Durum göstergesi, toplam nesne sayısına kıyasla şu anda kaç nesnenin dizine eklendiğini gösterir.
 
-Tam bir yeniden oluşturma başlatmak için **Arama dizinini güncelle** butonuna tıklayın. Görev arka planda çalışırken bir ilerleme göstergesi gösterilir. Bu nadiren gereklidir.
+Tam kapsamlı bir yeniden oluşturmayı başlatmak için **Arama dizinini güncelle** seçeneğine tıklayın. Görev arka planda çalışırken bir ilerleme göstergesi görüntülenir. Buna nadiren ihtiyaç duyulur.
 
-Eğer bir ağaçta henüz bir arama dizini yoksa, örneğin dizin formatını değiştiren bir sunucu yükseltmesinden sonra, Gramps Web, ağacın ilk kez açıldığında arka planda bunu oluşturur. Oluşturulurken, bölüm "Arama dizini oluşturuluyor." şeklinde gösterilir, **Arama dizinini güncelle** devre dışı bırakılır ve arama sonuçları eksik olabilir. Oluşturma, [Bildirimler](../../user-guide/notifications/) bölümünde "Arama dizinini güncelle" görevi olarak görünür.
+Bir ağaçta henüz arama dizini yoksa (örneğin dizin biçimini değiştiren bir sunucu yükseltmesinden sonra), Gramps Web ağacı ilk kez açıldığında dizini arka planda oluşturur. Dizin oluşturulurken bu bölümde sayılar yerine "Arama dizini oluşturuluyor." ifadesi gösterilir, **Arama dizinini güncelle** devre dışı bırakılır ve arama sonuçları eksik olabilir. Oluşturma işlemi [Bildirimler](../../user-guide/notifications/) bölümünde "Arama dizinini güncelle" görevi olarak görünür.

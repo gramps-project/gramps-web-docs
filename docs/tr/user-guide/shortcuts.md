@@ -1,9 +1,10 @@
 ---
 title: Klavye Kısayollarını Kullanma
+description: Gramps Web’de klavye kısayollarıyla gezinme.
 ---
 
-Klavye kısayolları, fare kullanmadan Gramps Web'de hızlı bir şekilde gezinmenizi sağlar, bu da tıklama ve zaman tasarrufu yapmanızı sağlar.
+Klavye kısayolları, farenizi kullanmadan Gramps Web’de hızlıca gezinmenize olanak tanıyarak tıklama ve zaman tasarrufu sağlar.
 
-Herhangi bir görünümden, sadece birkaç tuş vuruşuyla yaygın eylemlere ve sayfalara doğrudan atlayabilirsiniz. Örneğin, aramayı açmak için klavyenizde **`s`** tuşuna basın, Aile Ağacına gitmek için **`g`** + **`c`** tuşlarına basın veya yeni bir kişi oluşturmak için **`n`** + **`p`** tuşlarına basın.
+Herhangi bir görünümden, yalnızca birkaç tuşa basarak yaygın işlemlere ve sayfalara doğrudan geçebilirsiniz. Örneğin, aramayı açmak için klavyenizde **`s`** tuşuna, Aile Ağacı’na gitmek için **`g`** + **`c`** tuşlarına veya yeni bir kişi oluşturmak için **`n`** + **`p`** tuşlarına basın.
 
-Mevcut tüm klavye kısayollarının tam listesini görmek için, istediğiniz zaman **`?`** tuşuna basmanız yeterlidir.
+Kullanılabilir tüm klavye kısayollarının eksiksiz listesini görmek için istediğiniz zaman **`?`** tuşuna basmanız yeterlidir.

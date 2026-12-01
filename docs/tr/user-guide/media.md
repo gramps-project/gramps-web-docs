@@ -1,58 +1,59 @@
 ---
-title: Medya dosyaları ekle
+title: Medya dosyaları ekleme
+description: Gramps Web'e fotoğraflar, belgeler ve diğer medya dosyalarını nasıl ekleyeceğiniz ve bunları metin tanıma (OCR) dahil olmak üzere kişilere ve diğer nesnelere nasıl bağlayacağınız.
 ---
 
-Yeni bir medya dosyası (bir resim, ses dosyası, video dosyası veya başka bir dosya) eklemenin iki yolu vardır ve mevcut medya dosyaları, oluşturuldukları sırada yeni nesnelere bağlanabilir:
+Yeni bir medya dosyası (görüntü, ses dosyası, video veya başka herhangi bir dosya) eklemenin iki yolu vardır ve mevcut medya dosyaları, oluşturuldukları sırada yeni nesnelere bağlanabilir:
 
-## Yeni bir bağımsız medya dosyası ekleyin
+## Bağımsız yeni bir medya dosyası ekleme
 
-Bağımsız bir medya dosyası eklemek için, üst uygulama çubuğundaki + simgesine tıklayın ve "Medya Nesnesi"ni seçin.
+Bağımsız bir medya dosyası eklemek için üst uygulama çubuğundaki + simgesine tıklayın ve "Medya Nesnesi"ni seçin.
 
-Bilgisayarınızdan bir dosya seçmek için "bir dosya seçin"e tıklayın. Mobil bir cihazda, bu düğmeye tıkladığınızda, cihazınızın kamerasıyla doğrudan fotoğraf çekme seçeneği sunulacaktır.
+Bilgisayarınızdan bir dosya seçmek için "bir dosya seçin" seçeneğine tıklayın. Mobil cihazda bu düğmeye tıkladığınızda, cihazınızın kamerasıyla doğrudan fotoğraf çekme seçeneği sunulur.
 
 İsteğe bağlı olarak,
 
-- "başlık" altında medya dosyasının bir açıklamasını girin
+- medya dosyasının açıklamasını "başlık" alanına girin
 - bir tarih girin
-- medya dosyasını özel olarak ayarlayın (bu, yalnızca yeterli yetkiye sahip kullanıcılar tarafından görünür hale getirecektir)
+- medya dosyasını özel olarak ayarlayın (bu, dosyayı yalnızca yeterli yetkiye sahip kullanıcıların görebilmesini sağlar)
 
 Dosyayı yüklemek ve medya nesnesini oluşturmak için "ekle"ye tıklayın.
 
-## Yeni bir medya dosyası ekleyin ve başka bir nesneye bağlayın
+## Yeni bir medya dosyası ekleme ve başka bir nesneye bağlama
 
-Gramps'teki aşağıdaki nesne türleri medya nesneleri ile ilişkilendirilebilir: insanlar, aileler, olaylar, yerler, kaynaklar ve alıntılar.
+Gramps'te şu nesne türlerine medya nesneleri eklenebilir: kişiler, aileler, olaylar, yerler, kaynaklar ve alıntılar.
 
-Herhangi bir nesnenin detay görünümünde, sağ altta mavi düzenleme butonuna tıklayın (eğer görmüyorsanız, kullanıcınızın düzenleme izinleri yoktur). "galeri" sekmesine tıklayın ve mavi + butonuna tıklayın.
+Herhangi bir nesnenin ayrıntı görünümünde sağ alttaki mavi düzenleme düğmesine tıklayın (bu düğmeyi görmüyorsanız kullanıcınızın düzenleme izinleri yoktur). "Galeri" sekmesine ve ardından mavi + düğmesine tıklayın.
 
-Açılan bir iletişim kutusu, önceki bölümde açıklanan aynı alanları sunar. Dosyayı yüklemek, yeni bir medya nesnesi eklemek ve görüntülenen nesneye bağlamak için "kaydet"e tıklayın.
+Önceki bölümde açıklanan alanların aynısını sunan bir iletişim kutusu açılır. Dosyayı yüklemek, yeni bir medya nesnesi eklemek ve bunu görüntülenen nesneye bağlamak için "kaydet"e tıklayın.
 
 ## Profil resimleri
 
-Bir kişinin galerisindeki ilk resim, profil resmi olarak kullanılır. Düzenleme modunda, "Profil resmi" rozeti ile işaretlenir. Farklı bir resmi kullanmak için, galeri küçük resimlerinde ok butonları ile ilk konuma taşıyın veya oraya sürükleyin: fare ile küçük resmi basılı tutup hareket ettirin; dokunmatik ekranda, alana basılı tutun ve kaldırıncaya kadar bekleyin. 
-Eğer bir kişinin henüz medya dosyası yoksa, düzenleme modu **Profil resmi ekle** yer tutucusunu gösterir. Yeni bir medya dosyası yüklemek veya mevcut birini seçmek için üzerine tıklayın.
+Bir kişinin galerisindeki ilk görüntü, profil resmi olarak kullanılır. Düzenleme modunda bu görüntü "Profil resmi" rozetiyle işaretlenir. Farklı bir görüntü kullanmak için galeri küçük resimlerindeki ok düğmeleriyle görüntüyü ilk konuma taşıyın veya görüntüyü oraya sürükleyin: fareyle küçük resme basıp taşıyın; dokunmatik ekranda, görüntü seçilene kadar basılı tutun.
+Bir kişinin henüz medyası yoksa düzenleme modunda bunun yerine **Profil resmi ekle** yer tutucusu gösterilir. Yeni bir medya dosyası yüklemek veya mevcut bir dosyayı seçmek için buna tıklayın.
 
-## Bir nesne oluştururken mevcut medya dosyalarını bağlayın
+## Nesne oluştururken mevcut medya dosyalarını bağlama
 
-Yeni bir kişi, aile, olay, yer, kaynak veya alıntı oluşturduğunuzda, formda bir "Medya" bölümü vardır. Burada, kaydettiğinizde yeni nesneye bağlanacak bir veya daha fazla mevcut medya nesnesi seçebilirsiniz.
+Yeni bir kişi, aile, olay, yer, kaynak veya alıntı oluşturduğunuzda formda bir "Medya" bölümü bulunur. Burada bir veya daha fazla mevcut medya nesnesi seçebilirsiniz; nesneler, kaydettiğinizde yeni nesneye bağlanır.
 
-Bir kişiyi doğum ve ölüm olayları ile birlikte oluşturduğunuzda, seçilen medya nesneleri yalnızca kişiye, olaylara değil, bağlanır.
+Bir kişiyi doğum ve ölüm olaylarıyla birlikte oluşturduğunuzda, seçilen medya nesneleri yalnızca kişiye bağlanır; olaylara bağlanmaz.
 
-## Medyayı gözden geçirme
+## Medyalara göz atma
 
-Medya görünümü, medya nesnelerini küçük resim galerisi veya liste olarak gösterir; seçim tarayıcınızda hatırlanır. Diğer [liste görünümleri](../lists/) gibi, sıralanabilir (tarih dahil), filtrelenebilir ve toplu olarak medya seçmek ve silmek için kullanılabilir.
+Medya görünümünde medya nesneleri küçük resimlerden oluşan bir galeri veya liste olarak gösterilir; yaptığınız seçim tarayıcınızda hatırlanır. Diğer [liste görünümleri](../lists/) gibi bu görünüm de sıralanabilir (tarihe göre sıralama dahil), filtrelenebilir ve medyaları toplu olarak seçip silmek için kullanılabilir.
 
-Galeri içindeki bir karoya tıkladığınızda, medya ışık kutusunda açılır. Filtrelenmiş ve sıralanmış sonuçlar arasında sayfalar arasında geçiş yapmak için ok tuşlarını, kaydırmayı veya ok butonlarına tıklayın. Işık kutusundaki **Ayrıntılar** butonu, medya nesnesinin sayfasını açar. Liste düzeninde bir satıra tıkladığınızda, medya nesnesinin sayfası doğrudan açılır.
+Galerideki bir kutucuğa tıklamak, medyayı ışık kutusunda açar. Filtrelenmiş ve sıralanmış sonuçlar arasında, sayfalar boyunca ilerlemek için ok tuşlarını veya kaydırma hareketini kullanın ya da ok düğmelerine tıklayın. Işık kutusundaki **Ayrıntılar** düğmesi, medya nesnesinin sayfasını açar. Liste düzeninde bir satıra tıklamak, medya nesnesinin sayfasını doğrudan açar.
 
-Videolar, bir küçük resim ve bir oynatma düğmesi ile gösterilir. Ses ve video dosyaları, medya nesnesinin sayfasında, ışık kutusunda, [blog gönderilerinde](../blog/) ve notlara gömüldüğünde oynatılabilir.
+Videolar, küçük resim ve oynat düğmesiyle gösterilir. Ses ve video dosyaları medya nesnesinin sayfasında, ışık kutusunda, [blog gönderilerinde](../blog/) ve notlara gömüldüğünde oynatılabilir.
 
 ## Metin tanıma (OCR)
 
-Sunucu yöneticisi OCR desteğini etkinleştirmişse, bir medya nesnesinin detay görünümünde resmin altında "Metin Tanıma" butonu görünür.
+Sunucu yöneticisi OCR desteğini etkinleştirdiyse, medya nesnesinin ayrıntı görünümünde görüntünün altında "Metin Tanıma" düğmesi görünür.
 
-"Metin Tanıma"ya tıklayın, resimde gösterilen metnin dilini seçin, ardından "Çalıştır" butonuna tıklayın. Resim, [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) ile işlenir ve tanınan metin aşağıda görüntülenir.
+"Metin Tanıma"ya tıklayın, görüntüde gösterilen metnin dilini seçin ve ardından "Çalıştır"a tıklayın. Görüntü [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) ile işlenir ve tanınan metin aşağıda gösterilir.
 
-Kullanıcınızın düzenleme izinleri varsa, tanınan metni içeren yeni bir not (Tür "Transkript") oluşturmak ve bunu medya nesnesine bağlamak için "Not olarak Kaydet"e tıklayın.
+Kullanıcınızın düzenleme izinleri varsa, tanınan metni içeren yeni bir not (türü "Transkripsiyon") oluşturmak ve bu notu medya nesnesine bağlamak için "Not olarak kaydet"e tıklayın.
 
-:::note
-OCR doğruluğu, görüntü kalitesine ve seçilen dile büyük ölçüde bağlıdır. Sonuç yanlış görünüyorsa, farklı bir dil deneyin - örneğin, tarihi Almanca belgeler genellikle düz Almanca yerine Fraktur varyantını gerektirir.
+:::tip
+OCR doğruluğu büyük ölçüde görüntü kalitesine ve seçilen dile bağlıdır. Sonuç yanlış görünüyorsa farklı bir dil deneyin – örneğin tarihî Almanca belgelerde genellikle yalın Almanca yerine Fraktur varyantının kullanılması gerekir.
 :::

@@ -1,20 +1,21 @@
 ---
 title: Uso de una base de datos PostgreSQL
+description: Cómo almacenar los árboles genealógicos de Gramps Web, la base de datos de usuarios y el índice de búsqueda en PostgreSQL en lugar de SQLite.
 ---
 
-Por defecto, Gramps Web almacena cada árbol genealógico en su propio archivo de base de datos SQLite. Esto no requiere ningún servicio adicional, las copias de seguridad son tan simples como copiar archivos, y funciona bien para la mayoría de las instalaciones, incluidas las que [albergan múltiples árboles](../multi-tree/).
+De forma predeterminada, Gramps Web almacena cada árbol genealógico en su propio archivo de base de datos SQLite. Esto no requiere ningún servicio adicional, las copias de seguridad son tan sencillas como copiar archivos y funciona bien para la mayoría de las instalaciones, incluidas aquellas que [alojan varios árboles](../multi-tree/).
 
-Alternativamente, los árboles genealógicos pueden ser alojados en un servidor PostgreSQL utilizando el complemento SharedPostgreSQL, que mantiene todos los árboles en una sola base de datos. Esto puede tener sentido si ya ejecutas un servidor PostgreSQL y deseas gestionar las copias de seguridad y la monitorización allí, o si esperas que muchos usuarios editen al mismo tiempo. PostgreSQL también puede albergar la [base de datos de usuarios](#using-a-postgresql-database-for-the-user-database) y el [índice de búsqueda](#using-a-postgresql-database-for-the-search-index), independientemente de dónde se almacenen los árboles genealógicos.
+Como alternativa, los árboles genealógicos se pueden alojar en un servidor PostgreSQL mediante el complemento SharedPostgreSQL, que mantiene todos los árboles en una única base de datos. Esto puede tener sentido si ya ejecutas un servidor PostgreSQL y quieres gestionar allí las copias de seguridad y la supervisión, o si esperas que muchos usuarios editen al mismo tiempo. PostgreSQL también puede alojar la [base de datos de usuarios](#using-a-postgresql-database-for-the-user-database) y el [índice de búsqueda](#using-a-postgresql-database-for-the-search-index), independientemente de dónde se almacenen los árboles genealógicos.
 
 :::caution[Complemento PostgreSQL obsoleto]
-El antiguo complemento PostgreSQL, que almacena un solo árbol genealógico por base de datos, está obsoleto desde la API de Gramps Web 3.24 y ya no será compatible en la API de Gramps Web 4.0, porque no es compatible con el alojamiento de múltiples árboles, que se convierte en el valor predeterminado en esa versión. Si lo estás utilizando, consulta [Mover un árbol del complemento PostgreSQL a SharedPostgreSQL](#moving-a-tree-from-the-postgresql-addon-to-sharedpostgresql).
+El antiguo complemento PostgreSQL, que almacena un único árbol genealógico por base de datos, está obsoleto desde Gramps Web API 3.24 y dejará de ser compatible con Gramps Web API 4.0, porque no es compatible con el alojamiento de varios árboles, que se convierte en el modo predeterminado en esa versión. Si lo estás utilizando, consulta [Mover un árbol del complemento PostgreSQL a SharedPostgreSQL](#moving-a-tree-from-the-postgresql-addon-to-sharedpostgresql).
 :::
 
 ## Configuración del servidor PostgreSQL
 
-La opción más fácil es ejecutar el servidor PostgreSQL en un contenedor en el mismo host de Docker que Gramps Web, utilizando Docker Compose.
+La opción más sencilla es ejecutar el servidor PostgreSQL en un contenedor en el mismo host Docker que Gramps Web, utilizando Docker Compose.
 
-Gramps necesita que se instalen locales en el servidor PostgreSQL para ordenar objetos correctamente en diferentes idiomas, y las imágenes predeterminadas de PostgreSQL no incluyen ninguna. La imagen [`gramps-postgres`](https://github.com/DavidMStraub/gramps-postgres-docker/) las añade. Para usarla, agrega la siguiente sección a tu `docker-compose.yml`:
+Gramps necesita que haya configuraciones regionales instaladas en el servidor PostgreSQL para ordenar correctamente los objetos en distintos idiomas, y las imágenes de PostgreSQL predeterminadas no incluyen ninguna. La imagen [`gramps-postgres`](https://github.com/DavidMStraub/gramps-postgres-docker/) las añade. Para utilizarla, añade la siguiente sección a tu `docker-compose.yml`:
 ```yaml
   postgres_gramps:
     image: ghcr.io/davidmstraub/gramps-postgres:latest
@@ -26,78 +27,78 @@ Gramps necesita que se instalen locales en el servidor PostgreSQL para ordenar o
     volumes:
       - postgres_data:/var/lib/postgresql/data
 ```
-y también agrega `postgres_data:` como clave bajo la sección `volumes:` de este archivo YAML. La imagen contiene dos bases de datos, cada una con su propio usuario y contraseña: `gramps` para los datos genealógicos y `grampswebuser` para la base de datos de usuarios de Gramps Web.
+y añade también `postgres_data:` como clave bajo la sección `volumes:` de este archivo YAML. La imagen contiene dos bases de datos, cada una con su propio usuario y contraseña: `gramps` para los datos genealógicos y `grampswebuser` para la base de datos de usuarios de Gramps Web.
 
-Si utilizas tu propio servidor PostgreSQL, crea una base de datos llamada `gramps` en la que el usuario configurado pueda crear tablas, y asegúrate de que las locales que necesitan tus usuarios estén instaladas.
+Si utilizas tu propio servidor PostgreSQL, crea una base de datos llamada `gramps` en la que el usuario configurado pueda crear tablas y asegúrate de que las configuraciones regionales que necesitan tus usuarios estén instaladas.
 
-## Configurando Gramps Web
+## Configuración de Gramps Web
 
-Nuevos árboles genealógicos se crean en la base de datos SharedPostgreSQL cuando Gramps Web se ejecuta en [modo de múltiples árboles](../multi-tree/) y la opción de configuración `NEW_DB_BACKEND` está configurada en `sharedpostgresql`. Con la configuración de Docker Compose anterior, agrega lo siguiente bajo la clave `environment:` del servicio `grampsweb` en `docker-compose.yml`:
+Los nuevos árboles genealógicos se crean en la base de datos SharedPostgreSQL cuando Gramps Web se ejecuta en [modo de varios árboles](../multi-tree/) y la opción de configuración `NEW_DB_BACKEND` está establecida en `sharedpostgresql`. Con la configuración de Docker Compose anterior, añade lo siguiente bajo la clave `environment:` del servicio `grampsweb` en `docker-compose.yml`:
 
 ```yaml
-      # habilitar modo de múltiples árboles
+      # enable multi-tree mode
       GRAMPSWEB_TREE: "*"
       GRAMPSWEB_MEDIA_PREFIX_TREE: true
-      # crear nuevos árboles en la base de datos SharedPostgreSQL
+      # create new trees in the SharedPostgreSQL database
       GRAMPSWEB_NEW_DB_BACKEND: sharedpostgresql
-      # El host y puerto del servidor PostgreSQL. El
-      # host es el nombre del servicio PostgreSQL anterior
+      # The host and port of the PostgreSQL server. The
+      # host is the name of the PostgreSQL service above
       GRAMPSWEB_POSTGRES_HOST: postgres_gramps
       GRAMPSWEB_POSTGRES_PORT: 5432
-      # Las credenciales deben coincidir con las utilizadas para
-      # el contenedor de PostgreSQL
+      # The credentials must agree with the ones used for
+      # the PostgreSQL container
       GRAMPSWEB_POSTGRES_USER: gramps
       GRAMPSWEB_POSTGRES_PASSWORD: postgres_password_gramps
 ```
 
-Consulta [Configuración](../configuration/) para una descripción de todas estas opciones. Ten en cuenta que el host y el puerto se guardan con cada árbol cuando se crea, por lo que cambiarlos más tarde solo afecta a los nuevos árboles.
+Consulta [Configuración](../configuration/) para obtener una descripción de todas estas opciones. Ten en cuenta que el host y el puerto se guardan con cada árbol cuando se crea, por lo que cambiarlos posteriormente solo afecta a los árboles nuevos.
 
-## Creando un árbol e importando datos
+## Creación de un árbol e importación de datos
 
-Para crear un nuevo árbol, envía un POST al endpoint `/trees/` como se describe en [Configuración para albergar múltiples árboles](../multi-tree/#create-a-new-tree). La respuesta contiene el ID del nuevo árbol, que necesitas para [crear la cuenta del propietario del árbol](../../administration/owner/#multi-tree-setup-create-tree-owner-account).
+Para crear un árbol nuevo, realiza una solicitud POST al endpoint `/trees/`, tal como se describe en [Configuración para alojar varios árboles](../multi-tree/#create-a-new-tree). La respuesta contiene el ID del árbol nuevo, que necesitas para [crear la cuenta del propietario del árbol](../../administration/owner/#multi-tree-setup-create-tree-owner-account).
 
-Una vez que el propietario del árbol haya iniciado sesión, puede [importar](../../administration/import/) un árbol genealógico existente, por ejemplo, un archivo XML de Gramps exportado desde Gramps Desktop, a través de la interfaz web.
+Una vez que el propietario del árbol haya iniciado sesión, podrá [importar](../../administration/import/) un árbol genealógico existente, por ejemplo, un archivo XML de Gramps exportado desde Gramps Desktop, mediante la interfaz web.
 
-## Usando una base de datos PostgreSQL para la base de datos de usuarios
+## Uso de una base de datos PostgreSQL para la base de datos de usuarios
 
-La base de datos de usuarios suele ser un archivo SQLite, independientemente de dónde se alojen los árboles genealógicos. Para usar PostgreSQL en su lugar, establece la opción de configuración `USER_DB_URI` en una URL de base de datos PostgreSQL. Con la imagen `gramps-postgres` anterior, utiliza su base de datos `grampswebuser`:
+La base de datos de usuarios suele ser un archivo SQLite, independientemente de dónde estén alojados los árboles genealógicos. Para utilizar PostgreSQL en su lugar, establece la opción de configuración `USER_DB_URI` en la URL de una base de datos PostgreSQL. Con la imagen `gramps-postgres` anterior, utiliza su base de datos `grampswebuser`:
 ```
 postgresql://grampswebuser:postgres_password_gramps_user@postgres_gramps:5432/grampswebuser
 ```
 
-## Usando una base de datos PostgreSQL para el índice de búsqueda
+## Uso de una base de datos PostgreSQL para el índice de búsqueda
 
-El índice de búsqueda también se almacena en SQLite por defecto. Para usar PostgreSQL en su lugar, establece la opción de configuración `SEARCH_INDEX_DB_URI` en una URL de base de datos PostgreSQL. Con la imagen `gramps-postgres` anterior, puedes usar su base de datos `gramps`, ya sea que tus árboles genealógicos también estén alojados allí o no:
+El índice de búsqueda también se almacena en SQLite de forma predeterminada. Para utilizar PostgreSQL en su lugar, establece la opción de configuración `SEARCH_INDEX_DB_URI` en la URL de una base de datos PostgreSQL. Con la imagen `gramps-postgres` anterior, puedes utilizar su base de datos `gramps`, tanto si tus árboles genealógicos están alojados allí como si no:
 ```
 postgresql://gramps:postgres_password_gramps@postgres_gramps:5432/gramps
 ```
 
-El índice de búsqueda necesita PostgreSQL 12 o superior.
+El índice de búsqueda necesita PostgreSQL 12 o una versión posterior.
 
-## Moviendo un árbol del complemento PostgreSQL a SharedPostgreSQL
+## Mover un árbol del complemento PostgreSQL a SharedPostgreSQL
 
-Las instalaciones más antiguas pueden albergar su árbol genealógico con el complemento PostgreSQL, que almacena un solo árbol por base de datos y está obsoleto. Para averiguar qué complemento utiliza un árbol, mira el archivo `database.txt` en el subdirectorio del árbol en el directorio de la base de datos de Gramps: contiene `postgresql` para el complemento PostgreSQL obsoleto y `sharedpostgresql` para SharedPostgreSQL.
+Las instalaciones antiguas pueden alojar su árbol genealógico con el complemento PostgreSQL, que almacena un único árbol por base de datos y está obsoleto. Para averiguar qué complemento utiliza un árbol, consulta el archivo `database.txt` en el subdirectorio del árbol dentro del directorio de bases de datos de Gramps: contiene `postgresql` para el complemento PostgreSQL obsoleto y `sharedpostgresql` para SharedPostgreSQL.
 
-Para mover un árbol del complemento PostgreSQL a SharedPostgreSQL dentro de la misma instalación, manteniendo tus cuentas de usuario y archivos multimedia:
+Para mover un árbol del complemento PostgreSQL a SharedPostgreSQL dentro de la misma instalación, conservando tus cuentas de usuario y archivos multimedia:
 
-1. [Exporta tu árbol genealógico](../../administration/export/#export-the-family-tree-as-gramps-xml) como un archivo XML de Gramps (`.gramps`), utilizando una cuenta que pueda ver registros privados.
-2. Cambia tu configuración como se describe en [Configurando Gramps Web](#configuring-gramps-web). Puedes seguir utilizando tu contenedor `gramps-postgres` existente.
-3. [Crea un nuevo árbol](../multi-tree/#create-a-new-tree) y anota su ID de árbol.
-4. Asigna tus cuentas de usuario existentes al nuevo árbol, como se describe en [Migrar base de datos de usuarios existente](../multi-tree/#migrate-existing-user-database).
-5. Mueve tus archivos multimedia a la ubicación esperada para el nuevo árbol, como se describe en [Migrar archivos multimedia existentes](../multi-tree/#migrate-existing-media-files).
-6. Inicia sesión e [importa](../../administration/import/) el archivo XML de Gramps en el nuevo árbol.
+1. [Exporta tu árbol genealógico](../../administration/export/#export-the-family-tree-as-gramps-xml) como un archivo XML de Gramps (`.gramps`), utilizando una cuenta que pueda ver los registros privados.
+2. Cambia la configuración tal como se describe en [Configuración de Gramps Web](#configuring-gramps-web). Puedes seguir utilizando tu contenedor `gramps-postgres` existente.
+3. [Crea un árbol nuevo](../multi-tree/#create-a-new-tree) y anota su ID de árbol.
+4. Asigna tus cuentas de usuario existentes al árbol nuevo, tal como se describe en [Migrar la base de datos de usuarios existente](../multi-tree/#migrate-existing-user-database).
+5. Mueve tus archivos multimedia a la ubicación esperada para el árbol nuevo, tal como se describe en [Migrar los archivos multimedia existentes](../multi-tree/#migrate-existing-media-files).
+6. Inicia sesión e [importa](../../administration/import/) el archivo XML de Gramps en el árbol nuevo.
 
-Mantén el archivo XML de Gramps hasta que hayas comprobado que el nuevo árbol está completo.
+Conserva el archivo XML de Gramps hasta que hayas comprobado que el árbol nuevo está completo.
 
-Si te estás moviendo a una instalación separada de Gramps Web, sigue los pasos en [Mover a una instancia diferente de Gramps Web](../../administration/export/#move-to-a-different-gramps-web-instance).
+Si vas a trasladarte a una instalación independiente de Gramps Web, sigue los pasos indicados en [Trasladarse a otra instancia de Gramps Web](../../administration/export/#move-to-a-different-gramps-web-instance).
 
 ## Problemas
 
-En caso de problemas, por favor monitorea la salida de registro de Gramps Web y el servidor PostgreSQL. En el caso de Docker, esto se logra con
+En caso de problemas, supervisa la salida del registro de Gramps Web y del servidor PostgreSQL. En el caso de Docker, esto se consigue con
 
 ```
 docker compose logs grampsweb
 docker compose logs postgres_gramps
 ```
 
-Si sospechas que hay un problema con Gramps Web (o la documentación), por favor presenta un problema [en Github](https://github.com/gramps-project/gramps-web-api/issues).
+Si sospechas que hay un problema con Gramps Web (o con la documentación), informa del problema [en Github](https://github.com/gramps-project/gramps-web-api/issues).

@@ -1,44 +1,45 @@
 ---
-title: Esporta dati
+title: Esportare i dati
+description: Come esportare un albero genealogico da Gramps Web in formato Gramps XML, GEDCOM o altri formati e scaricare tutti i file multimediali.
 ---
 
-La pagina di Esportazione ti consente di scaricare i dati dell'albero genealogico in vari formati, oltre a un archivio di tutti i file multimediali.
+La pagina Esporta ti consente di scaricare i dati dell'albero genealogico in vari formati, nonché un archivio di tutti i file multimediali.
 
-## Esporta l'albero genealogico come Gramps XML
+## Esportare l'albero genealogico come Gramps XML
 
-Per ottenere una copia dei dati dell'albero genealogico, apri la pagina di Esportazione in Gramps Web e seleziona il formato Gramps XML. Clicca su **Genera** per creare il file e su **Scarica** una volta che è pronto. Per un albero di grandi dimensioni, la generazione del file può richiedere del tempo; puoi lasciare la pagina nel frattempo e scaricare il file in seguito dalla sua voce nelle [notifiche](../../user-guide/notifications/).
+Per ottenere una copia dei dati dell'albero genealogico, apri la pagina Esporta in Gramps Web e seleziona il formato Gramps XML. Fai clic su **Genera** per creare il file e su **Scarica** quando è pronto. Per un albero di grandi dimensioni, la generazione del file può richiedere del tempo; nel frattempo puoi lasciare la pagina e scaricare il file in un secondo momento dalla relativa voce nelle [notifiche](../../user-guide/notifications/).
 
-Nota che se il tuo utente Gramps Web non ha il permesso di visualizzare record privati, l'esportazione non conterrà alcun record privato.
+Tieni presente che, se il tuo utente Gramps Web non dispone dell'autorizzazione per visualizzare i record privati, l'esportazione non conterrà alcun record privato.
 
-## Esegui il backup del tuo albero genealogico
+## Eseguire il backup dell'albero genealogico
 
-Per backup completi dell'albero – inclusi le sue impostazioni e gli utenti – consulta [Esegui il backup e ripristina](../backups/). Un'esportazione in Gramps XML può servire come backup dei dati dell'albero genealogico solo e può essere ripristinata tramite [Ripristina da Backup](../backups/#restore-from-backup).
+Per eseguire backup completi dell'albero, incluse le impostazioni e gli utenti, consulta [Eseguire il backup e il ripristino](../backups/). Un'esportazione Gramps XML può essere utilizzata come backup dei soli dati dell'albero genealogico e può essere ripristinata tramite [Ripristinare da un backup](../backups/#restore-from-backup).
 
-## Condividi il tuo albero genealogico con utenti di altri programmi genealogici
+## Condividere l'albero genealogico con utenti di altri programmi genealogici
 
-Quando la condivisione dei dati genealogici come Gramps XML non è un'opzione, puoi anche esportare un file GEDCOM. Nota che questo non è adatto come backup del tuo albero Gramps Web.
+Quando la condivisione dei dati genealogici come Gramps XML non è un'opzione, puoi anche esportare un file GEDCOM. Tieni presente che questo formato non è adatto come backup dell'albero Gramps Web.
 
-## Esegui il backup dei tuoi file multimediali
+## Eseguire il backup dei file multimediali
 
-Per eseguire il backup dei tuoi file multimediali, puoi creare e scaricare un archivio ZIP di tutti i file multimediali nella pagina di Esportazione.
+Per eseguire il backup dei file multimediali, puoi creare e scaricare un archivio ZIP di tutti i file multimediali dalla pagina Esporta.
 
-Nota che, specialmente per alberi di grandi dimensioni, questa può essere un'operazione costosa per il server e dovrebbe essere eseguita solo se assolutamente necessario. Per questo motivo, il numero di archivi multimediali che possono essere creati è limitato (di default a uno all'ora). Se raggiungi il limite, il messaggio di errore lo mostra.
+Tieni presente che, soprattutto per gli alberi di grandi dimensioni, questa operazione può richiedere molte risorse del server e dovrebbe essere eseguita solo se assolutamente necessario. Per questo motivo, il numero di archivi multimediali che è possibile creare è limitato (per impostazione predefinita, a uno all'ora). Se raggiungi il limite, il messaggio di errore lo indicherà.
 
-Un'opzione migliore per eseguire il backup dei tuoi file multimediali su base regolare è utilizzare il [complemento Gramps Web Sync](../sync/) (che di per sé non è una soluzione di backup) e creare backup incrementali sul tuo computer locale.
+Un'opzione migliore per eseguire regolarmente il backup dei file multimediali consiste nell'utilizzare l'[addon Gramps Web Sync](../sync/) (che di per sé non è una soluzione di backup) e creare backup incrementali sul tuo computer locale.
 
-In entrambi i casi, se il tuo utente Gramps Web non ha il permesso di visualizzare record privati, l'esportazione non conterrà file di oggetti multimediali privati.
+In entrambi i casi, se il tuo utente Gramps Web non dispone dell'autorizzazione per visualizzare i record privati, l'esportazione non conterrà i file degli oggetti multimediali privati.
 
-## Sposta a un'altra istanza di Gramps Web
+## Passare a un'altra istanza di Gramps Web
 
-Gramps Web non ti vincola a un fornitore specifico e puoi sempre spostarti a un'altra istanza di Gramps Web senza perdere dati e senza avere accesso diretto a nessuno dei server.
+Gramps Web non ti vincola a un provider specifico e puoi sempre passare a un'altra istanza di Gramps Web senza perdere alcun dato e senza avere accesso diretto a nessuno dei due server.
 
-Per ottenere una migrazione completa, segui questi passaggi (supponendo che tu abbia i permessi di proprietario dell'albero):
+Per eseguire una migrazione completa, segui questi passaggi (supponendo che tu disponga delle autorizzazioni del proprietario dell'albero):
 
-1. Vai alla pagina di Esportazione ed esporta il tuo albero come file Gramps XML (`.gramps`). Se utilizzi il [complemento Sync](../sync/), puoi anche generare l'esportazione in Gramps desktop.
-2. Nella pagina di Esportazione, genera e scarica un archivio multimediale. Se utilizzi il [complemento Sync](../sync/), puoi anche semplicemente comprimere la tua cartella multimediale Gramps locale in un file ZIP.
-3. Vai su Impostazioni > Amministrazione > Gestisci utenti e clicca sul pulsante "Esporta dettagli utente". Scaricherà un file JSON.
-4. Nella nuova istanza di Gramps Web, apri la [pagina di Importazione](../import/). Importa il file `.gramps` esportato nel passaggio 1.
-5. Nella pagina di Importazione della nuova istanza di Gramps Web, carica l'archivio multimediale (ZIP) sotto [Importa file multimediali](../import-media/).
-6. Vai su Impostazioni > Amministrazione > Gestisci utenti della nuova istanza di Gramps Web. Clicca sul pulsante "Importa account utente" e carica il file JSON scaricato nel passaggio 3.
+1. Vai alla pagina Esporta ed esporta il tuo albero come file Gramps XML (`.gramps`). Se utilizzi l'[addon Sync](../sync/), puoi anche generare l'esportazione in Gramps desktop.
+2. Nella pagina Esporta, genera e scarica un archivio multimediale. Se utilizzi l'[addon Sync](../sync/), puoi anche semplicemente creare un file ZIP della cartella multimediale locale di Gramps.
+3. Vai a Impostazioni > Amministrazione > Gestisci utenti e fai clic sul pulsante "Esporta dettagli utente". Verrà scaricato un file JSON.
+4. Nella nuova istanza di Gramps Web, apri la [pagina Importa](../import/). Importa il file `.gramps` esportato nel passaggio 1.
+5. Nella pagina Importa della nuova istanza di Gramps Web, carica l'archivio multimediale (ZIP) nella sezione [Importa file multimediali](../import-media/).
+6. Vai a Impostazioni > Amministrazione > Gestisci utenti della nuova istanza di Gramps Web. Fai clic sul pulsante "Importa account utente" e carica il file JSON scaricato nel passaggio 3.
 
-Nota che, mentre i tuoi account utente saranno migrati, tutti i tuoi utenti dovranno impostare nuove password utilizzando il link "password dimenticata", poiché le password sono memorizzate in forma crittografata e non possono essere esportate.
+Tieni presente che, sebbene i tuoi account utente verranno migrati, tutti i tuoi utenti dovranno impostare nuove password utilizzando il link "password dimenticata", poiché le password sono memorizzate in forma crittografata e non possono essere esportate.

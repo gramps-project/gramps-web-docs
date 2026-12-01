@@ -1,52 +1,53 @@
 ---
 title: Tilpas træet
+description: Sådan ændrer ejere af træer navnet, farverne, apptitlen og startsiden for et Gramps Web-træ for alle brugere.
 ---
 
-Træejere og administratorer kan tilpasse navnet og udseendet af træet samt dets startside for alle brugere. Disse indstillinger findes i sektionerne **Træindstillinger** og **Tilpasning** i [Administrationsindstillingerne](../settings/).
+Ejere og administratorer af træer kan tilpasse træets navn og udseende samt dets startside for alle brugere. Disse indstillinger findes i sektionerne **Træindstillinger** og **Tilpasning** under [Administrationsindstillinger](../settings/).
 
-## Slægtstræ navn
+## Slægtstræets navn
 
 :::note
-Omdøbning af træet fungerer kun i en [multi-træ opsætning](../../install_setup/multi-tree/) eller når `TREE_ID` er eksplicit indstillet i [serverkonfigurationen](../../install_setup/configuration/). I en standard installation med et enkelt træ uden `TREE_ID` indstillet, vil dette medføre en fejl.
+Omdøbning af træet fungerer kun i en [opsætning med flere træer](../../install_setup/multi-tree/) eller når `TREE_ID` er angivet eksplicit i [serverkonfigurationen](../../install_setup/configuration/). På en standardinstallation med ét træ, hvor `TREE_ID` ikke er angivet, vil dette medføre en fejl.
 :::
 
-Dette gør det muligt at ændre navnet på den underliggende Gramps slægtstrædatabase. Indtast et nyt navn og klik på **Omdøb** for at anvende.
+Dette gør det muligt at ændre navnet på den underliggende Gramps-database med slægtstræet. Indtast et nyt navn, og klik på **Omdøb** for at anvende det.
 
 :::tip
-Hvis du kun ønsker at ændre navnet vist i app-baren uden at omdøbe databasen, skal du i stedet bruge indstillingen [App titel](#app-title).
+Hvis du kun vil ændre det navn, der vises i applinjen, uden at omdøbe databasen, skal du i stedet bruge indstillingen [Apptitel](#apptitel).
 :::
 
-## Forskerinformation
+## Forskeroplysninger
 
-Indstil navn, adresse og kontaktoplysninger for den primære forsker. Disse oplysninger er indlejret i eksport (f.eks. GEDCOM-filer).
+Angiv navn, adresse og kontaktoplysninger for den primære forsker. Disse oplysninger indlejres i eksporter (f.eks. GEDCOM-filer).
 
-## Tema farver
+## Temafarver
 
-Indstil en tilpasset **primær farve** og **accentfarve** for Gramps Web-grænsefladen. Disse farver anvendes for alle brugere af dette træ og træder i kraft straks efter gemning.
+Angiv en brugerdefineret **primærfarve** og **accentfarve** for Gramps Web-grænsefladen. Disse farver anvendes for alle brugere af dette træ og træder i kraft med det samme efter lagring.
 
-Brug farvevælgerne til at vælge farver, og klik derefter på **Gem**. Klik på **Nulstil** for at vende tilbage til standardindstillingerne.
+Brug farvevælgerne til at vælge farver, og klik derefter på **Gem**. Klik på **Nulstil** for at gendanne standardindstillingerne.
 
-## App titel
+## Apptitel
 
-Indstil en tilpasset titel for applikationen. Hvis den er indstillet, overskriver denne titlen på slægtstræet i browserens titelbar og den øverste app-bar.
+Angiv en brugerdefineret titel for applikationen. Hvis den er angivet, tilsidesætter den slægtstræets navn i browserens titellinje og den øverste applinje.
 
-Indtast en titel og klik på **Gem**. Lad stå tomt for at bruge standarden (slægtstræets navn).
+Indtast en titel, og klik på **Gem**. Lad feltet være tomt for at bruge standarden (slægtstræets navn).
 
-## Startside note
+## Note på startsiden
 
-Vælg et Gramps **Note** objekt til at vise på dashboardets startside. Noteindholdet vises under de primære dashboardkolonner og er synligt for alle brugere med adgang til træet.
+Vælg et Gramps-objekt af typen **Note**, der skal vises på dashboardets startside. Noteindholdet vises under dashboardets hovedkolonner og er synligt for alle brugere med adgang til træet.
 
-Brug objektvælgeren til at søge efter og vælge en note, og gem derefter. Klik på **Fjern** for at slette den nuværende startside note.
+Brug objektvælgeren til at søge efter og vælge en note, og gem derefter. Klik på **Fjern** for at rydde den aktuelle note på startsiden.
 
-## Startside billede
+## Billede på startsiden
 
-Vælg et Gramps **Media** objekt til at vise som et billede på dashboardets startside. Når det kombineres med en startside note, vises billedet ved siden af noteteksten. Uden en note vises kun billedet.
+Vælg et Gramps-objekt af typen **Media**, der skal vises som et billede på dashboardets startside. Når det kombineres med en note på startsiden, vises billedet ved siden af noteteksten. Uden en note vises kun billedet.
 
-Brug objektvælgeren til at søge efter og vælge et medieobjekt, og gem derefter. Klik på **Fjern** for at slette det nuværende startside billede.
+Brug objektvælgeren til at søge efter og vælge et medieobjekt, og gem derefter. Klik på **Fjern** for at rydde det aktuelle billede på startsiden.
 
-## Eksport/import indstillinger
+## Eksportér/importér indstillinger
 
-Træniveauindstillinger (app titel, tema farver, startside note/billede osv.) kan eksporteres som en JSON-fil til backup eller for at kopiere til en anden Gramps Web-instans.
+Indstillinger på træniveau (apptitel, temafarver, note/billede på startsiden osv.) kan eksporteres som en JSON-fil med henblik på sikkerhedskopiering eller kopiering til en anden Gramps Web-instans.
 
-- Klik på **Eksporter indstillinger** for at downloade de nuværende indstillinger som en JSON-fil.
-- Klik på **Importer træindstillinger** for at uploade en tidligere eksporteret JSON-fil og anvende indstillingerne.
+- Klik på **Eksportér indstillinger** for at downloade de aktuelle indstillinger som en JSON-fil.
+- Klik på **Importér træindstillinger** for at uploade en tidligere eksporteret JSON-fil og anvende indstillingerne.

@@ -1,9 +1,10 @@
 ---
-title: Näppäinoikoteiden käyttäminen
+title: Pikanäppäinten käyttäminen
+description: Gramps Webissä liikkuminen pikanäppäinten avulla.
 ---
 
-Näppäinoikoteiden avulla voit navigoida nopeasti Gramps Webissä ilman hiiren käyttöä, mikä säästää klikkauksia ja aikaa.
+Pikanäppäinten avulla voit liikkua nopeasti Gramps Webissä ilman hiirtä, mikä säästää napsautuksia ja aikaa. 
 
-Mistä tahansa näkymästä voit hypätä suoraan yleisiin toimintoihin ja sivuille vain muutamalla näppäinpainalluksella. Esimerkiksi, paina **`s`** näppäimistölläsi avataksesi haun, **`g`** + **`c`** siirtyäksesi Sukupuuhun, tai **`n`** + **`p`** luodaksesi uuden henkilön.
+Voit siirtyä mistä tahansa näkymästä suoraan yleisiin toimintoihin ja sivuille vain muutamalla näppäinpainalluksella. Voit esimerkiksi avata haun painamalla näppäimistöltä **`s`**, siirtyä sukupuuhun painamalla **`g`** + **`c`** tai luoda uuden henkilön painamalla **`n`** + **`p`**. 
 
-Näyttääksesi täydellisen luettelon kaikista käytettävissä olevista näppäinoikoteista, paina yksinkertaisesti **`?`** milloin tahansa.
+Näet täydellisen luettelon kaikista käytettävissä olevista pikanäppäimistä painamalla milloin tahansa **`?`**.

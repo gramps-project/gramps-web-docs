@@ -1,9 +1,10 @@
 ---
-title: Utilizzo delle Scorciatoie da Tastiera
+title: Utilizzo delle scorciatoie da tastiera
+description: Come navigare in Gramps Web con le scorciatoie da tastiera.
 ---
 
-Le scorciatoie da tastiera ti permettono di navigare rapidamente attraverso Gramps Web senza utilizzare il mouse, risparmiando clic e tempo.
+Le scorciatoie da tastiera ti consentono di navigare rapidamente in Gramps Web senza usare il mouse, risparmiando clic e tempo. 
 
-Da qualsiasi vista, puoi saltare direttamente ad azioni e pagine comuni con solo pochi tasti. Ad esempio, premi **`s`** sulla tua tastiera per aprire la ricerca, **`g`** + **`c`** per navigare nell'Albero Genealogico, o **`n`** + **`p`** per creare una nuova persona.
+Da qualsiasi vista, puoi passare direttamente alle azioni e alle pagine più comuni con solo pochi tasti. Ad esempio, premi **`s`** sulla tastiera per aprire la ricerca, **`g`** + **`c`** per navigare all'Albero genealogico oppure **`n`** + **`p`** per creare una nuova persona. 
 
-Per vedere un elenco completo di tutte le scorciatoie da tastiera disponibili, basta premere **`?`** in qualsiasi momento.
+Per visualizzare l'elenco completo di tutte le scorciatoie da tastiera disponibili, premi semplicemente **`?`** in qualsiasi momento.

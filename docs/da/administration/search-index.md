@@ -1,13 +1,14 @@
 ---
 title: Søgeindeks
+description: Sådan holdes fuldtekstsøgeindekset for et Gramps Web-træ opdateret, og sådan genopbygger du det.
 ---
 
-Afsnittet **Søgeindeks** i [Administrationsindstillinger](../settings/) viser tilstanden af fuldtekst søgeindekset og giver dig mulighed for at genopbygge det.
+Sektionen **Søgeindeks** under [Administrationsindstillinger](../settings/) viser status for fuldtekstsøgeindekset og giver dig mulighed for at genopbygge det.
 
 ## Administrer søgeindeks
 
-Gramps Web opretholder et fuldtekst søgeindeks, der normalt opdateres automatisk, når data ændres. Statusindikatoren viser, hvor mange objekter der i øjeblikket er indekseret i forhold til det samlede antal objekter.
+Gramps Web vedligeholder et fuldtekstsøgeindeks, som normalt opdateres automatisk, når data ændres. Statusindikatoren viser, hvor mange objekter der aktuelt er indekseret, sammenlignet med det samlede antal objekter.
 
-Klik på **Opdater søgeindeks** for at udløse en fuld genopbygning. En statusindikator vises, mens opgaven kører i baggrunden. Dette er sjældent nødvendigt.
+Klik på **Opdater søgeindeks** for at starte en fuldstændig genopbygning. Der vises en statusindikator, mens opgaven kører i baggrunden. Dette er sjældent nødvendigt.
 
-Hvis et træ endnu ikke har noget søgeindeks, for eksempel efter en serveropgradering, der ændrede indeksformatet, bygger Gramps Web det i baggrunden, første gang træet åbnes. Mens det bliver bygget, viser sektionen "Søgeindekset bliver bygget." i stedet for tællerne, **Opdater søgeindeks** er deaktiveret, og søgeresultaterne kan være ufuldstændige. Bygningen vises i [Notifikationer](../../user-guide/notifications/) som opgaven "Opdater søgeindeks".
+Hvis et træ endnu ikke har et søgeindeks, f.eks. efter en serveropgradering, der ændrede indeksformatet, opbygger Gramps Web det i baggrunden, første gang træet åbnes. Mens det opbygges, viser sektionen "Søgeindekset opbygges." i stedet for antallet, **Opdater søgeindeks** er deaktiveret, og søgeresultaterne kan være ufuldstændige. Opbygningen vises under [Notifikationer](../../user-guide/notifications/) som opgaven "Opdater søgeindeks".

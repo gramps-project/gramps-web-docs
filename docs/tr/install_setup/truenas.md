@@ -1,94 +1,100 @@
 ---
 title: TrueNAS Kurulumu
+description: Gramps Web'in TrueNAS Community Edition 25.04 veya sonraki sürümlerinde Docker Compose uygulaması olarak nasıl kurulacağını açıklar.
 ---
 
-Bu kılavuz, Gramps Web'in TrueNAS Community Edition 25.04 üzerinde nasıl kurulacağını açıklamaktadır.
+Bu kılavuzda Gramps Web'in TrueNAS Community Edition 25.04 üzerinde nasıl kurulacağı açıklanmaktadır.
 
 :::caution
-Bu kılavuz, yeni bir Docker Compose tabanlı uygulama sistemini tanıtan TrueNAS Community Edition 25.04 veya daha yeni sürümler için tasarlanmıştır. Daha eski TrueNAS sürümlerine uygulanmaz.
+Bu kılavuz, yeni Docker Compose tabanlı uygulama sistemini kullanıma sunan TrueNAS Community Edition 25.04 veya sonraki sürümleri için hazırlanmıştır. TrueNAS'in önceki sürümleri için geçerli değildir.
 :::
 
-## Gereksinimler
+## Ön koşullar
 
-- TrueNAS Community Edition 25.04 veya daha yeni
-- TrueNAS web arayüzüne temel aşinalık
+- TrueNAS Community Edition 25.04 veya sonraki bir sürüm
+- TrueNAS web arayüzü hakkında temel bilgi
 - Gramps Web verilerini depolamak için bir veri kümesi
 
-## Genel Bakış
+## Genel bakış
 
-TrueNAS Community Edition 25.04, önceki Helm chart tabanlı yaklaşımı değiştiren yeni bir Docker Compose tabanlı uygulama sistemi tanıttı. Bu kılavuz, Docker Compose kullanarak Gramps Web için özel bir uygulama oluşturma sürecinde size rehberlik edecektir.
+TrueNAS Community Edition 25.04, önceki Helm chart tabanlı yaklaşımın yerine geçen yeni bir Docker Compose tabanlı uygulama sistemi sunmuştur. Bu kılavuzda Docker Compose kullanarak Gramps Web için özel bir uygulama oluşturma adımları açıklanmaktadır.
 
-## Adım 1: Depolama Hazırlama
+## 1. Adım: Depolamayı hazırlama
 
-1. TrueNAS web arayüzünde **Veri Kümesi**'ne gidin
-2. Gramps Web için yeni bir veri kümesi oluşturun (örn. `grampsweb`). Bu veri kümesinin tam yolunu not edin, örneğin `/mnt/storage/grampsweb`, çünkü daha sonra buna ihtiyacınız olacak.
+1. TrueNAS web arayüzünde **Datasets** bölümüne gidin
+2. Gramps Web için yeni bir veri kümesi oluşturun (ör. `grampsweb`). Bu veri kümesinin tam yolunu, örneğin `/mnt/storage/grampsweb`, not edin; bu yola daha sonra ihtiyacınız olacaktır.
 
 Çeşitli bileşenler için alt dizinler oluşturun:
 - `users` - Kullanıcı veritabanı
-- `database` - Gramps veritabanı dosyaları
+- `database` - Gramps veritabanı dosyası/dosyaları
 - `media` - Medya dosyaları
 
-## Adım 2: Docker Compose Uygulamasını Oluşturma
 
-1. TrueNAS web arayüzünde **Uygulamalar**'a gidin
-2. **Uygulamaları Keşfet**'e tıklayın
+
+## 2. Adım: Docker Compose uygulamasını oluşturma
+
+1. TrueNAS web arayüzünde **Apps** bölümüne gidin
+2. **Discover Apps** seçeneğine tıklayın
 3. "Gramps Web" için arama yapın ve üzerine tıklayın
-4. "Kur" butonuna tıklayın
+4. "Install" seçeneğine tıklayın
 
-Bu, sizi uygulama yapılandırma sayfasına yönlendirecektir.
+Bu işlem sizi uygulama yapılandırma sayfasına götürür.
 
-## Adım 3: Uygulamayı Yapılandırma
+## 3. Adım: Uygulamayı yapılandırma
 
 ### Gramps Web yapılandırması
 
-- **Zaman Dilimi:** Yerel zaman diliminizi ayarlayın (örn. `Europe/Berlin`)
-- **Redis şifresi:** Redis için bir şifre belirleyin. Bu, yalnızca uygulama tarafından dahili olarak kullanılacaktır.
-- **Telemetriyi devre dışı bırak:** Lütfen bu kutunun işaretini kaldırın – detaylar için [buraya bakın](../telemetry/).
-- **Gizli anahtar:** Bunu güçlü, benzersiz bir değere ayarlamak çok önemlidir. Rastgele bir anahtar oluşturma talimatları için [sunucu yapılandırmasına](../configuration/#existing-configuration-settings) bakın.
-- **Ek Ortam Değişkenleri:** Tüm ek [yapılandırma seçeneklerini](../configuration/) `GRAMPSWEB_` ile başlayan ortam değişkenleri olarak ayarlamanız gerekecektir. Ortam değişkenleri için boolean değerlerin `true` veya `false` (tamamen küçük harf) olarak ayarlanması gerektiği gibi detayları kontrol etmek için [yapılandırma belgelerine](../configuration/) göz atın; bu yaygın bir tuzaktır.
+- **Timezone:** Yerel saat diliminizi ayarlayın (ör. `Europe/Berlin`)
+- **Redis password:** Redis için bir parola belirleyin. Bu parola yalnızca uygulama tarafından dahili olarak kullanılacaktır.
+- **Disable telemetry:** Lütfen bu kutuyu işaretlemeyin – ayrıntılar için [buraya bakın](../telemetry/).
+- **Secret key:** Bunu güçlü ve benzersiz bir değer olarak ayarlamanız kritik önem taşır. Rastgele bir anahtar oluşturma talimatları için [sunucu yapılandırmasına](../configuration/#existing-configuration-settings) bakın.
+- **Additional Environment Variables:** Tüm ek [yapılandırma seçeneklerini](../configuration/) `GRAMPSWEB_` ön ekiyle başlayan ortam değişkenleri olarak ayarlamanız gerekir. [Yapılandırma belgelerini](../configuration/) ayrıntılı şekilde inceleyin – örneğin, ortam değişkenleri söz konusu olduğunda boolean değerlerin `true` veya `false` (tamamı küçük harf) olarak ayarlanması gerektiği sıkça karşılaşılan bir hatadır.
 
-Lütfen **en azından** `GRAMPSWEB_BASE_URL`'yi Gramps Web örneğinizin erişilebilir olacağı URL olarak ayarlayın – bu, düzgün çalışması için gereklidir.
+Lütfen **en azından** `GRAMPSWEB_BASE_URL` değişkenini Gramps Web örneğinize erişilecek URL olarak ayarlayın – bu, uygulamanın düzgün çalışması için gereklidir.
 
-Bu aşamada, şifre sıfırlamaları için gerekli olan e-posta yapılandırmasını da ayarlamak isteyebilirsiniz. İlgili ortam değişkenleri şunlardır:
+Bu aşamada, örneğin parola sıfırlama işlemleri için gerekli olan e-posta yapılandırmasını da ayarlamak isteyebilirsiniz. İlgili ortam değişkenleri şunlardır:
 
 - `GRAMPSWEB_EMAIL_HOST`
 - `GRAMPSWEB_EMAIL_HOST_USER`
 - `GRAMPSWEB_EMAIL_HOST_PASSWORD`
 - `GRAMPSWEB_DEFAULT_FROM_EMAIL`
 
-Tüm yapılandırma ayarları, TrueNAS Uygulamalar arayüzünde "Düzenle" butonuna tıklayarak daha sonra değiştirilebilir.
+Tüm yapılandırma ayarları daha sonra TrueNAS Apps arayüzünde "Edit" seçeneğine tıklanarak değiştirilebilir.
+
 
 ### Depolama Yapılandırması
 
-- **Kullanıcı Depolama:** Daha önce oluşturduğunuz `users` dizininin yolunu seçin.
-- **İndeks Depolama:** Varsayılan ayar "ixVolume (Sistem tarafından otomatik olarak oluşturulan veri kümesi)" olarak bırakabilirsiniz.
-- **Küçük Resim Önbellek Depolama:** Varsayılan ayar "ixVolume (Sistem tarafından otomatik olarak oluşturulan veri kümesi)" olarak bırakabilirsiniz.
-- **Önbellek Depolama:** Varsayılan ayar "ixVolume (Sistem tarafından otomatik olarak oluşturulan veri kümesi)" olarak bırakabilirsiniz.
-- **Medya Depolama:** Daha önce oluşturduğunuz `media` dizininin yolunu seçin.
-- **Gramps Veritabanı Depolama:** Daha önce oluşturduğunuz `database` dizininin yolunu seçin.
+- **Users Storage**: Daha önce oluşturduğunuz `users` dizininin yolunu seçin.
+- **Index Storage**: Varsayılan ayarı "ixVolume (Dataset created automatically by the system)" olarak bırakabilirsiniz.
+- **Thumbnail Cache Storage**: Varsayılan ayarı "ixVolume (Dataset created automatically by the system)" olarak bırakabilirsiniz.
+- **Cache Storage**: Varsayılan ayarı "ixVolume (Dataset created automatically by the system)" olarak bırakabilirsiniz.
+- **Media Storage**: Daha önce oluşturduğunuz `media` dizininin yolunu seçin.
+- **Gramps Database Storage**: Daha önce oluşturduğunuz `database` dizininin yolunu seçin.
 
-### Kaynaklar Yapılandırması
+### Kaynak Yapılandırması
 
 Sorunsuz bir çalışma sağlamak için en az 2 CPU ve 4096 MB RAM ayırmanızı öneririz.
 
-## Adım 4: Gramps Web'e Erişim
 
-Uygulama dağıtıldıktan sonra, TrueNAS Uygulamalar arayüzünde "Web UI" butonuna tıklayarak Gramps Web'e erişebilirsiniz. "Gramps Web'e Hoş Geldiniz" onboarding sihirbazını görmelisiniz.
+## 4. Adım: Gramps Web'e erişme
 
-Kullanıcıların Gramps Web arayüzünü erişmesine izin vermek istiyorsanız, **uygulamayı** doğrudan internete açmayın, ancak bir sonraki adıma geçin.
+Uygulama dağıtıldıktan sonra TrueNAS Apps arayüzündeki "Web UI" düğmesine tıklayarak Gramps Web'e erişebilirsiniz. "Welcome to Gramps Web" başlangıç sihirbazını görmeniz gerekir.
 
-## Adım 5: Ters Proxy Kurulumu
+Kullanıcıların Gramps Web arayüzünüze erişmesine izin vermek istiyorsanız, uygulamayı doğrudan internete **açığa çıkarmayın**; bunun yerine sonraki adıma geçin.
 
-Gramps Web örneğinizi kullanıcılara güvenli bir şekilde açmak için ters bir proxy kurmanız önerilir. Bu, SSL/TLS sertifikalarını yönetmenizi ve erişimi kontrol etmenizi sağlar.
 
-En kolay seçenek, resmi TrueNAS Nginx Proxy Manager uygulamasını kullanmaktır. TrueNAS Uygulamalar arayüzünde uygulamayı arayın ve yükleyin. Tüm ayarları varsayılanında bırakabilirsiniz, ancak bir ek ortam değişkeni ayarlamanızı öneririz: `DISABLE_IPV6` değerini `true` olarak ayarlamak, potansiyel IPv6 ile ilgili sorunları önlemek için faydalı olacaktır.
+## 5. Adım: Ters proxy kurulumu
 
-Dağıtım tamamlandıktan sonra, Nginx Proxy Manager web arayüzünü açın ve aşağıdaki ayarlarla yeni bir proxy ana bilgisayarı oluşturun:
+Gramps Web örneğinizi kullanıcılara güvenli bir şekilde sunmak için bir ters proxy ayarlamanız önerilir. Bu, SSL/TLS sertifikalarını yönetmenize ve erişimi denetlemenize olanak tanır.
 
-- Şema: `http`
-- İleri Host Adı / IP: TrueNAS sunucunuzun ana adı (örn. `truenas`)
-- İleri Port: Gramps Web uygulamanıza atanan port (tam port için TrueNAS Uygulamalar arayüzüne bakın)
-- "SSL" sekmesinde, "SSL Zorla" seçeneğini işaretleyin
-- "SSL Sertifikaları" altında, "SSL Sertifikası Ekle" > "Let's Encrypt" seçeneğini seçerek alan adınız için yeni bir Let's Encrypt sertifikası oluşturun.
+En kolay seçenek, resmi TrueNAS Nginx Proxy Manager uygulamasını kullanmaktır. TrueNAS Apps arayüzünde uygulamayı arayın ve yükleyin. Tüm ayarları varsayılan değerlerinde bırakabilirsiniz; ancak olası IPv6 ile ilgili sorunları önlemek için `DISABLE_IPV6` ortam değişkenini `true` değeriyle ayarlamanızı öneririz.
 
-Yönlendiricinizi yapılandırma ve SSL sertifikaları alma hakkında daha fazla bilgi için lütfen [Nginx Proxy Manager belgelerine](https://nginxproxymanager.com/guide/) bakın.
+Dağıtım tamamlandıktan sonra Nginx Proxy Manager web arayüzünü açın ve aşağıdaki ayarlarla yeni bir proxy ana bilgisayarı oluşturun:
+
+- Scheme: `http`
+- Forward Hostname / IP: TrueNAS sunucunuzun ana bilgisayar adı (ör. `truenas`)
+- Forward Port: Gramps Web uygulamanıza atanan bağlantı noktası (tam bağlantı noktası için TrueNAS Apps arayüzünü kontrol edin)
+- "SSL" sekmesinde "Force SSL" seçeneğini işaretleyin
+- "SSL Certificates" bölümünde, alan adınız için yeni bir Let's Encrypt sertifikası oluşturmak üzere "Add SSL Certificate" > "Let's Encrypt" seçeneklerini belirleyin.
+
+Yönlendiricinizi yapılandırma ve SSL sertifikaları edinme hakkında daha fazla bilgi için lütfen [Nginx Proxy Manager belgelerine](https://nginxproxymanager.com/guide/) bakın.

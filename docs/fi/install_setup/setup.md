@@ -1,43 +1,45 @@
 ---
-title: Gramps Web Asennus / Asetus
+title: Gramps Webin asennus / käyttöönotto
+description: 'Kuinka valita tapa Gramps Webin käyttöönottamiseksi: itse ylläpidettynä omalla laitteistolla tai pilvessä tai rekisteröitymällä ylläpidettyyn instanssiin.'
 ---
 
-Tässä osiossa käsitellään Gramps Webin asennusta ja asetusta sekä muita vaihtoehtoja aloittamiseen.
+Tässä osiossa käsitellään Gramps Webin asennusta ja käyttöönottoa sekä muita vaihtoehtoja käytön aloittamiseen.
 
-## Aloittaminen Gramps Webin kanssa
+## Gramps Webin käytön aloittaminen
 
-Gramps Web on verkkosovellus, joka toimii palvelimella ja johon pääsee käsiksi verkkoselaimen kautta. Sen on tarkoitus olla käytettävissä todennetuille käyttäjille internetin kautta.
+Gramps Web on palvelimella toimiva verkkosovellus, jota käytetään verkkoselaimella. Se on tarkoitettu saataville todennetuille käyttäjille internetin kautta.
 
-Jos haluat käyttää Gramps Webiä sukututkimustietojesi hallintaan, sinun on valittava jokin seuraavista vaihtoehdoista:
+Jos haluat käyttää Gramps Webiä sukututkimustietojesi käsittelyyn, sinun on valittava jokin seuraavista vaihtoehdoista:
 
-1. Itse isännöinti omalla laitteistolla
-2. Itse isännöinti pilvessä
-3. Rekisteröidy isännöityyn instanssiin
+1. Ylläpidä sitä itse omalla laitteistollasi
+2. Ylläpidä sitä itse pilvessä
+3. Rekisteröidy ylläpidettyyn instanssiin
 
-Vaikka ensimmäinen vaihtoehto antaa sinulle maksimaalisen joustavuuden ja hallinnan, se voi myös olla teknisesti haastavaa.
+Ensimmäinen vaihtoehto tarjoaa sinulle eniten joustavuutta ja hallintaa, mutta se voi olla myös teknisesti haastava.
 
-:::note
-Yksi Gramps Webin pääperiaatteista on antaa käyttäjille hallinta omista tiedoistaan milloin tahansa, joten tietojen siirtäminen yhdestä instanssista toiseen on yksinkertaista. Älä huoli, ettet voi siirtyä toiseen vaihtoehtoon sen jälkeen, kun olet valinnut yhden!
+:::tip
+Yksi Gramps Webin pääperiaatteista on antaa käyttäjille mahdollisuus hallita omia tietojaan milloin tahansa, joten tietojen siirtäminen instanssista toiseen on helppoa. Älä huolehdi siitä, että jäisit käyttöönottamasi vaihtoehdon vangiksi!
 :::
 
-## Itse isännöinti omalla laitteistolla
+## Ylläpito itse omalla laitteistolla
 
-Kätevintä itse isännöidä Gramps Web on Docker Composen avulla. Tarjoamme myös Docker-kuvia ARM-arkkitehtuurille, joten voit ajaa Gramps Webiä Raspberry Pi:llä kellarissasi.
+Kätevin tapa ylläpitää Gramps Webiä itse on käyttää Docker Composea. Tarjoamme myös Docker-kuvat ARM-arkkitehtuurille, joten voit käyttää Gramps Webiä kellarissasi olevalla Raspberry Pi -laitteella.
 
-Katso [Asenna Dockerin avulla](../deployment/) asennusohjeita varten.
+Katso [Käyttöönotto Dockerilla](../deployment/) saadaksesi asennusohjeet.
 
-## Itse isännöinti pilvessä
 
-Gramps Webin asentaminen voi olla haastavampaa kuin muiden yksinkertaisten verkkosovellusten, eikä se ole yhteensopiva tavallisten "jaettujen isännöintipalveluiden" kanssa. Voit rekisteröityä virtuaalipalvelimelle ja asentaa Gramps Webin [manuaalisesti](../deployment/).
+## Ylläpito itse pilvessä
 
-Yksinkertaisempi vaihtoehto on käyttää esiasennettua pilvikuvaa. Esimerkki on meidän [DigitalOcean 1-napin sovellus](../digital_ocean/).
+Gramps Webin asentaminen voi olla haastavampaa kuin muiden yksinkertaisten verkkosovellusten asentaminen, eikä se ole yhteensopiva tavallisten ”jaetun hosting-palvelun” tarjoajien kanssa. Voit hankkia virtuaalipalvelimen ja asentaa Gramps Webin [manuaalisesti](../deployment/).
 
-## Rekisteröidy isännöityyn instanssiin
+Yksinkertaisempi vaihtoehto on käyttää valmiiksi asennettua pilvikuvaa. Yksi esimerkki on [DigitalOceanin yhden napsautuksen sovelluksemme](../digital_ocean/).
 
-Isännöity Gramps Web on helpoin tapa aloittaa Gramps Webin käyttö, sillä asennusta tai konfigurointia ei vaadita.
+## Rekisteröityminen ylläpidettyyn instanssiin
 
-Tässä on lista omistetuista isännöintipalveluntarjoajista Gramps Webille (Grampsin avoimen lähdekoodin yhteisö ei ota vastuuta heidän palveluistaan):
+Ylläpidetty Gramps Web on helpoin tapa aloittaa Gramps Webin käyttö, koska asennusta tai määritystä ei tarvita.
 
-- Grampshub ([www.grampshub.com](https://www.grampshub.com)), jota tarjoaa yksi Gramps Webin päätekijöistä
+Tässä on luettelo Gramps Webille omistetuista hosting-palveluntarjoajista (Grampsin avoimen lähdekoodin yhteisö ei vastaa niiden palveluista):
 
-Jos käytät isännöityä vaihtoehtoa Gramps Webille, voit ohittaa tämän osion loput ja siirtyä suoraan [Hallinta](../../administration/admin/) -osioon.
+- Grampshub ([www.grampshub.com](https://www.grampshub.com)), jonka tarjoaa yksi Gramps Webin pääasiallisista avustajista
+
+Jos käytät Gramps Webin ylläpidettyä vaihtoehtoa, voit ohittaa tämän osion loput ja siirtyä suoraan [Hallinta](../../administration/admin/) -osioon.

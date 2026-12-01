@@ -1,58 +1,59 @@
 ---
-title: Käytä sisäänrakennettua tehtävien hallintaa
+title: Käytä sisäänrakennettua tehtävienhallintaa
+description: Kuinka suunnittelet, priorisoit ja dokumentoit sukututkimustasi Gramps Webin sisäänrakennetulla tehtävienhallinnalla.
 ---
 
-Gramps Web sisältää sisäänrakennetun sukututkimustehtävien hallintatyökalun. Sen tarkoituksena on mahdollistaa tutkijoiden suunnitella ja priorisoida, mutta myös dokumentoida tehtävänsä. Tästä syystä tehtävät esitetään lähteinä Gramps-tietokannassa. Tehtävän valmistuttua siihen liittyvä sisältö voi toimia lähteenä, joka dokumentoi tutkimusprosessia.
+Gramps Web sisältää sisäänrakennetun sukututkimuksen tehtävienhallintatyökalun. Sen avulla voit suunnitella ja priorisoida tehtäviäsi sekä dokumentoida ne. Siksi tehtävät esitetään Gramps-tietokannassa lähteinä. Tehtävän suorittamisen jälkeen siihen liittyvä sisältö voi toimia tutkimusprosessin dokumentoivana lähteenä.
 
 ## Tehtävien perusteet
 
 Tehtävillä on seuraavat ominaisuudet:
 
-- Tila. Tämä voi olla "Avoin", "Käynnissä", "Estetty" tai "Valmis"
-- Prioriteetti. Tämä voi olla "Matala", "Keskitaso" tai "Korkea"
-- Tunnisteet. Tunnisteet ovat normaaleja Gramps-tunnisteita taustalla olevasta lähteestä. (Huomaa, että kaikilla tehtävillä on lisäksi `ToDo`-tunniste, joka tunnistaa ne tehtäviksi, mutta tämä tunniste on piilotettu tehtävälistassa, jotta se ei aiheuta häiriötä.)
-- Otsikko. Näkyy tehtävälistassa
-- Kuvaus. Rikkaan tekstin kenttä, jota voidaan käyttää ongelman kuvauksen tekemiseen, mutta myös dokumentoimaan mahdollisia edistysaskeleita
-- Media. Kaikki mediafilet, jotka on liitetty tehtävään
+- Tila. Tämä voi olla ”Avoin”, ”Käynnissä”, ”Estetty” tai ”Valmis”
+- Prioriteetti. Tämä voi olla ”Matala”, ”Keskitaso” tai ”Korkea”
+- Tunnisteet. Nimet ovat taustalla olevan lähteen tavallisia Gramps-tunnisteita. (Huomaa, että kaikilla tehtävillä on lisäksi `ToDo`-tunniste, joka yksilöi ne tehtäviksi, mutta tämä tunniste piilotetaan tehtäväluettelossa näkymän selkeyttämiseksi.)
+- Otsikko. Näytetään tehtäväluettelossa
+- Kuvaus. RTF-kenttä, jota voidaan käyttää ongelman kuvaukseen ja myös tehdyn edistymisen dokumentointiin
+- Media. Tehtävään liitetyt mediatiedostot
 
-## Luo tehtävä
+## Tehtävän luominen
 
-Koska tehtävät ovat normaaleja Gramps-objekteja, niitä voivat muokata tai luoda samat käyttäjäryhmät, jotka voivat muokata tai luoda muita objekteja (kuten henkilöitä tai tapahtumia).
+Koska tehtävät ovat tavallisia Gramps-objekteja, niitä voivat muokata tai luoda samat käyttäjäryhmät, jotka voivat muokata tai luoda muita objekteja (kuten henkilöitä tai tapahtumia).
 
-Luoaksesi tehtävä, napsauta + painiketta tehtävälistan sivulla. Syötä vähintään otsikko ja valinnaisesti prioriteetti, kuvaus, liitteet ja tunnisteet. Tila on aina "Avoin" luotaessa.
+Luo tehtävä napsauttamalla tehtäväluettelosivulla olevaa +-painiketta. Anna vähintään otsikko ja halutessasi prioriteetti, kuvaus, liitteet ja tunnisteet. Tila on luomisen yhteydessä aina ”Avoin”.
 
-## Tehtävälista
+## Tehtäväluettelo
 
-Oletusarvoisesti tehtävälista on järjestetty tilan mukaan – valmiit tehtävät viimeisenä – ja kunkin tilan sisällä prioriteetin mukaan, korkein ensin. Suodatusvalikko suodatuspalkissa lajittelee myös prioriteetin, otsikon tai viimeisen muutoksen (uusin ensin).
+Oletusarvoisesti tehtäväluettelo lajitellaan tilan mukaan – valmiit tehtävät viimeisinä – ja kunkin tilan sisällä prioriteetin mukaan, suurin ensin. Suodatinpalkin lajitteluvalikossa voit lajitella myös prioriteetin, otsikon tai viimeisimmän muutoksen mukaan (uusin ensin).
 
-Napsauta tehtävää avataksesi sen. Muokkausoikeudet omaavat käyttäjät voivat myös napsauttaa tehtävän tilakuvaketta muuttaakseen sen tilaa suoraan listassa, esimerkiksi merkitäkseen sen valmiiksi.
+Avaa tehtävä napsauttamalla sitä. Muokkausoikeudet omaavat käyttäjät voivat myös napsauttaa tehtävän tilakuvaketta vaihtaakseen sen tilan suoraan luettelossa, esimerkiksi merkitäkseen tehtävän valmiiksi.
 
-**Suodatin**-painike listan yläpuolella suodattaa tehtävät otsikon, tilan, prioriteetin tai tunnisteen mukaan, GOQL-ilmaisulla tai [edistyneellä suodattimella](../lists/#advanced-filter). Useiden tilojen tai prioriteettien valitseminen näyttää tehtäviä, joilla on jokin niistä, esimerkiksi kaikki avoimet ja estetyt tehtävät.
+Luettelon yläpuolella oleva **suodatus**-painike suodattaa tehtäviä otsikon, tilan, prioriteetin tai tunnisteen mukaan [GOQL](../goql/)-lausekkeella tai [lisäsuodattimella](../lists/#advanced-filter). Useiden tilojen tai prioriteettien valitseminen näyttää tehtävät, joilla on jokin valituista arvoista, esimerkiksi kaikki avoimet ja estetyt tehtävät.
 
-## Muokkaa tehtävää
+## Tehtävän muokkaaminen
 
-Tehtäväsivulla ei ole erillistä "muokkaustilaa" kuten muilla Gramps-objekteilla:
+Tehtäväsivulla ei ole erillistä ”muokkaustilaa” kuten muilla Gramps-objekteilla:
 
-- Napsauta otsikkoa muokataksesi sitä. Paina Enter, napsauta ✓ tai napsauta muualle tallentaaksesi; paina Escape tai napsauta ✕ peruuttaaksesi.
-- Muutokset tilassa ja prioriteetissa tulevat voimaan heti.
-- Muokataksesi kuvausta tai liitteitä, napsauta muokkauspainiketta osion otsikon vieressä. Kuvaus tallennetaan "tallenna"-painikkeella sen alapuolella; liitteiden muokkaaminen päättyy **Valmis**.
-- Lukituspainike asettaa, onko tehtävä yksityinen. Tehtävän kuvaus saa saman yksityisyyden.
+- Muokkaa otsikkoa napsauttamalla sitä. Tallenna painamalla Enter-näppäintä, napsauttamalla ✓-painiketta tai napsauttamalla muualla. Peruuta painamalla Escape-näppäintä tai napsauttamalla ✕-painiketta.
+- Tilan ja prioriteetin muutokset otetaan käyttöön välittömästi.
+- Muokkaa kuvausta tai liitteitä napsauttamalla osion otsikon vieressä olevaa muokkauspainiketta. Kuvaus tallennetaan sen alla olevalla ”tallenna”-painikkeella; liitteiden muokkaaminen päättyy napsauttamalla **Valmis**.
+- Lukkopainikkeella määritetään, onko tehtävä yksityinen. Tehtävän kuvauksessa käytetään samaa yksityisyysasetusta.
 
-Muokkausoikeudet ilman käyttäjät näkevät tilan ja prioriteetin tekstinä, ja osiot ilman sisältöä on piilotettu.
+Käyttäjät, joilla ei ole muokkausoikeuksia, näkevät tilan ja prioriteetin tekstinä, ja sisällöttömät osiot piilotetaan.
 
-Otsikon alla muokkaajat näkevät kaksi muuta painiketta: **Muokkaa lähdettä** avaa lähteen, joka edustaa tehtävää, jossa sen muut muistiinpanot, viittaukset ja attribuutit voidaan muokata. **Poista** poistaa tehtävän vahvistuksen jälkeen ja palaa tehtävälistaan; näkyvä viesti sisältää kumoa-painikkeen tehtävän palauttamiseksi.
+Otsikon alapuolella muokkaajat näkevät kaksi muuta painiketta: **Muokkaa lähdettä** avaa tehtävää edustavan lähteen, jossa sen muita muistiinpanoja, viittauksia ja määritteitä voidaan muokata. **Poista** poistaa tehtävän vahvistuksen jälkeen ja palaa tehtäväluetteloon; näkyviin tulevassa viestissä on kumoamispainike, jolla tehtävä voidaan palauttaa.
 
 ## Tehtävien ominaisuuksien joukkomuutos
 
-Muokkausoikeudet omaavat käyttäjät näkevät valintaruudun jokaisella rivillä tehtävälistassa. Valitse tehtävät ja käytä **Aseta prioriteetti** tai **Aseta tila** listan yläpuolella muuttaaksesi kaikki valitut tehtävät kerralla.
+Muokkausoikeudet omaavat käyttäjät näkevät tehtäväluettelon jokaisella rivillä valintaruudun. Valitse tehtävät ja muuta kaikkien valittujen tehtävien asetuksia kerralla luettelon yläpuolella olevilla **Aseta prioriteetti**- tai **Aseta tila** -painikkeilla.
 
 ## Tehtävät Gramps Desktopissa
 
-Kun lisäät tehtäviä Gramps Webin kautta, sekä lähteet että muistiinpanot saavat `ToDo`-tunnisteen, joten tehtävät näkyvät työpöydän [To Do Notes Gramplet](https://gramps-project.org/wiki/index.php/Addon:ToDoNotesGramplet) sekä [To Do Report](https://gramps-project.org/wiki/index.php/Addon:ToDoReport) -raportissa.
+Kun tehtäviä lisätään Gramps Webin kautta, sekä lähteisiin että muistiinpanoihin liitetään `ToDo`-tunniste. Tällöin tehtävät näkyvät työpöytäsovelluksen [To Do Notes Gramplet](https://gramps-project.org/wiki/index.php/Addon:ToDoNotesGramplet)-lisäosassa sekä [To Do Report](https://gramps-project.org/wiki/index.php/Addon:ToDoReport) -raportissa.
 
-Lisätäksesi tai muokataksesi tehtävää Gramps Desktopissa, käytä seuraavia ohjeita
+Voit lisätä tai muokata tehtävää Gramps Desktopissa seuraavien ohjeiden mukaisesti:
 
-- Lisää lähde tunnisteella `ToDo` ja tehtävän otsikko otsikkona
-- Valinnaisesti, lisää muistiinpano lähteeseen tunnisteella `ToDo`, kirjoita "To Do" ja kuvaus tekstinä
-- Lisää attribuutti "Tila" ja aseta se "Avoin", "Käynnissä", "Estetty" tai "Valmis"
-- Lisää attribuutti "Prioriteetti" ja aseta se 9 matalalle, 5 keskitasolle tai 1 korkealle (nämä vastakkaiset arvot on otettu iCalendar-määrityksestä)
+- Lisää lähde, jolla on `ToDo`-tunniste, ja anna tehtävän otsikko otsikoksi
+- Voit halutessasi lisätä lähteeseen muistiinpanon, jolla on `ToDo`-tunniste, jonka tyypiksi on määritetty ”To Do” ja jonka tekstiksi on annettu kuvaus
+- Lisää ”Status”-määrite ja määritä sen arvoksi ”Avoin”, ”Käynnissä”, ”Estetty” tai ”Valmis”
+- Lisää ”Priority”-määrite ja määritä sen arvoksi 9 matalalle, 5 keskitasolle tai 1 korkealle prioriteetille (nämä epäintuitiiviset arvot on otettu iCalendar-määrityksestä)

@@ -1,13 +1,14 @@
 ---
 title: Første login
+description: Sådan vælger du sprog og hjemperson, når du logger ind på Gramps Web for første gang.
 ---
 
-Når du logger ind på Gramps Web for første gang, vises en præferenceformular (mærket Brugerindstillinger), der kræver, at brugeren vælger et sprog til frontend og en [Hjemmeperson](https://www.gramps-project.org/wiki/index.php/Gramps_Glossary#home_person). Valget af Hjemmeperson kan også ændres fra hjemmesiden.
+Når du logger ind på Gramps Web for første gang, vises en formular med indstillinger (mærket Brugerindstillinger), hvor du skal vælge et sprog til brugergrænsefladen og en [hjemperson](https://www.gramps-project.org/wiki/index.php/Gramps_Glossary#home_person). Valget af hjemperson kan også ændres fra webstedets startside.
 
-Hjemmepersonen for en bruger af en Gramps Web-hjemmeside behøver ikke at være den samme person, som sidens ejer valgte i Gramps for Desktops – det er en personlig indstilling, der kan være forskellig for hver bruger af Gramps Web. Hjemmepersonen bruges til den indledende visning af familietræet og som udgangspunkt for de fleste rapporter. Et typisk valg ville være, at en bruger vælger sig selv som Hjemmeperson. Når man samarbejder med et andet medlem af et træ, kan disse brugere ønske at sætte den fælles forfader som Hjemmeperson. Dette sikrer et fælles referencepunkt for de fjerne relationer.
+Hjempersonen for en bruger af et Gramps Web-websted behøver ikke at være den samme person, som webstedets ejer har valgt i Gramps til skrivebordet – det er en personlig indstilling, der kan være forskellig for hver bruger af Gramps Web. Hjempersonen bruges til den indledende visning af slægtstræet og som udgangspunkt for de fleste rapporter. Et typisk valg ville være, at en bruger vælger sig selv som hjemperson. Når man samarbejder med et andet medlem af et træ, vil disse brugere måske vælge den fælles ane som hjemperson. Det sikrer et fælles referencepunkt for de fjerne relationer.
 
-For at vælge en person som Hjemmeperson skal du begynde at skrive et fornavn eller efternavn i tekstfeltet, og en rulleliste med matchende resultater vil vises.
+Hvis du vil vælge en person som hjemperson, skal du begynde at skrive et fornavn eller efternavn i tekstfeltet, hvorefter der vises en rulleliste med matchende personer.
 
-Hvis træet stadig er tomt, er der ingen at vælge endnu. I dette tilfælde viser hjemmesiden et **Kom i gang** kort, der guider redaktører gennem de første skridt: først tilføje en person (eller importere en familietræfil), derefter forbinde personer ved at tilføje en familie. Den første person, du opretter i et tomt træ, bliver automatisk din Hjemmeperson. Se [Start et nyt træ](../start-tree/) for en trin-for-trin vejledning.
+Hvis træet stadig er tomt, er der endnu ingen, du kan vælge. I så fald viser startsiden et **Kom godt i gang**-kort, der guider redaktører gennem de første trin: først at tilføje en person (eller importere en slægtsfil) og derefter forbinde personer ved at tilføje en familie. Den første person, du opretter i et tomt træ, bliver automatisk din hjemperson. Se [Start et nyt træ](../start-tree/) for en trinvis gennemgang.
 
-Sprog- og Hjemmepersonindstillingerne gemmes i browserens lokale lager, så de vil forblive på en given enhed. Hjemmepersonen gemmes separat for hvert træ.
+Indstillingerne for sprog og hjemperson gemmes i browserens lokale lager, så de bevares på en given enhed. Hjempersonen gemmes separat for hvert træ.

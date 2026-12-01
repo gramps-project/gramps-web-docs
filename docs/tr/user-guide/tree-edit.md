@@ -1,58 +1,59 @@
 ---
 title: Aile Ağacını Düzenleme
+description: Gramps Web aile ağacı grafiğinde ebeveynleri, çocukları, eşleri ve kardeşleri doğrudan ekleme.
 ---
 
-Ata Ağacı görünümü, aile ağacınızın yapısını doğrudan grafikten hızlı bir şekilde oluşturma ve genişletme imkanı sunar; ağaç görünümünden ayrılmadan.
+Atalar Ağacı görünümü, ağaç görünümünden ayrılmadan aile ağacınızın yapısını doğrudan grafikten oluşturup genişletmeniz için hızlı bir yol sunar.
 
 :::note
-Ağaç düzenleme, Ata Ağacı, Soy Ağacı, Kum Saati Grafiği ve İlişki Grafiği sekmelerinde mevcuttur. Fan Grafiği'nde mevcut değildir. Sadece Editör rolü veya üstü olan kullanıcılar bunu kullanabilir.
+Ağaç düzenleme özelliği Atalar Ağacı, Soy Ağacı, Kum Saati Grafiği ve İlişki Grafiği sekmelerinde kullanılabilir. Yelpaze Grafiği'nde kullanılamaz. Yalnızca Düzenleyici rolüne veya daha üst bir role sahip kullanıcılar bu özelliği kullanabilir.
 :::
 
-## Düzenleme moduna girme ve çıkma
+## Düzenleme moduna girme ve moddan çıkma
 
-Düzenleme izinlerine sahip kullanıcılar, desteklenen grafik sayfalarında sağ altta yüzen bir kalem butonu görür. Düzenleme moduna girmek için üzerine tıklayın – veya `e` [klavye kısayolu](../shortcuts/) tuşuna basın. Uygulama çubuğu, düzenleme modu göstergesini gösterecektir.
+Düzenleme izinlerine sahip kullanıcılar, desteklenen grafik sayfalarında (sağ alt köşede) kayan bir kalem düğmesi görür. Düzenleme moduna girmek için bu düğmeye tıklayın veya `e` [klavye kısayoluna](../shortcuts/) basın. Uygulama çubuğunda bir düzenleme modu göstergesi görüntülenir.
 
-Her değişiklik (bir kişiyi ekleme veya bağlama) onaylandığında veritabanına hemen kaydedilir. Düzenleme modundan çıkmak için uygulama çubuğundaki kapatma butonuna tıklayın veya farklı bir grafik sekmesine geçin.
+Her değişiklik (bir kişi ekleme veya bağlantı oluşturma), iletişim kutusunda onaylandığında hemen veritabanına kaydedilir. Düzenleme modundan çıkmak için uygulama çubuğundaki kapat düğmesine tıklayın veya farklı bir grafik sekmesine geçin.
 
 :::note
-Grafik sekmeleri arasında geçiş yapmak, otomatik olarak düzenleme modundan çıkar.
+Grafik sekmeleri arasında geçiş yapmak düzenleme modundan otomatik olarak çıkar.
 :::
 
-## Bir aile üyesi ekleme
+## Aile üyesi ekleme
 
-Düzenleme modunda, grafikteki her kişi kartında küçük bir **+** butonu görünür. Üzerine tıkladığınızda, o kişi için **Aile Üyesi Ekle** iletişim kutusu açılır ve her mevcut ilişki için bir veya iki simge gösterilir:
+Düzenleme modunda, grafikteki her kişi kartında küçük bir **+** düğmesi görüntülenir. Bu düğmeye tıklamak, o kişi için **Aile Üyesi Ekle** iletişim kutusunu açar ve kullanılabilir her ilişki için bir veya iki simge gösterir:
 
-- **Baba** – yalnızca kişinin birincil ebeveyn ailesinde henüz babası yoksa gösterilir
-- **Anne** – yalnızca kişinin birincil ebeveyn ailesinde henüz annesi yoksa gösterilir
+- **Baba** – kişinin birincil ebeveyn ailesinde henüz babası yoksa gösterilir
+- **Anne** – kişinin birincil ebeveyn ailesinde henüz annesi yoksa gösterilir
 - **Çocuk**
 - **Eş**
 
-Her ilişki, yan yana iki seçenek sunar:
+Her ilişki yan yana iki seçenek sunar:
 
-- **Bağlantı simgesi** – veritabanında zaten mevcut olan bir kişiyi bağlayın
-- **+ simgesi** – tamamen yeni bir kişi oluşturun
+- **Bağlantı simgesi** – veritabanında zaten mevcut olan bir kişiye bağlanır
+- **+ simgesi** – tamamen yeni bir kişi oluşturur
 
-## Mevcut bir kişiyi bağlama
+## Mevcut bir kişiye bağlanma
 
-Bağlantı simgesini seçin ve kişiyi adıyla arayın. Aile bağlantısını oluşturmak için sonuçlardan onu seçin.
+Bağlantı simgesini seçin ve kişiyi adına göre arayın. Aile bağlantısını oluşturmak için kişiyi sonuçlar arasından seçin.
 
-Bir **çocuk** için, ilişki türünü baba ve anne olarak ayarlayabilirsiniz (Doğum, Evlat Edinme, Üvey Çocuk, vb.).
+Bir **çocuk** için ilişki türünü baba ve anne olarak da ayarlayabilirsiniz (Doğum, Evlat Edinilmiş, Üvey Çocuk vb.).
 
-Bir **eş** için, aile ilişki türünü ayarlayabilirsiniz (Evlilik, Sivil Birlik, Bilinmiyor, vb.).
+Bir **eş** için aile ilişkisinin türünü ayarlayabilirsiniz (Evli, Sivil Birliktelik, Bilinmiyor vb.).
 
-## Yeni bir kişi oluşturma
+## Yeni kişi oluşturma
 
-+ simgesini seçerek minimal bir oluşturma formunu açın. Mevcut alanlar şunlardır:
+Minimal bir oluşturma formu açmak için + simgesini seçin. Kullanılabilir alanlar şunlardır:
 
-- **İsim** (verilen isim ve soyadı)
+- **Ad** (adı ve soyadı)
 - **Cinsiyet** (Bilinmiyor, Erkek, Kadın, Diğer)
 - **Doğum tarihi ve yeri**
 - **Ölüm tarihi ve yeri**
 
-Yeni kişi kaydedilir ve grafikte seçilen kişi ile hemen bağlantılı hale gelir.
+Yeni kişi kaydedilir ve grafikte seçilen kişiye hemen bağlanır.
 
 ## Sınırlamalar
 
-Ağaç düzenleme görünümü, bir aile ağacının iskeletini hızlı bir şekilde oluşturmak içindir. Temel bilgilerin ötesinde her şey için kişinin detay sayfasını kullanın: alıntılar, notlar, medya, nitelikler, alternatif isimler, mevcut etkinlik detayları, birden fazla ebeveyn ailesi (burada yalnızca birincil aileye erişilebilir) ve birden fazla eşi yönetme.
+Ağaç düzenleme görünümü, bir aile ağacının temel iskeletini hızlıca oluşturmak için tasarlanmıştır. Temel bilgilerin ötesindeki her işlem için kişinin ayrıntı sayfasını kullanın: kaynaklar, notlar, medya, öznitelikler, alternatif adlar, mevcut olay ayrıntıları, birden çok ebeveyn ailesi (buradan yalnızca birincil aileye erişilebilir) ve birden çok eşin yönetimi.
 
-Şu anda merkezde olan kişinin tam düzenleme görünümüne doğrudan atlamak için **Kişi Detayları** (araç çubuğundaki hesap kartı simgesi) kullanın.
+Geçerli merkezde bulunan kişinin tam düzenleme görünümüne doğrudan gitmek için **Kişi Ayrıntıları**'nı (araç çubuğundaki hesap kartı simgesi) kullanın.

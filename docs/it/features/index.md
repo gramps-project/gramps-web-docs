@@ -1,29 +1,30 @@
 ---
-title: Caratteristiche
+title: Funzionalità
+description: 'Panoramica delle funzionalità di Gramps Web: grafici interattivi dell’albero genealogico, mappe, cronologia, assistente IA, strumenti per il DNA, collaborazione, rapporti ed esportazione dei dati.'
 ---
 
-Gramps Web è un'app web per la genealogia collaborativa. È costruita su [Gramps](https://gramps-project.org/), il programma di genealogia open-source, e funziona con gli stessi dati. Puoi eseguirla sul tuo server o utilizzare un fornitore di hosting.
+Gramps Web è un’app web per la genealogia collaborativa. È basata su [Gramps](https://gramps-project.org/), il programma open source per la genealogia, e utilizza gli stessi dati. Puoi eseguirla sul tuo server oppure usare un provider di hosting.
 
 <a class="gw-button gw-button--primary" href="#demo">Prova la demo</a> <a class="gw-button" href="../install_setup/setup/">Inizia</a>
 
 ## Esplora il tuo albero genealogico
 <img src="/features/screenshots/fan.png" alt="Grafico a ventaglio che mostra sette generazioni di antenati" width="400" class="align-right" />
 
-### Grafici interattivi dell'albero genealogico
+### Grafici interattivi dell’albero genealogico
 
-Naviga nel tuo albero genealogico come un albero degli antenati, albero dei discendenti, grafico a clessidra, grafico delle relazioni o grafico a ventaglio, con grafiche interattive di alta qualità e un numero configurabile di generazioni.
+Esplora il tuo albero genealogico come albero degli antenati, albero dei discendenti, grafico a clessidra, grafico delle relazioni o grafico a ventaglio, con elementi grafici interattivi di alta qualità e un numero configurabile di generazioni.
 
-Passa il mouse su qualsiasi persona per vedere una scheda di anteprima con i loro fatti principali e salta direttamente dal grafico alla pagina dei dettagli completi.
+Passa il mouse su una persona per visualizzare una scheda di anteprima con le informazioni principali e passa direttamente dal grafico alla pagina completa dei dettagli.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/timeline.png" alt="Cronologia degli eventi familiari tra gli anni '40 e '70" width="400" class="align-left" />
+<img src="/features/screenshots/timeline.png" alt="Cronologia degli eventi familiari tra gli anni Quaranta e Settanta" width="400" class="align-left" />
 
-### Cronologia cronologica
+### Cronologia in ordine cronologico
 
-Vedi ogni evento nel tuo albero genealogico disposto su una cronologia orizzontale e zoomabile. Scorri e ingrandisci attraverso i secoli, quindi filtra per una singola persona – o per tutti i loro antenati o discendenti – o per tutto ciò che è accaduto in un luogo.
+Visualizza tutti gli eventi del tuo albero genealogico disposti su una cronologia orizzontale con zoom. Scorri e ingrandisci attraverso i secoli, quindi filtra fino a una singola persona, a tutti i suoi antenati o discendenti, oppure a tutto ciò che è avvenuto in un determinato luogo.
 
 Vedi [Cronologia](../user-guide/timeline/).
 
@@ -31,62 +32,62 @@ Vedi [Cronologia](../user-guide/timeline/).
 
 ---
 
-<img src="/features/screenshots/map.png" alt="Mappa di Londra con un luogo selezionato, che mostra la sua foto e gli eventi" width="400" class="align-right" />
+<img src="/features/screenshots/map.png" alt="Mappa di Londra con un luogo selezionato, che mostra la relativa foto e gli eventi" width="400" class="align-right" />
 
 ### Mappa interattiva
 
-Visualizza tutti i luoghi nel tuo albero su una mappa interattiva e ricercabile. Cerca nuovi luoghi direttamente su OpenStreetMap quando crei un luogo, traccia le persone nel tuo database geograficamente e segui la vita di una singola persona collegando i loro eventi con linee sulla mappa.
+Visualizza tutti i luoghi del tuo albero su una mappa interattiva e ricercabile. Cerca nuovi luoghi direttamente su OpenStreetMap quando ne crei uno, traccia geograficamente le persone presenti nel tuo database e ricostruisci la vita di una singola persona collegando i suoi eventi con linee sulla mappa.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/ohm.png" alt="Londra sul layer OpenHistoricalMap, con il cursore temporale impostato su 1707" width="400" class="align-left" />
+<img src="/features/screenshots/ohm.png" alt="Londra sul livello OpenHistoricalMap, con il cursore temporale impostato sul 1707" width="400" class="align-left" />
 
 ### Mappe storiche
 
-Trasforma una mappa storica memorizzata come oggetto multimediale in Gramps in un overlay mappa personalizzato.
+Trasforma una mappa storica archiviata come oggetto multimediale in Gramps in una sovrapposizione personalizzata.
 
-Puoi anche passare alle mappe vettoriali storiche del progetto [OpenHistoricalMap](https://www.openhistoricalmap.org/). Usa il cursore temporale per scorrere attraverso l'evoluzione dei luoghi nella tua storia familiare e visualizza i luoghi in cui gli antenati vivevano o dove sono accaduti eventi.
+Puoi anche passare alle mappe vettoriali storiche del progetto [OpenHistoricalMap](https://www.openhistoricalmap.org/). Usa il cursore temporale per scorrere l’evoluzione dei luoghi presenti nella storia della tua famiglia e visualizzare i luoghi in cui vivevano gli antenati o si sono verificati gli eventi.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/search.png" alt="Risultati di ricerca per "Albert" tra persone, eventi e media" width="400" class="align-right" />
+<img src="/features/screenshots/search.png" alt="Risultati di ricerca per "Albert" tra persone, eventi e contenuti multimediali" width="400" class="align-right" />
 
 ### Trova qualsiasi cosa
 
-Il motore di ricerca full-text copre tutti i tipi di oggetti Gramps, inclusi i contenuti delle note testuali, e supporta caratteri jolly e operatori logici.
+Il motore di ricerca full-text copre tutti i tipi di oggetti di Gramps, compreso il contenuto delle note testuali, e supporta caratteri jolly e operatori logici.
 
-Per query precise, le visualizzazioni dell'elenco degli oggetti offrono una modalità di filtro avanzata basata sul [Gramps Object Query Language](../user-guide/goql/), insieme a filtri rapidi per testo, tag e privacy.
+Per query precise, le viste degli elenchi degli oggetti offrono una modalità di filtro avanzata basata sul [linguaggio di query degli oggetti di Gramps](../user-guide/goql/), oltre a filtri rapidi per testo, etichetta e privacy.
 
-Dalla pagina di qualsiasi persona, [Ricerca Esterna](../user-guide/external-search/) apre una ricerca precompilata su FamilySearch, Ancestry, CompGen e altri siti – e puoi aggiungere i tuoi.
+Dalla pagina di qualsiasi persona, [Ricerca esterna](../user-guide/external-search/) apre una ricerca precompilata su FamilySearch, Ancestry, CompGen e altri siti; puoi anche aggiungerne di tuoi.
 
 <div style="clear:both;"></div>
 
 ## Costruisci e ricerca
-<img src="/features/screenshots/tree-edit.png" alt="Albero genealogico in modalità modifica con il dialogo per aggiungere un familiare" width="400" class="align-left" />
+<img src="/features/screenshots/tree-edit.png" alt="Albero degli antenati in modalità di modifica con la finestra di dialogo per aggiungere un membro della famiglia" width="400" class="align-left" />
 
 ### Costruisci il tuo albero direttamente nel grafico
 
-Passa la vista dell'albero in modalità modifica e fai crescere il tuo albero genealogico senza lasciare il grafico. Ogni scheda persona ha un pulsante **+** per aggiungere un padre, una madre, un figlio o un coniuge – collegando qualcuno già nel tuo database o creando una persona completamente nuova sul posto. Ogni modifica viene salvata immediatamente.
+Attiva la modalità di modifica nella vista dell’albero e amplia il tuo albero genealogico senza uscire dal grafico. Ogni scheda persona include un pulsante **+** per aggiungere un padre, una madre, un figlio o un coniuge, collegando una persona già presente nel database oppure creando al momento una persona completamente nuova. Ogni modifica viene salvata immediatamente.
 
-Vedi [Modifica dell'albero genealogico](../user-guide/tree-edit/).
+Vedi [Modifica dell’albero genealogico](../user-guide/tree-edit/).
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/chat.png" alt="L'assistente AI che legge un certificato di nascita e propone nuovi record" width="400" class="align-right" />
+<img src="/features/screenshots/chat.png" alt="L’assistente IA legge un certificato di nascita e propone nuovi record" width="400" class="align-right" />
 
-### Assistente AI integrato
+### Assistente IA integrato
 
 Fai domande sul tuo albero genealogico nella tua lingua e ricevi risposte basate sui tuoi dati.
 
-L'assistente non si limita a cercare: interroga direttamente il tuo database con un insieme di strumenti, filtrando persone, eventi, famiglie e luoghi, e calcolando le relazioni tra gli individui. Puoi vedere quali strumenti sta utilizzando mentre costruisce una risposta, e le domande più lunghe vengono eseguite come attività in background in modo da poter navigare altrove e tornare.
+L’assistente non si limita a cercare: interroga direttamente il tuo database tramite una serie di strumenti, filtrando persone, eventi, famiglie e luoghi e calcolando le relazioni tra gli individui. Puoi osservare quali strumenti sta utilizzando mentre costruisce una risposta; le domande più lunghe vengono eseguite come attività in background, così puoi spostarti altrove e tornare in seguito.
 
-L'assistente è facoltativo e deve essere [configurato dall'amministratore del server](../install_setup/chat/) con un fornitore di modelli AI.
+L’assistente è facoltativo e deve essere [configurato dall’amministratore del server](../install_setup/chat/) con un provider di modelli IA.
 
 <div style="clear:both;"></div>
 
@@ -94,64 +95,64 @@ L'assistente è facoltativo e deve essere [configurato dall'amministratore del s
 
 <img src="/features/screenshots/dna.png" alt="Browser dei cromosomi che mostra i segmenti di DNA condivisi di undici corrispondenze" width="400" class="align-left" />
 
-### Corrispondenze DNA, browser dei cromosomi & Y-DNA
+### Corrispondenze del DNA, browser dei cromosomi e Y-DNA
 
-Carica i dati delle corrispondenze DNA dal tuo fornitore di test DNA, memorizzali insieme al tuo albero genealogico e visualizza le tue corrispondenze in un browser dei cromosomi interattivo.
+Carica i dati delle corrispondenze del DNA dal tuo provider di test del DNA, archiviali insieme al tuo albero genealogico e visualizza le corrispondenze in un browser interattivo dei cromosomi.
 
-I dati grezzi SNP del cromosoma Y possono essere utilizzati per determinare il [gruppo haplogroup Y-DNA](../user-guide/y-dna/) più probabile di una persona e visualizzare i loro antenati patrilineari nell'albero del cromosoma Y umano, con stime temporali. L'analisi viene eseguita interamente sul tuo server – nessun dato viene inviato a terzi.
-
-<div style="clear:both;"></div>
-
----
-
-<img src="/features/screenshots/tag.png" alt="Dipinto con due persone contrassegnate e gli altri volti rilevati delineati" width="400" class="align-right" />
-
-### Contrassegna le persone nelle foto con il rilevamento facciale automatico
-
-Identifica gli antenati nelle vecchie foto di famiglia insieme ai tuoi parenti. I volti vengono rilevati automaticamente, quindi contrassegnare una persona richiede due clic.
+I dati grezzi degli SNP del cromosoma Y possono essere utilizzati per determinare l’[aplogruppo Y-DNA](../user-guide/y-dna/) più probabile di una persona e visualizzare i suoi antenati patrilineari nell’albero del cromosoma Y umano, con stime temporali. L’analisi viene eseguita interamente sul tuo server: nessun dato viene inviato a terze parti.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/tasks.png" alt="Elenco delle attività di ricerca con stato, priorità e tag" width="400" class="align-left" />
+<img src="/features/screenshots/tag.png" alt="Dipinto con due persone contrassegnate e gli altri volti rilevati e delineati" width="400" class="align-right" />
 
-### App di gestione delle attività integrata
+### Contrassegna le persone nelle foto con il rilevamento automatico dei volti
 
-Gramps Web viene fornito con un'app di gestione delle attività integrata per organizzare e pianificare la tua ricerca genealogica. Assegna a ogni attività uno stato, una priorità e tag, documenta i tuoi progressi in una descrizione in formato testo arricchito e allega i media raccolti lungo il percorso.
-
-Le attività sono memorizzate come fonti nel database di Gramps, quindi fanno parte dei tuoi dati genealogici e possono essere accessibili e modificate anche in Gramps Desktop.
+Identifica gli antenati nelle vecchie foto di famiglia insieme ai tuoi parenti. I volti vengono rilevati automaticamente, quindi per contrassegnare una persona bastano due clic.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/blog.png" alt="Post del blog sull'identificazione delle persone in una fotografia di famiglia" width="400" class="align-right" />
+<img src="/features/screenshots/tasks.png" alt="Elenco delle attività di ricerca con stato, priorità ed etichette" width="400" class="align-left" />
 
-### Blog di genealogia incluso
+### App integrata per la gestione delle attività
 
-Riassumi la tua ricerca sotto forma di storie di blog con immagini e condividile con i tuoi parenti. Un editor dedicato rende la scrittura di un nuovo post semplice. Tutti i dati sono memorizzati nel database di Gramps.
+Gramps Web include un’app integrata per la gestione delle attività, che ti permette di organizzare e pianificare la tua ricerca genealogica. Assegna a ogni attività uno stato, una priorità ed etichette, documenta i tuoi progressi in una descrizione con formattazione avanzata e allega i contenuti multimediali raccolti lungo il percorso.
+
+Le attività vengono memorizzate come fonti nel database di Gramps, quindi fanno parte dei tuoi dati genealogici e possono essere consultate e modificate anche in Gramps Desktop.
 
 <div style="clear:both;"></div>
 
-## Lavorare insieme
-<img src="/features/screenshots/list.png" alt="Elenco delle persone nell'albero genealogico" width="400" class="align-left" />
+---
+
+<img src="/features/screenshots/blog.png" alt="Articolo del blog sull’identificazione delle persone in una fotografia di famiglia" width="400" class="align-right" />
+
+### Blog genealogico incluso
+
+Riassumi la tua ricerca sotto forma di articoli del blog con immagini e condividili con i tuoi parenti. Un editor dedicato rende semplice scrivere un nuovo articolo. Tutti i dati vengono memorizzati nel database di Gramps.
+
+<div style="clear:both;"></div>
+
+## Lavora insieme
+<img src="/features/screenshots/list.png" alt="Elenco delle persone nell’albero genealogico" width="400" class="align-left" />
 
 ### Livelli di privacy e accesso degli utenti
 
-Puoi [contrassegnare i record come privati](../user-guide/privacy/) – fino a un singolo nome, collegamento a un evento o corrispondenza DNA – e controllare quali utenti possono visualizzare i record privati. I record privati vengono filtrati a livello di database per la massima sicurezza. Inoltre, puoi controllare cosa gli utenti possono aggiungere e modificare.
+Puoi [contrassegnare i record come privati](../user-guide/privacy/), fino a un singolo nome, collegamento a un evento o corrispondenza del DNA, e controllare quali utenti possono visualizzare i record privati. I record privati vengono filtrati a livello di database per garantire la massima sicurezza. Inoltre, puoi controllare cosa gli utenti possono aggiungere e modificare.
 
-Gli utenti possono accedere con una password o tramite un fornitore di identità esterno utilizzando [OpenID Connect](../install_setup/oidc/) – Google e Microsoft già integrati, più fornitori personalizzati come Keycloak, Authentik e Authelia.
+Gli utenti possono accedere con una password oppure tramite un provider di identità esterno usando [OpenID Connect](../install_setup/oidc/): Google e Microsoft sono disponibili immediatamente, oltre a provider personalizzati come Keycloak, Authentik e Authelia.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/revisions.png" alt="Una revisione che mostra i campi modificati in un record di persona" width="400" class="align-right" />
+<img src="/features/screenshots/revisions.png" alt="Una revisione che mostra i campi modificati in un record persona" width="400" class="align-right" />
 
-### Cronologia delle revisioni completa – con annullamento
+### Cronologia completa delle revisioni, con annullamento
 
-Ogni modifica al tuo albero genealogico viene registrata. Sfoglia l'intera cronologia raggruppata per transazione, approfondisci qualsiasi modifica individuale per vedere esattamente quali campi sono stati aggiunti, rimossi o modificati, e annulla una transazione se si rivela essere un errore. Ogni pagina di oggetto ha anche la propria scheda di revisione che mostra chi l'ha modificata e quando.
+Ogni modifica al tuo albero genealogico viene registrata. Esplora la cronologia completa raggruppata per transazione, analizza qualsiasi modifica individuale per vedere esattamente quali campi sono stati aggiunti, rimossi o modificati e annulla una transazione se si è rivelata un errore. La pagina di ogni oggetto include anche una scheda delle revisioni che mostra chi lo ha modificato e quando.
 
 Vedi [Cronologia delle revisioni](../user-guide/revisions/).
 
@@ -159,45 +160,45 @@ Vedi [Cronologia delle revisioni](../user-guide/revisions/).
 
 ---
 
-<img src="/features/screenshots/sync.png" alt="Menu Strumenti di Gramps Desktop con l'entry Gramps Web Sync" width="300" class="align-left" />
+<img src="/features/screenshots/sync.png" alt="Il menu Strumenti di Gramps Desktop con la voce Gramps Web Sync" width="300" class="align-left" />
 
 ### Integrazione completa con Gramps Desktop
 
-Gramps Web utilizza lo stesso modello di dati e database di [Gramps Desktop](https://gramps-project.org/). Puoi sfogliare e modificare tutti gli stessi [tipi di record](https://gramps-project.org/wiki/index.php/Gramps_Data_Model): persone, famiglie, eventi, luoghi, repository, fonti, citazioni, oggetti multimediali e note.
+Gramps Web utilizza lo stesso modello di dati e lo stesso database di [Gramps Desktop](https://gramps-project.org/). Puoi consultare e modificare tutti gli stessi [tipi di record](https://gramps-project.org/wiki/index.php/Gramps_Data_Model): persone, famiglie, eventi, luoghi, archivi, fonti, citazioni, oggetti multimediali e note.
 
-Con il [complemento Gramps Web Sync](../administration/sync/) per Gramps Desktop, puoi sincronizzare i tuoi dati in entrambe le direzioni, in modo da poter continuare a lavorare in Gramps Desktop e in Gramps Web fianco a fianco.
+Con il [componente aggiuntivo Gramps Web Sync](../administration/sync/) per Gramps Desktop puoi sincronizzare i tuoi dati in entrambe le direzioni, così puoi continuare a lavorare in Gramps Desktop e Gramps Web affiancati.
 
 <div style="clear:both;"></div>
 
-## Report e esportazione dei dati
-<img src="/features/screenshots/report.png" alt="Report sugli antenati generato come PDF" width="400" class="align-right" />
+## Rapporti ed esportazione dei dati
+<img src="/features/screenshots/report.png" alt="Rapporto sugli antenati generato come PDF" width="400" class="align-right" />
 
-### Genera report stampabili
+### Genera rapporti stampabili
 
-Gramps Web è costruito sullo stesso nucleo di Gramps Desktop, quindi puoi generare quasi tutti i [report](https://gramps-project.org/wiki/index.php/Gramps_6.0_Wiki_Manual_-_Reports) supportati dall'app desktop direttamente dal browser, inclusi grafici delle relazioni o report di libri in PDF.
+Gramps Web è basato sullo stesso nucleo di Gramps Desktop, quindi puoi generare direttamente dal browser quasi tutti i [rapporti](https://gramps-project.org/wiki/index.php/Gramps_6.0_Wiki_Manual_-_Reports) supportati dall’app desktop, inclusi grafici delle relazioni o rapporti in formato PDF.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/export.png" alt="Pagina di esportazione con l'elenco dei formati di file disponibili" width="300" class="align-left" />
+<img src="/features/screenshots/export.png" alt="Pagina di esportazione con l’elenco dei formati di file disponibili" width="300" class="align-left" />
 
-### Nessun lock-in – importazione ed esportazione dei dati
+### Nessun vincolo: importazione ed esportazione dei dati
 
-Importa dati in vari formati, inclusi Gramps XML e GEDCOM, e scarica tutti i tuoi dati in qualsiasi momento – dati dell'albero genealogico, file multimediali e account utente – per backup o per spostarti su un server diverso.
+Importa dati in vari formati, tra cui Gramps XML e GEDCOM, e scarica tutti i tuoi dati in qualsiasi momento: dati dell’albero genealogico, file multimediali e account utente, per i backup o per trasferirli su un altro server.
 
-Le importazioni possono essere visualizzate in anteprima come prova prima che venga scritto qualcosa, e un backup completo può essere ripristinato nell'albero.
+Le importazioni possono essere visualizzate in anteprima come simulazione prima che venga scritto qualsiasi dato e un backup completo può essere ripristinato nell’albero.
 
 <div style="clear:both;"></div>
 
 ## Usalo ovunque
-<img src="/features/screenshots/mobile.png" alt="La stessa pagina di una persona su un desktop e su un telefono" width="400" class="align-right" />
+<img src="/features/screenshots/mobile.png" alt="La stessa pagina di una persona su un computer desktop e su un telefono" width="400" class="align-right" />
 
 ### Funziona su ogni dispositivo
 
-Usa Gramps Web su qualsiasi dispositivo con un browser web: carica foto, crea o modifica record, o mostra il tuo albero genealogico ai parenti alla prossima riunione di famiglia.
+Usa Gramps Web su qualsiasi dispositivo dotato di browser web: carica foto, crea o modifica record oppure mostra il tuo albero genealogico ai parenti durante la prossima riunione di famiglia.
 
-Gramps Web è un'app web progressiva: installala sulla tua schermata principale o sul desktop e si comporta come un'app nativa. Sul desktop, le [scorciatoie da tastiera](../user-guide/shortcuts/) ti portano ovunque in un paio di tasti – premi `?` per vederle tutte.
+Gramps Web è una progressive web app: installala nella schermata iniziale o sul desktop e si comporterà come un’app nativa. Sul desktop, le [scorciatoie da tastiera](../user-guide/shortcuts/) ti permettono di raggiungere qualsiasi funzione con pochi tasti: premi `?` per visualizzarle tutte.
 
 <div style="clear:both;"></div>
 
@@ -207,36 +208,36 @@ Gramps Web è un'app web progressiva: installala sulla tua schermata principale 
 
 ### Completamente internazionalizzato
 
-Usa l'interfaccia in uno qualsiasi dei più di 50 lingue tradotte dalla comunità di Gramps.
+Usa l’interfaccia in una qualsiasi delle oltre 50 lingue tradotte dalla comunità di Gramps.
 
 <div style="clear:both;"></div>
 
-## E altro ancora
+## E molto altro
 
-- **Notifiche e attività in background** – importazioni, esportazioni, report e ricostruzioni di indici vengono eseguiti in background, con progressi ed errori raccolti in un unico posto
-- **Tag, segnalibri e cronologia** – organizza gli oggetti con tag codificati a colori e torna a ciò su cui stavi lavorando
-- **Modifica di massa** – seleziona più oggetti nelle visualizzazioni dell'elenco per eliminarli tutti in una volta o unire oggetti duplicati
-- **Visualizzazioni dell'elenco personalizzabili** – scegli quali colonne mostrare e filtra per testo, tag o privacy
-- **Riconoscimento del testo (OCR)** – estrai testo da documenti scansionati nella tua galleria multimediale
-- **Verifica dei dati** – controlla il tuo albero per date implausibili e altri problemi di dati
-- **Calendari** – inserisci date nel calendario gregoriano, giuliano, ebraico, repubblicano francese, persiano, islamico o svedese
-- **Rendilo tuo** – dai al tuo sito un nome, colori del tema e testo e immagine della homepage
+- **Notifiche e attività in background** – importazioni, esportazioni, rapporti e ricostruzioni degli indici vengono eseguiti in background, con avanzamento ed errori raccolti in un unico luogo
+- **Etichette, segnalibri e cronologia** – organizza gli oggetti con etichette codificate a colori e torna a ciò su cui stavi lavorando
+- **Modifica in blocco** – seleziona più oggetti nelle viste elenco per eliminarli contemporaneamente oppure unisci oggetti duplicati
+- **Viste elenco personalizzabili** – scegli quali colonne visualizzare e filtra per testo, etichetta o privacy
+- **Riconoscimento del testo (OCR)** – estrai il testo dai documenti scansionati nella tua galleria multimediale
+- **Verifica dei dati** – controlla il tuo albero per individuare date implausibili e altri problemi nei dati
+- **Calendari** – inserisci le date nei calendari gregoriano, giuliano, ebraico, repubblicano francese, persiano, islamico o svedese
+- **Personalizzalo** – assegna al tuo sito un nome, colori del tema e testo e immagine della pagina iniziale
 
 ## Demo
 
-Per accedere alla demo, utilizza una delle seguenti coppie nome utente/password. Ognuna rappresenta uno dei ruoli utente in Gramps Web.
+Per accedere alla demo, usa una delle seguenti coppie nome utente/password. Ognuna rappresenta uno dei ruoli utente di Gramps Web.
 
 `owner / owner` <br>
 `editor / editor` <br>
 `contributor / contributor` <br>
 `member / member`
 
-La demo viene ripristinata ogni due ore, quindi eventuali modifiche che apporti sono temporanee.
+La demo viene reimpostata ogni due ore, quindi qualsiasi modifica apporti è temporanea.
 
-<a class="gw-button gw-button--primary" href="https://demo.grampsweb.org/">Vai al Login della Demo</a>
+<a class="gw-button gw-button--primary" href="https://demo.grampsweb.org/">Vai all’accesso della demo</a>
 
-### Grazie
+### Ringraziamenti
 
 La demo è gentilmente supportata da DigitalOcean.
 
-<a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="DigitalOcean Referral Badge" /></a>
+<a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="Badge referral di DigitalOcean" /></a>

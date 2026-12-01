@@ -1,11 +1,12 @@
 ---
-title: Äskettäin Selatut Objektit
+title: Äskettäin selatut kohteet
+description: Kuinka palata äskettäin tarkasteltuihin kohteisiin Gramps Webin Historia-sivulla.
 ---
 
-**Historia** sivupaneelissa avaa Äskettäin Selatut Objektit -sivun, joka listaa viimeisimmät objektit, joita olet avannut Gramps Webissä, uusimmat ensin. Muistissa on enintään 20 objektia.
+Sivupalkin **Historia** avaa Äskettäin selatut kohteet -sivun, jossa näkyvät viimeisimmät Gramps Webissä avaamasi kohteet uusimman kohteen ollessa ylimpänä. Muistiin tallennetaan enintään 20 kohdetta.
 
-Tämä on hyödyllistä, kun haluat nopeasti palata henkilöön, perheeseen tai muuhun objektiin, jota tarkastelit aiemmin istunnossasi, ilman että sinun tarvitsee etsiä sitä uudelleen.
+Tästä on hyötyä, kun haluat siirtyä nopeasti takaisin henkilöön, perheeseen tai muuhun aiemmin istunnon aikana tarkastelemaasi kohteeseen ilman, että sinun tarvitsee etsiä sitä uudelleen.
 
-Napsauta mitä tahansa merkintää palataksesi kyseiseen objektiin. Käytä **Tyhjennä kaikki** -painiketta nollataksesi luettelon.
+Palaa kohteeseen napsauttamalla mitä tahansa luettelon kohtaa. Tyhjennä luettelo **Tyhjennä kaikki** -painikkeella.
 
-Historia tallennetaan selaimen paikalliseen tallennustilaan – se on spesifinen nykyiselle laitteelle ja selaimelle, eikä sitä jaeta muiden käyttäjien kanssa.
+Historia tallennetaan selaimen paikalliseen tallennustilaan – se koskee vain nykyistä laitetta ja selainta, eikä sitä jaeta muiden käyttäjien kanssa.

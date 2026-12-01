@@ -1,64 +1,65 @@
 ---
-title: Yeni bir ağaç başlat
+title: Yeni bir soy ağacı başlatma
+description: 'Boş bir Gramps Web soy ağacında ilk adımlar için adım adım kılavuz: kendinizi ve ebeveynlerinizi ekleme.'
 ---
 
-Bu sayfa, boş bir aile ağacında ilk adımları atmanıza yardımcı olur: kendinizi eklemek, ebeveynlerinizi eklemek ve aile ağacı grafiğinde sonucu görmek. Bu işlem yaklaşık 15 dakika sürer.
+Bu sayfa, boş bir aile ağacındaki ilk adımlarda size rehberlik eder: kendinizi ve ebeveynlerinizi eklemek ve sonucu aile ağacı grafiğinde görmek. Bu işlem yaklaşık 15 dakika sürer.
 
-Eğer başka bir soy ağacı programında veya Gramps Desktop'ta zaten bir aile ağacınız varsa, tekrar elle girmenize gerek yok – bunun yerine [Veri İçe Aktarma](../../administration/import/) kısmına bakın.
+Başka bir soybilim programında veya Gramps Desktop'ta zaten bir aile ağacınız varsa, onu elle yeniden girmeniz gerekmez – bunun yerine [Verileri içe aktarma](../../administration/import/) sayfasına bakın.
 
 :::note
-İnsan eklemek için Editör rolü veya daha yüksek bir rol gereklidir. Bir ağacın sahibi her zaman bu role sahiptir. Tüm roller için [Kullanıcı sistemi](../../install_setup/users/) sayfasına bakın.
+Kişi eklemek için Editör rolü veya daha yüksek bir rol gerekir. Bir ağacın sahibi her zaman bu role sahiptir. Tüm roller için [Kullanıcı sistemi](../../install_setup/users/) sayfasına bakın.
 :::
 
-## 1. Bir yer oluştur
+## 1. Bir yer oluşturma
 
-Gramps'te bir yer bir kez oluşturulur ve ardından orada gerçekleşen her olay için seçilir – örneğin, aynı şehirde birkaç kardeşin doğumu. Bu nedenle, bir yerin, birinin doğum yeri olarak seçilebilmesi için önceden var olması gerekir.
+Gramps'ta bir yer bir kez oluşturulur ve ardından orada gerçekleşen her olay için seçilir – örneğin aynı kasabada doğan birkaç kardeşin doğumları için. Bu nedenle, bir kişinin doğum yeri olarak seçebilmeniz için önce bu yerin mevcut olması gerekir.
 
 Doğduğunuz yeri oluşturmak için:
 
-1. Uygulamanın üst çubuğundaki **+** (Ekle) butonuna tıklayın ve **Yer** seçeneğini seçin.
-2. Yerinin **Adı**nı girin ve isteğe bağlı olarak **Türü**nü (örneğin şehir veya köy) belirtin.
-3. İsteğe bağlı olarak, yerin koordinatlarını ayarlamak için **Haritada Seç** butonuna tıklayın, böylece yer [haritada](../map/) görünecektir.
-4. **Ekle** butonuna tıklayın.
+1. Üst uygulama çubuğundaki **+** (Ekle) düğmesine tıklayın ve **Yer** seçeneğini belirleyin.
+2. Yerin **Adını** ve isteğe bağlı olarak **Türünü** (şehir veya köy gibi) girin.
+3. İsteğe bağlı olarak, koordinatlarını ayarlamak için **Haritada seç** seçeneğine tıklayın; böylece yer [haritada](../map/) görünür.
+4. **Ekle** seçeneğine tıklayın.
 
-Ebeveynlerinizin doğum yerlerini aynı şekilde oluşturun. Eğer bir yeri henüz bilmiyorsanız, atlayabilirsiniz – daha sonra ekleyebilirsiniz.
+Ebeveynlerinizin doğum yerlerini de aynı şekilde oluşturun. Bir yeri henüz bilmiyorsanız atlayın – daha sonra ekleyebilirsiniz.
 
-## 2. Kendinizi ekleyin
+## 2. Kendinizi ekleme
 
-Ana sayfaya geri dönün. Ağaç boşken, bir **Başlayın** kartı gösterir. Yeni bir kişi eklemek için **Yeni Kişi** butonuna tıklayın:
+Ana sayfaya geri dönün. Ağaç boşken bir **Başlayın** kartı gösterilir. Yeni bir kişi formunu açmak için **Yeni Kişi** seçeneğine tıklayın:
 
 - **Ad** – adınız ve soyadınız
 - **Cinsiyet**
-- **Doğum Tarihi** – aşağıdaki [Tarih Girişi](#entering-dates) kısmına bakın
-- **Doğum Yeri** – **Mevcut bir yeri seç** butonuna tıklayın ve oluşturduğunuz yeri arayın
+- **Doğum Tarihi** – aşağıdaki [Tarih girme](#entering-dates) bölümüne bakın
+- **Doğum Yeri** – **Mevcut bir yeri seçin** seçeneğine tıklayın ve oluşturduğunuz yeri arayın
 
-Ölüm alanlarını boş bırakın ve **Ekle** butonuna tıklayın. Yeni kişinin sayfası açılır.
+Ölüm alanlarını boş bırakın ve **Ekle** seçeneğine tıklayın. Yeni kişinin sayfası açılır.
 
-Boş bir ağaçta oluşturulan ilk kişi otomatik olarak sizin **Ev Kişiniz** olur: aile ağacı grafiğinin başladığı kişi. Ana sayfada istediğiniz zaman farklı bir Ev Kişisi seçebilirsiniz.
+Boş bir ağaçta oluşturulan ilk kişi otomatik olarak **Ana Kişiniz** olur: aile ağacı grafiğinin başlangıç noktası olan kişi. Ana sayfada istediğiniz zaman farklı bir Ana Kişi seçebilirsiniz.
 
-### Tarih Girişi
+### Tarih girme
 
-Bir tarih, ayrı yıl, ay ve gün alanları olarak girilir. Eğer sadece yılı biliyorsanız, yalnızca yılı doldurun. Belirsiz tarihler için, tam bir gün tahmin etmek yerine tarihin türünü değiştirin – örneğin "yaklaşık" veya "önce" olarak.
+Bir tarih, ayrı yıl, ay ve gün alanları olarak girilir. Yalnızca yılı biliyorsanız sadece yılı doldurun. Belirsiz tarihler için kesin bir gün tahmin etmek yerine tarihin türünü değiştirin – örneğin "yaklaşık" veya "önce".
 
-## 3. Ebeveynlerinizi ekleyin
+## 3. Ebeveynlerinizi ekleme
 
-1. Kenar çubuğunda **Aile Ağacı**na tıklayın. Grafik sizi Ev Kişisi olarak gösterir.
-2. Düzenleme modunu açmak için sağ alt köşedeki kalem butonuna tıklayın.
-3. Kartınızdaki küçük **+** butonuna tıklayın. **Aile Üyesi Ekle** iletişim kutusu açılır.
-4. **Baba**nın yanındaki **+** simgesine tıklayarak yeni bir kişi oluşturun, formu daha önceki gibi doldurun ve kaydedin. Babanız grafikte, sizinle bağlantılı olarak görünür.
-5. **Anne** için de aynı işlemi tekrarlayın.
+1. Kenar çubuğunda **Aile Ağacı** seçeneğine tıklayın. Grafik sizi Ana Kişi olarak gösterir.
+2. Düzenleme modunu açmak için sağ alt köşedeki kalem düğmesine tıklayın.
+3. Kartınızdaki küçük **+** düğmesine tıklayın. **Aile Üyesi Ekle** iletişim kutusu açılır.
+4. **Baba** seçeneğinin yanında, yeni bir kişi oluşturmak için **+** simgesine tıklayın; formu daha önce olduğu gibi doldurun ve kaydedin. Babanız, sizinle zaten bağlantılı olarak grafikte görünür.
+5. **Anne** için aynı işlemi tekrarlayın.
 
-Her ilişki için yanındaki **bağlantı** simgesi, yeni bir kişi oluşturmak yerine zaten ağacınızda bulunan bir kişiyi bağlar.
+Her ilişkinin yanındaki **bağlantı** simgesi, yeni bir kişi oluşturmak yerine ağacınızda zaten var olan bir kişiyi bağlar.
 
-Aynı şekilde, grafikteki herhangi bir kartta **+** butonuna tıklayarak o kişinin ebeveynlerini, çocuklarını veya eşini ekleyebilirsiniz. Her değişiklik hemen kaydedilir. Düzenleme modundan çıkmak için, uygulamanın üst çubuğundaki kapatma butonuna tıklayın.
+Aynı şekilde, o kişinin ebeveynlerini, çocuklarını veya eşini eklemek için grafikteki herhangi bir kartın üzerindeki **+** düğmesine tıklayın. Her değişiklik hemen kaydedilir. Düzenleme modundan çıkmak için üst uygulama çubuğundaki kapatma düğmesine tıklayın.
 
-## 4. Sonucu görün
+## 4. Sonucu görme
 
-Grafik artık sizi ebeveynlerinizle birlikte gösteriyor. Sayfanın üstündeki sekmelerdeki diğer grafik türlerini deneyin – örneğin Fan Grafiği – ve grafiği o kişinin üzerine merkezlemek için herhangi bir kişinin kartına tıklayın. Tüm grafikler ve seçenekler için [Aile Ağacı](../tree/) sayfasına bakın.
+Grafik artık sizi ebeveynlerinizle birlikte gösterir. Sayfanın üst kısmındaki sekmelerde bulunan diğer grafik türlerini – örneğin Hayran Grafiği'ni – deneyin ve grafiği o kişinin merkezine almak için herhangi bir kişinin kartına tıklayın. Tüm grafikler ve seçenekler için [Aile Ağacı](../tree/) sayfasına bakın.
 
 ## Sonraki adımlar
 
-- **Yapıyı anlayın.** İnsanların, ailelerin, olayların, yerlerin ve kaynakların nasıl bir araya geldiğini görmek için [Gramps'in verileri nasıl organize ettiğine](../data-model/) bakın.
-- **Daha fazla detay ekleyin.** Bir kişinin sayfasını açın – örneğin grafik araç çubuğundaki **Kişi Detayları** butonuyla – daha fazla olay, not, kaynak ve daha fazlasını eklemek için. Grafikte doğrudan nelerin yapılabileceği için [Ağaç görünümünde düzenleme](../tree-edit/) kısmına bakın.
-- **Fotoğraflar ve belgeler ekleyin.** [Medya dosyası ekleme](../media/) kısmına bakın.
-- **Ailenizi davet edin.** Akrabaların ağacınızda kendi hesaplarına ihtiyaçları vardır; [Kullanıcıları yönet](../../administration/users/) ve [Kayıt](../registration/) kısmına bakın.
+- **Yapıyı anlayın.** Kişilerin, ailelerin, olayların, yerlerin ve kaynakların nasıl bir araya geldiği hakkında bilgi için [Gramps verileri nasıl düzenler](../data-model/) sayfasına bakın.
+- **Daha fazla ayrıntı ekleyin.** Ek olaylar, notlar, kaynaklar ve daha fazlasını eklemek için bir kişinin sayfasını açın – örneğin grafiğin araç çubuğundaki **Kişi Ayrıntıları** düğmesini kullanabilirsiniz. Doğrudan grafikte neler yapılabileceği hakkında bilgi için [Ağaç görünümünde düzenleme](../tree-edit/) sayfasına bakın.
+- **Fotoğraf ve belgeler ekleyin.** [Medya dosyaları ekleme](../media/) sayfasına bakın.
+- **Ailenizi davet edin.** Akrabalarınızın ağacınızda kendi hesaplarının olması gerekir; [Kullanıcıları yönetme](../../administration/users/) ve [Kayıt](../registration/) sayfalarına bakın.

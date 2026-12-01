@@ -1,20 +1,21 @@
 ---
 title: Kokeile paikallisesti
+description: Kuinka voit kokeilla Gramps Webiä omalla tietokoneellasi yhdellä Docker-komennolla.
 ---
 
-Gramps Webin kokeileminen paikallisella tietokoneellasi (Linux, Mac tai Windows) ilman, että se vaikuttaa Gramps Desktop -asennukseesi, onnistuu käyttämällä Dockeria seuraavalla komennolla:
+Voit kokeilla Gramps Webiä paikallisella tietokoneellasi (Linux, Mac tai Windows) vaikuttamatta Gramps Desktop -asennukseesi käyttämällä Dockeria seuraavan komennon kanssa:
 
 ```bash
 docker run -p "5055:5000" -e GRAMPSWEB_TREE=new ghcr.io/gramps-project/grampsweb:latest
 ```
 
-Tämä tekee uuden, tyhjän Gramps Web -instanssin saataville osoitteessa [http://localhost:5055](http://localhost:5055), jossa voit luoda ylläpitäjäkäyttäjän ja tuoda Gramps XML -tiedoston.
+Tämä tekee uuden, tyhjän Gramps Web -esiintymän saataville osoitteessa [http://localhost:5055](http://localhost:5055), jossa voit luoda ylläpitäjäkäyttäjän ja tuoda Gramps XML -tiedoston.
 
 :::note
-Koska tämä yksinkertainen asennus ei salli pitkien tehtävien suorittamista erillisessä prosessissa, suuren Gramps XML -tiedoston tuonti saattaa epäonnistua aikakatkaisun vuoksi ensimmäisen käynnistysavustajan aikana.
+Koska tämä yksinkertainen määritys ei mahdollista pitkien tehtävien suorittamista erillisessä prosessissa, suuren Gramps XML -tiedoston tuonti saattaa epäonnistua ensimmäisen käynnistyksen ohjatun toiminnon aikakatkaisun vuoksi.
 :::
 
-Käyttääksesi mediafilejä tietokoneeltasi voit liittää Grampsin mediahakemiston konttiin seuraavalla komennolla
+Voit käyttää tietokoneellasi olevia mediatiedostoja liittämällä Gramps-mediakansion säilöön komennolla
 
 ```bash
 docker run -p "5055:5000" -e GRAMPSWEB_TREE=new \
@@ -22,4 +23,4 @@ docker run -p "5055:5000" -e GRAMPSWEB_TREE=new \
   ghcr.io/gramps-project/grampsweb:latest
 ```
 
-Huomaa, että tämä ei tallenna tekemäsi muutoksia tietokantaan, kun käynnistät kontin uudelleen. Jotta voit oikein asentaa Gramps Webin, jatka lukemista [Käyttöönotosta](../deployment/).
+Huomaa, että tämä ei säilytä tietokantaan tekemiäsi muutoksia, kun käynnistät säilön uudelleen. Voit määrittää Gramps Webin asianmukaisesti jatkamalla lukemista kohdasta [Käyttöönotto](../deployment/).

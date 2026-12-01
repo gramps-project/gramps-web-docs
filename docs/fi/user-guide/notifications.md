@@ -1,23 +1,24 @@
 ---
 title: Ilmoitukset
+description: Kuinka seuraat muiden käyttäjien tekemiä muutoksia ja taustatehtävien, kuten tuontien ja raporttien, edistymistä Gramps Webin ilmoituksissa.
 ---
 
-Yläosan sovellusvalikossa oleva kello avaa ilmoitukset. Kellossa oleva merkki näyttää lukemattomien ilmoitusten määrän. Valikossa luetellaan käynnissä olevat tehtävät ja viimeisimmät ilmoitukset; **Näytä kaikki** avaa täydellisen ilmoituslokin. Pienillä näytöillä kello avaa lokin suoraan.
+Yläreunan sovelluspalkissa oleva kello avaa ilmoitukset. Kellossa oleva merkki näyttää lukemattomien ilmoitusten määrän. Valikossa näkyvät käynnissä olevat tehtävät ja uusimmat ilmoitukset; **Näytä kaikki** avaa koko ilmoituslokin. Pienillä näytöillä kello avaa lokin suoraan.
 
-Ilmoitukset koskevat:
+Ilmoitukset koskevat seuraavia:
 
-- **Muutoksia muilta käyttäjiltä.** Kun muut käyttäjät muuttavat puuta, kun käytät Gramps Webiä, ilmoitus kertoo, kuka muutti mitä, esim. "Muokkaa henkilöä" tai "12 muutosta". Napsauta sitä avataksesi muutoksen [muutoshistoriassa](../revisions/). Muutokset, joilla ei ole Gramps Web -käyttäjää, kuten muutokset, jotka on tehty suoraan jaettuun tietokantaan Gramps Desktopilla, näytetään ilman nimeä. Tämä on saatavilla vain käyttäjille, jotka voivat nähdä muutoshistorian (jäsenet ja korkeammat).
-- **Taustatehtävät** – kuten tuonnit ja viennit, raporttien luominen, OCR-tekstintunnistus, tietokannan päivitykset, monien objektien poistaminen tai muokkaaminen sekä hakemistojen uudelleenrakentaminen – näyttävät niiden tilan (esim. odottaa, aloitettu, käynnissä) ja ilmoittavat sinulle, kun ne valmistuvat tai epäonnistuvat.
-- **Virheet**, jotka tapahtuivat istuntosi aikana – epäonnistuneet API-pyynnöt, taustatehtävien virheet, tallennusvirheet tai selainkohtaiset virheet.
+- **Muiden käyttäjien tekemät muutokset.** Kun muut käyttäjät muuttavat sukupuuta Gramps Webin käytön aikana, ilmoituksessa kerrotaan, kuka muutti mitäkin, esimerkiksi ”Muokkaa henkilöä” tai ”12 muutosta”. Avaa muutos napsauttamalla sitä [muutoshistoriassa](../revisions/). Muutokset, joilla ei ole Gramps Web -käyttäjää, kuten suoraan jaettuun tietokantaan Gramps Desktopilla tehdyt muutokset, näytetään ilman nimeä. Tämä on käytettävissä vain käyttäjille, jotka voivat nähdä muutoshistorian (jäsenet ja sitä ylemmät käyttäjät).
+- **Taustatehtävät** – kuten tuonnit ja viennit, raporttien luominen, tekstintunnistus OCR:llä, tietokannan päivitykset, useiden kohteiden poistaminen tai muokkaaminen sekä hakuindeksien uudelleenluonti – näyttävät tilansa (esim. odottaa, aloitettu, käynnissä) ja ilmoittavat, kun ne valmistuvat tai epäonnistuvat.
+- **Istunnon aikana tapahtuneet virheet** – epäonnistuneet API-pyynnöt, taustatehtävien virheet, tallennusvirheet tai selaintason virheet.
 
-Valmiit viennit ja media-arkistot voidaan ladata niiden ilmoituksesta, myös sen jälkeen, kun olet poistunut [Vienti-sivulta](../../administration/export/).
+Valmiit viennit ja media-arkistot voidaan ladata niiden ilmoituksesta myös sen jälkeen, kun olet poistunut [Vienti-sivulta](../../administration/export/).
 
-Jotkut ilmoitukset sisältävät jäsenneltyä tietoa, kuten epäonnistuneen tehtävän virheilmoituksen. Napsauttamalla tällaista merkintää ilmoituslokissa avautuu dialogi, jossa on erittely virhetiedoista ja **Kopioi JSON** -painike. Tämä on hyödyllistä virheiden ilmoittamisessa, sillä JSON sisältää tarkat virhetiedot palvelimelta.
+Jotkin ilmoitukset sisältävät jäsenneltyjä tietoja, kuten epäonnistuneen tehtävän virheilmoituksen. Kun napsautat tällaista kohtaa ilmoituslokissa, avautuu valintaikkuna, jossa virhetiedot on eriteltynä, sekä **Kopioi JSON** -painike. Tämä on hyödyllistä virheestä ilmoitettaessa, sillä JSON sisältää palvelimelta saadut tarkat virhetiedot.
 
-Käytä **Tyhjennä kaikki** ilmoituslokissa hylätäksesi kaikki ilmoitukset.
+Tyhjennä kaikki ilmoitukset ilmoituslokissa valitsemalla **Tyhjennä kaikki**.
 
-Tehtävät, jotka muuttavat koko puuta, kuten tuonti, palautus, kaikkien objektien poistaminen tai hakemiston uudelleenrakentaminen, eivät voi olla käynnissä samanaikaisesti. Jos aloitat yhden, kun toinen on käynnissä, viesti ilmoittaa, että toinen tehtävä on jo käynnissä tällä puulla, ja käynnissä oleva tehtävä näytetään edistymisensä kanssa.
+Koko sukupuuhun vaikuttavia tehtäviä, kuten tuontia, palautusta, kaikkien kohteiden poistamista tai hakuindeksin uudelleenluontia, ei voi suorittaa samanaikaisesti. Jos aloitat yhden tehtävän toisen ollessa käynnissä, viesti kertoo, että tässä sukupuussa on jo käynnissä toinen tehtävä, ja käynnissä oleva tehtävä näytetään edistymisineen.
 
 :::note
-Ilmoitukset tallennetaan vain muistiin ja ne tyhjennetään, kun lataat sivun uudelleen. Gramps Web tarkistaa muutoksia muilta käyttäjiltä vain, kun se on avoinna, joten poissa ollessasi tehdyt muutokset eivät tule näkyviin; katso [Muutoshistoria](../revisions/) niitä varten.
+Ilmoitukset tallennetaan vain muistiin, ja ne tyhjennetään, kun lataat sivun uudelleen. Gramps Web tarkistaa muiden käyttäjien tekemät muutokset vain sen ollessa avoinna, joten poissa ollessasi tehtyjä muutoksia ei ilmoiteta; katso [muutoshistoriasta](../revisions/) ne.
 :::

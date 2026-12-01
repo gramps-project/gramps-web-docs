@@ -1,11 +1,12 @@
 ---
-title: Oggetti Recentemente Navigati
+title: Oggetti visualizzati di recente
+description: Come tornare agli oggetti visualizzati di recente con la pagina Cronologia di Gramps Web.
 ---
 
-**Cronologia** nella barra laterale apre la pagina Oggetti Recentemente Navigati, che elenca gli ultimi oggetti che hai aperto in Gramps Web, con i più recentemente visualizzati in cima. Fino a 20 oggetti vengono ricordati.
+**Cronologia** nella barra laterale apre la pagina Oggetti visualizzati di recente, che elenca gli ultimi oggetti che hai aperto in Gramps Web, con quello visualizzato più di recente in cima. Vengono ricordati fino a 20 oggetti.
 
-Questo è utile per navigare rapidamente di nuovo verso una persona, una famiglia o un altro oggetto che stavi guardando in precedenza nella tua sessione, senza doverlo cercare di nuovo.
+Questa funzione è utile per tornare rapidamente a una persona, famiglia o altro oggetto che stavi visualizzando in precedenza durante la sessione, senza doverlo cercare di nuovo.
 
-Clicca su qualsiasi voce per tornare a quell'oggetto. Usa il pulsante **Cancella Tutto** per ripristinare l'elenco.
+Fai clic su una voce qualsiasi per tornare a quell'oggetto. Usa il pulsante **Cancella tutto** per reimpostare l'elenco.
 
-La cronologia è memorizzata nella memoria locale del browser – è specifica per il dispositivo e il browser attuali, e non è condivisa con altri utenti.
+La cronologia viene salvata nella memoria locale del browser: è specifica del dispositivo e del browser in uso e non viene condivisa con altri utenti.

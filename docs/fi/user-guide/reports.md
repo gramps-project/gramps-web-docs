@@ -1,33 +1,34 @@
 ---
 title: Raportit
+description: Kuinka voit luoda tulostettavia raportteja, kuten esi-isä- ja jälkeläisraportteja tai kaavioita, sukupuustasi Gramps Webissä.
 ---
 
-Raportti on muotoiltu, ladattava asiakirja, joka on luotu perheesi puun tiedoista. Raportit ovat samoja liitännäisiä, jotka ovat saatavilla Gramps Desktopissa – katso [Gramps Wiki -sivua Raporteista](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) saadaksesi täydellisen yleiskatsauksen. Verkkoliittymä käyttää samaa raporttimoottoria palvelimella ja toimittaa tuloksena olevan tiedoston selaimeesi.
+Raportti on sukupuusi tiedoista luotu muotoiltu ja ladattava asiakirja. Raportit ovat samoja liitännäisiä, jotka ovat käytettävissä Gramps Desktopissa – katso [Gramps Wikin raportteja käsittelevä sivu](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports), josta löydät kattavan yleiskatsauksen. Verkkokäyttöliittymä käyttää samaa raporttimoottoria palvelimella ja toimittaa tuloksena syntyvän tiedoston selaimeesi.
 
-Raportit ovat saatavilla sivupalkista.
+Raportit ovat käytettävissä sivupalkista.
 
-## Raporttityypit
+## Raporttiluokat
 
-Raporttisivulla luetellaan kaikki saatavilla olevat raportit ryhmiteltyinä kategorioittain:
+Raportit-sivulla kaikki käytettävissä olevat raportit on ryhmitelty luokittain:
 
-- **Tekstiraportit** – kertovat tai taulukkomuotoiset asiakirjat, kuten esi-isäluettelot, jälkeläisraportit ja syntymäpäiväkalenterit. Tulostusmuotoja ovat PDF, ODT/OpenDocument, RTF, HTML ja muita.
-- **Graafiset raportit** – kaaviot ja diagrammit, kuten esi-isäpuut ja fani-diagrammit. Tulostusmuotoja ovat PDF, SVG, PNG ja muita.
-- **Puut** – perhepuudiagrammit.
-- **Kirjat** – monilukuisten raporttikirjojen yhdistelmä, joka yhdistää useita tekstin ja graafisia raportteja yhdeksi asiakirjaksi.
-- **Verkkosivut** – staattiset verkkosivuston generaattorit, jotka tuottavat täydellisen joukon HTML-sivuja puustasi.
+- **Tekstiraportit** – kerronnallisia tai taulukkomuotoisia asiakirjoja, kuten esi-isäluetteloita, jälkeläisraportteja ja syntymäpäiväkalentereita. Tulostusmuotoja ovat PDF, ODT/OpenDocument, RTF, HTML ja muut.
+- **Graafiset raportit** – kaavioita ja diagrammeja, kuten esi-isäpuukaavioita ja viuhkakaavioita. Tulostusmuotoja ovat PDF, SVG, PNG ja muut.
+- **Puut** – sukupuiden diagrammeja.
+- **Kirjat** – useita tekstiraportteja ja graafisia raportteja yhdeksi asiakirjaksi yhdistäviä monilukuisia raporttikirjoja.
+- **Verkkosivut** – staattisten verkkosivustojen generaattoreita, jotka tuottavat puustasi täydellisen HTML-sivuston.
 
-Näytettävät raportit riippuvat siitä, mitkä Gramps-raporttiliitännäiset on asennettu palvelimelle.
+Näytettävät raportit riippuvat siitä, mitä Gramps-raporttiliitännäisiä palvelimelle on asennettu.
 
 ## Raportin suorittaminen
 
-Napsauta raporttia avataksesi sen asetussivun, joka näyttää:
+Avaa raportin asetussivu napsauttamalla raporttia. Sivu näyttää seuraavat tiedot:
 
 - **Kuvaus** – mitä raportti sisältää
-- **Tekijä** ja **Versio** liitännäisestä
-- **Asetukset** – raportti-spesifiset asetukset, kuten aloitushenkilö, sukupolvien määrä, tulostusmuoto, sivukoko ja muut parametrit
+- Liitännäisen **tekijä** ja **versio**
+- **Asetukset** – raporttikohtaiset asetukset, kuten aloitushenkilö, sukupolvien määrä, tulostusmuoto, sivukoko ja muut parametrit
 
-Säädä asetuksia tarpeen mukaan ja napsauta sitten **Generoi**. Raportti luodaan palvelimella ja tuloksena oleva tiedosto ladataan automaattisesti selaimeesi.
+Säädä asetuksia tarpeen mukaan ja napsauta sitten **Luo**. Raportti luodaan palvelimella, ja tuloksena syntyvä tiedosto ladataan selaimeesi automaattisesti.
 
-:::note
-Useimmat raportit oletuksena käyttävät **tietokannan kotihenkilöä** – kotihenkilöä, joka on asetettu Gramps-tietokantaan, joka saattaa poiketa henkilökohtaisesta kotihenkilöasetuksestasi selaimessa. Jos raportti kattaa väärän henkilön, muuta henkilövaihtoehto raportin asetuksissa.
+:::tip
+Useimpien raporttien oletuksena on **tietokannan kotihenkilö** – Gramps-tietokantaan määritetty kotihenkilö, joka saattaa poiketa selaimessa määrittämästäsi henkilökohtaisesta kotihenkilöstä. Jos raportti koskee väärää henkilöä, vaihda henkilö raportin asetuksissa.
 :::

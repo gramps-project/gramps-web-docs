@@ -1,58 +1,59 @@
 ---
 title: Sukupuun muokkaaminen
+description: Kuinka lisäät vanhempia, lapsia, puolisoita ja sisaruksia suoraan Gramps Webin sukupuukaaviossa.
 ---
 
-Esivanhempien puun näkymä tarjoaa nopean tavan rakentaa ja laajentaa sukupuun rakennetta suoraan kaaviosta, ilman että tarvitsee poistua puun näkymästä.
+Esivanhempien puun näkymä tarjoaa nopean tavan rakentaa ja laajentaa sukupuusi rakennetta suoraan kaaviosta poistumatta puunäkymästä.
 
 :::note
-Puun muokkaaminen on saatavilla Esivanhempien puussa, Jälkeläisten puussa, Tiimalasikaaviossa ja Suhdekaaviossa. Se ei ole saatavilla Fanikaaviossa. Vain käyttäjät, joilla on Toimittajan rooli tai korkeampi, voivat käyttää sitä.
+Puun muokkaus on käytettävissä Esivanhempien puu-, Jälkeläisten puu-, Tiimalasikaavio- ja Sukulaisuussuhdekaavio-välilehdillä. Se ei ole käytettävissä Viuhkakaaviossa. Vain muokkaaja-roolin tai sitä korkeamman roolin käyttäjät voivat käyttää sitä.
 :::
 
-## Muokkaustilaan siirtyminen ja sieltä poistuminen
+## Muokkaustilaan siirtyminen ja siitä poistuminen
 
-Muokkausoikeudet omaavat käyttäjät näkevät kelluvan kynäpainikkeen (alhaalla oikealla) tuetuilla kaaviopäivillä. Napsauta sitä siirtyäksesi muokkaustilaan – tai paina `e` [näppäinoikoreittiä](../shortcuts/). Sovelluspalkki näyttää muokkaustilan indikaattorin.
+Käyttäjät, joilla on muokkausoikeudet, näkevät tuetuilla kaaviosivuilla kelluvan kynäpainikkeen (alhaalla oikealla). Siirry muokkaustilaan napsauttamalla sitä tai painamalla `e`-näppäintä [pikanäppäin](../shortcuts/). Sovelluspalkissa näkyy muokkaustilan ilmaisin.
 
-Jokainen muutos (henkilön lisääminen tai yhdistäminen) tallennetaan tietokantaan heti, kun se vahvistetaan dialogissa. Poistuaksesi muokkaustilasta, napsauta sulkemispainiketta sovelluspalkissa tai vaihda toiseen kaaviovälilehteen.
+Jokainen muutos (henkilön lisääminen tai linkittäminen) tallennetaan tietokantaan heti, kun se vahvistetaan valintaikkunassa. Poistu muokkaustilasta napsauttamalla sovelluspalkin sulkemispainiketta tai siirtymällä toiselle kaaviovälilehdelle.
 
 :::note
-Kaaviovälilehtien vaihtaminen poistaa automaattisesti muokkaustilan.
+Kaaviovälilehtien vaihtaminen lopettaa muokkaustilan automaattisesti.
 :::
 
 ## Perheenjäsenen lisääminen
 
-Muokkaustilassa jokaisessa kaavion henkilökortissa näkyy pieni **+** -painike. Napsauttamalla sitä avautuu **Lisää perheenjäsen** -dialogi kyseiselle henkilölle, jossa on yksi tai kaksi ikonia jokaiselle saatavilla olevalle suhteelle:
+Muokkaustilassa jokaisessa kaavion henkilökortissa näkyy pieni **+**-painike. Sen napsauttaminen avaa kyseistä henkilöä koskevan **Perheenjäsenen lisääminen** -valintaikkunan, jossa on yksi tai kaksi kuvaketta kutakin käytettävissä olevaa suhdetta varten:
 
-- **Isä** – näytetään vain, jos henkilöllä ei vielä ole isää ensisijaisessa vanhempiperheessään
-- **Äiti** – näytetään vain, jos henkilöllä ei vielä ole äitiä ensisijaisessa vanhempiperheessään
+- **Isä** – näytetään vain, jos henkilöllä ei vielä ole isää ensisijaisessa vanhempainperheessään
+- **Äiti** – näytetään vain, jos henkilöllä ei vielä ole äitiä ensisijaisessa vanhempainperheessään
 - **Lapsi**
 - **Puoliso**
 
-Jokainen suhde tarjoaa kaksi vaihtoehtoa vierekkäin:
+Kukin suhde tarjoaa kaksi vaihtoehtoa rinnakkain:
 
-- **Linkki-ikoni** – yhdistä olemassa oleva henkilö, joka on jo tietokannassa
-- **+ ikoni** – luo täysin uusi henkilö
+- **Linkkikuvake** – yhdistä tietokannassa jo oleva henkilö
+- **+ -kuvake** – luo kokonaan uusi henkilö
 
-## Olemassa olevan henkilön yhdistäminen
+## Olemassa olevan henkilön linkittäminen
 
-Valitse linkki-ikoni ja etsi henkilöä nimellä. Valitse heidät tuloksista luodaksesi perhesiteen.
+Valitse linkkikuvake ja etsi henkilöä nimen perusteella. Luo perhesuhde valitsemalla henkilö hakutuloksista.
 
-**Lapselle** voit myös asettaa suhteen tyypiksi isä ja äiti (Syntynyt, Adoptio, Lapsipuoli jne.).
+**Lapsen** kohdalla voit myös määrittää suhteen tyypiksi isän ja äidin (syntymä, adoptoitu, isä- tai äitipuolen lapsi jne.).
 
-**Puolisolle** voit asettaa perhesuhteen tyypiksi (Naimisissa, Rekisteröity parisuhde, Tuntematon jne.).
+**Puolison** kohdalla voit määrittää perhesuhteen tyypin (avioliitto, siviililiitto, tuntematon jne.).
 
 ## Uuden henkilön luominen
 
-Valitse + ikoni avataksesi minimaalisen luontilomakkeen. Saatavilla olevat kentät ovat:
+Avaa suppea luontilomake valitsemalla + -kuvake. Käytettävissä olevat kentät ovat:
 
 - **Nimi** (etunimi ja sukunimi)
-- **Sukupuoli** (Tuntematon, Mies, Nainen, Muu)
+- **Sukupuoli** (tuntematon, mies, nainen, muu)
 - **Syntymäaika ja -paikka**
 - **Kuolinaika ja -paikka**
 
-Uusi henkilö tallennetaan ja yhdistetään heti valittuun henkilöön kaaviossa.
+Uusi henkilö tallennetaan ja linkitetään heti kaaviossa valittuun henkilöön.
 
 ## Rajoitukset
 
-Puun muokkausnäkymä on tarkoitettu sukupuun rungon nopeaan rakentamiseen. Käytä henkilön tietosivua kaikkeen perusasioiden ulkopuolelle: viittaukset, muistiinpanot, media, attribuutit, vaihtoehtoiset nimet, olemassa olevat tapahtumatiedot, useat vanhempiperheet (vain ensisijainen perhe on täällä käytettävissä) ja useiden puolisoiden hallinta.
+Puun muokkausnäkymä on tarkoitettu sukupuun rungon nopeaan rakentamiseen. Käytä henkilön tietosivua kaikkeen perusteita laajempaan: lähdeviitteisiin, muistiinpanoihin, mediaan, määritteisiin, vaihtoehtoisiin nimiin, olemassa oleviin tapahtumatietoihin, useisiin vanhempainperheisiin (vain ensisijainen perhe on käytettävissä täällä) ja useiden puolisoiden hallintaan.
 
-Käytä **Henkilötiedot** (tilikortti-ikoni työkalupalkissa) siirtyäksesi suoraan nykyisen keskitetyn henkilön täydelliseen muokkausnäkymään.
+Siirry parhaillaan keskitetyn henkilön täydelliseen muokkausnäkymään käyttämällä **Henkilön tiedot** -toimintoa (työkalupalkin tilikorttikuvake).

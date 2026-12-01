@@ -1,80 +1,81 @@
 ---
-title: Arbre Généalogique
+title: Arbre généalogique
+description: 'Comment afficher et parcourir les graphiques interactifs de l’arbre généalogique de Gramps Web : arbre des ancêtres, arbre des descendants, graphique en sablier, graphique des relations et arbre circulaire.'
 ---
 
-La page de l'Arbre Généalogique est accessible depuis la barre latérale et affiche des graphiques interactifs centrés sur une personne sélectionnée. Cinq types de graphiques sont disponibles via des onglets en haut de la page.
+La page Arbre généalogique est accessible depuis la barre latérale et affiche des graphiques interactifs centrés sur une personne sélectionnée. Cinq types de graphiques sont disponibles via les onglets en haut de la page.
 
 ## Sélection de la personne de départ
 
-Tous les graphiques commencent à partir de la personne actuellement sélectionnée dans l'arbre (indiquée dans la barre d'outils). La personne actuellement centrée est mise en évidence par une ombre portée. Utilisez le bouton **Personne D'accueil** pour revenir à votre personne d'accueil, ou le bouton **Retour** pour revenir à la personne vue précédemment. Cliquer sur la carte d'une personne dans n'importe quel graphique recentre le graphique sur cette personne.
+Tous les graphiques commencent par la personne actuellement sélectionnée dans l’arbre (affichée dans la barre d’outils). La personne actuellement au centre est mise en évidence par une ombre portée. Utilisez le bouton **Personne de référence** pour revenir à votre personne de référence, ou le bouton **Retour** pour revenir à la personne consultée précédemment. Cliquer sur la fiche d’une personne dans un graphique recentre le graphique sur cette personne.
 
-Si aucune personne d'accueil n'a été définie, la page propose un bouton **Définir la Personne D'accueil** pour en rechercher et en sélectionner une directement. Si l'arbre ne contient encore aucune personne, les utilisateurs ayant le rôle d'Éditeur ou supérieur voient à la place un bouton **Nouvelle Personne** – la première personne créée dans un arbre vide devient automatiquement votre personne d'accueil, de sorte que le graphique est affiché immédiatement.
+Si aucune personne de référence n’a été définie, la page propose un bouton **Définir comme personne de référence** permettant d’en rechercher et d’en sélectionner une directement. Si l’arbre ne contient encore aucune personne, les utilisateurs ayant le rôle Éditeur ou un rôle supérieur voient à la place un bouton **Nouvelle personne** : la première personne créée dans un arbre vide devient automatiquement votre personne de référence, et le graphique s’affiche immédiatement.
 
 ## Types de graphiques
 
-### Arbre des Ancêtres
+### Arbre des ancêtres
 
-Un graphique de parenté montrant les ancêtres de la personne sélectionnée. Les parents apparaissent à gauche (ou à droite, selon la mise en page), les grands-parents plus loin, et ainsi de suite.
+Un arbre généalogique affichant les ancêtres de la personne sélectionnée. Les parents apparaissent à gauche (ou à droite, selon la disposition), les grands-parents plus loin, et ainsi de suite.
 
-### Arbre des Descendants
+### Arbre des descendants
 
-Montre les descendants de la personne sélectionnée – enfants, petits-enfants, et ainsi de suite.
+Affiche les descendants de la personne sélectionnée : enfants, petits-enfants, et ainsi de suite.
 
-### Graphique en Sablier
+### Graphique en sablier
 
-Combine les ancêtres au-dessus et les descendants en dessous de la personne sélectionnée dans une seule vue.
+Combine les ancêtres au-dessus et les descendants au-dessous de la personne sélectionnée dans une seule vue.
 
-### Graphique de Relation
+### Graphique des relations
 
-Montre le chemin de relation entre deux personnes. La personne sélectionnée est un point d'extrémité ; cliquez sur une autre personne dans le graphique pour définir le second point d'extrémité et afficher le chemin de relation le plus court entre elles.
+Affiche le chemin de relation entre deux personnes. La personne sélectionnée constitue l’une des extrémités ; cliquez sur une autre personne du graphique pour définir la seconde extrémité et afficher le chemin de relation le plus court entre elles.
 
-Chaque couple est relié par un petit nœud familial entre les deux partenaires. Survolez-le, ou cliquez ou tapez dessus, pour voir les détails de la famille – tels que la date et le lieu du mariage et les enfants – sans quitter le graphique. Le bouton **Ouvrir** dans l'aperçu mène à la page de la famille. Le nœud d'un couple qui n'est pas marié a un contour en pointillé.
+Chaque couple est relié par un petit nœud familial situé entre les deux partenaires. Survolez-le, cliquez dessus ou appuyez dessus pour voir les détails de la famille, tels que la date et le lieu du mariage ainsi que les enfants, sans quitter le graphique. Le bouton **Ouvrir** de l’aperçu mène à la page de la famille. Le nœud d’un couple non marié est entouré d’une bordure en pointillés.
 
 :::note
-La même personne peut apparaître plusieurs fois dans le graphique – par exemple, lorsqu'une personne a été mariée plusieurs fois et apparaît dans plusieurs unités familiales le long du chemin. C'est intentionnel, ce n'est pas un bug.
+La même personne peut apparaître plusieurs fois dans le graphique, par exemple lorsqu’une personne a été mariée plusieurs fois et apparaît dans plusieurs unités familiales le long du chemin. C’est intentionnel, et non un bogue.
 :::
 
-### Graphique en éventail
+### Arbre circulaire
 
-Un graphique de parenté circulaire. Les ancêtres rayonnent vers l'extérieur à partir de la personne sélectionnée au centre.
+Un arbre généalogique circulaire. Les ancêtres rayonnent vers l’extérieur à partir de la personne sélectionnée au centre.
 
-Le bouton **Couleur** dans la barre d'outils colore les segments par une propriété de chaque personne : le nombre d'événements ou de notes, l'année de naissance, l'année de décès, l'âge, le nom de famille, la religion, ou la fréquence des ancêtres (à quelle fréquence une personne apparaît dans le graphique). Le coloriage par nom de famille utilise le nom de famille du nom de naissance de la personne, ou du nom principal s'il n'y a pas de nom de naissance. Pour supprimer le coloriage, effacez la puce qui montre la couleur choisie.
+Le bouton **Couleur** de la barre d’outils colore les segments selon une propriété de chaque personne : le nombre d’événements ou de notes, l’année de naissance, l’année de décès, l’âge, le nom de famille, la religion ou la fréquence d’apparition d’un ancêtre (la fréquence à laquelle une personne apparaît dans le graphique). La coloration par nom de famille utilise le nom de famille de la naissance de la personne, ou celui de son nom principal si aucun nom de naissance n’est défini. Pour supprimer la coloration, effacez la puce affichant la couleur choisie.
 
-## Passer aux parents et étendre les branches
+## Accéder aux proches et développer les branches
 
-Dans l'Arbre des Ancêtres et le Graphique en Éventail, la personne sélectionnée a un bouton en chevron qui ouvre un menu de ses enfants. Dans l'Arbre des Descendants, il ouvre un menu de ses parents à la place. Choisir une personne dans le menu recentre le graphique sur elle.
+Dans l’Arbre des ancêtres et l’Arbre circulaire, la personne sélectionnée dispose d’un bouton en forme de chevron qui ouvre un menu contenant ses enfants. Dans l’Arbre des descendants, il ouvre à la place un menu contenant ses parents. Choisir une personne dans le menu recentre le graphique sur cette personne.
 
-Dans l'Arbre des Ancêtres, l'Arbre des Descendants et le Graphique en Sablier, les personnes à la limite du graphique dont les parents ou enfants ne sont pas montrés ont un chevron sur le côté où leur branche continue. Cliquer dessus ajoute une génération supplémentaire à cette branche, tandis que la personne sélectionnée reste la même. De cette façon, vous pouvez par exemple regarder tous les grands-parents et ensuite suivre juste une lignée plus loin. Les branches étendues sont réinitialisées lorsque vous sélectionnez une autre personne ou passez à un graphique différent.
+Dans l’Arbre des ancêtres, l’Arbre des descendants et le Graphique en sablier, les personnes situées à la limite du graphique dont les parents ou les enfants ne sont pas affichés disposent d’un chevron du côté où leur branche se poursuit. Cliquer dessus ajoute une génération supplémentaire à cette branche, tandis que la personne sélectionnée reste la même. Ainsi, vous pouvez par exemple consulter tous les grands-parents, puis suivre une seule lignée plus loin dans le passé. Les branches développées sont réinitialisées lorsque vous sélectionnez une autre personne ou passez à un autre graphique.
 
-## Contrôles de navigation
+## Commandes de navigation
 
-Tous les types de graphiques partagent une barre d'outils avec les boutons suivants :
+Tous les types de graphiques partagent une barre d’outils avec les boutons suivants :
 
-- **Personne D'accueil** – revenir à votre personne d'accueil
+- **Personne de référence** – revenir à votre personne de référence
 - **Retour** – revenir à la personne précédemment centrée
-- **Détails de la Personne** – ouvrir la page de profil complète de la personne actuellement centrée
-- **Préférences** – ouvrir une boîte de dialogue pour ajuster les options d'affichage spécifiques au graphique (voir ci-dessous)
+- **Détails de la personne** – ouvrir la page de profil complète de la personne actuellement centrée
+- **Préférences** – ouvrir une boîte de dialogue permettant d’ajuster les options d’affichage propres au graphique (voir ci-dessous)
 
-Tous les graphiques prennent en charge le **défilement** (cliquer et faire glisser) et le **zoom** (molette de défilement ou pincement).
+Tous les graphiques prennent en charge le **déplacement** (cliquer et faire glisser) et le **zoom** (molette de la souris ou pincement).
 
-## Préférences de graphique
+## Préférences des graphiques
 
-La boîte de dialogue **Préférences** (icône d'engrenage dans la barre d'outils) vous permet d'ajuster les options suivantes, selon le type de graphique :
+La boîte de dialogue **Préférences** (icône en forme d’engrenage dans la barre d’outils) vous permet d’ajuster les options suivantes, selon le type de graphique :
 
-- **Max Générations d'Ancêtres** – combien de générations d'ancêtres afficher
-- **Max Générations de Descendants** – combien de générations de descendants afficher
-- **Max Degré de Séparation** – pour le Graphique de Relation, la longueur maximale du chemin à rechercher. Des valeurs élevées peuvent rendre le graphique lent à charger sur de grands arbres.
-- **Max Nombre d'Images affichées** – limite les photos de profil montrées dans le graphique pour des raisons de performance
-- **Format d'Affichage du Nom** – contrôle comment les noms sont affichés sur les cartes de personnes
+- **Nombre maximal de générations d’ancêtres** – nombre de générations d’ancêtres à afficher
+- **Nombre maximal de générations de descendants** – nombre de générations de descendants à afficher
+- **Degré maximal de séparation** – pour le Graphique des relations, longueur maximale du chemin à rechercher. Des valeurs élevées peuvent ralentir le chargement du graphique dans les grands arbres.
+- **Nombre maximal d’images affichées** – limite le nombre de photos de profil affichées dans le graphique afin d’améliorer les performances
+- **Format d’affichage des noms** – contrôle la manière dont les noms sont affichés sur les fiches des personnes
 
-Cliquez sur **Réinitialiser** pour restaurer les valeurs par défaut, ou **Fermer** pour appliquer vos modifications.
+Cliquez sur **Réinitialiser** pour restaurer les valeurs par défaut, ou sur **Fermer** pour appliquer vos modifications.
 
-Les paramètres de préférence de graphique sont stockés dans le stockage local du navigateur, de sorte qu'ils persistent entre les sessions sur le même appareil.
+Les paramètres de préférences des graphiques sont stockés dans le stockage local du navigateur ; ils sont donc conservés d’une session à l’autre sur le même appareil.
 
 ## Type de graphique par défaut
 
-Le type de graphique affiché lorsque vous ouvrez pour la première fois la page de l'Arbre Généalogique peut être configuré dans [Paramètres Utilisateur](../settings/). Votre choix par défaut s'applique sur tous vos appareils.
+Le type de graphique affiché lorsque vous ouvrez la page Arbre généalogique pour la première fois peut être configuré dans les [Paramètres utilisateur](../settings/). Le type par défaut que vous avez choisi s’applique sur tous vos appareils.
 
-## Édition de l'arbre
+## Modifier l’arbre
 
-Les utilisateurs ayant le rôle d'Éditeur ou supérieur peuvent ajouter et lier des personnes directement depuis l'Arbre des Ancêtres. Voir [Édition de l'arbre généalogique](../tree-edit/) pour plus de détails.
+Les utilisateurs ayant le rôle Éditeur ou un rôle supérieur peuvent ajouter et relier des personnes directement depuis l’Arbre des ancêtres. Consultez [Modifier l’arbre généalogique](../tree-edit/) pour plus de détails.

@@ -1,28 +1,29 @@
 ---
-title: Controlla e verifica i dati
+title: Controllare e verificare i dati
+description: Come trovare e correggere gli errori del database e i dati implausibili in un albero genealogico con gli strumenti Controlla e ripara e Verifica i dati.
 ---
 
-La sezione **Elaborazione dell'albero genealogico** delle [impostazioni di amministrazione](../settings/) contiene due strumenti che controllano l'albero genealogico: uno per problemi tecnici nel database e uno per dati implausibili.
+La sezione **Elaborazione dell'albero genealogico** delle [Impostazioni di amministrazione](../settings/) contiene due strumenti che controllano l'albero genealogico: uno per i problemi tecnici nel database e uno per i dati implausibili.
 
-## Controlla e Ripara il Database
+## Controlla e ripara il database
 
-Questo strumento controlla il database di Gramps per incoerenze interne e ripara quelle che può – analogo allo strumento [Controlla e Ripara il Database](https://www.gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Check_and_Repair_Database) in Gramps Desktop.
+Questo strumento controlla il database di Gramps per individuare incoerenze interne e corregge quelle che è in grado di correggere, in modo analogo allo [strumento Controlla e ripara il database](https://www.gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Check_and_Repair_Database) di Gramps Desktop.
 
-Clicca su **Controlla e Ripara** e attendi che l'indicatore di progresso completi. Il risultato è mostrato sotto il pulsante:
+Fai clic su **Controlla e ripara** e attendi il completamento dell'indicatore di avanzamento. Il risultato viene mostrato sotto il pulsante:
 
 - Se non sono stati trovati errori, viene visualizzato un messaggio di conferma.
-- Se sono stati trovati errori, viene mostrato un riepilogo delle riparazioni applicate.
+- Se sono stati trovati errori, viene mostrato un riepilogo delle correzioni applicate.
 
-Esegui questo strumento se incontri errori o comportamenti inaspettati che potrebbero essere causati da incoerenze nel database, come relazioni mancanti tra oggetti.
+Esegui questo strumento se riscontri errori o comportamenti imprevisti che potrebbero essere causati da incoerenze nel database, come relazioni mancanti tra oggetti.
 
-## Verifica i Dati
+## Verifica i dati
 
-Mentre [Controlla e Ripara il Database](#check-and-repair-database) cerca incoerenze *tecniche*, questo strumento cerca dati *implausibili* – analogo allo strumento [Verifica i Dati](https://gramps-project.org/wiki/index.php/Gramps_5.0_Wiki_Manual_-_Tools#Verify_the_Data) in Gramps Desktop. Riporta cose che non sono impossibili ma sono abbastanza improbabili da meritare un secondo sguardo, come una madre di 12 anni o una persona che ha vissuto fino a 130 anni.
+Mentre [Controlla e ripara il database](#check-and-repair-database) cerca incoerenze *tecniche*, questo strumento cerca dati *implausibili*, in modo analogo allo [strumento Verifica i dati](https://gramps-project.org/wiki/index.php/Gramps_5.0_Wiki_Manual_-_Tools#Verify_the_Data) di Gramps Desktop. Segnala situazioni che non sono impossibili, ma che sono abbastanza improbabili da meritare un secondo controllo, come una madre di 12 anni o una persona vissuta fino a 130 anni.
 
-Sotto **Opzioni** puoi regolare le soglie utilizzate dai test – età massima, età minima e massima per sposarsi o avere figli, numero massimo di figli, e così via – così come se stimare date mancanti o imprecise e se segnalare date non valide come il 31 febbraio. Le opzioni che cambi vengono ricordate nel tuo browser per la prossima esecuzione; **Ripristina** ripristina le impostazioni predefinite.
+In **Opzioni** puoi modificare le soglie utilizzate dai test: età massima, età minima e massima per sposarsi o avere figli, numero massimo di figli e così via. Puoi anche scegliere se stimare le date mancanti o inesatte e se segnalare date non valide, come il 31 febbraio. Le opzioni modificate vengono ricordate nel browser per l'esecuzione successiva; **Ripristina** ripristina i valori predefiniti.
 
-Clicca su **Verifica i Dati** per iniziare. Il controllo viene eseguito come un'attività in background, e i risultati vengono quindi elencati sotto **Risultati della Verifica dei Dati**. Niente viene cambiato da questo strumento: riporta solo ciò che trova.
+Fai clic su **Verifica i dati** per iniziare. Il controllo viene eseguito come attività in background e i risultati vengono quindi elencati in **Risultati della verifica dei dati**. Questo strumento non modifica nulla: segnala soltanto ciò che trova.
 
 :::note
-Un risultato non è prova di un errore. Vite lunghe e ampie differenze di età si verificano, quindi tratta i risultati come un elenco di cose da controllare piuttosto che un elenco di cose da correggere.
+Un risultato non costituisce la prova di un errore. Si verificano anche vite molto lunghe e grandi differenze di età, quindi considera i risultati come un elenco di elementi da controllare, non come un elenco di elementi da correggere.
 :::

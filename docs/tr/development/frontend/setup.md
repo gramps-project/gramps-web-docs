@@ -1,28 +1,30 @@
 ---
-title: Ön Uç Geliştirme Kurulumu
+title: Frontend geliştirme kurulumu
+description: Gramps Web frontend'i için bir geliştirme ortamının nasıl kurulacağını ve geliştirme sunucusunun nasıl çalıştırılacağını açıklar.
 ---
 
-Bu sayfa, ön uç geliştirmeye başlamak için gereken adımları açıklar.
+Bu sayfada frontend geliştirmeye başlamak için gereken adımlar açıklanmaktadır. 
 
-## Ön Koşullar
+## Ön koşullar
 
-Önerilen geliştirme kurulumu, devcontainer'lar ile Visual Studio Code kullanır. Bu yaklaşım, ihtiyaç duyduğunuz tüm araçlarla önceden yapılandırılmış bir geliştirme ortamı oluşturur.
+Önerilen geliştirme kurulumu, devcontainer'larla birlikte Visual Studio Code kullanır. Bu yaklaşım, ihtiyacınız olan tüm araçları içeren önceden yapılandırılmış bir geliştirme ortamı oluşturur.
 
-Gerekli ön koşullar için [Arka Uç Geliştirme Kurulumu](../../backend/setup/#prerequisites) sayfasına bakın.
+Gerekli ön koşullar için [Backend geliştirme kurulumu](../../backend/setup/#prerequisites) sayfasına bakın.
 
 ## Başlarken
 
-1. [Gramps Web ön uç deposunu](https://github.com/gramps-project/gramps-web) açın ve "fork" butonuna tıklayın.
-2. Forkladığınız depoyu Git kullanarak yerel makinenize klonlayın.
-3. Klonlanan depoyu Visual Studio Code'da açın. İstendiğinde "Konteynerde Yeniden Aç" seçeneğini seçin veya komut paletini manuel olarak açın (Ctrl+Shift+P veya Cmd+Shift+P) ve "Dev Containers: Yeniden Oluştur ve Konteynerde Yeniden Aç" seçeneğini seçin.
-4. Geliştirici konteynerinin oluşturulmasını ve başlamasını bekleyin. Bu, özellikle ilk seferde birkaç dakika sürebilir.
+1. [Gramps Web frontend deposunu](https://github.com/gramps-project/gramps-web) açın ve "fork" seçeneğine tıklayın
+2. Fork'ladığınız depoyu Git kullanarak yerel makinenize klonlayın
+3. Klonlanan depoyu Visual Studio Code'da açın. İstendiğinde "Reopen in Container" seçeneğini belirleyin veya komut paletini manuel olarak açın (Ctrl+Shift+P veya Cmd+Shift+P) ve "Dev Containers: Rebuild and Reopen in Container" seçeneğini belirleyin.
+4. Dev container'ın oluşturulup başlatılmasını bekleyin. Bu işlem, özellikle ilk seferde birkaç dakika sürebilir.
 
-## Ön Uç Geliştirme Sunucusunu Çalıştırma
 
-Ön uç geliştirme sunucusunu çalıştırmak ve değişikliklerinizin tarayıcıda etkisini önizlemek için, dev konteynerdeki önceden tanımlı görevleri kullanabilirsiniz.
+## Frontend geliştirme sunucusunu çalıştırma
 
-Bunun çalışması için, önce [Gramps Web API arka uç](../../backend/setup/#tasks) örneğini başlatmanız gerekir. Bunu yapmanın en kolay yolu, arka uç dev konteynerini kullanmak ve ayrı bir VS Code penceresinde [“Web API'yi Sun” görevini](../../backend/setup/#tasks) çalıştırmaktır.
+Frontend geliştirme sunucusunu çalıştırmak ve yaptığınız değişikliklerin tarayıcıdaki etkisini önizlemek için dev container'da önceden tanımlanmış görevleri kullanabilirsiniz.
 
-Arka uç çalışmaya başladıktan sonra, komut paletinden (Ctrl+Shift+P veya Cmd+Shift+P) "Görevler: Görev Çalıştır" seçeneğini seçerek ve ardından "Gramps Web ön uçunu Sun" seçeneğini seçerek ön uç geliştirme sunucusunu çalıştırabilirsiniz.
+Bunun çalışması için öncelikle [Gramps Web API backend'inin](../../backend/setup/#tasks) bir örneğini başlatmanız gerekir. Bunu yapmanın en kolay yolu, backend dev container'ını kullanmak ve ayrı bir VS Code penceresinde [“Serve Web API” görevini çalıştırmaktır](../../backend/setup/#tasks).
 
-Bu, ön uç geliştirme sunucusunu 8001 numaralı portta başlatır; tarayıcınızda `http://localhost:8001` adresine giderek erişebilirsiniz. Ön uç kodunda değişiklik yaptığınızda, tarayıcı otomatik olarak yeniden yüklenir ve değişikliklerinizin etkisini hemen görmenizi sağlar.
+Backend çalışmaya başladıktan sonra, komut paletinden (Ctrl+Shift+P veya Cmd+Shift+P) "Tasks: Run Task" seçeneğini belirleyip ardından "Serve Gramps Web frontend" seçeneğini seçerek frontend geliştirme sunucusunu çalıştırabilirsiniz.
+
+Bu işlem, frontend geliştirme sunucusunu 8001 numaralı bağlantı noktasında başlatır. Sunucuya tarayıcınızdan `http://localhost:8001` adresiyle erişebilirsiniz. Frontend kodunda değişiklik yaptığınızda tarayıcı otomatik olarak yeniden yüklenir ve böylece değişikliklerinizin etkisini hemen görebilirsiniz.

@@ -1,9 +1,10 @@
 ---
-title: Guida dell'Amministratore di Gramps Web
+title: Guida dell'amministratore di Gramps Web
+description: 'Cosa possono fare i proprietari degli alberi nell''interfaccia di Gramps Web: creare account, importare dati, gestire gli utenti e modificare le impostazioni.'
 ---
 
-Che tu abbia configurato la tua istanza di Gramps Web o ti sia registrato per una già pre-installata, il passo successivo è popolare e gestire il tuo database dell'albero genealogico.
+Che tu abbia configurato la tua istanza di Gramps Web o ti sia registrato per utilizzare un'istanza preinstallata, il passo successivo consiste nel popolare e gestire il database del tuo albero genealogico.
 
-L'attenzione di questa sezione è sulle attività amministrative svolte dai **proprietari dell'albero**. Di solito, c'è un proprietario dell'albero per ogni database dell'albero genealogico (anche se come proprietario dell'albero, puoi anche creare altri account di proprietari dell'albero).
+Questa sezione si concentra sulle attività amministrative eseguite dai **proprietari degli alberi**. Di solito, per ogni database di albero genealogico c'è un proprietario (anche se, in qualità di proprietario dell'albero, puoi creare anche altri account di proprietari dell'albero).
 
-Questa sezione tratta solo le azioni che possono essere eseguite dall'interfaccia web. Per strumenti da riga di comando o configurazione del server, vedere la sezione precedente [Setup](../../install_setup/setup/).
+Questa sezione tratta esclusivamente le azioni che possono essere eseguite dall'interfaccia web. Per gli strumenti da riga di comando o la configurazione del server, consulta la sezione precedente [Configurazione](../../install_setup/setup/).

@@ -1,80 +1,81 @@
 ---
 title: Slægtstræ
+description: 'Sådan får du vist og navigerer i de interaktive slægtstræsdiagrammer i Gramps Web: anetræ, efterkommertræ, timeglasgraf, relationsgraf og vifteoversigt.'
 ---
 
-Slægtstræets side er tilgængelig fra sidepanelet og viser interaktive diagrammer centreret om en valgt person. Fem diagramtyper er tilgængelige via faner øverst på siden.
+Siden Slægtstræ er tilgængelig fra sidepanelet og viser interaktive diagrammer centreret omkring en valgt person. Fem diagramtyper er tilgængelige via faner øverst på siden.
 
 ## Valg af startperson
 
-Alle diagrammer starter fra den person, der aktuelt er valgt i træet (vist i værktøjslinjen). Den aktuelt centrerede person er fremhævet med en skygge. Brug **Hjem Person**-knappen for at hoppe tilbage til din hjemperson, eller **Tilbage**-knappen for at vende tilbage til den tidligere viste person. Klik på en persons kort i ethvert diagram for at re-centre diagrammet på den person.
+Alle diagrammer tager udgangspunkt i den person, der aktuelt er valgt i træet (vist på værktøjslinjen). Den person, der aktuelt er i centrum, fremhæves med en skygge. Brug knappen **Hjemmeperson** for at gå tilbage til din hjemmeperson, eller knappen **Tilbage** for at vende tilbage til den person, du tidligere fik vist. Hvis du klikker på en persons kort i et diagram, centreres diagrammet igen omkring denne person.
 
-Hvis der ikke er blevet indstillet nogen hjemperson, tilbyder siden en **Indstil Hjem Person**-knap for at søge efter og vælge en direkte. Hvis træet endnu ikke indeholder nogen personer, ser brugere med Editor-rollen eller højere i stedet en **Ny Person**-knap – den første person, der oprettes i et tomt træ, bliver automatisk din hjemperson, så diagrammet vises med det samme.
+Hvis der ikke er angivet nogen hjemmeperson, tilbyder siden en knap med teksten **Angiv hjemmeperson**, så du kan søge efter og vælge en direkte. Hvis træet endnu ikke indeholder personer, får brugere med rollen Redaktør eller højere i stedet vist en knap med teksten **Ny person** – den første person, der oprettes i et tomt træ, bliver automatisk din hjemmeperson, så diagrammet vises med det samme.
 
 ## Diagramtyper
 
-### Forfædres Træ
+### Anetræ
 
-Et stamtavlediagram, der viser forfædrene til den valgte person. Forældre vises til venstre (eller højre, afhængigt af layoutet), bedsteforældre længere ude, og så videre.
+Et anediagram, der viser den valgte persons aner. Forældre vises til venstre (eller højre, afhængigt af layoutet), bedsteforældre længere ude osv.
 
-### Efterkommere Træ
+### Efterkommertræ
 
-Viser efterkommerne til den valgte person – børn, børnebørn og så videre.
+Viser den valgte persons efterkommere – børn, børnebørn osv.
 
-### Timeglas Graf
+### Timeglasgraf
 
-Kombinerer forfædre ovenfor og efterkommere nedenfor den valgte person i en enkelt visning.
+Kombinerer aner oven over og efterkommere neden under den valgte person i én visning.
 
-### Forhold Graf
+### Relationsgraf
 
-Viser forholdsvejen mellem to personer. Den valgte person er den ene ende; klik på en anden person i diagrammet for at sætte den anden ende og vise den korteste forholdsvej mellem dem.
+Viser relationsvejen mellem to personer. Den valgte person er det ene endepunkt; klik på en anden person i diagrammet for at angive det andet endepunkt og vise den korteste relationsvej mellem dem.
 
-Hver par er forbundet med en lille familiekode mellem de to partnere. Hold musen over den, eller klik eller tryk på den, for at se familiens detaljer – såsom vielsesdato og -sted samt børn – uden at forlade diagrammet. **Åbn**-knappen i forhåndsvisningen fører til familiens side. Koden for et par, der ikke er gift, har en stiplet omrids.
+Hvert par forbindes af en lille familienode mellem de to partnere. Hold markøren over den, eller klik eller tryk på den, for at se familiens oplysninger – f.eks. vielsesdato og -sted samt børnene – uden at forlade diagrammet. Knappen **Åbn** i forhåndsvisningen fører til familiens side. Noden for et par, der ikke er gift, har en stiplet kontur.
 
 :::note
-Den samme person kan optræde mere end én gang i grafen – for eksempel når nogen har været gift flere gange og optræder i flere familieenheder langs vejen. Dette er intentionelt, ikke en fejl.
+Den samme person kan forekomme mere end én gang i grafen – f.eks. når en person har været gift flere gange og optræder i flere familieenheder langs vejen. Dette er tilsigtet og ikke en fejl.
 :::
 
-### Fan Diagram
+### Vifteoversigt
 
-Et cirkulært stamtavlediagram. Forfædre stråler ud fra den valgte person i midten.
+Et cirkulært anediagram. Anerne stråler udad fra den valgte person i midten.
 
-**Farve**-knappen i værktøjslinjen farver segmenterne efter en egenskab ved hver person: antallet af begivenheder eller noter, fødselsår, dødsår, alder, efternavn, religion eller forfaderfrekvens (hvor ofte en person optræder i diagrammet). Farvning efter efternavn bruger efternavnet fra personens fødenavn, eller fra det primære navn, hvis der ikke er noget fødenavn. For at fjerne farvningen skal du rydde chippen, der viser den valgte farve.
+Knappen **Farve** på værktøjslinjen farvelægger segmenterne efter en egenskab for hver person: antallet af hændelser eller noter, fødselsår, dødsår, alder, efternavn, religion eller anfrekvens (hvor ofte en person vises i diagrammet). Farvelægning efter efternavn bruger efternavnet fra personens fødselsnavn eller det primære navn, hvis der ikke findes et fødselsnavn. Hvis du vil fjerne farvelægningen, skal du rydde den chip, der viser den valgte farve.
 
-## Bevæge sig til slægtninge og udvide grene
+## Gå til slægtninge og udvidelse af grene
 
-I Forfædres Træ og Fan Diagram har den valgte person en chevron-knap, der åbner en menu med deres børn. I Efterkommere Træ åbner den i stedet en menu med deres forældre. Valg af en person fra menuen centrerer diagrammet om dem.
+I Anetræet og Vifteoversigten har den valgte person en chevronknap, der åbner en menu med personens børn. I Efterkommertræet åbner den i stedet en menu med personens forældre. Hvis du vælger en person i menuen, centreres diagrammet omkring denne person.
 
-I Forfædres Træ, Efterkommere Træ og Timeglas Graf har personer i kanten af diagrammet, hvis forældre eller børn ikke vises, en chevron på den side, hvor deres gren fortsætter. Klik på den for at tilføje endnu en generation til den gren, mens den valgte person forbliver den samme. På denne måde kan du for eksempel se på alle bedsteforældre og derefter følge kun én linje længere tilbage. Udvidede grene nulstilles, når du vælger en anden person eller skifter til et andet diagram.
+I Anetræet, Efterkommertræet og Timeglasgrafen har personer i kanten af diagrammet, hvis forældre eller børn ikke vises, en chevron på den side, hvor deres gren fortsætter. Hvis du klikker på den, tilføjes én generation mere til den pågældende gren, mens den valgte person forbliver den samme. På den måde kan du f.eks. se alle bedsteforældre og derefter følge kun én linje længere tilbage. Udvidede grene nulstilles, når du vælger en anden person eller skifter til et andet diagram.
 
-## Navigationskontroller
+## Navigationsknapper
 
-Alle diagramtyper deler en værktøjslinje med følgende knapper:
+Alle diagramtyper har en fælles værktøjslinje med følgende knapper:
 
-- **Hjem Person** – hop tilbage til din hjemperson
-- **Tilbage** – gå tilbage til den tidligere centrerede person
-- **Person Detaljer** – åbn den fulde profilside for den aktuelt centrerede person
-- **Præferencer** – åbn en dialog for at justere diagram-specifikke visningsmuligheder (se nedenfor)
+- **Hjemmeperson** – gå tilbage til din hjemmeperson
+- **Tilbage** – gå tilbage til den person, der tidligere var i centrum
+- **Personoplysninger** – åbn den fulde profilside for den person, der aktuelt er i centrum
+- **Indstillinger** – åbn en dialogboks for at justere diagramspecifikke visningsindstillinger (se nedenfor)
 
-Alle diagrammer understøtter **pan** (klik og træk) og **zoom** (scrollhjul eller klem).
+Alle diagrammer understøtter **panorering** (klik og træk) og **zoom** (rullehjul eller knibning).
 
-## Diagram præferencer
+## Diagramindstillinger
 
-**Præferencer**-dialogen (gearikon i værktøjslinjen) lader dig justere følgende muligheder, afhængigt af diagramtypen:
+Dialogboksen **Indstillinger** (tandhjulsikonet på værktøjslinjen) giver dig mulighed for at justere følgende indstillinger, afhængigt af diagramtypen:
 
-- **Maks Forfader Generationer** – hvor mange generationer af forfædre der skal vises
-- **Maks Efterkommer Generationer** – hvor mange generationer af efterkommere der skal vises
-- **Maks Grad af Adskillelse** – for Forhold Graf, den maksimale længde af stien at søge. Høje værdier kan gøre diagrammet langsomt at indlæse på store træer.
-- **Maks Antal Billeder vist** – begrænser profilbilleder vist i diagrammet for ydeevne
-- **Navn Visningsformat** – styrer hvordan navne vises på personkort
+- **Maks. antal anegenerationer** – hvor mange generationer af aner der skal vises
+- **Maks. antal efterkommergenerationer** – hvor mange generationer af efterkommere der skal vises
+- **Maks. grad af adskillelse** – for Relationsgrafen den maksimale vejlængde, der skal søges efter. Høje værdier kan gøre diagrammet langsomt at indlæse i store træer.
+- **Maks. antal viste billeder** – begrænser de profilfotos, der vises i diagrammet, for at forbedre ydeevnen
+- **Format for navnevisning** – styrer, hvordan navne vises på personkort
 
-Klik på **Nulstil** for at gendanne standardindstillingerne, eller **Luk** for at anvende dine ændringer.
+Klik på **Nulstil** for at gendanne standardindstillingerne eller på **Luk** for at anvende dine ændringer.
 
-Diagrampræferenceindstillinger gemmes i browserens lokale lager, så de forbliver på tværs af sessioner på den samme enhed.
+Indstillinger for diagrammer gemmes i browserens lokale lager, så de bevares mellem sessioner på den samme enhed.
 
-## Standard diagramtype
+## Standarddiagramtype
 
-Den diagramtype, der vises, når du først åbner Slægtstræets side, kan konfigureres i [Brugerindstillinger](../settings/). Din valgte standard gælder på alle dine enheder.
+Den diagramtype, der vises, når du først åbner siden Slægtstræ, kan konfigureres i [Brugerindstillinger](../settings/). Den valgte standard gælder på alle dine enheder.
 
 ## Redigering af træet
 
-Brugere med Editor-rollen eller højere kan tilføje og linke personer direkte fra Forfædres Træ. Se [Redigering af slægtstræet](../tree-edit/) for detaljer.
+Brugere med rollen Redaktør eller højere kan tilføje og sammenkæde personer direkte fra Anetræet. Se [Redigering af slægtstræet](../tree-edit/) for flere oplysninger.

@@ -1,12 +1,13 @@
 ---
 title: Telemetria
+description: Mitä anonymisoituja telemetriatietoja Gramps Web -palvelin lähettää, miksi ja miten se poistetaan käytöstä.
 ---
 
-Aloittaen Gramps Web API version 3.2.0, Gramps Web lähettää oletusarvoisesti täysin anonymisoitua telemetriadataa 24 tunnin välein analytiikkapisteeseen, jota hallitsee Gramps Web -tiimi. Tämä sivu sisältää tietoa kerätystä telemetriadatasta, sen käytöstä ja siitä, kuinka se voidaan halutessa poistaa käytöstä.
+Gramps Web API:n versiosta 3.2.0 alkaen Gramps Web lähettää oletusarvoisesti täysin anonymisoituja telemetriatietoja 24 tunnin välein Gramps Web -tiimin hallinnoimaan analytiikkapäätepisteeseen. Tällä sivulla kerrotaan kerätyistä telemetriatiedoista, niiden käytöstä ja siitä, miten voit poistaa toiminnon käytöstä halutessasi.
 
 ## Mitä tietoja kerätään?
 
-Telemetriadata on pieni JSON-muotoista tietoa seuraavassa muodossa:
+Telemetriatiedot ovat pieni seuraavanlainen JSON-hyötykuorma:
 
 ```json
 {
@@ -16,35 +17,35 @@ Telemetriadata on pieni JSON-muotoista tietoa seuraavassa muodossa:
 }
 ```
 
-Kuten voit tarkistaa [lähdekoodista](https://github.com/gramps-project/gramps-web-api/blob/master/gramps_webapi/api/telemetry.py#L83-L87), palvelimen ja puun tunnisteet ovat ainutlaatuisia palvelimelle ja puulle, mutta ne eivät sisällä mitään henkilökohtaisesti tunnistettavaa tietoa. `timestamp` on nykyinen aika Unix-aikaleimana.
+Kuten voit itse tarkistaa [lähdekoodista](https://github.com/gramps-project/gramps-web-api/blob/master/gramps_webapi/api/telemetry.py#L83-L87), palvelimen ja puun tunnisteet ovat yksilöllisiä palvelimelle ja puulle, mutta ne eivät sisällä henkilötietoja. `timestamp` on nykyinen aika Unix-aikaleimana
 
 ## Miksi tietoja kerätään?
 
-Ainutlaatuisen tunnisteen lähettäminen kerran päivässä mahdollistaa Gramps Web -tiimille seurata, kuinka monta ainutlaatuista palvelinta käyttää Gramps Webiä ja kuinka monta ainutlaatuista puuta käytetään.
+Yksilöllisen tunnisteen lähettäminen kerran päivässä antaa Gramps Web -tiimille mahdollisuuden seurata, kuinka monta yksilöllistä palvelinta käyttää Gramps Webiä ja kuinka montaa yksilöllistä puuta käytetään.
 
-Tämä on tärkeää ymmärtää, jotta voidaan arvioida Gramps Webin käyttämien ulkoisten palveluiden, kuten karttapalveluiden, vaikutusta.
+Tämä on tärkeää Gramps Webin käyttämien ulkoisten palvelujen, kuten karttatiilien, vaikutusten ymmärtämiseksi.
 
-## Miten tietoja kerätään?
+## Miten tiedot kerätään?
 
-Kun pyyntö tehdään Gramps Web API -palvelimellesi, se tarkistaa, onko telemetriaa lähetetty viimeisten 24 tunnin aikana (tarkistamalla avaimen paikallisessa välimuistissa). Jos ei, yllä oleva tietokuorma lähetetään päätepisteeseen, joka kirjaa tiedot.
+Kun Gramps Web API -palvelimellesi tehdään pyyntö, se tarkistaa, onko telemetriaa lähetetty viimeisten 24 tunnin aikana (tarkistamalla paikallisen välimuistin avaimen). Jos ei ole, edellä kuvattu hyötykuorma lähetetään päätepisteeseen, joka kirjaa tiedot.
 
-Kirjauspäätepiste sijaitsee Google Cloud Runissa ja se on suoraan otettu käyttöön [avointa lähdekoodia olevasta arkistosta](https://github.com/DavidMStraub/cloud-run-telemetry), joten voit tarkastella, miten tietoja käsitellään.
+Kirjauspäätepiste on isännöity Google Cloud Runissa, ja se otetaan suoraan käyttöön [avoimen lähdekoodin repositoriosta](https://github.com/DavidMStraub/cloud-run-telemetry), joten voit tarkastella, miten tietoja käsitellään.
 
-## Mitä tiedoilla tehdään?
+## Mitä tiedoille tehdään?
 
-Ensinnäkin, mitään tietoja anonymisoidun tietokuorman ulkopuolelta, joita voitaisiin hypoteettisesti kerätä (kuten palvelimen IP-osoite), ei käytetä Gramps Web -tiimin toimesta.
+Ensisijaisesti Gramps Web -tiimi ei käytä mitään muita tietoja anonymisoidun hyötykuorman lisäksi, joita voitaisiin teoreettisesti kerätä (kuten palvelimen IP-osoitetta).
 
-Kerätyt anonymisoidut tunnisteet ja aikaleima yhdistetään graafien tuottamiseksi, kuten:
+Kerätyt anonymisoidut tunnisteet ja aikaleima yhdistetään seuraavanlaisten kaavioiden tuottamiseksi:
 
 - Aktiivisten Gramps Web -asennusten määrä ajan funktiona
 - Aktiivisten Gramps Web -puiden määrä ajan funktiona
 
-Nämä grafiikat julkaistaan Gramps Webin dokumentaatiosivustolla.
+Nämä kaaviot julkaistaan Gramps Webin dokumentaatiosivustolla.
 
-## Miten telemetria poistetaan käytöstä?
+## Miten telemetrian voi poistaa käytöstä?
 
-Koska tilastotiedot ovat hyödyllisiä Gramps Web -tiimille ja olemme varmistaneet, että mitään henkilökohtaisesti tunnistettavaa tietoa ei lähetetä, **olisimme kiitollisia, jos et poistaisi telemetriaa käytöstä!**
+Koska tilastotiedot ovat hyödyllisiä Gramps Web -tiimille ja olemme varmistaneet, ettei henkilötietoja lähetetä, **olisimme kiitollisia, jos et poistaisi telemetriaa käytöstä!**
 
-Kuitenkin Gramps Web antaa käyttäjille täyden hallinnan, joten voit tietenkin valita poistaa ominaisuuden käytöstä, jos haluat.
+Gramps Web antaa kuitenkin käyttäjille täyden hallinnan, joten voit tietysti halutessasi poistaa toiminnon käytöstä.
 
-Tätä varten aseta yksinkertaisesti `DISABLE_TELEMETRY` -konfiguraatioasetukseksi `True` (esim. asettamalla `GRAMPSWEB_DISABLE_TELEMETRY` -ympäristömuuttuja arvoksi `true` &ndash; katso [konfiguraatiosivut](../configuration/) lisätietoja varten).
+Voit tehdä tämän asettamalla `DISABLE_TELEMETRY`-määritysvaihtoehdon arvoon `True` (esimerkiksi asettamalla `GRAMPSWEB_DISABLE_TELEMETRY`-ympäristömuuttujan arvoksi `true` &ndash; katso lisätietoja [määritysohjeista](../configuration/)).

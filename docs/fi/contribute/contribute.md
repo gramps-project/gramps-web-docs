@@ -1,29 +1,32 @@
 ---
-title: Kuinka osallistua Gramps Webiin
+title: Gramps Webiin osallistuminen
+description: 'Tapoja osallistua Gramps Webin kehittämiseen: kääntäminen, kysymyksiin vastaaminen foorumilla, dokumentaation parantaminen sekä backendin, frontendin tai synkronointilisäosan kehittäminen.'
 ---
 
-Kiitos, että harkitset osallistumista Gramps Webiin! Taidoistasi ja kiinnostuksistasi riippuen on monia tapoja, joilla voit auttaa.
+Kiitos, että harkitset osallistumista Gramps Webin kehittämiseen! Taitojesi ja kiinnostuksenkohteidesi mukaan voit auttaa monin eri tavoin.
 
-## Auta kääntämään Gramps Web omaan kieleesi
+## Auta kääntämään Gramps Web omalle kielellesi
 
-Gramps ja Gramps Web tukevat useita kymmeniä eri kieliä. Sovelluksen kääntäminen ei vaadi ohjelmointitaitoja. Käytämme voimakasta Weblate-verkkotyökalua käännöksiin. Katso ohjeet [täältä](../../development/frontend/translation/) aloittaaksesi.
+Gramps ja Gramps Web tukevat useita kymmeniä eri kieliä. Sovelluksen kääntämiseen osallistuminen ei edellytä ohjelmointitaitoja. Käytämme kääntämiseen tehokasta Weblate-verkkotyökalua. Katso [täältä](../../development/frontend/translation/) ohjeet aloittamiseen.
+
 
 ## Auta vastaamaan muiden käyttäjien kysymyksiin
 
-Jos käytät jo Gramps Webiä, auta uusia käyttäjiä löytämään vastauksia kysymyksiinsä osallistumalla keskusteluihin [Gramps Web -kategoriassa](https://gramps.discourse.group/c/gramps-web/) virallisella Gramps Discourse -foorumilla.
+Jos käytät jo Gramps Webiä, auta uusia käyttäjiä löytämään vastaukset kysymyksiinsä osallistumalla keskusteluihin virallisen Gramps Discourse -foorumin [Gramps Web -kategoriassa](https://gramps.discourse.group/c/gramps-web/).
 
 ## Auta parantamaan dokumentaatiota
 
-Dokumentaatiosivusto, jota tarkastelet, on isännöity [Githubissa](https://github.com/gramps-project/gramps-web-docs). Parannusehdotukset ovat erittäin tervetulleita. Lähetä vain pull request kyseiseen repositorioon.
+Tarkastelemasi dokumentaatiosivusto on [GitHubissa](https://github.com/gramps-project/gramps-web-docs). Kaikki sen parantamiseen liittyvät osallistumiset ovat erittäin tervetulleita. Lähetä vain pull request kyseiseen repositorioon.
 
-## Osallistu taustakehitykseen (Python)
+## Osallistu backendin kehittämiseen (Python)
 
-Jos olet Python-ohjelmoija, osallistu [Gramps Web API:n](https://github.com/gramps-project/gramps-web-api/) kehittämiseen, joka on Gramps Webin taustajärjestelmä. Katso [Taustakehitys](../../development/backend/) ohjeita varten aloittamiseen.
+Jos olet Python-ohjelmoija, osallistu [Gramps Web -ohjelmointirajapinnan](https://github.com/gramps-project/gramps-web-api/) kehittämiseen. Se on Gramps Webin taustajärjestelmä. Katso [backendin kehittäminen](../../development/backend/) -ohjeet aloittamiseen.
 
-## Osallistu käyttöliittymäkehitykseen (Javascript)
 
-Jos olet verkkosovellusohjelmoija, osallistu [Gramps Webin responsiivisen käyttöliittymän](https://github.com/gramps-project/gramps-web/) kehittämiseen. Katso [Käyttöliittymäkehitys](../../development/frontend/) ohjeita varten aloittamiseen.
+## Osallistu frontendin kehittämiseen (Javascript)
+
+Jos olet web-ohjelmoija, osallistu [Gramps Webin responsiivisen frontendin](https://github.com/gramps-project/gramps-web/) kehittämiseen. Katso [frontendin kehittäminen](../../development/frontend/) -ohjeet aloittamiseen.
 
 ## Osallistu Sync-lisäosan kehittämiseen (Python)
 
-Jos sinulla on kokemusta Pythonin ja GTK:n kehittämisestä, osallistu Gramps Web Sync -lisäosan parantamiseen. Voit käyttää [kehitysrepositoriota](https://github.com/DavidMStraub/gramps-web-sync/) ehdotusten ja parannusten lähettämiseen.
+Jos sinulla on kokemusta Python- ja GTK-kehityksestä, osallistu Gramps Web Sync -lisäosan parantamiseen. Voit käyttää [kehitysrepositorioa](https://github.com/DavidMStraub/gramps-web-sync/) parannusehdotusten tekemiseen ja parannusten lähettämiseen.

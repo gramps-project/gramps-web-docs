@@ -1,56 +1,59 @@
 ---
 title: Yerleşik görev yönetimini kullanma
+description: Gramps Web'in yerleşik görev yönetimiyle soy araştırmanızı nasıl planlayacağınızı, önceliklendireceğinizi ve belgeleyebileceğinizi öğrenin.
 ---
 
-Gramps Web, yerleşik bir genealogik görev yönetim aracı içerir. Bu, araştırmacıların görevlerini planlamalarını ve önceliklendirmelerini sağlamak için tasarlanmıştır, aynı zamanda görevlerini belgelemelerine de olanak tanır. Bu nedenle görevler, Gramps veritabanında kaynaklar olarak temsil edilir. Bir görev tamamlandığında, ilişkili içerik araştırma sürecini belgeleyen bir kaynak olarak hizmet edebilir.
+Gramps Web, yerleşik bir soybilimsel görev yönetimi aracı içerir. Bu araç, araştırmacıların görevlerini planlamasını ve önceliklendirmesini, ayrıca belgelemelerini sağlar. Bu nedenle görevler, Gramps veritabanında kaynaklar olarak temsil edilir. Bir görevi tamamladıktan sonra, ilgili içerik araştırma sürecini belgeleyen bir kaynak olarak kullanılabilir.
 
 ## Görev temelleri
 
-Görevlerin aşağıdaki özellikleri vardır:
+Görevler şu özelliklere sahiptir:
 
-- Durum. Bu "Açık", "Devam Ediyor", "Engellendi" veya "Tamamlandı" olabilir.
-- Öncelik. Bu "Düşük", "Orta" veya "Yüksek" olabilir.
-- Etiketler. Etiketler, temel kaynağın normal Gramps etiketleridir. (Tüm görevlerin ayrıca görev olarak tanımlanması için `ToDo` etiketine sahip olduğunu unutmayın, ancak bu etiket, karmaşayı önlemek için görev listesinde gizlidir.)
-- Başlık. Görev listesinde gösterilir.
-- Açıklama. Problemi tanımlamak için kullanılabilecek zengin metin alanı, ayrıca yapılan ilerlemeyi belgelemek için de kullanılabilir.
-- Medya. Göreve eklenmiş herhangi bir medya dosyası.
+- Durum. Bu, "Açık", "Devam Ediyor", "Engellendi" veya "Tamamlandı" olabilir
+- Öncelik. Bu, "Düşük", "Orta" veya "Yüksek" olabilir
+- Etiketler. Etiketler, temel kaynağın normal Gramps etiketleridir. (Tüm görevlerde ayrıca onları görev olarak tanımlamak için `ToDo` etiketi bulunur, ancak karmaşayı önlemek amacıyla bu etiket görev listesinde gizlenir.)
+- Başlık. Görev listesinde gösterilir
+- Açıklama. Sorun bildirimini açıklamak ve ayrıca kaydedilen ilerlemeleri belgelemek için kullanılabilen zengin metin alanı
+- Medya. Göreve eklenmiş tüm medya dosyaları
 
 ## Görev oluşturma
 
-Görevler normal Gramps nesneleri olduğundan, diğer nesneleri (kişiler veya olaylar gibi) düzenleyebilen veya oluşturabilen aynı kullanıcı grubu tarafından düzenlenebilir veya oluşturulabilir.
+Görevler normal Gramps nesneleri olduğundan, diğer nesneleri (kişiler veya olaylar gibi) düzenleyebilen ya da oluşturabilen aynı kullanıcı grubu tarafından düzenlenebilir veya oluşturulabilir.
 
-Bir görev oluşturmak için, görev listesi sayfasındaki + butonuna tıklayın. En az bir başlık girin ve isteğe bağlı olarak bir öncelik, açıklama, ekler ve etiketler ekleyin. Oluşturulduğunda durum her zaman "Açık" olacaktır.
+Bir görev oluşturmak için görev listesi sayfasındaki + düğmesine tıklayın. En azından bir başlık girin; isteğe bağlı olarak bir öncelik, açıklama, ekler ve etiketler de girebilirsiniz. Oluşturma sırasında durum her zaman "Açık" olur.
 
 ## Görev listesi
 
-Varsayılan olarak, görev listesi duruma göre sıralanır – tamamlanan görevler en altta – ve her durum içinde önceliğe göre, en yüksekten en düşüğe. Filtre çubuğundaki sıralama menüsü de önceliğe, başlığa veya son değişikliğe (en yeniden en eskiye) göre sıralar.
+Varsayılan olarak görev listesi duruma göre (tamamlanan görevler en sonda) ve her durum içinde önceliğe göre, en yüksek öncelik ilk sırada olacak şekilde sıralanır. Filtre çubuğundaki sıralama menüsü de önceliğe, başlığa veya son değişikliğe (en yeni ilk sırada) göre sıralama yapar.
 
-Bir görevi açmak için üzerine tıklayın. Düzenleme izinlerine sahip kullanıcılar, bir görevin durum simgesine tıklayarak durumunu doğrudan listede değiştirebilir, örneğin tamamlandığını işaretlemek için.
+Görevi açmak için bir göreve tıklayın. Düzenleme izinlerine sahip kullanıcılar, durumu doğrudan listede değiştirmek için bir görevin durum simgesine de tıklayabilir; örneğin görevi tamamlandı olarak işaretleyebilir.
 
-Liste üzerindeki **filtre** butonu, görevleri başlık, durum, öncelik veya etiket ile filtreler, bir [GOQL](../goql/) ifadesi veya [gelişmiş filtre](../lists/#advanced-filter) ile. Birden fazla durum veya öncelik işaretlemek, bunlardan herhangi birine sahip görevleri gösterir, örneğin tüm açık ve engellenmiş görevler.
+Listenin üzerindeki **filtre** düğmesi, görevleri bir [GOQL](../goql/) ifadesiyle veya [gelişmiş filtre](../lists/#advanced-filter) ile başlığa, duruma, önceliğe ya da etikete göre filtreler. Birden fazla durum veya öncelik seçildiğinde, bunlardan herhangi birine sahip görevler gösterilir; örneğin tüm açık ve engellenmiş görevler.
 
 ## Görevi düzenleme
 
-Görev sayfasının diğer Gramps nesneleri gibi ayrı bir "düzenleme modu" yoktur:
+Görev sayfasında, diğer Gramps nesnelerinde olduğu gibi ayrı bir "düzenleme modu" bulunmaz:
 
-- Başlığı düzenlemek için üzerine tıklayın. Kaydetmek için Enter tuşuna basın, ✓'ye tıklayın veya başka bir yere tıklayın; iptal etmek için Escape tuşuna basın veya ✕'ye tıklayın.
-- Durum ve öncelik değişiklikleri hemen uygulanır.
-- Açıklamayı veya ekleri düzenlemek için, bölüm başlığının yanındaki düzenleme butonuna tıklayın. Açıklama, altında bulunan "kaydet" butonu ile kaydedilir; ekleri düzenlemek **Tamam** ile sona erer.
-- Kilit butonu, görevin özel olup olmadığını ayarlar. Görevin açıklaması aynı gizliliği alır.
+- Düzenlemek için başlığa tıklayın. Kaydetmek için Enter tuşuna basın, ✓ simgesine tıklayın veya başka bir yere tıklayın; iptal etmek için Escape tuşuna basın veya ✕ simgesine tıklayın.
+- Durum ve öncelikteki değişiklikler hemen uygulanır.
+- Açıklamayı veya ekleri düzenlemek için bölüm başlığının yanındaki düzenleme düğmesine tıklayın. Açıklama, altındaki "kaydet" düğmesiyle kaydedilir; ekleri düzenleme işlemi **Tamamlandı** ile sona erer.
+- Kilit düğmesi, görevin gizli olup olmadığını belirler. Görevin açıklaması da aynı gizlilik ayarına sahip olur.
 
-Düzenleme izinlerine sahip kullanıcılar, başlığın altında iki ek buton görür: **Kaynağı Düzenle**, görevi temsil eden kaynağı açar; burada diğer notlar, alıntılar ve nitelikler düzenlenebilir. **Sil**, görevi onaydan sonra siler ve görev listesine geri döner; görünen mesaj, görevi geri yüklemek için bir geri alma butonu içerir.
+Düzenleme izinleri olmayan kullanıcılar, durumu ve önceliği metin olarak görür; içerik bulunmayan bölümler gizlenir.
 
-## Görev özelliklerinin toplu değişimi
+Başlığın altında, düzenleyiciler iki düğme daha görür: **Kaynağı Düzenle**, görevi temsil eden kaynağı açar; burada kaynağın diğer notları, atıfları ve öznitelikleri düzenlenebilir. **Sil**, bir onaydan sonra görevi siler ve görev listesine döner; görünen mesajda görevi geri yüklemek için bir geri alma düğmesi bulunur.
 
-Düzenleme izinlerine sahip kullanıcılar, görev listesi her satırında bir onay kutusu görür. Görevleri seçin ve tüm seçilen görevleri bir anda değiştirmek için listenin üstündeki **Önceliği Ayarla** veya **Durumu Ayarla** seçeneğini kullanın.
+## Görev özelliklerini toplu olarak değiştirme
 
-## Gramps Masaüstünde Görevler
+Düzenleme izinlerine sahip kullanıcılar, görev listesinin her satırında bir onay kutusu görür. Görevleri seçin ve seçilen tüm görevleri aynı anda değiştirmek için listenin üzerindeki **Önceliği Ayarla** veya **Durumu Ayarla** seçeneklerini kullanın.
 
-Gramps Web üzerinden görev eklerken, hem kaynaklar hem de notlar `ToDo` etiketi ile ilişkilendirilecektir, bu nedenle görevler masaüstündeki [Yapılacak Notlar Grampleti](https://gramps-project.org/wiki/index.php/Addon:ToDoNotesGramplet) ve [Yapılacak Rapor](https://gramps-project.org/wiki/index.php/Addon:ToDoReport) içinde de görünecektir.
+## Gramps Desktop'ta görevler
 
-Gramps Masaüstünde bir görevi eklemek veya düzenlemek için aşağıdaki yönergeleri kullanın:
+Gramps Web aracılığıyla görev eklerken hem kaynaklara hem de notlara `ToDo` etiketi eklenir; böylece görevler masaüstündeki [Yapılacak Notları Gramplet'i](https://gramps-project.org/wiki/index.php/Addon:ToDoNotesGramplet) ve [Yapılacak Raporu](https://gramps-project.org/wiki/index.php/Addon:ToDoReport) içinde görünür.
 
-- `ToDo` etiketi ile bir kaynak ekleyin ve görev başlığını başlık olarak kullanın.
-- İsteğe bağlı olarak, `ToDo` etiketi ile kaynağa bir not ekleyin, "Yapılacak" yazın ve açıklamayı metin olarak ekleyin.
-- "Durum" adında bir nitelik ekleyin ve "Açık", "Devam Ediyor", "Engellendi" veya "Tamamlandı" olarak ayarlayın.
-- "Öncelik" adında bir nitelik ekleyin ve bunu düşük için 9, orta için 5 veya yüksek için 1 olarak ayarlayın (bu karşıt değerler iCalendar spesifikasyonundan alınmıştır).
+Gramps Desktop'ta görev eklemek veya düzenlemek için aşağıdaki yönergeleri kullanın
+
+- `ToDo` etiketine sahip bir kaynak ekleyin ve başlık olarak görev başlığını kullanın
+- İsteğe bağlı olarak kaynağa `ToDo` etiketine ve "Yapılacak" türüne sahip bir not ekleyin ve açıklamayı metin olarak girin
+- Bir "Durum" özniteliği ekleyin ve bunu "Açık", "Devam Ediyor", "Engellendi" veya "Tamamlandı" olarak ayarlayın
+- Bir "Öncelik" özniteliği ekleyin ve düşük için 9, orta için 5 veya yüksek için 1 olarak ayarlayın (sezgisel olmayan bu değerler iCalendar belirtiminden alınmıştır)

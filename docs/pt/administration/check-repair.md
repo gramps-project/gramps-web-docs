@@ -1,28 +1,29 @@
 ---
 title: Verificar e validar dados
+description: Como encontrar e corrigir erros de banco de dados e dados implausíveis em uma árvore genealógica com as ferramentas Verificar e reparar e Validar os dados.
 ---
 
-A seção **Processamento da Árvore Genealógica** nas [configurações de administração](../settings/) contém duas ferramentas que verificam a árvore genealógica: uma para problemas técnicos no banco de dados e outra para dados implausíveis.
+A seção **Processamento da árvore genealógica** das [Configurações de administração](../settings/) contém duas ferramentas que verificam a árvore genealógica: uma para problemas técnicos no banco de dados e outra para dados implausíveis.
 
-## Verificar e Reparar Banco de Dados
+## Verificar e reparar o banco de dados
 
-Esta ferramenta verifica o banco de dados do Gramps em busca de inconsistências internas e corrige aquelas que pode – análoga à ferramenta [Verificar e Reparar Banco de Dados](https://www.gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Check_and_Repair_Database) no Gramps Desktop.
+Esta ferramenta verifica o banco de dados do Gramps em busca de inconsistências internas e corrige aquelas que consegue – de forma análoga à [ferramenta Verificar e reparar o banco de dados](https://www.gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Check_and_Repair_Database) do Gramps Desktop.
 
-Clique em **Verificar e Reparar** e aguarde a conclusão do indicador de progresso. O resultado é exibido abaixo do botão:
+Clique em **Verificar e reparar** e aguarde a conclusão do indicador de progresso. O resultado é exibido abaixo do botão:
 
-- Se nenhum erro for encontrado, uma mensagem de confirmação é exibida.
-- Se erros forem encontrados, um resumo das correções aplicadas é mostrado.
+- Se nenhum erro for encontrado, uma mensagem de confirmação será exibida.
+- Se forem encontrados erros, será mostrado um resumo das correções aplicadas.
 
 Execute esta ferramenta se você encontrar erros ou comportamentos inesperados que possam ser causados por inconsistências no banco de dados, como relacionamentos ausentes entre objetos.
 
-## Validar os Dados
+## Validar os dados
 
-Enquanto a [Verificar e Reparar Banco de Dados](#check-and-repair-database) procura por inconsistências *técnicas*, esta ferramenta procura por dados *implausíveis* – análoga à ferramenta [Validar os Dados](https://gramps-project.org/wiki/index.php/Gramps_5.0_Wiki_Manual_-_Tools#Verify_the_Data) no Gramps Desktop. Ela relata coisas que não são impossíveis, mas são improváveis o suficiente para merecer uma segunda olhada, como uma mãe com 12 anos ou uma pessoa que viveu até os 130 anos.
+Enquanto [Verificar e reparar o banco de dados](#check-and-repair-database) procura inconsistências *técnicas*, esta ferramenta procura dados *implausíveis* – de forma análoga à [ferramenta Validar os dados](https://gramps-project.org/wiki/index.php/Gramps_5.0_Wiki_Manual_-_Tools#Verify_the_Data) do Gramps Desktop. Ela relata situações que não são impossíveis, mas são improváveis o suficiente para merecer uma segunda análise, como uma mãe de 12 anos ou uma pessoa que viveu até os 130 anos.
 
-Sob **Opções**, você pode ajustar os limites que os testes utilizam – idade máxima, idade mínima e máxima para casar ou ter filhos, número máximo de filhos, e assim por diante – assim como se deseja estimar datas ausentes ou imprecisas e se deseja relatar datas inválidas, como 31 de fevereiro. As opções que você altera são lembradas em seu navegador para a próxima execução; **Redefinir** restaura os padrões.
+Em **Opções**, você pode ajustar os limites usados pelos testes – idade máxima, idade mínima e máxima para se casar ou ter filhos, número máximo de filhos e assim por diante –, além de definir se devem ser estimadas datas ausentes ou inexatas e se devem ser relatadas datas inválidas, como 31 de fevereiro. As opções alteradas são lembradas no navegador para a próxima execução; **Redefinir** restaura os padrões.
 
-Clique em **Validar os Dados** para começar. A verificação é executada como uma tarefa em segundo plano, e os resultados são listados sob **Resultados da Verificação de Dados**. Nada é alterado por esta ferramenta: ela apenas relata o que encontra.
+Clique em **Validar os dados** para começar. A verificação é executada como uma tarefa em segundo plano, e os resultados são listados em **Resultados da validação dos dados**. Nada é alterado por esta ferramenta: ela apenas relata o que encontra.
 
 :::note
-Um achado não é prova de um erro. Vidas longas e grandes diferenças de idade realmente ocorrem, então trate os resultados como uma lista de coisas a serem verificadas, em vez de uma lista de coisas a serem corrigidas.
+Um resultado não é prova de um erro. Vidas longas e grandes diferenças de idade realmente ocorrem, portanto, trate os resultados como uma lista de itens a verificar, e não como uma lista de itens a corrigir.
 :::

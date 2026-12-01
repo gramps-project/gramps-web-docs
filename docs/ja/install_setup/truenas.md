@@ -1,94 +1,100 @@
 ---
-title: TrueNAS セットアップ
+title: TrueNAS のセットアップ
+description: TrueNAS Community Edition 25.04 以降で Gramps Web を Docker Compose アプリとしてインストールする方法です。
 ---
 
-このガイドでは、TrueNAS Community Edition 25.04 に Gramps Web をセットアップする方法を説明します。
+このガイドでは、TrueNAS Community Edition 25.04 で Gramps Web をセットアップする方法を説明します。
 
 :::caution
-このガイドは、Docker Compose ベースのアプリシステムを導入した TrueNAS Community Edition 25.04 以降を対象としています。以前のバージョンの TrueNAS には適用されません。
+このガイドは、新しい Docker Compose ベースのアプリシステムが導入された TrueNAS Community Edition 25.04 以降を対象としています。以前のバージョンの TrueNAS には適用できません。
 :::
 
 ## 前提条件
 
 - TrueNAS Community Edition 25.04 以降
-- TrueNAS ウェブインターフェースの基本的な理解
+- TrueNAS の Web インターフェースに関する基本的な知識
 - Gramps Web データを保存するためのデータセット
 
 ## 概要
 
-TrueNAS Community Edition 25.04 では、以前の Helm チャートベースのアプローチに代わる新しい Docker Compose ベースのアプリシステムが導入されました。このガイドでは、Docker Compose を使用して Gramps Web のカスタムアプリを作成する手順を説明します。
+TrueNAS Community Edition 25.04 では、従来の Helm chart ベースのアプローチに代わる、新しい Docker Compose ベースのアプリシステムが導入されました。このガイドでは、Docker Compose を使用して Gramps Web のカスタムアプリを作成する手順を説明します。
 
-## ステップ 1: ストレージの準備
+## 手順 1: ストレージを準備する
 
-1. TrueNAS ウェブインターフェースで **Datasets** に移動します
-2. Gramps Web 用の新しいデータセットを作成します（例: `grampsweb`）。後で必要になるため、このデータセットのフルパス（例: `/mnt/storage/grampsweb`）をメモしておいてください。
+1. TrueNAS の Web インターフェースで **Datasets** に移動します
+2. Gramps Web 用の新しいデータセットを作成します（例: `grampsweb`）。このデータセットの完全なパス（例: `/mnt/storage/grampsweb`）をメモしておいてください。後で必要になります。
 
-さまざまなコンポーネント用のサブディレクトリを作成します：
+各種コンポーネント用のサブディレクトリを作成します。
 - `users` - ユーザーデータベース
 - `database` - Gramps データベースファイル
 - `media` - メディアファイル
 
-## ステップ 2: Docker Compose アプリの作成
 
-1. TrueNAS ウェブインターフェースで **Apps** に移動します
+
+## 手順 2: Docker Compose アプリを作成する
+
+1. TrueNAS の Web インターフェースで **Apps** に移動します
 2. **Discover Apps** をクリックします
-3. "Gramps Web" を検索してクリックします
-4. "Install" をクリックします
+3. 「Gramps Web」を検索してクリックします
+4. 「Install」をクリックします
 
-これにより、アプリの設定ページに移動します。
+アプリの設定ページが表示されます。
 
-## ステップ 3: アプリの設定
+## 手順 3: アプリを設定する
 
-### Gramps Web 設定
+### Gramps Web の設定
 
-- **Timezone:** あなたのローカルタイムゾーンに設定します（例: `Europe/Berlin`）
+- **Timezone:** ローカルのタイムゾーンを設定します（例: `Europe/Berlin`）
 - **Redis password:** Redis のパスワードを設定します。これはアプリ内部でのみ使用されます。
-- **Disable telemetry:** このボックスはチェックを外してください – 詳細は [こちら](../telemetry/) を参照してください。
-- **Secret key:** これは強力でユニークな値に設定することが重要です。ランダムキーを生成する方法については [server configuration](../configuration/#existing-configuration-settings) を参照してください。
-- **Additional Environment Variables:** すべての追加の [configuration options](../configuration/) を `GRAMPSWEB_` プレフィックス付きの環境変数として設定する必要があります。ブール値は環境変数の場合、`true` または `false`（すべて小文字）として設定する必要があることなど、[configuration documentation](../configuration/) を詳細に確認してください。これは一般的な落とし穴です。
+- **Disable telemetry:** このボックスのチェックは外したままにしてください – 詳細については[こちら](../telemetry/)を参照してください。
+- **Secret key:** 強力で一意の値を設定することが重要です。ランダムなキーの生成方法については、[サーバー設定](../configuration/#existing-configuration-settings)を参照してください。
+- **Additional Environment Variables:** 追加のすべての[設定オプション](../configuration/)を、`GRAMPSWEB_` を先頭に付けた環境変数として設定する必要があります。[設定ドキュメント](../configuration/)を詳しく確認してください。たとえば、環境変数の場合、ブール値は `true` または `false`（すべて小文字）として設定する必要がある点は、よくある落とし穴です。
 
-少なくとも `GRAMPSWEB_BASE_URL` をあなたの Gramps Web インスタンスがアクセス可能な URL に設定してください – これは適切な動作に必要です。
+**少なくとも**、`GRAMPSWEB_BASE_URL` を Gramps Web インスタンスにアクセスできる URL に設定してください。これは適切に動作させるために必須です。
 
-この段階で、パスワードリセットなどに必要なメール設定を行うこともできます。関連する環境変数は次のとおりです：
+この段階でメール設定も構成しておくとよいでしょう。これは、パスワードのリセットなどに必要です。関連する環境変数は次のとおりです。
 
 - `GRAMPSWEB_EMAIL_HOST`
 - `GRAMPSWEB_EMAIL_HOST_USER`
 - `GRAMPSWEB_EMAIL_HOST_PASSWORD`
 - `GRAMPSWEB_DEFAULT_FROM_EMAIL`
 
-すべての設定は、TrueNAS Apps インターフェースで "Edit" をクリックすることで後から変更できます。
+すべての設定は、TrueNAS Apps インターフェースで「Edit」をクリックして後から変更できます。
+
 
 ### ストレージ設定
 
-- **Users Storage:** 以前に作成した `users` ディレクトリのパスを選択します。
-- **Index Storage:** デフォルト設定の "ixVolume (Dataset created automatically by the system)" のままで大丈夫です。
-- **Thumbnail Cache Storage:** デフォルト設定の "ixVolume (Dataset created automatically by the system)" のままで大丈夫です。
-- **Cache Storage:** デフォルト設定の "ixVolume (Dataset created automatically by the system)" のままで大丈夫です。
-- **Media Storage:** 以前に作成した `media` ディレクトリのパスを選択します。
-- **Gramps Database Storage:** 以前に作成した `database` ディレクトリのパスを選択します。
+- **Users Storage**: 先ほど作成した `users` ディレクトリへのパスを選択します。
+- **Index Storage**: デフォルト設定の「ixVolume (Dataset created automatically by the system)」のままにできます
+- **Thumbnail Cache Storage**: デフォルト設定の「ixVolume (Dataset created automatically by the system)」のままにできます
+- **Cache Storage**: デフォルト設定の「ixVolume (Dataset created automatically by the system)」のままにできます
+- **Media Storage**: 先ほど作成した `media` ディレクトリへのパスを選択します。
+- **Gramps Database Storage**: 先ほど作成した `database` ディレクトリへのパスを選択します。
 
 ### リソース設定
 
-スムーズな動作を確保するために、少なくとも 2 CPU と 4096 MB の RAM を割り当てることをお勧めします。
+スムーズに動作させるため、少なくとも 2 CPU と 4096 MB の RAM を割り当てることをおすすめします。
 
-## ステップ 4: Gramps Web へのアクセス
 
-アプリがデプロイされると、TrueNAS Apps インターフェースの "Web UI" ボタンをクリックすることで Gramps Web にアクセスできます。オンボーディングウィザード "Welcome to Gramps Web" が表示されるはずです。
+## 手順 4: Gramps Web にアクセスする
 
-ユーザーが Gramps Web インターフェースにアクセスできるようにする場合は、アプリをインターネットに直接公開せず、次のステップに進んでください。
+アプリのデプロイが完了したら、TrueNAS Apps インターフェースの「Web UI」ボタンをクリックして Gramps Web にアクセスできます。「Welcome to Gramps Web」というオンボーディングウィザードが表示されます。
 
-## ステップ 5: リバースプロキシの設定
+ユーザーが Gramps Web インターフェースにアクセスできるようにする場合は、**アプリをインターネットに直接公開せず**、次の手順に進んでください。
 
-ユーザーに Gramps Web インスタンスを安全に公開するために、リバースプロキシを設定することをお勧めします。これにより、SSL/TLS 証明書を管理し、アクセスを制御できます。
 
-最も簡単なオプションは、公式の TrueNAS Nginx Proxy Manager アプリを使用することです。TrueNAS Apps インターフェースでアプリを検索してインストールします。すべての設定はデフォルトのままで大丈夫ですが、1 つの追加環境変数 `DISABLE_IPV6` を `true` に設定することをお勧めします。これにより、潜在的な IPv6 関連の問題を回避できます。
+## 手順 5: リバースプロキシを設定する
 
-デプロイが完了したら、Nginx Proxy Manager ウェブインターフェースを開き、次の設定で新しいプロキシホストを作成します：
+Gramps Web インスタンスをユーザーに安全に公開するには、リバースプロキシを設定することをおすすめします。これにより、SSL/TLS 証明書を管理し、アクセスを制御できます。
+
+最も簡単な方法は、公式の TrueNAS Nginx Proxy Manager アプリを使用することです。TrueNAS Apps インターフェースでアプリを検索してインストールします。すべての設定をデフォルトのままにできますが、IPv6 関連の潜在的な問題を回避するため、追加の環境変数 `DISABLE_IPV6` を値 `true` で設定することをおすすめします。
+
+デプロイが完了したら、Nginx Proxy Manager の Web インターフェースを開き、次の設定で新しいプロキシホストを作成します。
 
 - Scheme: `http`
-- Forward Hostname / IP: あなたの TrueNAS サーバーのホスト名（例: `truenas`）
+- Forward Hostname / IP: TrueNAS サーバーのホスト名（例: `truenas`）
 - Forward Port: Gramps Web アプリに割り当てられたポート（正確なポートは TrueNAS Apps インターフェースで確認してください）
-- "SSL" タブで "Force SSL" にチェックを入れます
-- "SSL Certificates" の下で "Add SSL Certificate" > "Let's Encrypt" を選択して、あなたのドメイン用の新しい Let's Encrypt 証明書を作成します。
+- 「SSL」タブで「Force SSL」にチェックを入れます
+- 「SSL Certificates」で「Add SSL Certificate」>「Let's Encrypt」を選択し、ドメイン用の新しい Let's Encrypt 証明書を作成します。
 
-ルーターの設定や SSL 証明書の取得に関する詳細は、[Nginx Proxy Manager documentation](https://nginxproxymanager.com/guide/) を参照してください。
+ルーターの設定と SSL 証明書の取得について詳しくは、[Nginx Proxy Manager のドキュメント](https://nginxproxymanager.com/guide/)を参照してください。

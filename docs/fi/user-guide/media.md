@@ -1,58 +1,59 @@
 ---
-title: Lisää mediatiedostoja
+title: Mediatiedostojen lisääminen
+description: Kuinka voit lisätä valokuvia, asiakirjoja ja muita mediatiedostoja Gramps Webiin ja linkittää ne henkilöihin ja muihin kohteisiin, mukaan lukien tekstintunnistus (OCR).
 ---
 
-There are two ways to add a new media file (an image, audio file, video file, or any other file), and existing media files can be linked to new objects as they are created:
+Uuden mediatiedoston (kuvan, äänitiedoston, videotiedoston tai minkä tahansa muun tiedoston) voi lisätä kahdella tavalla, ja olemassa olevia mediatiedostoja voi linkittää uusiin kohteisiin niiden luonnin yhteydessä:
 
-## Lisää uusi itsenäinen mediafile
+## Uuden itsenäisen mediatiedoston lisääminen
 
-Lisätäksesi itsenäisen mediafile, napsauta + kuvaketta sovelluksen yläreunassa ja valitse "Media Object".
+Voit lisätä itsenäisen mediatiedoston napsauttamalla sovelluksen yläpalkissa olevaa +-kuvaketta ja valitsemalla "Mediaobjekti".
 
-Napsauta "valitse tiedosto" valitaksesi tiedoston tietokoneeltasi. Mobiililaitteella napsauttamalla tätä painiketta saat mahdollisuuden ottaa suoraan valokuva laitteen kameralla.
+Napsauta "valitse tiedosto" valitaksesi tiedoston tietokoneeltasi. Mobiililaitteella tämän painikkeen napsauttaminen antaa sinulle mahdollisuuden ottaa valokuva suoraan laitteesi kameralla.
 
-Valinnaisesti,
+Halutessasi
 
-- syötä mediafilelle kuvaus "otsikon" alle
-- syötä päivämäärä
-- aseta mediafile yksityiseksi (mikä tekee sen näkyväksi vain käyttäjille, joilla on riittävä valtuutus)
+- anna mediatiedostolle kuvaus kohdan "otsikko" alle
+- anna päivämäärä
+- määritä mediatiedosto yksityiseksi (jolloin se näkyy vain käyttäjille, joilla on riittävät käyttöoikeudet)
 
 Napsauta "lisää" ladataksesi tiedoston ja luodaksesi mediaobjektin.
 
-## Lisää uusi mediafile ja linkitä se toiseen objektiin
+## Uuden mediatiedoston lisääminen ja linkittäminen toiseen kohteeseen
 
-Seuraavat objektityypit Grampsissa voivat sisältää liitettyjä mediaobjekteja: ihmiset, perheet, tapahtumat, paikat, lähteet ja viittaukset.
+Seuraaviin Grampsin kohdetyyppeihin voi liittää mediaobjekteja: henkilöt, perheet, tapahtumat, paikat, lähteet ja viitteet.
 
-Minkä tahansa objektin yksityiskohtaisessa näkymässä napsauta sinistä muokkauspainiketta oikeassa alakulmassa (jos et näe sitä, käyttäjälläsi ei ole muokkausoikeuksia). Napsauta "galleria" välilehteä ja napsauta sinistä + painiketta.
+Napsauta minkä tahansa kohteen tietonäkymässä oikeassa alakulmassa olevaa sinistä muokkauspainiketta (jos et näe sitä, käyttäjälläsi ei ole muokkausoikeuksia). Napsauta "galleria"-välilehteä ja sitten sinistä +-painiketta.
 
-Aukee dialogi, joka tarjoaa samat kentät kuin edellisessä osiossa kuvattiin. Napsauta "tallenna" ladataksesi tiedoston, lisätäksesi uuden mediaobjektin ja linkittääksesi sen katsottuun objektiin.
+Näyttöön avautuu valintaikkuna, joka tarjoaa samat kentät kuin edellisessä osiossa. Napsauta "tallenna" ladataksesi tiedoston, lisätäksesi uuden mediaobjektin ja linkittääksesi sen tarkasteltavaan kohteeseen.
 
-## Profiilikuva
+## Profiilikuvat
 
-Henkilön gallerian ensimmäistä kuvaa käytetään profiilikuvana. Muokkaustilassa se on merkitty "Profiilikuva" -tunnuksella. Käyttääksesi toista kuvaa, siirrä se ensimmäiseksi nuolipainikkeilla gallerian pikkukuvissa tai vedä se sinne: hiirellä, paina pikkukuvaa ja siirrä sitä; kosketusnäytöllä, paina ja pidä sitä, kunnes se nousee ylös.
-Jos henkilöllä ei vielä ole mediaa, muokkaustila näyttää **Lisää profiilikuva** -paikan. Napsauta sitä ladataksesi uuden mediafile tai valitaksesi olemassa olevan.
+Henkilön gallerian ensimmäistä kuvaa käytetään hänen profiilikuvanaan. Muokkaustilassa sen yhteydessä näkyy "Profiilikuva"-merkintä. Jos haluat käyttää jotakin toista kuvaa, siirrä se ensimmäiseksi galleriassa olevien pikkukuvien nuolipainikkeilla tai vedä se sinne: paina hiirellä pikkukuvaa ja siirrä sitä; kosketusnäytöllä paina sitä pitkään, kunnes voit siirtää sitä.
+Jos henkilöllä ei vielä ole mediaa, muokkaustilassa näkyy sen sijaan **Lisää profiilikuva** -paikkamerkki. Napsauta sitä ladataksesi uuden mediatiedoston tai valitaksesi olemassa olevan.
 
-## Linkitä olemassa olevat mediafilet objektin luomisen yhteydessä
+## Olemassa olevien mediatiedostojen linkittäminen kohdetta luotaessa
 
-Kun luot uuden henkilön, perheen, tapahtuman, paikan, lähteen tai viittauksen, lomakkeessa on "Media" -osio. Siellä voit valita yhden tai useamman olemassa olevan mediaobjektin, jotka linkitetään uuteen objektiin, kun tallennat sen.
+Kun luot uuden henkilön, perheen, tapahtuman, paikan, lähteen tai viitteen, lomakkeessa on "Media"-osio. Siinä voit valita yhden tai useamman olemassa olevan mediaobjektin, jotka linkitetään uuteen kohteeseen, kun tallennat sen.
 
-Kun luot henkilön yhdessä hänen syntymä- ja kuolematapahtumiensa kanssa, valitut mediaobjektit linkitetään vain henkilöön, ei tapahtumiin.
+Kun luot henkilön yhdessä hänen syntymä- ja kuolintapahtumiensa kanssa, valitut mediaobjektit linkitetään vain henkilöön, eivät tapahtumiin.
 
-## Mediassa selaaminen
+## Median selaaminen
 
-Media-näkymä näyttää mediaobjektit galleriana pikkukuvista tai luettelona; valinta muistetaan selaimessasi. Kuten muissa [luettelonäkymissä](../lists/), sitä voidaan lajitella (mukaan lukien päivämäärän mukaan), suodattaa ja käyttää mediaa valitsemiseen ja poistamiseen massana.
+Medianäkymässä mediaobjektit näytetään pikkukuvagalleriana tai luettelona; valinta tallennetaan selaimeesi. Kuten muutkin [luettelonäkymät](../lists/), näkymää voi lajitella (myös päivämäärän mukaan), suodattaa sekä käyttää median valitsemiseen ja poistamiseen kerralla.
 
-Napsauttamalla laatikkoa galleriassa avaa median valokuvatila. Käytä nuolinäppäimiä, pyyhkäise tai napsauta nuolipainikkeita siirtyäksesi suodatettujen ja lajiteltujen tulosten läpi sivujen välillä. **Yksityiskohdat** -painike valokuvatilassa avaa mediaobjektin sivun. Napsauttamalla riviä luettelonäkymässä avaa mediaobjektin sivun suoraan.
+Kun napsautat gallerian ruutua, media avautuu lightbox-näkymään. Voit siirtyä suodatettujen ja lajiteltujen tulosten välillä ja sivulta toiselle nuolinäppäimillä, pyyhkäisemällä tai napsauttamalla nuolipainikkeita. Lightbox-näkymän **Tiedot**-painike avaa mediaobjektin sivun. Luettelonäkymässä rivin napsauttaminen avaa mediaobjektin sivun suoraan.
 
-Videot näytetään pikkukuvalla ja toistopainikkeella. Ääni- ja videotiedostoja voidaan toistaa mediaobjektin sivulla, valokuvatilassa, [blogikirjoituksissa](../blog/) ja kun ne on upotettu muistiinpanoihin.
+Videot näytetään pikkukuvan ja toistopainikkeen kanssa. Ääni- ja videotiedostoja voi toistaa mediaobjektin sivulla, lightbox-näkymässä, [blogikirjoituksissa](../blog/) ja muistiinpanoihin upotettuina.
 
 ## Tekstintunnistus (OCR)
 
-Jos palvelimen ylläpitäjä on ottanut käyttöön OCR-tuen, "Tekstintunnistus" -painike ilmestyy kuvan alle mediaobjektin yksityiskohtaisessa näkymässä.
+Jos palvelimen ylläpitäjä on ottanut OCR-tuen käyttöön, mediaobjektin tietonäkymässä kuvan alapuolelle ilmestyy "Tekstintunnistus"-painike.
 
-Napsauta "Tekstintunnistus", valitse kuvassa näkyvän tekstin kieli ja napsauta sitten "Suorita". Kuva käsitellään [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) -ohjelmalla ja tunnistettu teksti näytetään alla.
+Napsauta "Tekstintunnistus", valitse kuvassa näkyvän tekstin kieli ja napsauta sitten "Suorita". Kuva käsitellään [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) -ohjelmalla, ja tunnistettu teksti näytetään alapuolella.
 
-Jos käyttäjälläsi on muokkausoikeudet, napsauta "Tallenna muistiinpanona" luodaksesi uuden muistiinpanon (tyyppi "Transkriptio"), joka sisältää tunnistetun tekstin ja linkittää sen mediaobjektiin.
+Jos käyttäjälläsi on muokkausoikeudet, luo uusi muistiinpano napsauttamalla "Tallenna muistiinpanona". Muistiinpanon tyyppi on "Litterointi", ja se sisältää tunnistetun tekstin sekä linkin mediaobjektiin.
 
-:::note
-OCR:n tarkkuus riippuu voimakkaasti kuvan laadusta ja valitusta kielestä. Jos tulos näyttää väärältä, kokeile toista kieltä – esimerkiksi historialliset saksalaiset asiakirjat tarvitsevat usein Fraktur-variantin tavallisen saksan sijaan.
+:::tip
+OCR-tarkkuus riippuu suuresti kuvan laadusta ja valitusta kielestä. Jos tulos näyttää virheelliseltä, kokeile toista kieltä – esimerkiksi historialliset saksankieliset asiakirjat vaativat usein Fraktur-muunnelman tavallisen saksan sijaan.
 :::

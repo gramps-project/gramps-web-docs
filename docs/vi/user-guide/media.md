@@ -1,58 +1,59 @@
 ---
-title: Thêm tệp phương tiện
+title: Thêm tệp media
+description: Cách thêm ảnh, tài liệu và các tệp media khác vào Gramps Web và liên kết chúng với người và các đối tượng khác, bao gồm nhận dạng văn bản (OCR).
 ---
 
-Có hai cách để thêm một tệp phương tiện mới (một hình ảnh, tệp âm thanh, tệp video hoặc bất kỳ tệp nào khác), và các tệp phương tiện hiện có có thể được liên kết với các đối tượng mới khi chúng được tạo ra:
+Có hai cách để thêm một tệp media mới (ảnh, tệp âm thanh, video hoặc bất kỳ tệp nào khác), đồng thời các tệp media hiện có có thể được liên kết với các đối tượng mới khi bạn tạo chúng:
 
-## Thêm một tệp phương tiện độc lập mới
+## Thêm tệp media độc lập mới
 
-Để thêm một tệp phương tiện độc lập, hãy nhấp vào biểu tượng + ở thanh công cụ trên cùng và chọn "Đối tượng phương tiện".
+Để thêm một tệp media độc lập, hãy nhấp vào biểu tượng + trên thanh ứng dụng phía trên và chọn "Đối tượng media".
 
-Nhấp vào "chọn một tệp" để chọn một tệp từ máy tính của bạn. Trên thiết bị di động, nhấp vào nút này sẽ cho bạn tùy chọn chụp ảnh trực tiếp bằng camera của thiết bị.
+Nhấp vào "chọn một tệp" để chọn một tệp từ máy tính của bạn. Trên thiết bị di động, khi nhấp vào nút này, bạn sẽ có tùy chọn chụp ảnh trực tiếp bằng camera của thiết bị.
 
 Tùy chọn,
 
-- nhập mô tả cho tệp phương tiện dưới "tiêu đề"
+- nhập mô tả cho tệp media bên dưới "tiêu đề"
 - nhập ngày
-- đặt tệp phương tiện thành riêng tư (điều này sẽ làm cho nó chỉ hiển thị cho những người dùng có quyền truy cập đủ)
+- đặt tệp media ở chế độ riêng tư (khi đó tệp chỉ hiển thị với những người dùng có đủ quyền)
 
-Nhấp vào "thêm" để tải lên tệp và tạo đối tượng phương tiện.
+Nhấp vào "thêm" để tải tệp lên và tạo đối tượng media.
 
-## Thêm một tệp phương tiện mới và liên kết nó với một đối tượng khác
+## Thêm tệp media mới và liên kết tệp với một đối tượng khác
 
-Các loại đối tượng sau trong Gramps có thể có các đối tượng phương tiện được đính kèm: người, gia đình, sự kiện, địa điểm, nguồn và trích dẫn.
+Các loại đối tượng sau trong Gramps có thể đính kèm đối tượng media: người, gia đình, sự kiện, địa điểm, nguồn và trích dẫn.
 
-Trong chế độ xem chi tiết của bất kỳ đối tượng nào, nhấp vào nút chỉnh sửa màu xanh ở góc dưới bên phải (nếu bạn không thấy nó, người dùng của bạn không có quyền chỉnh sửa). Nhấp vào tab "thư viện" và nhấp vào nút + màu xanh.
+Trong chế độ xem chi tiết của bất kỳ đối tượng nào, hãy nhấp vào nút chỉnh sửa màu xanh ở góc dưới bên phải (nếu bạn không thấy nút này, người dùng của bạn không có quyền chỉnh sửa). Nhấp vào thẻ "thư viện" và nhấp vào nút + màu xanh.
 
-Một hộp thoại sẽ mở ra cung cấp các trường giống như đã mô tả trong phần trước. Nhấp vào "lưu" để tải lên tệp, thêm một đối tượng phương tiện mới và liên kết nó với đối tượng đang xem.
+Một hộp thoại sẽ mở ra, cung cấp các trường giống như phần trước. Nhấp vào "lưu" để tải tệp lên, thêm một đối tượng media mới và liên kết tệp với đối tượng đang xem.
 
-## Ảnh đại diện
+## Ảnh hồ sơ
 
-Hình ảnh đầu tiên trong thư viện của một người được sử dụng làm ảnh đại diện của họ. Trong chế độ chỉnh sửa, nó được đánh dấu bằng một huy hiệu "Ảnh đại diện". Để sử dụng một hình ảnh khác, hãy di chuyển nó đến vị trí đầu tiên bằng các nút mũi tên trên các hình thu nhỏ của thư viện, hoặc kéo nó đến đó: với chuột, nhấn vào hình thu nhỏ và di chuyển nó; trên màn hình cảm ứng, nhấn và giữ cho đến khi nó được nhấc lên.
-Nếu một người chưa có phương tiện nào, chế độ chỉnh sửa sẽ hiển thị một **Thêm ảnh đại diện** làm chỗ giữ chỗ. Nhấp vào đó để tải lên một tệp phương tiện mới hoặc chọn một tệp hiện có.
+Ảnh đầu tiên trong thư viện của một người được sử dụng làm ảnh hồ sơ của họ. Trong chế độ chỉnh sửa, ảnh này được đánh dấu bằng huy hiệu "Ảnh hồ sơ". Để sử dụng ảnh khác, hãy di chuyển ảnh đó đến vị trí đầu tiên bằng các nút mũi tên trên hình thu nhỏ của thư viện, hoặc kéo ảnh đến đó: bằng chuột, nhấn vào hình thu nhỏ rồi di chuyển; trên màn hình cảm ứng, nhấn và giữ cho đến khi ảnh được nhấc lên.
+Nếu một người chưa có media nào, chế độ chỉnh sửa sẽ hiển thị một phần giữ chỗ **Thêm ảnh hồ sơ**. Nhấp vào đó để tải lên một tệp media mới hoặc chọn một tệp hiện có.
 
-## Liên kết các tệp phương tiện hiện có khi tạo một đối tượng
+## Liên kết các tệp media hiện có khi tạo đối tượng
 
-Khi bạn tạo một người mới, gia đình, sự kiện, địa điểm, nguồn hoặc trích dẫn, mẫu có một phần "Phương tiện". Tại đó, bạn có thể chọn một hoặc nhiều đối tượng phương tiện hiện có, được liên kết với đối tượng mới khi bạn lưu lại.
+Khi bạn tạo một người, gia đình, sự kiện, địa điểm, nguồn hoặc trích dẫn mới, biểu mẫu sẽ có phần "Media". Tại đó, bạn có thể chọn một hoặc nhiều đối tượng media hiện có; chúng sẽ được liên kết với đối tượng mới khi bạn lưu.
 
-Khi bạn tạo một người cùng với các sự kiện sinh và chết của họ, các đối tượng phương tiện đã chọn chỉ được liên kết với người đó, không phải với các sự kiện.
+Khi bạn tạo một người cùng với các sự kiện sinh và mất, các đối tượng media đã chọn chỉ được liên kết với người đó, không được liên kết với các sự kiện.
 
-## Duyệt phương tiện
+## Duyệt media
 
-Chế độ xem phương tiện hiển thị các đối tượng phương tiện dưới dạng một thư viện hình thu nhỏ hoặc dưới dạng danh sách; sự lựa chọn sẽ được ghi nhớ trong trình duyệt của bạn. Giống như các [chế độ xem danh sách](../lists/) khác, nó có thể được sắp xếp (bao gồm theo ngày), lọc và được sử dụng để chọn và xóa phương tiện hàng loạt.
+Chế độ xem media hiển thị các đối tượng media dưới dạng thư viện hình thu nhỏ hoặc danh sách; lựa chọn này được ghi nhớ trong trình duyệt của bạn. Giống như các [chế độ xem danh sách](../lists/) khác, chế độ này có thể được sắp xếp (bao gồm theo ngày), lọc và sử dụng để chọn cũng như xóa hàng loạt các tệp media.
 
-Nhấp vào một ô trong thư viện sẽ mở phương tiện trong lightbox. Sử dụng các phím mũi tên, vuốt, hoặc nhấp vào các nút mũi tên để bước qua các kết quả đã lọc và sắp xếp, qua các trang. Nút **Chi tiết** trong lightbox mở trang của đối tượng phương tiện. Nhấp vào một hàng trong bố cục danh sách sẽ mở trang của đối tượng phương tiện trực tiếp.
+Nhấp vào một ô trong thư viện để mở media trong hộp đèn. Sử dụng các phím mũi tên, thao tác vuốt hoặc nhấp vào các nút mũi tên để duyệt qua các kết quả đã lọc và sắp xếp, kể cả giữa các trang. Nút **Chi tiết** trong hộp đèn sẽ mở trang của đối tượng media. Nhấp vào một hàng trong bố cục danh sách sẽ mở trực tiếp trang của đối tượng media.
 
-Video được hiển thị với một hình thu nhỏ và một nút phát. Tệp âm thanh và video có thể được phát trên trang của đối tượng phương tiện, trong lightbox, trong [bài viết blog](../blog/) và khi được nhúng trong ghi chú.
+Video được hiển thị với hình thu nhỏ và nút phát. Có thể phát các tệp âm thanh và video trên trang của đối tượng media, trong hộp đèn, trong [bài viết blog](../blog/) và khi được nhúng vào ghi chú.
 
-## Nhận diện văn bản (OCR)
+## Nhận dạng văn bản (OCR)
 
-Nếu quản trị viên máy chủ đã bật hỗ trợ OCR, một nút "Nhận diện Văn bản" sẽ xuất hiện dưới hình ảnh trong chế độ xem chi tiết của một đối tượng phương tiện.
+Nếu quản trị viên máy chủ đã bật hỗ trợ OCR, nút "Nhận dạng văn bản" sẽ xuất hiện bên dưới ảnh trong chế độ xem chi tiết của đối tượng media.
 
-Nhấp vào "Nhận diện Văn bản", chọn ngôn ngữ của văn bản hiển thị trong hình ảnh, sau đó nhấp vào "Chạy". Hình ảnh sẽ được xử lý bằng [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) và văn bản đã nhận diện sẽ được hiển thị bên dưới.
+Nhấp vào "Nhận dạng văn bản", chọn ngôn ngữ của văn bản hiển thị trong ảnh, rồi nhấp vào "Chạy". Ảnh sẽ được xử lý bằng [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) và văn bản được nhận dạng sẽ hiển thị bên dưới.
 
-Nếu người dùng của bạn có quyền chỉnh sửa, nhấp vào "Lưu dưới dạng Ghi chú" để tạo một ghi chú mới (loại "Biên bản") chứa văn bản đã nhận diện và liên kết nó với đối tượng phương tiện.
+Nếu người dùng của bạn có quyền chỉnh sửa, hãy nhấp vào "Lưu dưới dạng ghi chú" để tạo một ghi chú mới (loại "Bản chép") chứa văn bản được nhận dạng và liên kết ghi chú đó với đối tượng media.
 
-:::note
-Độ chính xác của OCR phụ thuộc rất nhiều vào chất lượng hình ảnh và ngôn ngữ đã chọn. Nếu kết quả trông sai, hãy thử một ngôn ngữ khác – ví dụ, các tài liệu lịch sử tiếng Đức thường cần biến thể Fraktur thay vì tiếng Đức thông thường.
+:::tip
+Độ chính xác của OCR phụ thuộc rất nhiều vào chất lượng ảnh và ngôn ngữ được chọn. Nếu kết quả có vẻ không đúng, hãy thử một ngôn ngữ khác – ví dụ, các tài liệu tiếng Đức cổ thường cần biến thể Fraktur thay vì tiếng Đức thông thường.
 :::

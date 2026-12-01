@@ -1,33 +1,34 @@
 ---
 title: Raporlar
+description: Gramps Web'de aile ağacınızdan ata ve soy raporları veya çizelgeler gibi yazdırılabilir raporların nasıl oluşturulacağı.
 ---
 
-Bir rapor, aile ağacı verilerinizden oluşturulan biçimlendirilmiş, indirilebilir bir belgedir. Raporlar, Gramps Masaüstü'nde mevcut olan aynı eklentilerdir – tam bir genel bakış için [Gramps Wiki raporlar sayfasını](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) ziyaret edin. Web arayüzü, sunucuda aynı rapor motorunu çalıştırır ve ortaya çıkan dosyayı tarayıcınıza teslim eder.
+Rapor, aile ağacı verilerinizden oluşturulan biçimlendirilmiş ve indirilebilir bir belgedir. Raporlar, Gramps Desktop'ta bulunan eklentilerin aynısıdır; kapsamlı bir genel bakış için [Raporlar hakkındaki Gramps Wiki sayfasına](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) bakın. Web arayüzü aynı rapor motorunu sunucuda çalıştırır ve elde edilen dosyayı tarayıcınıza gönderir.
 
-Raporlara yan menüden erişilebilir.
+Raporlara kenar çubuğundan erişebilirsiniz.
 
 ## Rapor kategorileri
 
-Raporlar sayfası, kategoriye göre gruplandırılmış tüm mevcut raporları listeler:
+Raporlar sayfasında, kullanılabilir tüm raporlar kategoriye göre gruplandırılmış şekilde listelenir:
 
-- **Metin Raporları** – ata listeleri, soy raporları ve doğum günü takvimleri gibi anlatı veya tablo biçimindeki belgeler. Çıktı formatları arasında PDF, ODT/OpenDocument, RTF, HTML ve diğerleri bulunur.
-- **Grafik Raporları** – ata ağaçları ve fan grafikler gibi grafikler ve diyagramlar. Çıktı formatları arasında PDF, SVG, PNG ve diğerleri bulunur.
+- **Metin Raporları** – ata listeleri, soy raporları ve doğum günü takvimleri gibi anlatı veya tablo biçimindeki belgeler. Çıktı biçimleri arasında PDF, ODT/OpenDocument, RTF, HTML ve diğerleri bulunur.
+- **Grafik Raporları** – ata ağaçları ve yelpaze çizelgeleri gibi çizelgeler ve diyagramlar. Çıktı biçimleri arasında PDF, SVG, PNG ve diğerleri bulunur.
 - **Ağaçlar** – aile ağacı diyagramları.
-- **Kitaplar** – birkaç metin ve grafik raporunu tek bir belgede birleştiren çok bölümlü rapor kitapları.
-- **Web Sayfaları** – ağacınızdan tam bir HTML sayfa seti üreten statik web sitesi oluşturucuları.
+- **Kitaplar** – çeşitli metin ve grafik raporlarını tek bir belgede birleştiren çok bölümlü rapor kitapları.
+- **Web Sayfaları** – ağacınızdan eksiksiz bir HTML sayfaları kümesi oluşturan statik web sitesi oluşturucuları.
 
-Gösterilen raporlar, sunucuda hangi Gramps rapor eklentilerinin yüklü olduğuna bağlıdır.
+Gösterilen raporlar, sunucuya hangi Gramps rapor eklentilerinin yüklendiğine bağlıdır.
 
-## Bir raporu çalıştırma
+## Rapor çalıştırma
 
-Bir rapora tıklayarak seçenekler sayfasını açın, bu sayfa şunları gösterir:
+Seçenekler sayfasını açmak için bir rapora tıklayın. Bu sayfada aşağıdakiler gösterilir:
 
-- **Açıklama** – raporun içeriği
+- **Açıklama** – raporun içerdiği bilgiler
 - Eklentinin **Yazarı** ve **Sürümü**
-- **Seçenekler** – başlangıç kişisi, nesil sayısı, çıktı formatı, sayfa boyutu ve diğer parametreler gibi rapora özgü ayarlar
+- **Seçenekler** – başlangıç kişisi, nesil sayısı, çıktı biçimi, sayfa boyutu ve diğer parametreler gibi rapora özgü ayarlar
 
-Gerekli ayarları yapın, ardından **Oluştur** butonuna tıklayın. Rapor sunucuda oluşturulur ve ortaya çıkan dosya otomatik olarak tarayıcınıza indirilir.
+Seçenekleri gerektiği şekilde ayarlayın ve ardından **Oluştur** düğmesine tıklayın. Rapor sunucuda oluşturulur ve elde edilen dosya otomatik olarak tarayıcınıza indirilir.
 
-:::note
-Çoğu rapor varsayılan olarak **veritabanı ana kişisi** olarak ayarlanmıştır – Gramps veritabanında ayarlanmış ana kişi, tarayıcıdaki kişisel ana kişi ayarınızdan farklı olabilir. Rapor yanlış kişiyi kapsıyorsa, raporun ayarlarında kişi seçeneğini değiştirin.
+:::tip
+Çoğu rapor varsayılan olarak **veritabanı ana kişisini** kullanır. Bu kişi, Gramps veritabanında ayarlanan ana kişidir ve tarayıcıdaki kişisel ana kişi ayarınızdan farklı olabilir. Rapor yanlış kişiyi kapsıyorsa rapor ayarlarındaki kişi seçeneğini değiştirin.
 :::

@@ -1,63 +1,64 @@
 ---
-title: AI-keskustelun asetukset
+title: Tekoälychatin käyttöönotto
+description: Gramps Webin tekoälychat-avustajan käyttöönotto isännöidyn tai paikallisen suuren kielimallin avulla (OpenAI, Mistral, Ollama ja muut).
 ---
 
 :::note
-AI-keskustelu vaatii Gramps Web API -version 2.5.0 tai uudemman. Versiossa 3.6.0 esiteltiin työkalujen kutsumismahdollisuuksia älykkäämpiin vuorovaikutuksiin.
+Tekoälychat vaatii Gramps Web API:n version 2.5.0 tai uudemman. Versio 3.6.0 toi käyttöön työkalukutsut älykkäämpiä vuorovaikutuksia varten.
 :::
 
-Gramps Web API tukee kysymysten esittämistä sukututkimustietokannasta käyttäen suuria kielimalleja (LLM) työkalujen kutsumisen avulla.
+Gramps Web API tukee sukututkimustietokantaa koskevien kysymysten esittämistä suurten kielimallien (LLM) avulla työkalukutsuilla.
 
-## Kuinka se toimii
+## Miten se toimii
 
-AI-avustaja käyttää erikoistyökaluja kyselyjen tekemiseen sukututkimustiedoistasi suoraan. Nämä työkalut mahdollistavat avustajalle tietokannan hakemisen täysimääräisellä tekstihakuominaisuudella, ihmisten/tapahtumien/perheiden/paikkojen suodattamisen erityisten kriteerien mukaan, suhteiden laskemisen yksilöiden välillä ja täydellisten tietueiden hakemisen, mukaan lukien muistiinpanot. Avustaja vastaa sitten sen perusteella, mitä tietueita se on etsinyt, ja linkittää niihin vastauksessaan. Se vastaa vain puusta, ei yleisestä tiedosta: jos puu ei tallenna jotain, avustaja ilmoittaa siitä. Linkit olemattomiin tai käyttäjälle yksityisiin kohteisiin korvataan niiden tekstillä.
+Tekoälyavustaja käyttää erikoistuneita työkaluja sukututkimustietojesi kyselyyn suoraan. Näiden työkalujen avulla avustaja voi hakea tietokannasta kokotekstihaulla, suodattaa henkilöitä/tapahtumia/perheitä/paikkoja tiettyjen ehtojen perusteella, laskea henkilöiden välisiä suhteita ja noutaa täydellisiä tietueita, mukaan lukien muistiinpanot. Avustaja vastaa sitten löytämiensä tietueiden perusteella ja linkittää niihin vastauksessaan. Se vastaa vain puun tietojen perusteella, ei yleisen tietämyksen pohjalta: jos puussa ei ole jotakin tietoa, avustaja kertoo sen. Linkit kohteisiin, joita ei ole olemassa tai jotka ovat käyttäjälle yksityisiä, korvataan niiden tekstillä.
 
-AI-keskustelu ei tarvitse vektoriupotusta. Gramps Web API:n versiot ennen 3.24 käyttivät myös *semanttista hakua* (retrieval-augmented generation, RAG), joka vertasi kysymyksen merkitystä tietokannan kaikkien objektien laskettujen numeeristen vektoreiden indeksiin. Semanttinen haku poistettiin Gramps Web API:sta versiossa 3.25; asetuksia `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` ja `VECTOR_EMBEDDING_API_KEY` ei oteta huomioon, ja ne voidaan poistaa konfiguraatiostasi.
+Tekoälychat ei tarvitse vektoriesitysmallia. Gramps Web API:n versiot ennen versiota 3.24 käyttivät myös *semanttista hakua* (retrieval-augmented generation, RAG), joka vertasi kysymyksen merkitystä kaikkien tietokannan kohteiden perusteella laskettujen numeeristen vektorien hakemistoon. Semanttinen haku poistettiin Gramps Web API:n versiosta 3.25; asetukset `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` ja `VECTOR_EMBEDDING_API_KEY` ohitetaan, ja voit poistaa ne määrityksistäsi.
 
-Chat-päätepisteen mahdollistamiseksi Gramps Web API:ssa tarvitaan kaksi vaihetta:
+Chat-päätepisteen ottaminen käyttöön Gramps Web API:ssa edellyttää kahta vaihetta:
 
-1. Vaadittavien riippuvuuksien asentaminen,
-2. LLM-toimittajan määrittäminen.
+1. Tarvittavien riippuvuuksien asentaminen,
+2. LLM-palveluntarjoajan määrittäminen.
 
-Kaksi vaihetta kuvataan alla vuorotellen. Lopuksi omistajan tai ylläpitäjän on [määritettävä, mitkä käyttäjät voivat käyttää keskustelutoimintoa](../users/#configuring-who-can-use-ai-chat) Käyttäjien hallinta -asetuksissa.
+Nämä kaksi vaihetta kuvataan alla vuorollaan. Lopuksi omistajan tai ylläpitäjän on [määritettävä, ketkä käyttäjät voivat käyttää chat-ominaisuutta](../users/#configuring-who-can-use-ai-chat) käyttäjien hallinnan asetuksissa.
 
-## Vaadittavien riippuvuuksien asentaminen
+## Tarvittavien riippuvuuksien asentaminen
 
-Gramps Webin standardidocker-kuvat sisältävät jo kaikki AI-keskusteluun tarvittavat riippuvuudet esiasennettuna.
+Gramps Webin vakio-Docker-näköistiedostoihin on jo esiasennettu kaikki tekoälychatiin tarvittavat riippuvuudet.
 
-Kun asennat Gramps Web API:n `pip`-komennolla (tätä ei tarvita, kun käytät Docker-kuvia), tarvittavat riippuvuudet asennetaan komennolla
+Kun asennat Gramps Web API:n `pip`:n avulla (tämä ei ole tarpeen Docker-näköistiedostoja käytettäessä), tarvittavat riippuvuudet asennetaan komennolla
 
 ```bash
 pip install gramps_webapi[ai]
 ```
 
 
-## LLM-toimittajan määrittäminen
+## LLM-palveluntarjoajan määrittäminen
 
-Viestintä LLM:n kanssa käyttää Pydantic AI -kehystä, joka tukee OpenAI-yhteensopivia API:ita. Tämä mahdollistaa paikallisesti käyttöönotetun LLM:n käytön Ollaman kautta (katso [Ollama OpenAI -yhteensopivuus](https://ollama.com/blog/openai-compatibility)) tai isännöityjen API:iden, kuten OpenAI, Anthropic tai Hugging Face TGI (Text Generation Inference), kautta. LLM määritetään konfiguraatioparametrien `LLM_MODEL` ja `LLM_BASE_URL` avulla.
+Viestintä LLM:n kanssa käyttää Pydantic AI -kehystä, joka tukee OpenAI-yhteensopivia ohjelmointirajapintoja. Näin voit käyttää paikallisesti käyttöönotettua LLM:ää Ollaman avulla (katso [Ollaman OpenAI-yhteensopivuus](https://ollama.com/blog/openai-compatibility)) tai isännöityjä ohjelmointirajapintoja, kuten OpenAI, Anthropic tai Hugging Face TGI (Text Generation Inference). LLM määritetään määritysparametrien `LLM_MODEL` ja `LLM_BASE_URL` avulla.
 
-OpenAI-yhteensopivien API:iden lisäksi Pydantic AI:n toimittajakohtaisia mallien etuliitteitä voidaan käyttää OpenAI:lle, Anthropicille, Googlelle, Mistralille, Groqille, AWS Bedrockille ja Ollamalle. Muut toimittajat, kuten Cohere, Hugging Face ja xAI, eivät ole asennettu; Hugging Face Inference Providers -palveluja voidaan silti käyttää niiden OpenAI-yhteensopivalla päätepisteellä (`LLM_BASE_URL` asetettuna `https://router.huggingface.co/v1`).
+OpenAI-yhteensopivien ohjelmointirajapintojen lisäksi voit käyttää Pydantic AI:n palveluntarjoajakohtaisia mallietuliitteitä OpenAI:lle, Anthropicille, Googlelle, Mistralille, Groqille, AWS Bedrockille ja Ollamalle. Muita palveluntarjoajia, kuten Coherea, Hugging Facea ja xAI:ta, ei ole asennettu; Hugging Face Inference Providers -palvelua voi silti käyttää sen OpenAI-yhteensopivan päätepisteen kautta (`LLM_BASE_URL` asetettuna arvoon `https://router.huggingface.co/v1`).
 
-Jos mallipalvelimesi ei rajoita vastauksen pituutta, aseta `LLM_MAX_OUTPUT_TOKENS` mallin mahdollisten tokenien maksimimääräksi per vastaus (katso [Konfiguraatio](../configuration/)).
+Jos mallipalvelimesi ei rajoita vastauksen pituutta, aseta `LLM_MAX_OUTPUT_TOKENS` niiden tunnisteiden enimmäismääräksi, jotka malli voi tuottaa vastausta kohden (katso [Määritykset](../configuration/)).
 
 
 ### Isännöidyn LLM:n käyttäminen OpenAI API:n kautta
 
-Kun käytät OpenAI API:a, `LLM_BASE_URL` voidaan jättää määrittämättä, kun taas `LLM_MODEL` on asetettava yhdeksi OpenAI-malleista, esim. `gpt-4o-mini`. LLM käyttää työkalujen kutsumista kysymyksiin vastaamiseen: se kysyy tietokannasta suoraan erikoistyökalujen avulla ja vastaa sen perusteella, mitä tietueita se löytää. Se ei vaadi syvällistä sukututkimus- tai historiallista tietoa. Siksi voit kokeilla, onko pieni/halpa malli riittävä.
+Kun käytät OpenAI API:a, `LLM_BASE_URL` voidaan jättää määrittämättä, mutta `LLM_MODEL` on asetettava johonkin OpenAI-malleista, esimerkiksi `gpt-4o-mini`. LLM käyttää työkalukutsuja kysymyksiin vastaamiseen: se tekee kyselyitä tietokantaan suoraan erikoistuneiden työkalujen avulla ja vastaa löytämiensä tietueiden perusteella. Se ei tarvitse syvällistä sukututkimuksen tai historian tuntemusta. Siksi voit kokeilla, riittääkö pieni ja edullinen malli.
 
-Sinun on myös rekisteröidyttävä tilille, saatava API-avain ja tallennettava se `OPENAI_API_KEY` ympäristömuuttujaan.
+Sinun on myös luotava tili, hankittava API-avain ja tallennettava se ympäristömuuttujaan `OPENAI_API_KEY`.
 
 :::note
-`LLM_MODEL` on konfiguraatioparametri; jos haluat asettaa sen ympäristömuuttujan kautta, käytä `GRAMPSWEB_LLM_MODEL` (katso [Konfiguraatio](../configuration/)). `OPENAI_API_KEY` ei ole konfiguraatioparametri, vaan ympäristömuuttuja, jota Pydantic AI -kirjasto käyttää suoraan, joten sitä ei tule etuliittää.
+`LLM_MODEL` on määritysparametri; jos haluat määrittää sen ympäristömuuttujan avulla, käytä muuttujaa `GRAMPSWEB_LLM_MODEL` (katso [Määritykset](../configuration/)). `OPENAI_API_KEY` ei ole määritysparametri vaan Pydantic AI -kirjaston suoraan käyttämä ympäristömuuttuja, joten siihen ei pidä lisätä etuliitettä.
 :::
 
 ### Mistral AI:n käyttäminen
 
-Jos haluat käyttää Mistral AI:n isännöityjä malleja, etuliitä mallin nimi `mistral:`-etuliitteellä, kun asetat `LLM_MODEL`.
+Käyttääksesi Mistral AI:n isännöityjä malleja lisää mallin nimen eteen `mistral:` määrittäessäsi `LLM_MODEL`-arvon.
 
-Sinun on rekisteröidyttävä Mistral AI -tilille, saatava API-avain ja tallennettava se `MISTRAL_API_KEY` ympäristömuuttujaan. `LLM_BASE_URL`-asetusta ei tarvitse määrittää, koska Pydantic AI käyttää automaattisesti oikeaa Mistral API -päätepistettä.
+Sinun on luotava Mistral AI -tili, hankittava API-avain ja tallennettava se ympäristömuuttujaan `MISTRAL_API_KEY`. `LLM_BASE_URL`-arvoa ei tarvitse määrittää, koska Pydantic AI käyttää automaattisesti oikeaa Mistral API -päätepistettä.
 
-Esimerkkikonfiguraatio käytettäessä docker composea ympäristömuuttujien kanssa:
+Esimerkki määrityksistä, kun käytät Docker Composea ympäristömuuttujien kanssa:
 ```yaml
 environment:
   GRAMPSWEB_LLM_MODEL: mistral:mistral-large-latest
@@ -65,22 +66,22 @@ environment:
 ```
 
 
-### Paikallisen LLM:n käyttäminen Ollaman kautta
+### Paikallisen LLM:n käyttäminen Ollaman avulla
 
-[Ollama](https://ollama.com/) on kätevä tapa ajaa LLM:iä paikallisesti. Tarkista Ollama-dokumentaatio yksityiskohtia varten. Huomaa, että LLM:t vaativat merkittäviä laskentatehoja, ja kaikki paitsi pienimmät mallit ovat todennäköisesti liian hitaita ilman GPU-tukea. Koska avustaja luottaa työkalujen kutsumiseen, valitse malli, joka tukee työkaluja, kuten [`qwen2.5`](https://ollama.com/library/qwen2.5). Aloita pienellä variantilla, kuten `qwen2.5:7b`, ja kokeile suurempaa, jos vastaukset eivät ole riittävän hyviä. Jaa kokemuksesi yhteisön kanssa!
+[Ollama](https://ollama.com/) on kätevä tapa käyttää LLM:iä paikallisesti. Katso lisätietoja Ollaman dokumentaatiosta. Huomaa, että LLM:t vaativat huomattavasti laskentaresursseja ja kaikki paitsi pienimmät mallit ovat todennäköisesti liian hitaita ilman grafiikkasuorittimen tukea. Koska avustaja käyttää työkalukutsuja, valitse työkaluja tukeva malli, kuten [`qwen2.5`](https://ollama.com/library/qwen2.5). Aloita pienellä versiolla, kuten `qwen2.5:7b`, ja kokeile suurempaa mallia, jos vastaukset eivät ole riittävän hyviä. Jaa kokemuksesi yhteisön kanssa!
 
-Kun otat Gramps Webin käyttöön Docker Composen avulla, voit lisätä Ollama-palvelun ja ohjata Gramps Webin siihen:
+Kun otat Gramps Webin käyttöön Docker Composen avulla, voit lisätä Ollama-palvelun ja ohjata Gramps Webin käyttämään sitä:
 
 ```yaml
 services:
   grampsweb: &grampsweb
-    # ... olemassa oleva konfiguraatio ...
+    # ... existing config ...
     environment:
       GRAMPSWEB_LLM_MODEL: ollama:qwen2.5:7b
       GRAMPSWEB_LLM_BASE_URL: http://ollama:11434/v1/
 
   grampsweb_celery: &grampsweb_celery
-    # ... olemassa oleva konfiguraatio ...
+    # ... existing config ...
     environment:
       GRAMPSWEB_LLM_MODEL: ollama:qwen2.5:7b
       GRAMPSWEB_LLM_BASE_URL: http://ollama:11434/v1/
@@ -97,37 +98,37 @@ volumes:
   ollama_data:
 ```
 
-Kun palvelut on käynnistetty, tuo malli Ollamaan:
+Kun olet käynnistänyt palvelut, lataa malli Ollamaan:
 
 ```bash
 docker compose exec ollama ollama pull qwen2.5:7b
 ```
 
-Muutama asia, joista on syytä huomioida:
+Huomioi seuraavat seikat:
 
-- Aseta `LLM_MODEL` Ollama-mallin nimeksi, mukaan lukien sen tagi (osa kaksoispisteen jälkeen, esim. `7b`), etuliitteellä `ollama:`. Etuliite saa Pydantic AIn käyttämään sen Ollama-spesifisiä asetuksia mallille, mikä on suositeltu asetus.
-- `LLM_BASE_URL` on päätyttävä `/v1/`, esim. `http://ollama:11434/v1/`.
-- `ollama:`-etuliitteellä ei tarvita `OPENAI_API_KEY`- eikä `OLLAMA_BASE_URL`-ympäristömuuttujaa. Jos `LLM_BASE_URL` ei ole asetettu, Gramps Web palautuu `OLLAMA_BASE_URL`:iin.
-- Vaihtoehtoisesti voit jättää etuliitteen pois (esim. `LLM_MODEL: qwen2.5:7b`) ja käyttää Ollamaa sen yleisen OpenAI-yhteensopivan API:n kautta. Tässä tapauksessa sinun on myös asetettava `OPENAI_API_KEY` ympäristömuuttujaan arvo `ollama` (mikä tahansa ei-tyhjää arvoa toimii).
+- Aseta `LLM_MODEL` Ollama-mallin nimeksi ja sisällytä siihen tunniste (kaksoispisteen jälkeinen osa, esimerkiksi `7b); lisää alkuun `ollama:`. Etuliitteen ansiosta Pydantic AI käyttää mallin Ollama-kohtaisia asetuksia, mikä on suositeltu määritys.
+- `LLM_BASE_URL`-arvon on päätyttävä merkkijonoon `/v1/`, esimerkiksi `http://ollama:11434/v1/`.
+- Kun käytät `ollama:`-etuliitettä, et tarvitse ympäristömuuttujia `OPENAI_API_KEY` tai `OLLAMA_BASE_URL`. Jos `LLM_BASE_URL`-arvoa ei ole määritetty, Gramps Web käyttää `OLLAMA_BASE_URL`-arvoa varavaihtoehtona.
+- Vaihtoehtoisesti voit jättää etuliitteen pois (esimerkiksi `LLM_MODEL: qwen2.5:7b`) ja käyttää Ollamaa sen yleisen OpenAI-yhteensopivan ohjelmointirajapinnan kautta. Tässä tapauksessa sinun on myös asetettava ympäristömuuttujan `OPENAI_API_KEY` arvoksi `ollama` (mikä tahansa muu kuin tyhjä arvo toimii).
 
-Jos kohtaat ongelmia Ollaman kanssa, voit ottaa käyttöön virheenkorjauslokit asettamalla ympäristömuuttujan `OLLAMA_DEBUG=1` Ollama-palvelun ympäristöön.
+Ollaman ongelmien vianmääritystä varten voit ottaa virheenkorjauslokituksen käyttöön asettamalla ympäristömuuttujan `OLLAMA_DEBUG=1` Ollama-palvelun ympäristöön.
 
 :::note
-Jos käytät Ollamaa Gramps Web AI -keskustelussa, tue yhteisöä täydentämällä tätä dokumentaatiota puuttuvilla tiedoilla.
+Jos käytät Ollamaa Gramps Webin tekoälychatissa, tue yhteisöä täydentämällä tätä dokumentaatiota puuttuvilla tiedoilla.
 :::
 
-### Muiden toimittajien käyttäminen
+### Muiden palveluntarjoajien käyttäminen
 
-Älä epäröi lähettää dokumentaatiota muista toimittajista ja jakaa kokemuksiasi yhteisön kanssa!
+Voit vapaasti lähettää muiden palveluntarjoajien dokumentaatiota ja jakaa kokemuksesi yhteisön kanssa!
 
 ## Valinnaiset ominaisuudet
 
-### Kuvien käyttö kysymyksissä
+### Kuvat kysymyksissä
 
-Jos mallisi hyväksyy kuvia, aseta `LLM_VISION` arvoon `True`, jotta käyttäjät voivat liittää kuvia kysymyksiinsä, esimerkiksi tietueiden skannauksia (Gramps Web API 3.26+). Kuvia pienennetään enintään 1568 pikseliin pitkällä sivulla ennen kuin ne lähetetään mallille. Tarkista, että malli todella tukee kuvasyötteitä: monet pienet paikalliset mallit eivät tue tätä, ja toimittaja hylkää kysymykset, joissa on kuvia.
+Jos mallisi hyväksyy kuvia, aseta `LLM_VISION` arvoksi `True`, jotta käyttäjät voivat liittää kysymyksiinsä kuvia, esimerkiksi tietueiden skannauksia (Gramps Web API 3.26+). Kuvat pienennetään enintään 1568 pikselin kokoisiksi pitkältä sivultaan ennen niiden lähettämistä mallille. Varmista, että malli todella tukee kuvatuloa: monet pienet paikalliset mallit eivät tue sitä, jolloin palveluntarjoaja hylkää kuvia sisältävät kysymykset.
 
-### Anna avustajan ehdottaa muutoksia
+### Avustajan salliminen ehdottaa muutoksia
 
-Kun `LLM_ALLOW_WRITE_PROPOSALS` on asetettu arvoon `True` (Gramps Web API 3.26+), avustaja voi [ehdottaa muutoksia puuhun](../../user-guide/chat/#letting-the-assistant-change-your-tree), jotka käyttäjät hyväksyvät tarkastelun jälkeen. Avustaja ei koskaan kirjoita tietokantaan. Ehdotuksia tarjotaan vain käyttäjille, joilla on oikeus lisätä, muokata ja poistaa kohteita, eli toimittajille ja sitä korkeammille, ja jotka saavat käyttää keskustelua.
+Kun `LLM_ALLOW_WRITE_PROPOSALS` on asetettu arvoon `True` (Gramps Web API 3.26+), avustaja voi [ehdottaa muutoksia puuhun](../../user-guide/chat/#letting-the-assistant-change-your-tree), jotka käyttäjät ottavat käyttöön tarkistettuaan ne. Avustaja itse ei koskaan kirjoita tietokantaan. Ehdotuksia tarjotaan vain käyttäjille, joilla on oikeus lisätä, muokata ja poistaa kohteita, eli muokkaajille ja sitä korkeamman tason käyttäjille, ja joilla on oikeus käyttää chattia.
 
-Oikeiden ehdotusten kirjoittaminen on mallille vaikeampaa kuin kysymyksiin vastaaminen, joten testaa se mallisi kanssa ennen kuin otat sen käyttöön käyttäjillesi. Lisätyökalut tekevät myös jokaisesta pyynnöstä mallille hieman suuremman.
+Oikeiden ehdotusten kirjoittaminen on mallille vaikeampaa kuin kysymyksiin vastaaminen, joten testaa ominaisuutta mallillasi ennen kuin otat sen käyttöön käyttäjille. Lisätyökalut tekevät myös jokaisesta mallille lähetettävästä pyynnöstä hieman suuremman.

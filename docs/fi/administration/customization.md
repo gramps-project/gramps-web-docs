@@ -1,52 +1,53 @@
 ---
 title: Mukauta puuta
+description: Kuinka puun omistajat muuttavat Gramps Web -puun nimeä, värejä, sovelluksen otsikkoa ja kotisivua kaikille käyttäjille.
 ---
 
-Puun omistajat ja ylläpitäjät voivat mukauttaa puun nimeä ja ulkoasua sekä sen etusivua kaikille käyttäjille. Nämä asetukset löytyvät **Puun asetukset** ja **Mukautus** -osioista [Hallinta-asetuksissa](../settings/).
+Puun omistajat ja ylläpitäjät voivat mukauttaa puun nimeä ja ulkoasua sekä sen kotisivua kaikille käyttäjille. Nämä asetukset löytyvät [hallinta-asetusten](../settings/) osioista **Puun asetukset** ja **Mukauttaminen**.
 
-## Sukupuu nimi
+## Sukupuun nimi
 
 :::note
-Puun nimeäminen uudelleen toimii vain [monipuun asetuksessa](../../install_setup/multi-tree/) tai kun `TREE_ID` on nimenomaan asetettu [palvelimen kokoonpanossa](../../install_setup/configuration/). Oletusarvoisessa yksittäisessä puuasennuksessa ilman asetettua `TREE_ID`:tä tämä aiheuttaa virheen.
+Puun uudelleennimeäminen toimii vain [monipuuympäristössä](../../install_setup/multi-tree/) tai kun `TREE_ID` on määritetty erikseen [palvelimen määrityksissä](../../install_setup/configuration/). Oletusarvoisessa yhden puun asennuksessa, jossa `TREE_ID`-asetusta ei ole määritetty, tämä aiheuttaa virheen.
 :::
 
-Tämä mahdollistaa taustalla olevan Gramps-sukupuutu tietokannan nimen muuttamisen. Syötä uusi nimi ja napsauta **Nimeä uudelleen** ottaaksesi muutoksen käyttöön.
+Tämän avulla voit muuttaa taustalla olevan Gramps-sukutietokantapuun nimeä. Anna uusi nimi ja ota se käyttöön napsauttamalla **Nimeä uudelleen**.
 
 :::tip
-Jos haluat vain muuttaa sovelluspalkissa näkyvää nimeä ilman tietokannan nimeämistä uudelleen, käytä sen sijaan [Sovelluksen otsikko](#app-title) -asetusta.
+Jos haluat muuttaa vain sovelluspalkissa näkyvää nimeä nimeämättä tietokantaa uudelleen, käytä sen sijaan [Sovelluksen otsikko](#app-title) -asetusta.
 :::
 
 ## Tutkijan tiedot
 
-Aseta pääasiallisen tutkijan nimi, osoite ja yhteystiedot. Nämä tiedot sisältyvät vientiin (esim. GEDCOM-tiedostot).
+Aseta ensisijaisen tutkijan nimi, osoite ja yhteystiedot. Nämä tiedot upotetaan vientitiedostoihin (esim. GEDCOM-tiedostoihin).
 
 ## Teeman värit
 
-Aseta mukautettu **pääväri** ja **korostusväri** Gramps Web -käyttöliittymälle. Nämä värit sovelletaan kaikille tämän puun käyttäjille ja ne astuvat voimaan heti tallennuksen jälkeen.
+Aseta Gramps Web -käyttöliittymälle mukautettu **ensisijainen väri** ja **korostusväri**. Nämä värit otetaan käyttöön kaikille tämän puun käyttäjille heti tallentamisen jälkeen.
 
-Käytä värivalitsimia valitaksesi värit, ja napsauta sitten **Tallenna**. Napsauta **Palauta** palauttaaksesi oletusasetukset.
+Valitse värit värivalitsimilla ja napsauta sitten **Tallenna**. Palauta oletusarvot napsauttamalla **Palauta**.
 
 ## Sovelluksen otsikko
 
-Aseta mukautettu otsikko sovellukselle. Jos asetettu, tämä ohittaa sukupuun nimen selaimen otsikkopalkissa ja yläosassa.
+Aseta sovellukselle mukautettu otsikko. Jos otsikko on asetettu, se ohittaa sukupuun nimen selaimen otsikkorivillä ja sovelluksen yläpalkissa.
 
-Syötä otsikko ja napsauta **Tallenna**. Jätä tyhjäksi käyttääksesi oletusta (sukupuun nimi).
+Anna otsikko ja napsauta **Tallenna**. Jätä kenttä tyhjäksi, jos haluat käyttää oletusarvoa (sukupuun nimeä).
 
-## Etusivun huomautus
+## Kotisivun huomautus
 
-Valitse Gramps **Huomautus** -objekti, joka näytetään ohjauspaneelin etusivulla. Huomautuksen sisältö näkyy pääohjauspaneelin sarakkeiden alla ja on näkyvissä kaikille käyttäjille, joilla on pääsy puuhun.
+Valitse Grampsin **Huomautus**-objekti näytettäväksi hallintapaneelin kotisivulla. Huomautuksen sisältö näytetään hallintapaneelin pääsarakkeiden alapuolella, ja se näkyy kaikille käyttäjille, joilla on käyttöoikeus puuhun.
 
-Käytä objektivalitsinta etsiäksesi ja valitaksesi huomautuksen, ja tallenna sitten. Napsauta **Poista** tyhjentääksesi nykyinen etusivun huomautus.
+Etsi ja valitse huomautus objektivalitsimella ja tallenna sitten. Tyhjennä nykyinen kotisivun huomautus napsauttamalla **Poista**.
 
-## Etusivun kuva
+## Kotisivun kuva
 
-Valitse Gramps **Media** -objekti, joka näytetään kuvana ohjauspaneelin etusivulla. Kun se yhdistetään etusivun huomautukseen, kuva näkyy huomautustekstin vieressä. Ilman huomautusta näytetään vain kuva.
+Valitse Grampsin **Media**-objekti näytettäväksi kuvana hallintapaneelin kotisivulla. Kun kuvaan yhdistetään kotisivun huomautus, kuva näkyy huomautustekstin vieressä. Ilman huomautusta näytetään vain kuva.
 
-Käytä objektivalitsinta etsiäksesi ja valitaksesi mediaobjektin, ja tallenna sitten. Napsauta **Poista** tyhjentääksesi nykyinen etusivun kuva.
+Etsi ja valitse mediaobjekti objektivalitsimella ja tallenna sitten. Tyhjennä nykyinen kotisivun kuva napsauttamalla **Poista**.
 
-## Vienti/tuonti asetukset
+## Vienti-/tuontiasetukset
 
-Puun tason asetukset (sovelluksen otsikko, teeman värit, etusivun huomautus/kuva jne.) voidaan viedä JSON-tiedostona varmuuskopiota varten tai kopioitavaksi toiseen Gramps Web -instanssiin.
+Puutason asetukset (sovelluksen otsikko, teeman värit, kotisivun huomautus/kuva jne.) voidaan viedä JSON-tiedostona varmuuskopiointia varten tai kopioitaviksi toiseen Gramps Web -esiintymään.
 
-- Napsauta **Vie asetukset** ladataksesi nykyiset asetukset JSON-tiedostona.
-- Napsauta **Tuo puun asetukset** ladataksesi aiemmin viedyn JSON-tiedoston ja ottaaksesi asetukset käyttöön.
+- Lataa nykyiset asetukset JSON-tiedostona napsauttamalla **Vie asetukset**.
+- Lataa aiemmin viety JSON-tiedosto ja ota asetukset käyttöön napsauttamalla **Tuo puun asetukset**.

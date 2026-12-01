@@ -1,25 +1,26 @@
 ---
-title: Yer İmleri
+title: Yer İşaretleri
+description: Gramps Web'de kişilere, ailelere, yerlere ve diğer nesnelere hızlı erişim için nasıl yer işareti eklenir.
 ---
 
-Yer imleri, sıkça ziyaret edilen nesnelere (kişiler, aileler, yerler, kaynaklar vb.) hızlı erişim için bağlantılar kaydetmenizi sağlar.
+Yer işaretleri, sık ziyaret edilen nesnelere (kişiler, aileler, yerler, kaynaklar vb.) hızlı erişim için bağlantıları kaydetmenizi sağlar.
 
-## Yer imleri ekleme ve kaldırma
+## Yer işareti ekleme ve kaldırma
 
-Her nesne detay sayfasında üst araç çubuğunda bir yer imi simgesi (yer imi konturu) bulunur. Nesneyi yer imine eklemek için üzerine tıklayın – simge dolu bir yer imi haline gelir. Yer imini kaldırmak için tekrar tıklayın.
+Her nesne ayrıntıları sayfasının üst araç çubuğunda bir yer işareti simgesi (yer işareti ana hattı) bulunur. Nesneye yer işareti eklemek için simgeye tıklayın; simge dolu bir yer işaretine dönüşür. Yer işaretini kaldırmak için simgeye tekrar tıklayın.
 
-## Yer imlerini görüntüleme
+## Yer işaretlerini görüntüleme
 
-**Yer İmleri** sayfası yan çubuktan erişilebilir ve tüm yer imlediğiniz nesneleri listeler. Herhangi bir girişe tıklayarak o nesnenin detay sayfasına gidebilirsiniz.
+**Yer İşaretleri** sayfasına kenar çubuğundan erişilebilir ve bu sayfada yer işareti eklediğiniz tüm nesneler listelenir. O nesnenin ayrıntıları sayfasına gitmek için herhangi bir girdiye tıklayın.
 
-## Kullanım senaryoları
+## Kullanım alanları
 
-Tipik bir kullanım senaryosu, şu anda araştırdığınız kişi veya aileyi yer imine eklemektir, böylece arama yapmadan hızlıca onlara dönebilirsiniz. Ayrıca sıkça başvurduğunuz önemli kaynakları veya yerleri de yer imine ekleyebilirsiniz.
+Yaygın bir kullanım alanı, araştırmakta olduğunuz kişiye veya aileye yer işareti eklemektir; böylece arama yapmadan hızlıca tekrar erişebilirsiniz. Sık başvurduğunuz önemli kaynaklara veya yerlere de yer işareti ekleyebilirsiniz.
 
 ## Depolama
 
-Yer imleri, tarayıcının yerel depolamasında, mevcut ağaçla sınırlı olarak saklanır. Kullandığınız cihaza ve tarayıcıya özgüdür ve cihazlar arasında senkronize edilmez veya diğer kullanıcılarla paylaşılmaz.
+Yer işaretleri, geçerli aile ağacına göre kapsamlandırılmış şekilde tarayıcının yerel depolama alanında saklanır. Kullandığınız cihaza ve tarayıcıya özeldir; cihazlar arasında eşitlenmez veya diğer kullanıcılarla paylaşılmaz.
 
 :::note
-Gramps Web yer imleri, Gramps Masaüstü'ndeki yer imlerinden bağımsızdır. Gramps veritabanında saklanmazlar ve Gramps Masaüstü'nde görünmezler, ve tam tersi de geçerlidir.
+Gramps Web yer işaretleri, Gramps Desktop'taki yer işaretlerinden bağımsızdır. Gramps veritabanında saklanmaz ve Gramps Desktop'ta görünmez; bunun tersi de geçerlidir.
 :::

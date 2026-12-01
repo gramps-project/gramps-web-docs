@@ -1,83 +1,84 @@
 ---
-title: Arbejde med DNA-matcher
+title: Arbejde med DNA-match
+description: Sådan indtaster, viser og redigerer du autosomale DNA-matchdata i Gramps Web, og hvordan du kontrollerer relationsestimater i forhold til dit slægtstræ.
 ---
 
-DNA-matcher er segmenter af DNA, der er ens mellem to individer, identificeret ved tilstedeværelsen af markører, såkaldte SNP'er (akronymet for single nucleotide polymorphisms, udtales "snips").
+DNA-match er DNA-segmenter, der stemmer overens mellem to personer, identificeret ved tilstedeværelsen af markører, såkaldte SNP'er (forkortelsen for single nucleotide polymorphisms, udtalt &ldquo;snips&rdquo;).
 
-For at få adgang til disse data skal du have adgang til en DNA-test, der er uploadet til en matchende database, som gør det muligt at se DNA-segmentmatchdata (f.eks. MyHeritage, Gedmatch, FamilytreeDNA). Gramps Web udfører ikke selve matchningen, da det kun har adgang til de data, du uploader.
+For at få disse data skal du have adgang til en DNA-test, der er uploadet til en matchdatabase, som gør det muligt at se data om DNA-segmentmatch (f.eks. MyHeritage, Gedmatch, FamilytreeDNA). Gramps Web udfører ikke selv matchningen, da programmet kun har adgang til de data, du uploader.
 
 ## Indtastning af DNA-matchdata
 
-For at indtaste DNA-matchdata skal du have [redigeringsrettigheder](../../install_setup/users/), da dataene gemmes som en note i Gramps-databasen. DNA-visningen, der er tilgængelig fra hovedmenuen, giver en praktisk måde at indtaste disse data i det rigtige format.
+For at indtaste DNA-matchdata skal du have [redigeringstilladelser](../../install_setup/users/), da dataene gemmes som en note i Gramps-databasen. DNA-visningen, som er tilgængelig fra hovedmenuen, giver en praktisk måde at indtaste disse data i det korrekte format.
 
-For at indtaste et nyt match skal du klikke på + knappen i nederste højre hjørne. I den dialog, der åbner, skal du vælge de to individer. Bemærk, at "Første person" og "Anden person" behandles forskelligt: matchen gemmes som en association fra den første til den anden person. Kun den første person vil være vælgbar for DNA-matchvisningen og kromosombrowseren. Typisk er den første person den, hvis DNA-test du har adgang til, og den anden person er en mere fjern slægtning.
+Hvis du vil indtaste et nyt match, skal du klikke på knappen + nederst til højre. I den dialogboks, der åbnes, skal du vælge de to personer. Bemærk, at &ldquo;First person&rdquo; og &ldquo;Second person&rdquo; behandles forskelligt: Matchet gemmes som en tilknytning fra den første til den anden person. Kun den første person kan vælges i DNA-matchvisningen og kromosombrowseren. Den første person er typisk den, hvis DNA-test du har adgang til, og den anden person er en fjernere slægtning.
 
-Hvis den anden person ikke er i databasen, skal du først oprette den ved at bruge "Opret person" knappen i det øverste højre hjørne af brugergrænsefladen. Når du har oprettet personen, kan du vende tilbage til DNA-matchvisningen og vælge den nyoprettede person.
+Hvis den anden person ikke findes i databasen, skal du først oprette personen ved hjælp af knappen &ldquo;Create person&rdquo; øverst til højre i brugergrænsefladen. Når du har oprettet personen, kan du vende tilbage til DNA-matchvisningen og vælge den nyoprettede person.
 
-Næste skridt er at indsætte de rå data i tekstfeltet. Dataene skal være en komma- eller tabulatorsepareret tabel over matcher, der typisk indeholder kromosomnummeret, start- og slutpositionen for matchen, antallet af SNP'er i matchen og længden af matchen i enheder af centimorganer (cM). Du kan også trække og slippe en fil med matchdata ind i tekstfeltet.
+Indsæt derefter rådataene i tekstfeltet. Dataene skal være en kommasepareret eller tabulatorsepareret tabel med match, som typisk indeholder kromosomnummeret, matchens start- og slutposition, antallet af SNP'er i matchet og matchens længde i centimorganer (cM). Du kan også trække og slippe en fil med matchdata ind i tekstfeltet.
 
 Et minimalt eksempel på en sådan tabel er:
 
 ```csv
-Kromosom,Start placering,Slut placering,Centimorganer,SNP'er
+Chromosome,Start Location,End Location,Centimorgans,SNPs
 6,6358001,18115715,19.6,7424
 7,150135758,154205894,10.9,2816
 ```
 
-Hvis formatet er gyldigt, vises en forhåndsvisning under tekstfeltet som en tabel.
+Hvis formatet er gyldigt, vises en forhåndsvisning neden under tekstfeltet som en tabel. 
 
-Til sidst skal du klikke på "Gem" knappen for at gemme matchen i databasen.
+Klik til sidst på knappen &ldquo;Save&rdquo; for at gemme matchet i databasen.
 
 ## Visning af DNA-matchdata
 
-DNA-matchvisningen har en dropdown, der gør det muligt at vælge hver person i databasen, der har en tilknyttet DNA-match. Når en person er valgt, listes deres matcher i en tabel: navnet på matchen, deres forhold til den valgte person, den samlede længde af delt DNA i centimorganer (cM), antallet af delte segmenter og længden af det største af disse segmenter.
+DNA-matchvisningen har en rullemenu, hvor du kan vælge hver person i databasen, der har et tilknyttet DNA-match. Når en person er valgt, vises vedkommendes match i en tabel: matchpersonens navn, vedkommendes relation til den valgte person, den samlede længde af delt DNA i centimorganer (cM), antallet af delte segmenter og længden af det største af disse segmenter.
 
-For matcher, der allerede er placeret i træet, viser forholds kolonnen det forhold, der er registreret i træet (automatisk bestemt fra Gramps-databasen). For matcher, der ikke er relateret til den valgte person i træet, viser det forholdet estimeret ud fra det delte DNA, markeret med "≈".
+For match, der allerede er placeret i slægtstræet, viser relationskolonnen den relation, der er registreret i slægtstræet (automatisk bestemt ud fra Gramps-databasen). For match, der ikke er relateret til den valgte person i slægtstræet, vises den relation, der er estimeret ud fra det delte DNA, markeret med "≈".
 
-Klik på en match for at åbne dens side, med et resumé af det delte DNA, [forholdsestimatet](#relationship-estimate), et diagram over forholdet i træet og listen over segmenter. Hvert segment viser, om det er på den paternale eller maternelle side. Siden kan enten indtastes manuelt (ved at angive et `P` for paternal eller `M` for maternal i en kolonne navngivet `Side` i de rå data) eller bestemmes automatisk fra den seneste fælles forfader. Download-knappen ved siden af segmenterne gemmer dem som en CSV-fil i det format, som matchdialogen accepterer.
+Hvis du klikker på et match, åbnes dets side med en oversigt over det delte DNA, [relationsestimatet](#relationship-estimate), et diagram over relationen i slægtstræet og listen over segmenter. Hvert segment viser, om det er på den fædrene eller mødrene side. Siden kan enten indtastes manuelt (ved at angive et `P` for fædrene eller `M` for mødrene i en kolonne med navnet `Side` i rådataene) eller bestemmes automatisk ud fra den seneste fælles ane. Downloadknappen ved siden af segmenterne gemmer dem som en CSV-fil i det format, som matchdialogboksen accepterer.
 
-## Forholdsestimat
+## Relationsestimat
 
-Delt DNA er ikke bevis på et specifikt forhold: mængden af DNA, to slægtninge deler, varierer meget, og forskellige forhold overlapper. Gramps Web viser derfor et udvalg af mulige forhold med deres sandsynligheder, beregnet ud fra antallet og længderne af de delte segmenter (kræver Gramps Web API 3.26 eller nyere).
+Delt DNA er ikke et bevis på en bestemt relation: Mængden af DNA, som to slægtninge deler, varierer meget, og forskellige relationer overlapper hinanden. Gramps Web viser derfor et interval af mulige relationer med deres sandsynligheder, beregnet ud fra antallet af delte segmenter og deres længder (kræver Gramps Web API 3.26 eller nyere).
 
-Forhold er grupperet efter deres *grad*:
+Relationer grupperes efter deres *grad*:
 
-- **Forælder eller barn** og **Fuld søskende** vises for sig.
-- **Slægtning af grad 2** inkluderer halvsøskende, bedsteforældre og børnebørn samt tanter, onkler, niecer og nevøer.
-- **Slægtning af grad 3** inkluderer første fætre, oldeforældre, grandtanter og grandonkler samt halvtanter og halvonkler.
-- Hver yderligere grad er cirka en generation længere væk, f.eks. første fætre en gang fjernet er grad 4, og anden fætre er grad 5. Grad 9 og derover grupperes som "9+".
+- **Forælder eller barn** og **Helsøskende** vises separat.
+- **Slægtning af grad 2** omfatter halvsøskende, bedsteforældre og børnebørn samt tanter, onkler, niecer og nevøer.
+- **Slægtning af grad 3** omfatter fætre og kusiner, oldeforældre, grandtanter og grandonkler samt halv-tanter og halv-onkler.
+- Hver yderligere grad svarer til cirka én ekstra generation imellem personerne, f.eks. er fætre og kusiner én gang forskudt grad 4, og næstsøskendebørn er grad 5. Grad 9 og derover grupperes som "9+".
 
-Forhold med samme grad deler i gennemsnit omtrent den samme mængde DNA, så DNA alene kan ikke skelne dem. Brug alderen på personerne til at beslutte mellem dem – en 30-årig slægtning af grad 2 til en 60-årig er mere sandsynligvis en niece end en bedsteforælder.
+Relationer med samme grad deler i gennemsnit omtrent samme mængde DNA, så DNA alene kan ikke skelne mellem dem. Brug personernes alder til at afgøre forskellen – en 30-årig slægtning af grad 2 til en 60-årig er mere sandsynligt en niece eller nevø end en bedsteforælder.
 
-Estimatet er mest pålideligt for nære slægtninge. For fjerne forhold deler matcher kun få segmenter, og sandsynlighederne spreder sig over flere grader.
+Estimaterne er mest pålidelige for nære slægtninge. Ved fjerne relationer deler matchene kun få segmenter, og sandsynlighederne fordeler sig over flere grader.
 
-### Tjekke træet mod DNA'et
+### Kontrol af slægtstræet i forhold til DNA'et
 
-Hvis matchen er placeret i træet, kontrollerer Gramps Web, om det delte DNA passer til det forhold, der er registreret der. Hvis DNA'et er meget usandsynligt for det forhold, vises et advarselsikon i matchtabelen og en advarsel på matchens side. Tallet i parentes, f.eks. "1 : 500", sammenligner, hvor sandsynligt DNA'et er for det registrerede forhold med, hvor sandsynligt det er for det mest sandsynlige forhold.
+Hvis matchet er placeret i slægtstræet, kontrollerer Gramps Web, om det delte DNA passer med den relation, der er registreret dér. Hvis DNA'et er meget usandsynligt for denne relation, vises et advarselsikon i matchtabellen samt en advarsel på match-siden. Tallet i parentes, f.eks. "1 : 500", sammenligner, hvor sandsynligt DNA'et er for den registrerede relation, med hvor sandsynligt det er for den mest sandsynlige relation.
 
-En advarsel er en grund til at se nærmere på, ikke bevis på en fejl. Almindelige årsager er:
+En advarsel er en grund til at undersøge sagen nærmere, ikke et bevis på en fejl. Almindelige årsager er:
 
-- en fejl i træet, såsom en forkert forælder,
-- en fejlagtig forældretilknytning, f.eks. en ukendt adoption eller en anden biologisk far,
-- ufuldstændige matchdata, for eksempel hvis kun segmenter over en høj tærskel blev kopieret fra testtjenesten,
-- forhold gennem mere end én linje, f.eks. personer, der er relateret gennem både deres mor og far ("pedigree collapse"), som deler mere DNA end forventet.
+- en fejl i slægtstræet, f.eks. en forkert forælder,
+- et forkert tilskrevet forældreskab, f.eks. en ukendt adoption eller en anden biologisk far,
+- ufuldstændige matchdata, f.eks. hvis kun segmenter over en høj tærskel blev kopieret fra testtjenesten,
+- relationer gennem mere end én linje, f.eks. personer, der er relateret gennem både deres mor og far ("pedigree collapse"), og som derfor deler mere DNA end forventet.
 
-Forhold, der ikke er ved fødsel, såsom gennem en adoption, bliver ikke kontrolleret.
+Relationer, der ikke er biologiske, f.eks. gennem en adoption, kontrolleres ikke.
 
-## Redigering af en match
+## Redigering af et match
 
-For at redigere en match skal du åbne dens side og klikke på redigeringsknappen eller trykke på `e`. Bemærk, at du kan ændre de rå data, men ikke de individer, der er tilknyttet matchen – du skal slette matchen og oprette en ny, hvis du vil ændre individerne.
+Hvis du vil redigere et match, skal du åbne dets side og klikke på redigeringsknappen eller trykke på `e`. Bemærk, at du kan ændre rådataene, men ikke de personer, der er knyttet til matchet – du skal slette matchet og oprette et nyt, hvis du vil ændre personerne.
 
-## Private matcher
+## Private match
 
-Dialogerne til at tilføje og redigere en match har en **Privat** switch. En privat match, inklusive dens segmenter, er skjult for brugere, der ikke kan se private optegnelser. Private matcher er markeret med en lås for alle andre. Se [Private optegnelser](../privacy/) for mere om privatliv.
+Dialogboksene til tilføjelse og redigering af et match har en **Private**-kontakt. Et privat match, inklusive dets segmenter, er skjult for brugere, der ikke kan se private poster. Private match er markeret med en lås for alle andre. Se [Private poster](../privacy/) for flere oplysninger om privatliv.
 
 ## Arbejde med matchdata i Gramps Desktop
 
-DNA-matchdata gemmes som en note i Gramps-databasen. Formatet er kompatibelt med 
-[DNA Segment Map Addon](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
-tilgængelig for Gramps Desktop. Dens wiki-side indeholder flere detaljer om, hvordan man får dataene, hvordan man fortolker dem, og hvordan man indtaster dataene i Gramps.
+DNA-matchdataene gemmes som en note i Gramps-databasen. Formatet er kompatibelt med 
+[DNA Segment Map Addon](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet),
+som er tilgængelig til Gramps Desktop. Dets wikiside indeholder flere oplysninger om, hvordan du henter dataene, fortolker dem og indtaster dem i Gramps.
 
 :::note
-Gramps Web API v2.8.0 introducerede nogle ændringer for at acceptere et bredere udvalg af rå DNA-matchdata, som endnu ikke er tilgængelige i Gramps Desktop Addon. Gramps Desktop Addon vil blive opdateret i fremtiden for at understøtte de samme formater.
+Gramps Web API v2.8.0 introducerede nogle ændringer, der gør det muligt at acceptere et bredere udvalg af rå DNA-matchdata, hvilket endnu ikke er tilgængeligt i Gramps Desktop-tilføjelsen. Gramps Desktop-tilføjelsen vil blive opdateret i fremtiden, så den også understøtter de samme formater.
 :::

@@ -1,27 +1,28 @@
 ---
 title: Aikajana
+description: Kuinka selaat sukupuusi kaikkia tapahtumia Gramps Webin zoomattavalla aikajanalla.
 ---
 
 :::note
-Aikajanakatselu vaatii riittävän uuden Gramps Web API -version. Jos palvelimesi on vanhempi, **Aikajana**-kohta on piilotettu sivupalkista.
+Aikajananäkymä edellyttää riittävän uutta Gramps Web API -versiota. Jos palvelimesi on vanhempi, **Aikajana**-kohta on piilotettu sivupalkista.
 :::
 
-**Aikajana** on sivupalkin kohta, joka näyttää kaikki tapahtumat perhepuussasi aikajärjestyksessä vaakasuoralla, zoomattavalla aikajanalla.
+**Aikajana** on sivupalkin kohta, joka näyttää sukupuusi kaikki tapahtumat aikajärjestyksessä vaakasuuntaisella, zoomattavalla aikajanalla.
 
 ## Aikajanan selaaminen
 
-- Vieritä, vedä tai nipistä siirtyäksesi ajassa; käytä zoomauspainikkeita (tai hiiren rullaa/nipistysliikettä) zoomataksesi sisään ja ulos.
-- Kun zoomaat sisään, tapahtumien nimilaput ilmestyvät; napsauta tapahtumapistettä nähdäksesi sen tiedot (ja muiden samana päivänä tapahtuneiden tapahtumien tiedot).
+- Vieritä, vedä tai nipistä siirtyäksesi ajassa; lähennä ja loitonna zoomauspainikkeilla (tai hiiren vieritysrullalla/nipistys eleellä).
+- Kun lähennät, tapahtumien otsikot tulevat näkyviin; näet tapahtuman tiedot (sekä kaikki muut samana päivänä tapahtuneet tapahtumat) napsauttamalla tapahtumapistettä.
 
-## Suodatus
+## Suodattaminen
 
-Käytä suodatin kenttää keskittyäksesi aikajanaan, joka liittyy yhteen **henkilöön** tai **paikkaan**:
+Kohdista aikajana yhteen **henkilöön** tai **paikkaan** suodatinkentän avulla:
 
-- **Henkilö** – näyttää vain tapahtumat, jotka liittyvät kyseiseen henkilöön, mukaan lukien heidän perheidensä tapahtumat, kuten avioliitot. Vaihtoehto antaa sinun vaihtaa **Henkilö** (vain kyseisen yksilön tapahtumat), **Esivanhemmat** ja **Jälkeläiset** (kaikkien heidän esivanhempiensa/jälkeläistensä tapahtumat).
-- **Paikka** – näyttää vain tapahtumat, jotka tapahtuivat siellä.
+- **Henkilö** – näyttää vain kyseiseen henkilöön liittyvät tapahtumat, mukaan lukien hänen perheittensä tapahtumat, kuten avioliitot. Vaihtopainikkeella voit vaihtaa vaihtoehtojen **Henkilö** (vain kyseisen henkilön tapahtumat), **Esivanhemmat** ja **Jälkeläiset** (kaikkien hänen esivanhempiensa/jälkeläistensä tapahtumat) välillä.
+- **Paikka** – näyttää vain siellä tapahtuneet tapahtumat.
 
-Tyhjennä suodatin, jotta voit palata täyteen aikajanaan.
+Tyhjennä suodatinmerkintä palataksesi koko aikajanaan.
 
-## Hyppääminen aikajanaan
+## Siirtyminen aikajanaan
 
-Tapahtuman tai paikan tietosivulla **Näytä aikajanalla** -painike avaa aikajanakatselun, joka on vieritetty ja zoomattu kyseisen tapahtuman päivämäärälle.
+Tapahtuman tai paikan tietosivulla **Näytä aikajanalla** -painike avaa aikajananäkymän vieritettynä ja zoomattuna kyseisen tapahtuman päivämäärään.

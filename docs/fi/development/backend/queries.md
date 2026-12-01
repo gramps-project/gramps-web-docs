@@ -1,18 +1,19 @@
 ---
 title: Manuaaliset kyselyt
+description: Miten Gramps Web API:lle lähetetään manuaalisia, todennettuja kyselyitä komentoriviltä HTTPien ja jq:n avulla.
 ---
 
-Backend- ja frontend-kehityksessä voi olla hyödyllistä lähettää manuaalisia kyselyitä Gramps Web API:lle. HTTPien ja jq:n avulla tämä voidaan tehdä kätevästi, mukaan lukien JWT-todennus.
+Tausta- ja käyttöliittymäkehityksessä voi olla hyödyllistä lähettää manuaalisia kyselyitä Gramps Web API:lle. HTTPien ja jq:n avulla tämä onnistuu kätevästi JWT-todennusta käyttäen.
 
 ## Asennus
 
-HTTPie asennetaan komennolla `pip`:
+HTTPie asennetaan `pip`:llä:
 
 ```bash
 python3 -m pip install httpie
 ```
 
-Tarvitset HTTPie-version 3.0.0 tai uudemman.
+Tarvitset HTTPien version 3.0.0 tai uudemman.
 
 jq voidaan asentaa Ubuntussa komennolla
 
@@ -20,27 +21,27 @@ jq voidaan asentaa Ubuntussa komennolla
 sudo apt install jq
 ```
 
-## Pääsytokenin hakeminen
+## Käyttöoikeustunnuksen hakeminen
 
-Pääsytokenin hakemiseksi kysy token-päätepistettä. Oletetaan, että kehitysympäristösi toimii osoitteessa `localhost:5555`, voit käyttää komentoa
+Voit hakea käyttöoikeustunnuksen kyselyllä tunnuspäätepisteeseen. Jos kehitysinstanssisi on käynnissä osoitteessa `localhost:5555`, voit käyttää komentoa
 
 ```bash
 http POST http://localhost:5555/api/token/ username=owner password=owner
 ```
 
-Näet JSON-tokenit tulosteena.
+JSON-muotoiset tunnukset näytetään tulosteena.
 
-Käyttämällä jq:ta voit myös tallentaa pääsytokenin ympäristömuuttujaan:
+jq:n avulla voit myös tallentaa käyttöoikeustunnuksen ympäristömuuttujaan:
 
 ```bash
 export ACCESS_TOKEN=$(http POST http://localhost:5555/api/token/ \
   username=owner password=owner | jq -r '.access_token')
 ```
 
-Voit nyt käyttää tätä tokenia kaikissa API-kutsuissa, jotka vaativat todennusta, esim.
+Voit nyt käyttää tätä tunnusta kaikissa todennusta vaativissa API-kutsuissa, esimerkiksi:
 
 ```bash
 http -A bearer -a $ACCESS_TOKEN GET http://localhost:5555/api/metadata/
 ```
 
-Huomaa, että oletusarvoisesti pääsytokenit vanhenevat 15 minuutin kuluttua.
+Huomaa, että käyttöoikeustunnukset vanhenevat oletusarvoisesti 15 minuutin kuluttua.

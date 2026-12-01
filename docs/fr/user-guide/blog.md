@@ -1,37 +1,38 @@
 ---
 title: Utiliser le blog intégré
+description: Comment rédiger et publier des récits sur l’histoire de votre famille avec le blog intégré de Gramps Web.
 ---
 
-Le blog est destiné à présenter des histoires sur vos recherches en histoire familiale.
+Le blog est destiné à présenter des récits sur vos recherches concernant l’histoire de votre famille.
 
-Dans la base de données Gramps, les articles de blog sont représentés comme des sources avec une note jointe, contenant le texte du blog, et éventuellement, des fichiers multimédias pour les images de l'article de blog. Gramps Web traite chaque source avec une étiquette `Blog` comme un article de blog.
+Dans la base de données Gramps, les articles de blog sont représentés par des sources auxquelles est jointe une note contenant le texte du blog et, facultativement, des fichiers multimédias pour les images de l’article. Gramps Web considère toute source comportant l’étiquette `Blog` comme un article de blog.
 
 ## Ajouter un article de blog
 
-Le moyen le plus rapide d'écrire un article est le formulaire dédié **Nouvel Article de Blog** dans Gramps Web. Ouvrez-le soit à partir du bouton bleu **+** sur la page Blog, soit à partir du menu **Ajouter** (icône plus) dans la barre d'application en haut en choisissant **Article de Blog**.
+La manière la plus rapide de rédiger un article consiste à utiliser le formulaire dédié **Nouvel article de blog** dans Gramps Web. Ouvrez-le soit à partir du bouton bleu **+** sur la page Blog, soit à partir du menu **Ajouter** (icône plus) dans la barre d’application supérieure, en choisissant **Article de blog**.
 
-Le formulaire contient des champs pour :
+Le formulaire comporte les champs suivants :
 
-- **Titre** – le titre de l'article (obligatoire)
-- **Auteur** – qui l'a écrit
-- **Contenu** – un éditeur de texte enrichi pour l'article lui-même
-- **Média** – un ou plusieurs objets multimédias. Le premier devient l'image d'aperçu affichée au-dessus du texte ; tous apparaissent comme une galerie en dessous.
-- **Tags** et un interrupteur **privé**, comme pour tout autre objet
+- **Titre** – le titre de l’article (obligatoire)
+- **Auteur** – la personne qui l’a rédigé
+- **Contenu** – un éditeur de texte enrichi pour l’article lui-même
+- **Médias** – un ou plusieurs objets multimédias. Le premier devient l’image d’aperçu affichée au-dessus du texte ; ils apparaissent tous sous celui-ci sous forme de galerie.
+- **Étiquettes** et un interrupteur **privé**, comme pour tout autre objet
 
-En enregistrant le formulaire, cela crée la source sous-jacente, la note et l'étiquette `Blog` pour vous, comme décrit [ci-dessous](#relation-entre-blog-et-sources).
+L’enregistrement du formulaire crée pour vous la source, la note et l’étiquette `Blog` sous-jacentes, comme décrit [ci-dessous](#relation-between-blog-and-sources).
 
-### Ajouter un article manuellement
+### Ajouter manuellement un article
 
-Vous pouvez également créer un article en construisant vous-même les objets sous-jacents. C'est le seul moyen de le faire dans Gramps Desktop ([synchronisé](../../administration/sync/) avec Gramps Web), et les étapes sont les mêmes dans les deux applications :
+Vous pouvez également créer un article en créant vous-même les objets sous-jacents. C’est la seule manière de procéder dans Gramps Desktop ([synchronisé](../../administration/sync/) avec Gramps Web), et les étapes sont les mêmes dans les deux applications :
 
-- Ajoutez une nouvelle source. Le titre de la source sera le titre de votre article de blog, l'auteur de la source sera l'auteur de l'article.
-- Optionnellement, associez la source à un dépôt correspondant à votre blog Gramps Web.
-- Ajoutez une nouvelle note à la source. Écrivez votre article de blog et copiez le texte dans la note.
-- Optionnellement, ajoutez un ou plusieurs fichiers multimédias à votre source. Le premier fichier multimédia sera pris comme l'image d'aperçu de l'article affichée au-dessus du texte. Tous les fichiers multimédias seront affichés en dessous du texte sous forme de galerie.
-- Ajoutez l'étiquette `Blog` à la source (créez-la si elle n'existe pas).
+- Ajoutez une nouvelle source. Le titre de la source sera le titre de votre article de blog, et l’auteur de la source sera l’auteur de l’article.
+- Facultativement, associez la source à un référentiel correspondant à votre blog Gramps Web
+- Ajoutez une nouvelle note à la source. Rédigez votre article de blog et copiez le texte dans la note.
+- Facultativement, ajoutez un ou plusieurs fichiers multimédias à votre source. Le premier fichier multimédia sera utilisé comme image d’aperçu de l’article, affichée au-dessus du texte. Tous les fichiers multimédias seront affichés sous le texte sous forme de galerie.
+- Ajoutez l’étiquette `Blog` à la source (créez-la si elle n’existe pas)
 
-## Relation entre blog et sources
+## Relation entre le blog et les sources
 
-Puisque les articles de blog ne sont que des sources, tous les articles de blog apparaissent également sur la liste des sources et se présentent comme des sources dans les recherches. Dans la vue de la source, il y a un bouton "afficher dans le blog" qui vous amènera à la vue du blog pour cet article de blog. L'URL de l'article de blog contient également l'ID Gramps de la source correspondante, donc un article à `yourdomain.com/blog/S0123` correspond à la source à `yourdomain.com/source/S0123`.
+Puisque les articles de blog ne sont que des sources, tous les articles de blog apparaissent également dans la liste des sources et dans les résultats des recherches en tant que sources. Dans la vue d’une source, un bouton « afficher dans le blog » vous permet d’accéder à la vue du blog correspondant à cet article. L’URL de l’article de blog contient également l’identifiant Gramps de la source correspondante ; ainsi, un article à l’adresse `yourdomain.com/blog/S0123` correspond à la source située à `yourdomain.com/source/S0123`.
 
-Au bas de chaque article de blog, il y a un bouton "détails" qui vous amènera à la vue de la source.
+Au bas de chaque article de blog, un bouton « détails » vous permet d’accéder à la vue de la source.

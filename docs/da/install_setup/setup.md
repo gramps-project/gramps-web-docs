@@ -1,43 +1,45 @@
 ---
-title: Gramps Web Installation / Opsætning
+title: Installation / opsætning af Gramps Web
+description: 'Sådan vælger du, hvordan du får Gramps Web: selvhosting på din egen hardware eller i skyen eller tilmelding til en hostet instans.'
 ---
 
 Dette afsnit omhandler installation og opsætning af Gramps Web samt andre muligheder for at komme i gang.
 
-## Kom i gang med Gramps Web
+## Kom godt i gang med Gramps Web
 
-Gramps Web er en webapp, der kører på en server og tilgås via webbrowseren. Den er beregnet til at være tilgængelig for autentificerede brugere via internettet.
+Gramps Web er en webapp, der kører på en server og tilgås via webbrowseren. Den er beregnet til at være tilgængelig for godkendte brugere via internettet.
 
-Hvis du vil bruge Gramps Web til dine genealogiske forskningsdata, skal du vælge en af følgende muligheder:
+Hvis du vil bruge Gramps Web til dine slægtsforskningsdata, skal du vælge en af følgende muligheder:
 
-1. Selvhost på dit eget hardware
-2. Selvhost i skyen
-3. Tilmeld dig en hosted instans
+1. Selvhosting på din egen hardware
+2. Selvhosting i skyen
+3. Tilmelding til en hostet instans
 
-Mens den første mulighed giver dig maksimal fleksibilitet og kontrol, kan det også være teknisk udfordrende.
+Mens den første mulighed giver dig maksimal fleksibilitet og kontrol, kan den også være teknisk udfordrende.
 
 :::tip
-Et af de vigtigste principper for Gramps Web er at sætte brugerne i kontrol over deres egne data når som helst, så migrering af data fra en instans til en anden er enkel. Bekymr dig ikke om at blive låst fast efter at have valgt en af mulighederne!
+Et af de vigtigste principper i Gramps Web er at give brugerne kontrol over deres egne data til enhver tid, så det er enkelt at migrere data fra én instans til en anden. Du behøver ikke bekymre dig om at blive låst fast, efter at du har valgt en af mulighederne!
 :::
 
-## Selvhost på dit eget hardware
+## Selvhosting på din egen hardware
 
-Den mest bekvemme måde at selvhoste Gramps Web på er via Docker Compose. Vi leverer også Docker-billeder til ARM-arkitekturen, så du kan køre Gramps Web på en Raspberry Pi i din kælder.
+Den mest bekvemme måde at selvhoste Gramps Web på er via Docker Compose. Vi leverer også Docker-images til ARM-arkitekturen, så du kan køre Gramps Web på en Raspberry Pi i din kælder.
 
-Se [Deploy med Docker](../deployment/) for installationsinstruktioner.
+Se [Implementering med Docker](../deployment/) for opsætningsinstruktioner.
 
-## Selvhost i skyen
 
-Installation af Gramps Web kan være mere udfordrende end andre, simple webapplikationer og er ikke kompatibel med almindelige "shared hosting" udbydere. Du kan tilmelde dig en virtuel server og installere Gramps Web [manuelt](../deployment/).
+## Selvhosting i skyen
 
-En enklere mulighed er at bruge et forudinstalleret cloud-billede. Et eksempel er vores [DigitalOcean 1-click app](../digital_ocean/).
+Installation af Gramps Web kan være mere udfordrende end andre enkle webapplikationer og er ikke kompatibel med almindelige udbydere af "shared hosting". Du kan tilmelde dig en virtuel server og installere Gramps Web [manuelt](../deployment/).
 
-## Tilmeld dig en hosted instans
+En enklere mulighed er at bruge et forudinstalleret cloud-image. Et eksempel er vores [DigitalOcean-app med installation med ét klik](../digital_ocean/).
 
-En hosted Gramps Web er den nemmeste måde at komme i gang med Gramps Web, da der ikke kræves installation eller konfiguration.
+## Tilmelding til en hostet instans
 
-Her er en liste over dedikerede hostingudbydere for Gramps Web (Gramps open source samfundet påtager sig ikke ansvar for deres tjenester):
+En hostet Gramps Web er den nemmeste måde at komme i gang med Gramps Web på, eftersom der ikke kræves nogen installation eller konfiguration.
 
-- Grampshub ([www.grampshub.com](https://www.grampshub.com)), tilbudt af en af de vigtigste bidragsydere til Gramps Web
+Her er en liste over dedikerede hostingudbydere til Gramps Web (Gramps' open source-fællesskab påtager sig ikke ansvar for deres tjenester):
 
-Hvis du bruger en hosted mulighed for Gramps Web, kan du springe resten af dette afsnit over og gå direkte til [Administration](../../administration/admin/) afsnittet.
+- Grampshub ([www.grampshub.com](https://www.grampshub.com)), leveret af en af de vigtigste bidragydere til Gramps Web
+
+Hvis du bruger en hostet mulighed til Gramps Web, kan du springe resten af dette afsnit over og gå direkte til afsnittet [Administration](../../administration/admin/).

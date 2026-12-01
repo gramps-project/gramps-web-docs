@@ -1,12 +1,13 @@
 ---
 title: 'Gramps Web geliştirme: genel bakış'
+description: Gramps Web’in iki bileşenine (Python arka ucu Gramps Web API ve JavaScript ön yüzü) ve bunların sürümlendirilme biçimine genel bakış.
 ---
 
-Gramps Web, ayrı ayrı geliştirilen iki bileşenden oluşan bir web uygulamasıdır:
+Gramps Web, ayrı olarak geliştirilen iki bileşenden oluşan bir web uygulamasıdır:
 
-- **Gramps Web API**, Python ile yazılmış ve Flask tabanlı bir RESTful API'dir. Kaynak kodu [github.com/gramps-project/gramps-web-api](https://github.com/gramps-project/gramps-web-api/) adresinde barındırılmaktadır. Veritabanı erişimini ve soybilimsel işlevleri doğrudan Gramps Python kütüphanesini kullanarak yönetir. Gramps Web'in arka ucunu oluşturur. Geliştirme belgeleri için [Backend](../backend/) sayfasına bakın.
-- **Gramps Web Frontend**, Gramps Web'in ön yüzü olarak hizmet veren bir Javascript web uygulamasıdır. Kaynak kodu [github.com/gramps-project/gramps-web](https://github.com/gramps-project/gramps-web/) adresinde barındırılmaktadır. Geliştirme belgeleri için [Frontend](../frontend/) sayfasına bakın.
+- **Gramps Web API**, Flask tabanlı ve Python ile yazılmış RESTful bir API'dir. Kaynak kodu [github.com/gramps-project/gramps-web-api](https://github.com/gramps-project/gramps-web-api/) adresinde barındırılır. Veritabanı erişimini ve soybilim işlevlerini doğrudan Gramps Python kitaplığından yararlanarak yönetir. Gramps Web'in arka ucu olarak hizmet verir. Geliştirme belgeleri için [Arka uç](../backend/) bölümüne bakın.
+- **Gramps Web Frontend**, Gramps Web'in ön yüzü olarak hizmet veren bir JavaScript web uygulamasıdır. Kaynak kodu [github.com/gramps-project/gramps-web](https://github.com/gramps-project/gramps-web/) adresinde barındırılır. Geliştirme belgeleri için [Ön yüz](../frontend/) bölümüne bakın.
 
-Sürümleme hakkında bir not: Gramps Web API ve Gramps Web ön yüzü bağımsız olarak sürümlenir. Şu anda, "Gramps Web" – birleştirilmiş uygulama – ayrı bir sürüm numarasına sahip değildir. Her iki proje de [SemVer](https://semver.org/) standartlarına uymaktadır.
+Sürümlendirme hakkında bir not: Gramps Web API ve Gramps Web ön yüzü bağımsız olarak sürümlendirilir. Şu anda birleşik uygulama olan "Gramps Web" &ndash; ayrı bir sürüm numarasına sahip değildir. Her iki proje de [SemVer](https://semver.org/) standardına uyar.
 
-Eğer bir Python veya Javascript geliştiricisi değilseniz ancak yine de Gramps Web'e katkıda bulunmak istiyorsanız, [Contribute](../../contribute/contribute/) sayfasına göz atın.
+Python veya JavaScript geliştiricisi değilseniz ancak yine de Gramps Web'e katkıda bulunmak istiyorsanız [Katkıda bulunun](../../contribute/contribute/) bölümüne göz atın.

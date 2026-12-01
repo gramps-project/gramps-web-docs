@@ -1,55 +1,58 @@
 ---
 title: Gramps Web'i Docker ile Dağıtma
+description: Docker Compose ile Gramps Web'i kendi sunucunuzda barındırmaya yönelik adım adım kılavuz.
 ---
 
-Gramps Web'i kendi sunucunuzda (veya sanal sunucuda) barındırmanın en uygun seçeneği Docker Compose kullanmaktır.
+Gramps Web'i kendi sunucunuzda (veya sanal sunucunuzda) barındırmanın en pratik seçeneği Docker Compose kullanmaktır.
 
-Docker ve Docker Compose'un sisteminizde zaten yüklü olduğunu varsayacağız. Windows, Mac OS veya Linux'u ana sistem olarak kullanabilirsiniz. Desteklenen mimariler yalnızca x86-64 (masaüstü sistemler) değil, aynı zamanda düşük maliyetli ama yeterince güçlü bir web sunucusu olarak hizmet verebilecek Raspberry Pi gibi ARM sistemlerini de içerir.
+Docker ve Docker Compose'un sisteminizde zaten kurulu olduğunu varsayacağız. Ana sistem olarak Windows, Mac OS veya Linux kullanabilirsiniz. Desteklenen mimariler yalnızca x86-64'ü (masaüstü sistemler) değil, düşük maliyetli ancak yeterince güçlü bir web sunucusu olarak kullanılabilen Raspberry Pi gibi ARM sistemlerini de içerir.
 
 :::note
-Sunucuda Gramps'ı yüklemenize gerek yoktur, çünkü docker imajında bulunmaktadır.
+Sunucunuza Gramps kurmanız gerekmez; Gramps, Docker imajının içinde bulunur.
 :::
 
-## Adım 1: Docker yapılandırması
+## 1. Adım: Docker yapılandırması
 
-Sunucuda `docker-compose.yml` adında yeni bir dosya oluşturun ve aşağıdaki içeriği ekleyin: [docker-compose.yml](https://raw.githubusercontent.com/gramps-project/gramps-web-docs/main/examples/docker-compose-base/docker-compose.yml).
+Sunucuda `docker-compose.yml` adlı yeni bir dosya oluşturun ve aşağıdaki içeriği ekleyin: [docker-compose.yml](https://raw.githubusercontent.com/gramps-project/gramps-web-docs/main/examples/docker-compose-base/docker-compose.yml).
 
-Bu, konteyner yeniden başlatıldığında tüm ilgili verilerin kalıcı olmasını sağlamak için altı adlandırılmış hacim oluşturacaktır.
 
-`GRAMPSWEB_BASE_URL`'yi Gramps Web'e ulaşılacak adres olarak ayarlayın, örneğin `https://gramps.mydomain.com`. Bu, şifre sıfırlama gibi e-postalarda bağlantılar oluşturmak için kullanılır. E-posta göndermek için, ayrıca [yapılandırma](../configuration/) bölümünde açıklanan e-posta ayarlarını ekleyin.
+
+Bu işlem, kapsayıcı yeniden başlatıldığında tüm ilgili verilerin kalıcı olmasını sağlamak için adlandırılmış altı birim oluşturur.
+
+`GRAMPSWEB_BASE_URL` değişkenini Gramps Web'e erişilecek adres olarak ayarlayın; örneğin `https://gramps.mydomain.com`. Bu değişken, parola sıfırlama gibi e-postalardaki bağlantıları oluşturmak için kullanılır. E-posta göndermek için [yapılandırma](../configuration/) bölümünde açıklanan e-posta ayarlarını da ekleyin.
 
 :::caution
-Yukarıdaki ayar, API'yi ana makinenin 80 numaralı portunda **SSL/TLS koruması olmadan** kullanılabilir hale getirecektir. Bunu yerel testler için kullanabilirsiniz, ancak bunu doğrudan internete açmayın, tamamen güvensizdir!
+Yukarıdaki yapılandırma, API'yi ana makinenin 80 numaralı portunda **SSL/TLS koruması olmadan** kullanılabilir hâle getirir. Bunu yerel testler için kullanabilirsiniz, ancak doğrudan internete açmayın; tamamen güvenli değildir!
 :::
 
-## Adım 2: SSL/TLS ile güvenli erişim
+## 2. Adım: SSL/TLS ile erişimi güvence altına alma
 
-Web API'si **mutlaka** kamu internetine HTTPS üzerinden sunulmalıdır. Birkaç seçenek vardır, örneğin:
+Web API'si genel internete **HTTPS üzerinden** sunulmalıdır. Bunun için çeşitli seçenekler vardır; örneğin:
 
-- SSL/TLS'yi otomatik olarak içeren bir docker barındırma kullanmak
-- Let's Encrypt sertifikası ile bir Nginx Ters Proxy kullanmak
+- SSL/TLS'yi otomatik olarak içeren Docker barındırma hizmetini kullanmak
+- Let's Encrypt sertifikasına sahip bir Nginx Ters Proxy kullanmak
 
-İlk seçenek için [Let's Encrypt ile Docker](../lets_encrypt/) sayfasına bakın.
+İlk seçeneğin nasıl kurulacağını öğrenmek için [Let's Encrypt ile Docker](../lets_encrypt/) bölümüne bakın.
 
-Gramps Web'i yalnızca yerel ağınızda kullanmayı planlıyorsanız, bu adımı atlayabilirsiniz.
+Gramps Web'i yalnızca yerel ağınızda kullanmayı planlıyorsanız bu adımı atlayabilirsiniz.
 
-## Adım 3: Sunucuyu başlatma
+## 3. Adım: Sunucuyu başlatma
 
-Aşağıdaki komutu çalıştırın:
+Şunu çalıştırın:
 
 ```
 docker compose up -d
 ```
 
-İlk çalıştırmada, uygulama size aşağıdakileri yapma imkanı veren bir ilk çalıştırma sihirbazı gösterecektir:
+İlk çalıştırmada uygulama, şunları yapmanızı sağlayan bir ilk çalıştırma sihirbazı görüntüler:
 
-- Sahip (admin) kullanıcı için bir hesap oluşturma
-- Gramps XML (`.gramps`) formatında bir aile ağacı içe aktarma
+- Sahip (yönetici) kullanıcı için bir hesap oluşturma
+- Gramps XML (`.gramps`) biçiminde bir aile ağacını içe aktarma
 
-## Adım 4: Medya dosyalarını yükleme
+## 4. Adım: Medya dosyalarını yükleme
 
-Medya dosyalarını yüklemek için birkaç seçenek vardır.
+Medya dosyalarını yüklemek için çeşitli seçenekler vardır.
 
-- Gramps Web ile aynı sunucuda depolanan dosyaları kullanırken, adlandırılmış bir hacim yerine Docker konteynerine bir dizin bağlayabilirsiniz, yani `/home/server_user/gramps_media/:/app/media` yerine `gramps_media:/app/media` kullanarak, medya dosyalarınızı oraya yükleyebilirsiniz.
-- [S3 üzerinde barındırılan](../s3/) medya dosyalarını kullanıyorsanız, S3 Medya Yükleyici Eklentisini kullanabilirsiniz.
-- Tartışmasız en uygun seçenek, [Gramps Web Senkronizasyonu](../../administration/sync/) kullanmaktır.
+- Gramps Web ile aynı sunucuda depolanan dosyaları kullanırken, adlandırılmış birim kullanmak yerine bir dizini Docker kapsayıcısına bağlayabilirsiniz; yani `gramps_media:/app/media` yerine `/home/server_user/gramps_media/:/app/media` kullanabilir ve medya dosyalarınızı buraya yükleyebilirsiniz.
+- [S3'te barındırılan](../s3/) medya dosyalarını kullanırken S3 Media Uploader eklentisini kullanabilirsiniz.
+- Muhtemelen en pratik seçenek [Gramps Web Sync](../../administration/sync/) kullanmaktır.

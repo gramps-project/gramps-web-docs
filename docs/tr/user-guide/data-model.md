@@ -1,102 +1,104 @@
 ---
-title: Gramps Verileri Nasıl Organize Eder
+title: Gramps verileri nasıl düzenler?
+description: Gramps ve Gramps Web'in bir aile ağacını bağlantılı kişiler, aileler, olaylar, yerler ve kaynaklar olarak nasıl düzenlediği ve tarihlerin nasıl girileceği.
 ---
 
-Gramps Web, bir aile ağacını bir grafik olarak değil, birbirine bağlı ayrı nesneler – insanlar, aileler, olaylar, yerler, kaynaklar vb. – olarak saklar. Bu nesnelerin nasıl bir araya geldiğini bildiğinizde, veri girişi öngörülebilir hale gelir: bağlantı kurmak istediğiniz her şey öncelikle var olmalıdır.
+Gramps Web, bir aile ağacını grafik olarak değil, birbirine bağlı ayrı nesneler (kişiler, aileler, olaylar, yerler, kaynaklar vb.) olarak depolar. Bu nesnelerin birbirleriyle nasıl ilişkili olduğunu öğrendiğinizde veri girişi öngörülebilir hâle gelir: Bağlamak istediğiniz her şeyin önce mevcut olması gerekir.
 
-Gramps Web, Gramps Desktop ile aynı veri modelini kullanır, bu nedenle bu sayfadaki her şey her iki uygulama için de geçerlidir.
+Gramps Web, Gramps Desktop ile aynı veri modelini kullanır; bu nedenle bu sayfadaki her şey her ikisi için de geçerlidir.
 
-## Temel Bileşenler
+## Yapı taşları
 
-| Nesne | Neyi Temsil Eder | Örnekler |
+| Nesne | Temsil ettiği şey | Örnekler |
 |---|---|---|
 | Kişi | Bir birey | Siz, büyükanneniz |
 | Aile | Bir çift, çocukları veya her ikisi | Ebeveynleriniz ve çocukları |
-| Olay | Bir tarihte ve bir yerde gerçekleşen bir şey | Doğum, evlilik, nüfus sayımı, göç |
-| Yer | Coğrafi bir konum | Bir köy, bir ilçe, bir ülke |
-| Kaynak | Bir belge veya bilgi koleksiyonu | Bir kilise kaydı, bir nüfus sayımı, bir kitap |
-| Alıntı | Bir kaynak içindeki belirli bir referans | Kilise kaydının sayfa 12, giriş 3 |
-| Depo | Bir kaynağın saklandığı yer | Bir arşiv, bir kütüphane, bir web sitesi |
-| Not | Serbest metin | Bir transkripsiyon, araştırma notları |
-| Medya nesnesi | Bir dosya | Bir fotoğraf, taranmış bir belge |
+| Olay | Bir tarih ve yerde gerçekleşen bir şey | Doğum, evlilik, nüfus sayımı, göç |
+| Yer | Coğrafi bir konum | Bir köy, bucak, ülke |
+| Kaynak | Bir belge veya bilgi koleksiyonu | Bir bucak kayıt defteri, nüfus sayımı, kitap |
+| Atıf | Bir kaynak içindeki belirli bir referans | Bucak kayıt defterinin 12. sayfasındaki 3. kayıt |
+| Depo | Bir kaynağın saklandığı yer | Arşiv, kütüphane, web sitesi |
+| Not | Serbest metin | Transkripsiyon, araştırma notları |
+| Medya nesnesi | Bir dosya | Fotoğraf, taranmış belge |
 
-Her nesne türünün Gramps Web'de kendi listesi vardır, [Listeler](../lists/) bölümüne bakın.
+Her nesne türünün Gramps Web'de kendi listesi vardır; bkz. [Listeler](../lists/).
 
-## İnsanlar ve Aileler
+## Kişiler ve aileler
 
-Ebeveynler ve çocuklar birbirine doğrudan bağlı değildir, ancak bir **aile** aracılığıyla bağlıdır. Bir aile en fazla iki ortağa ve herhangi bir sayıda çocuğa sahip olabilir:
+Ebeveynler ve çocuklar birbirlerine doğrudan değil, bir **aile** aracılığıyla bağlanır. Bir ailede en fazla iki eş ve istenen sayıda çocuk bulunabilir:
 
-- Ebeveynleriniz ve siz, bir çocuk olduğunuz aile aracılığıyla bağlısınız.
+- Ebeveynleriniz ve siz, sizin çocuk olduğunuz aile aracılığıyla birbirine bağlıdır.
 - Kardeşleriniz, aynı ailenin diğer çocuklarıdır.
-- Siz ve eşiniz, çocuklarınızla birlikte başka bir aile oluşturursunuz.
+- Siz ve eşiniz, sizin eş olduğunuz başka bir aile oluşturursunuz; çocuklarınız da bu aileye dahildir.
 
-Bir kişi bir ailede çocuk olabilir ve birden fazla ailede ortak olabilir. Her çocuğun ebeveynlerden her biriyle bir ilişkisi vardır; bu ilişkiler doğum, evlat edinme veya üvey çocuk gibi olabilir ve her ailenin evli veya medeni birlik gibi bir ilişki türü vardır.
+Bir kişi bir ailede çocuk, birkaç ailede ise eş olabilir. Her çocuk, doğum, evlat edinme veya üvey çocuk olma gibi ebeveynlerinin her biriyle bir ilişkiye sahiptir ve her ailenin evli veya medeni birliktelik gibi bir ilişki türü vardır.
 
-Bu nedenle, bir kişiye "ebeveyn eklemek", o kişiyi bir aileye çocuk olarak eklemek anlamına gelir – bu, [ağaç grafiği](../tree-edit/) tarafından sizin için tek bir adımda yapılır.
+Bu nedenle bir kişiye "ebeveyn eklemek", kişiyi bir aileye çocuk olarak eklemek anlamına gelir; [ağaç grafiği](../tree-edit/) bunu sizin için tek adımda yapar.
 
 ## Olaylar
 
-Bir doğum, ölüm veya evlilik, bir kişinin alanı değil, kendi başına bir **olay**dır; bir türü, tarihi, yeri ve açıklaması vardır. İnsanlar bir olaya **rol** ile bağlıdır: doğumun sahibi "Birincil" rolüne sahiptir, başka biri aynı olaya tanık olarak bağlı olabilir.
+Doğum, ölüm veya evlilik bir kişinin alanı değil, türü, tarihi, yeri ve açıklaması olan ayrı bir **olaydır**. Kişiler bir olaya bir **rolle** bağlanır: Doğumun gerçekleştiği kişi "Birincil" rolüne sahipken başka biri aynı olaya tanık olarak bağlanabilir.
 
-Bir çifti ilgilendiren olaylar, örneğin bir evlilik, aileye aittir, herhangi bir ortağa değil. Bir olay, birden fazla kişi tarafından da paylaşılabilir – örneğin, bir hanehalkını listeleyen bir nüfus sayımı kaydı – her kişi için bir kez girilmek yerine.
+Evlilik gibi bir çifti ilgilendiren olaylar, eşlerden birine değil aileye aittir. Bir olay, kişi başına bir kez girilmek yerine, birkaç kişi tarafından da paylaşılabilir; örneğin bütün bir haneyi listeleyen nüfus sayımı kaydı gibi.
 
-Bu, düzenlemeyi etkiler. Olayın kendisi – türü, tarihi, yeri ve açıklaması – ona bağlı olan herkes için aynıdır, bu nedenle bir kişinin sayfasından paylaşılan bir olayı düzenlemek, hepsi için değişiklik yapar. Bu nedenle, düzenleme penceresi önce diğer katılımcıları listeler ve alanlar yalnızca **Herkes için Düzenle** seçeneğinden sonra düzenlenebilir hale gelir. Olayla bir kişinin bağlantısına ait olan – rol, alıntılar, notlar ve yalnızca o kişiye uygulanan nitelikler – olayın sayfasında, düzenleme modundaki **Katılımcılar** sekmesinde düzenlenir. Orada katılımcıları ekleyebilir ve çıkarabilirsiniz. Örneğin, bir vaftiz için vaftiz babasının rolü ve "bir işaretle imzalandı" notu, vaftizle değil, vaftiz babasının bağlantısına aittir.
+Bu durum düzenlemeyi etkiler. Olayın kendisi (türü, tarihi, yeri ve açıklaması) ona bağlı herkes için aynıdır; dolayısıyla bir kişinin sayfasından paylaşılan bir olayı düzenlemek, olayı diğer herkes için de değiştirir. Bu nedenle düzenleme iletişim kutusunda önce diğer katılımcılar listelenir ve alanlar yalnızca **Herkes için düzenle** seçeneğinden sonra düzenlenebilir hâle gelir. Bir kişinin olayla olan bağlantısına ait olan rol ile yalnızca o kişiye uygulanan atıflar, notlar ve öznitelikler, düzenleme modunda olayın sayfasındaki **Katılımcılar** sekmesinden düzenlenir. Burada katılımcıları ekleyebilir ve kaldırabilirsiniz. Örneğin bir vaftiz ebeveyninin rolü ve "bir işaretle imzalandı" notu, vaftizin kendisine değil, vaftiz ebeveyninin vaftizle olan bağlantısına aittir.
 
-## Paylaşılan Nesneler: Yerler ve Kaynaklar
+## Paylaşılan nesneler: yerler ve kaynaklar
 
-Yerler, kaynaklar, alıntılar, depolar, notlar ve medya nesneleri kendi başlarına var olur ve herhangi bir sayıda diğer nesne aynı nesneye atıfta bulunabilir. Bunun birkaç sonucu vardır:
+Yerler, kaynaklar, atıflar, depolar, notlar ve medya nesneleri kendi başlarına var olur ve başka nesnelerin istedikleri sayısı aynı nesneye başvurabilir. Bunun birkaç sonucu vardır:
 
-- **Bir kez oluştur, birçok kez seç.** On tane atalarınızın doğduğu köy bir yerdir ve on doğum olayında seçilir. Adını veya koordinatlarını düzeltirseniz, düzeltme her yerde geçerli olur.
-- **Seçmeden önce oluştur.** Gramps Web'deki formlar, zaten var olan yerleri ve kaynakları seçer. Öncelikle **+** (Ekle) düğmesi ile yeni bir yer veya kaynak oluşturun.
-- **Yerler iç içe geçmiş.** Bir yer, daha büyük bir yer tarafından kapsanabilir – bir köy bir ilçe tarafından, ilçe bir ülke tarafından – böylece her köy için tüm hiyerarşiyi tekrar etmek zorunda kalmazsınız.
-- **Kaynaklar ve alıntılar ayrıdır.** Bir kaynak, kilise kaydının tamamıdır; bir alıntı, bir gerçeği destekleyen belirli bir giriş olup, sayfası, tarihi ve ona olan güveninizi içerir. Birçok alıntı aynı kaynağa işaret edebilir.
+- **Bir kez oluşturun, birçok kez seçin.** Atalarınızdan on tanesinin doğduğu köy tek bir yerdir ve on doğum olayında seçilir. Adını veya koordinatlarını düzeltirseniz düzeltme her yerde uygulanır.
+- **Seçmeden önce oluşturun.** Gramps Web'deki formlar yalnızca mevcut yerleri ve kaynakları seçer. Önce üst uygulama çubuğundaki **+** (Ekle) düğmesini kullanarak yeni bir yer veya kaynak oluşturun.
+- **Yerler iç içedir.** Bir yer, daha büyük bir yerin içinde bulunabilir (örneğin bir köy bir ilçenin, ilçe de bir ülkenin içinde olabilir); böylece her köy için hiyerarşinin tamamını tekrarlamanız gerekmez.
+- **Kaynaklar ve atıflar ayrıdır.** Kaynak, bir bütün olarak bucak kayıt defteridir; atıf ise bir olguyu destekleyen, sayfası, tarihi ve ona duyduğunuz güveni içeren belirli kayıttır. Birçok atıf aynı kaynağa işaret edebilir.
 
-Eğer yanlışlıkla aynı yer veya kaynağı iki kez oluşturduysanız, [kopyaları birleştirebilirsiniz](../lists/#merge).
+Aynı yeri veya kaynağı yanlışlıkla iki kez oluşturduysanız [kopyaları birleştirebilirsiniz](../lists/#merge).
 
-## Bir Nesnenin Sayfasını Düzenleme
+## Bir nesnenin sayfasını düzenleme
 
-Bir kaynak, depo veya medya nesnesinin sayfasında, düzenleme modunda başlığına tıklayarak onu değiştirebilirsiniz (bir medya nesnesi için, açıklamasını). Kaydetmek için Enter'a basın, ✓'ye tıklayın veya başka bir yere tıklayın; iptal etmek için Escape'e basın veya ✕'ye tıklayın.
+Bir kaynak, depo veya medya nesnesinin sayfasında, düzenleme modunda başlığını değiştirmek için başlığa tıklayın (medya nesnesi için açıklamasını değiştirin). Kaydetmek için Enter tuşuna basın, ✓ düğmesine tıklayın veya başka bir yere tıklayın; iptal etmek için Escape tuşuna basın veya ✕ düğmesine tıklayın.
 
-Bir nesnenin sayfasındaki çoğu liste, onlara verdiğiniz sırayı korur; örneğin olaylar, isimler, nitelikler, adresler, alıntılar veya bir ailenin çocukları. Düzenleme modunda, bir satırı seçin ve yukarı ve aşağı düğmeleri ile hareket ettirin veya yeni konumuna sürükleyin: fare ile satıra basın ve hareket ettirin; dokunmatik ekranda, satıra basılı tutun ve kaldırın. Sürüklerken iptal etmek için Escape'e basın. Galerideki medyayı da aynı şekilde yeniden sıralayabilirsiniz, [Profil resimleri](../media/#profile-pictures) bölümüne bakın.
+Bir nesnenin sayfasındaki listelerin çoğu, verdiğiniz sırayı korur; örneğin olaylar, adlar, öznitelikler, adresler, atıflar veya bir ailenin çocukları. Düzenleme modunda bir satır seçin ve yukarı ve aşağı düğmeleriyle taşıyın veya yeni konumuna sürükleyin: fareyle satıra basıp taşıyın; dokunmatik ekranda satır seçilene kadar basılı tutun. İptal etmek için sürüklerken Escape tuşuna basın. Galerideki medya da aynı şekilde yeniden sıralanabilir; bkz. [Profil resimleri](../media/#profile-pictures).
 
 ## Ana Kişi
 
-Ana Kişi, aile ağacı grafiklerinin başladığı kişidir ve raporlar için varsayılan başlangıç noktasıdır. Bunu nasıl ayarlayacağınızı görmek için [İlk giriş](../first-login/) bölümüne bakın.
+Ana Kişi, aile ağacı grafiklerinin başlangıç aldığı kişi ve raporlar için varsayılan başlangıç noktasıdır. Nasıl ayarlanacağını öğrenmek için [İlk giriş](../first-login/) bölümüne bakın.
 
-:::note[Gramps Desktop'tan Farklı]
-Gramps Desktop'ta, Ana Kişi aile ağacı veritabanında saklanır, bu nedenle o veritabanını açan herkes için aynıdır. Gramps Web bunu kullanmaz. Bunun yerine, Ana Kişi tarayıcınızda, her ağaç için ayrı olarak saklanır: diğer kullanıcılarla paylaşılmaz ve farklı bir tarayıcıya veya cihaza geçmez. Gramps Desktop'tan bir ağaç içe aktardıktan sonra veya Gramps Web'i başka bir cihazda kullandığınızda, bunu tekrar ayarlamanız gerekir.
+:::note[Gramps Desktop'tan farklı]
+Gramps Desktop'ta Ana Kişi aile ağacı veritabanında depolanır; bu nedenle o veritabanını açan herkes için aynıdır. Gramps Web bunu kullanmaz. Bunun yerine Ana Kişi, her ağaç için ayrı ayrı tarayıcınızda depolanır: diğer kullanıcılarla paylaşılmaz ve farklı bir tarayıcıya veya cihaza geçerken sizinle birlikte aktarılmaz. Gramps Desktop'tan bir ağaç içe aktardıktan sonra veya Gramps Web'i başka bir cihazda kullandığınızda bu kişiyi yeniden ayarlamanız gerekir.
 :::
 
-## Önerilen Sıra
+## Önerilen sıra
 
-Yeni bir aileyi elle girerken, bu sıra formlar arasında ileri geri gitmeyi önler:
+Yeni bir aileyi elle girerken aşağıdaki sıra, formlar arasında sürekli gidip gelmenizi önler:
 
-1. **Yerler ve kaynaklar.** Gerekli yerleri oluşturun ve kaynakları kaydediyorsanız, üzerinde çalıştığınız kaynağı oluşturun.
-2. **İnsanlar.** Doğum ve ölüm tarihleri ile yerleri olan insanları ekleyin. Bu, aile ağacı grafiğinin düzenleme modunda en hızlıdır; bu mod, aileleri sizin için oluşturur – [Yeni bir ağaç başlat](../start-tree/) ve [Aile ağacını düzenleme](../tree-edit/) bölümüne bakın.
-3. **Diğer olaylar.** Evliliği eklemek için bir aileyi açın (örneğin, bir kişinin İlişkiler sekmesinden) ve diğer olayları eklemek için bir kişinin sayfasını açın.
-4. **Alıntılar.** Bir kaynağın desteklediği kişi, olay veya diğer nesnenin Kaynak Alıntıları sekmesinde yeni bir alıntı ekleyin, kaynağı seçin ve sayfayı girin.
-5. **Notlar ve medya.** Transkripsiyonları, fotoğrafları ve taramaları ekleyin – [Medya dosyaları ekle](../media/) bölümüne bakın.
+1. **Yerler ve kaynaklar.** İhtiyacınız olan yerleri ve kaynak kaydediyorsanız, üzerinde çalıştığınız kaynağı oluşturun.
+2. **Kişiler.** Kişileri doğum ve ölüm tarihleri ile yerleriyle birlikte ekleyin. Bunu yapmak için en hızlı yöntem, sizin için aileleri oluşturan Aile Ağacı grafiğinin düzenleme modudur; bkz. [Yeni bir ağaç başlatma](../start-tree/) ve [Aile ağacını düzenleme](../tree-edit/).
+3. **Diğer olaylar.** Evliliği eklemek için bir aileyi (örneğin bir kişinin İlişkiler sekmesinden), diğer olayları eklemek için de kişinin sayfasını açın.
+4. **Atıflar.** Bir kaynağın desteklediği kişi, olay veya diğer nesnenin Kaynak Atıfları sekmesinde yeni bir atıf ekleyin, kaynağı seçin ve sayfayı girin.
+5. **Notlar ve medya.** Transkripsiyonları, fotoğrafları ve taramaları ekleyin; bkz. [Medya dosyaları ekleme](../media/).
 
-## Tarih Girişi
+## Tarih girme
 
-Bir tarih, ayrı yıl, ay ve gün alanları olarak girilir; bu alanlar ayrıca bir tarih seçici kullanılarak da doldurulabilir. Bilmediğiniz kısımları atlayın: yalnızca bir yıl geçerli bir tarihtir. Kesin bir günü tahmin etmek yerine, alanların üzerindeki çiplerle tarihin türünü seçerek gerçekten bildiğiniz şeyi tanımlayın. Çiplerin altında bir ipucu, seçilen türü açıklar:
+Bir tarih, tarih seçici kullanılarak da doldurulabilen ayrı yıl, ay ve gün alanları olarak girilir. Bilmediğiniz kısımları boş bırakın: yalnızca yıl geçerli bir tarihtir.
+Kesin bir gün tahmin etmek yerine, alanların üzerindeki düğmeleri kullanarak tarihin türünü seçip gerçekten bildiğiniz şeyi açıklayın. Düğmelerin altındaki ipucu, seçilen türü açıklar:
 
-| Bildiğiniz | Tür | Örnek |
+| Bildiğiniz şey | Tür | Örnek |
 |---|---|---|
-| Kesin tarih veya bir kısmı | Normal | 12 Mart 1850 veya sadece 1850 |
-| Yaklaşık bir tarih | Hakkında | yaklaşık 1850 |
-| Bir sınır | Önce, Sonra | 1900'den önce |
-| Tarih bir dönem içinde bir yerde | Aralık | 1850 ile 1855 arasında (alanlar "En Erken" ve "En Geç") |
-| Bir şey bir süre boyunca sürdü | Süre | 1850'den 1855'e kadar |
+| Kesin tarih veya tarihin bir kısmı | Normal | 12 Mart 1850 veya yalnızca 1850 |
+| Yaklaşık bir tarih | Yaklaşık | yaklaşık 1850 |
+| Bir sınır | Önce, Sonra | 1900'dan önce |
+| Tarih bir dönem içinde herhangi bir zamanda | Aralık | 1850 ile 1855 arasında ("En erken" ve "En geç" alanları) |
+| Bir şey bir dönem boyunca sürdü | Süre | 1850'den 1855'e kadar |
 
-Bir Süre için, iki tarihten ("Başlangıç" ve "Bitiş") biri boş bırakılabilir, böylece "1850'den" veya "1855'e kadar" ifadesi yalnızca bir tarih ile bir Süre oluşturur.
+Süre için iki tarihten biri ("Başlangıç" ve "Bitiş") boş bırakılabilir; dolayısıyla "1850'den itibaren" veya "1855'e kadar" yalnızca tek tarih içeren bir Süredir.
 
-**Kalite** ve **Takvim** alanları, bir tarih bunlardan birini kullandığında kendiliğinden açılan **Daha Fazla Seçenek** altında yer alır. Kalite, bir tarihe nasıl ulaştığınızı kaydeder: "Tahmini" bir tahmin için, "Hesaplanmış" diğer bilgilerden türetilen bir tarih için, örneğin ölümdeki yaşa göre hesaplanan bir doğum yılı.
+**Kalite** ve **Takvim** alanları, bir tarihte bunlardan biri kullanıldığında kendiliğinden açılan **Daha fazla seçenek** bölümünün altındadır. Kalite, bir tarihe nasıl ulaştığınızı kaydeder: Bilinçli bir tahmin için "Tahmini", ölüm yaşı gibi başka bilgilerden türetilen bir tarih için "Hesaplanan" kullanılır.
 
-:::note[Hakkında ve tahmini tarihler 50 yılı kapsar]
-Gramps tarihler arasında karşılaştırma yaptığında, "hakkında" türündeki bir tarihi – ve "Tahmini" kalitesine sahip herhangi bir tarihi – verilen tarihten 50 yıl öncesine kadar ve 50 yıl sonrasına kadar bir aralık olarak ele alır. Örneğin, 1840 ile 1860 arasında doğan kişiler için İnsanlar listesini filtrelemek, "yaklaşık 1880" doğumlu bir kişiyi de bulur, çünkü bu tarih 1830 ile 1930'u kapsar. Aynı şekilde, "önce" ve "sonra" da tarihten 50 yıl öncesine veya sonrasına kadar uzandığı kabul edilir.
+:::caution[Yaklaşık ve tahmini tarihler her iki yönde 50 yılı kapsar]
+Gramps tarihleri karşılaştırırken "yaklaşık" türündeki bir tarihi ve "Tahmini" kalitesine sahip herhangi bir tarihi, verilen tarihten 50 yıl öncesinden 50 yıl sonrasına kadar uzanan bir aralık olarak kabul eder. Örneğin, Kişiler listesini 1840 ile 1860 arasında doğan kişiler için filtrelemek, "yaklaşık 1880" doğumlu bir kişiyi de bulur; çünkü bu tarihin 1830 ile 1930 arasını kapsadığı kabul edilir. Aynı şekilde "önce" ve "sonra" da tarihten 50 yıl öncesine veya sonrasına kadar uzanacak şekilde değerlendirilir.
 
-Bu, sürpriz sonuçlara yol açabilir, bu nedenle "hakkında" ve "Tahmini" terimlerini yalnızca tarihi daraltamadığınızda kullanın. Daha kısa bir dönem biliyorsanız, "1878 ile 1882 arasında" gibi bir Aralık daha kesin bir sonuç verir.
+Bu durum şaşırtıcı sonuçlara yol açabilir; bu nedenle "yaklaşık" ve "Tahmini" seçeneklerini yalnızca tarihi daha fazla daraltamadığınızda kullanın. Daha kısa bir dönem biliyorsanız, "1878 ile 1882 arasında" gibi bir Aralık daha kesin sonuç verir.
 :::
 
-Takvim, orijinal kayıttaki kullanılan takvimde bir tarih girmenizi sağlar; örneğin, Julian takvimi gibi, bunu kendiniz dönüştürmek yerine.
+Takvim, tarihi kendiniz dönüştürmek yerine özgün kayıtta kullanılan takvimle (örneğin Jülyen takvimiyle) girmenizi sağlar.

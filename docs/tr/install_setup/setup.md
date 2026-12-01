@@ -1,43 +1,45 @@
 ---
-title: Gramps Web Kurulum / Ayar
+title: Gramps Web Kurulumu / Ayarlanması
+description: 'Gramps Web edinme yöntemini seçme: kendi donanımınızda veya bulutta kendi sunucunuzu barındırma ya da barındırılan bir örneğe kaydolma.'
 ---
 
-Bu bölüm, Gramps Web'in kurulumu ve ayarları ile başlamanın diğer seçeneklerini ele alır.
+Bu bölümde Gramps Web kurulumu ve ayarlanmasının yanı sıra, kullanmaya başlamaya yönelik diğer seçenekler ele alınmaktadır.
 
-## Gramps Web ile Başlarken
+## Gramps Web ile çalışmaya başlama
 
-Gramps Web, bir sunucuda çalışan ve web tarayıcısı aracılığıyla erişilen bir web uygulamasıdır. İnternet üzerinden kimlik doğrulaması yapılmış kullanıcılara erişilebilir hale getirilmesi amaçlanmıştır.
+Gramps Web, bir sunucuda çalışan ve web tarayıcısı üzerinden erişilen bir web uygulamasıdır. Kimliği doğrulanmış kullanıcıların internet üzerinden erişebilmesi için tasarlanmıştır.
 
-Eğer Gramps Web'i soybilimsel araştırma verileriniz için kullanmak istiyorsanız, aşağıdaki seçeneklerden birini seçmeniz gerekmektedir:
+Soy araştırması verileriniz için Gramps Web kullanmak istiyorsanız aşağıdaki seçeneklerden birini seçmeniz gerekir:
 
-1. Kendi donanımınızda barındırma
-2. Bulutta barındırma
-3. Barındırılan bir örnek için kaydolma
+1. Kendi donanımınızda kendi sunucunuzu barındırma
+2. Bulutta kendi sunucunuzu barındırma
+3. Barındırılan bir örneğe kaydolma
 
-Birinci seçenek size maksimum esneklik ve kontrol sağlarken, teknik olarak da zorlu olabilir.
+İlk seçenek size en yüksek esnekliği ve denetimi sağlasa da teknik açıdan zorlayıcı olabilir.
 
-:::note
-Gramps Web'in ana prensiplerinden biri, kullanıcıların kendi verileri üzerinde her zaman kontrol sahibi olmalarını sağlamaktır, bu nedenle bir örnekten diğerine veri taşımak basittir. Bir seçenek seçtikten sonra kilitlenmek konusunda endişelenmeyin!
+:::tip
+Gramps Web'in temel ilkelerinden biri, kullanıcıların kendi verileri üzerindeki denetimi her zaman ellerinde tutmasını sağlamaktır; bu nedenle verileri bir örnekten diğerine taşımak kolaydır. Seçeneklerden birini seçtikten sonra sağlayıcıya bağımlı kalma konusunda endişelenmeyin!
 :::
 
-## Kendi Donanımınızda Barındırma
+## Kendi donanımınızda kendi sunucunuzu barındırma
 
-Gramps Web'i kendi donanımınızda barındırmanın en pratik yolu Docker Compose kullanmaktır. Ayrıca, Gramps Web'i bodrumunuzdaki bir Raspberry Pi'de çalıştırabilmeniz için ARM mimarisi için Docker görüntüleri de sağlıyoruz.
+Gramps Web'i kendi sunucunuzda barındırmanın en kolay yolu Docker Compose kullanmaktır. ARM mimarisi için de Docker imajları sağlıyoruz; böylece Gramps Web'i bodrumunuzdaki bir Raspberry Pi üzerinde çalıştırabilirsiniz.
 
-Kurulum talimatları için [Docker ile Dağıtım](../deployment/) sayfasına bakın.
+Kurulum talimatları için [Docker ile dağıtım](../deployment/) sayfasına bakın.
 
-## Bulutta Barındırma
 
-Gramps Web'i kurmak, diğer basit web uygulamalarına göre daha zorlayıcı olabilir ve sıradan "paylaşımlı barındırma" sağlayıcıları ile uyumlu değildir. Sanal bir sunucu için kaydolabilir ve Gramps Web'i [manuel](../deployment/) olarak kurabilirsiniz.
+## Bulutta kendi sunucunuzu barındırma
 
-Daha basit bir seçenek, önceden kurulmuş bir bulut görüntüsü kullanmaktır. Bir örnek, [DigitalOcean 1-tıklama uygulamamızdır](../digital_ocean/).
+Gramps Web'i kurmak, diğer basit web uygulamalarına göre daha zor olabilir ve sıradan "paylaşımlı barındırma" sağlayıcılarıyla uyumlu değildir. Bir sanal sunucuya kaydolup Gramps Web'i [manuel olarak](../deployment/) kurabilirsiniz.
 
-## Barındırılan Bir Örnek İçin Kayıt Olma
+Daha basit bir seçenek, önceden kurulmuş bir bulut imajı kullanmaktır. Buna örnek olarak [DigitalOcean 1 tıklamalı uygulamamız](../digital_ocean/) verilebilir.
 
-Barındırılan Gramps Web, Gramps Web ile başlamanın en kolay yoludur, çünkü herhangi bir kurulum veya yapılandırma gerektirmez.
+## Barındırılan bir örneğe kaydolma
 
-Gramps Web için özel barındırma sağlayıcılarının bir listesi burada bulunmaktadır (Gramps açık kaynak topluluğu, bu hizmetlerin sorumluluğunu üstlenmez):
+Barındırılan bir Gramps Web, hiçbir kurulum veya yapılandırma gerektirmediği için Gramps Web'i kullanmaya başlamanın en kolay yoludur.
 
-- Grampshub ([www.grampshub.com](https://www.grampshub.com)), Gramps Web'in ana katkı sağlayıcılarından biri tarafından sunulmaktadır.
+Aşağıda Gramps Web için özel barındırma sağlayıcılarının bir listesi bulunmaktadır (Gramps açık kaynak topluluğu bu hizmetlerden sorumlu değildir):
 
-Eğer Gramps Web için barındırılan bir seçenek kullanıyorsanız, bu bölümün geri kalanını atlayabilir ve doğrudan [Yönetim](../../administration/admin/) bölümüne geçebilirsiniz.
+- Grampshub ([www.grampshub.com](https://www.grampshub.com)), Gramps Web'in ana katkıda bulunanlarından biri tarafından sunulmaktadır
+
+Gramps Web için barındırılan bir seçenek kullanıyorsanız bu bölümün geri kalanını atlayabilir ve doğrudan [Yönetim](../../administration/admin/) bölümüne geçebilirsiniz.

@@ -1,26 +1,36 @@
 ---
-title: Rajoita CPU- ja muistinkäyttöä
+title: Suorittimen ja muistin käytön rajoittaminen
+description: Gramps Web -palvelimen suorittimen ja muistin käytön vähentäminen rajoittamalla Gunicorn- ja Celery-työntekijöiden määrää.
 ---
 
-Suositellussa Docker-pohjaisessa asetuksessa Gramps Web käyttää [Gunicornia](https://gunicorn.org/) taustapalvelun tarjoamiseen ja [Celeryä](https://docs.celeryq.dev) taustatehtäviin. Molemmissa tapauksissa useita työntekijäprosesseja voidaan suorittaa rinnakkain, mikä tekee sovelluksesta käyttäjän näkökulmasta responsiivisemman. Kuitenkin työntekijöiden määrän lisääminen lisää myös käytetyn RAM-muistin määrää (jopa silloin, kun sovellus on käyttämättömänä) ja pyyntöjen käsittelyn salliminen rinnakkain voi johtaa korkeaan CPU-käyttöön (erityisesti silloin, kun monet käyttäjät käyttävät sovellusta samanaikaisesti). Sekä Gunicorn että Celery sallivat rinnakkaisten työntekijöiden määrän rajoittamisen.
+Suositellussa Docker-pohjaisessa kokoonpanossa Gramps Web käyttää [Gunicornia](https://gunicorn.org/) taustapalvelun
+palvelemiseen ja [Celeryä](https://docs.celeryq.dev) taustatehtäviin. Molemmissa tapauksissa useita työntekijäprosesseja
+voidaan suorittaa rinnakkain, mikä tekee sovelluksesta käyttäjän näkökulmasta responsiivisemman.
+Työntekijöiden määrän lisääminen kuitenkin kasvattaa myös käytetyn RAM-muistin määrää (vaikka sovellus olisi käyttämättömänä),
+ja pyyntöjen käsitteleminen rinnakkain voi johtaa suorittimen suureen käyttöasteeseen (erityisesti silloin, kun monet käyttäjät
+käyttävät sovellusta samanaikaisesti). Sekä Gunicorn että Celery mahdollistavat rinnakkaisten työntekijöiden määrän rajoittamisen.
 
-## Hanki tietoa järjestelmästäsi
+## Järjestelmän tietojen selvittäminen
 
-Linuxissa voit tarkistaa käytettävissä olevien ytimien määrän seuraavalla komennolla:
+Linuxissa voit tarkistaa järjestelmässä käytettävissä olevien ytimien määrän seuraavalla komennolla:
 
 ```bash
 lscpu | grep CPU
 ```
 
-Näet, kuinka paljon muistia ja swap-tilaa sinulla on käytettävissä, käytä
+Näet käytettävissä olevan muistin ja sivutustilan määrän komennolla
 
 ```bash
 free -h
 ```
 
+
 ## Gunicorn-työntekijöiden määrän rajoittaminen
 
-Helpoin tapa asettaa Gunicorn-työntekijöiden määrä, kun käytetään oletus Gramps Web Docker -kuvaa, on asettaa ympäristömuuttuja `GUNICORN_NUM_WORKERS`, esimerkiksi määrittämällä se `docker-compose.yml` -tiedostoon, "environment"-osion alle.
+Helpoin tapa määrittää Gunicorn-työntekijöiden määrä käytettäessä Gramps Webin oletusarvoista
+Docker-näköistiedostoa on määrittää ympäristömuuttuja `GUNICORN_NUM_WORKERS`, esimerkiksi ilmoittamalla se
+tiedostossa `docker-compose.yml`
+kohdassa "environment".
 
 ```yaml
 services:
@@ -29,26 +39,26 @@ services:
       GUNICORN_NUM_WORKERS: 2
 ```
 
-Katso [Gunicornin dokumentaatio](https://docs.gunicorn.org/en/stable/design.html#how-many-workers) päättääksesi
-ihanteellisesta työntekijöiden määrästä.
+Katso [Gunicornin dokumentaatiosta](https://docs.gunicorn.org/en/stable/design.html#how-many-workers), miten voit päättää
+työntekijöiden ihanteellisen määrän.
 
 :::note
-Docker-kuva käynnistää Gunicornin `--preload`-vaihtoehdolla, joten työntekijät jakavat ladatun sovelluksen muistin ja jokainen lisätyöntekijä tarvitsee vähemmän muistia. Jos ohitat Gunicorn-komennon, pidä `--preload` saadaksesi tästä hyödyn.
+Docker-näköistiedosto käynnistää Gunicornin `--preload`-valitsimella, joten työntekijät jakavat ladatun sovelluksen muistin ja kukin ylimääräinen työntekijä tarvitsee vähemmän muistia. Jos ohitat Gunicorn-komennon, pidä `--preload` mukana hyötyäksesi tästä.
 :::
 
 ## Celery-työntekijöiden määrän rajoittaminen
 
-Aseta Celery-työntekijöiden määrä mukauttamalla `concurrency`-asetusta Docker Compose -tiedostossa:
+Määritä Celery-työntekijöiden määrä mukauttamalla Docker Compose -tiedoston `concurrency`-asetusta:
 
 ```yaml
   grampsweb_celery:
     command: celery -A gramps_webapi.celery worker --loglevel=INFO --concurrency=2
 ```
 
-Katso [Celeryn dokumentaatio](https://docs.celeryq.dev/en/stable/userguide/workers.html#concurrency) päättääksesi
-ihanteellisesta työntekijöiden määrästä.
+Katso [Celeryn dokumentaatiosta](https://docs.celeryq.dev/en/stable/userguide/workers.html#concurrency), miten voit päättää
+työntekijöiden ihanteellisen määrän.
 
 :::note
-Jos `concurrency`-lippua ei ole määritetty (mikä oli tilanne Gramps Web -dokumentaatiossa ennen v2.5.0), se
-oletusarvoisesti vastaa järjestelmässä käytettävissä olevien CPU-ytimien määrää, mikä voi kuluttaa huomattavan määrän muistia.
+Jos `concurrency`-valitsin jätetään pois (kuten Gramps Webin dokumentaatiossa tehtiin versioon v2.5.0 asti), sen
+oletusarvoksi tulee järjestelmässä käytettävissä olevien suorittimen ytimien määrä, mikä saattaa kuluttaa huomattavan paljon muistia.
 :::

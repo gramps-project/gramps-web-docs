@@ -1,60 +1,61 @@
 ---
 title: Yedekleme ve geri yükleme
+description: Gramps Web'de ağaç sahiplerinin aile ağacının ayarları ve kullanıcıları da dahil olmak üzere yedeklerini nasıl oluşturacağını, indireceğini ve geri yükleyeceğini açıklar.
 ---
 
-Ağaç sahipleri, [Yönetim ayarları](../settings/) bölümündeki **Yedeklemeler** kısmında aile ağacının yedeklerini oluşturabilir, indirebilir ve geri yükleyebilir.
+Ağaç sahipleri, [Yönetim ayarları](../settings/) bölümündeki **Yedekler** kısmından ağacın yedeklerini oluşturabilir, indirebilir ve geri yükleyebilir.
 
-Bir yedek, aile ağacı verilerini, özel kayıtlar dahil, ağaç ayarlarını ve ağacın kullanıcılarını içerir. Medya dosyaları dahil değildir; [Medya dosyalarınızı yedekleyin](../export/#back-up-your-media-files) kısmına bakın.
+Bir yedek, özel kayıtlar da dahil olmak üzere aile ağacı verilerini, ağaç ayarlarını ve ağacın kullanıcılarını içerir. Ortam dosyaları dahil değildir; [Ortam dosyalarınızı yedekleme](../export/#back-up-your-media-files) bölümüne bakın.
 
 ## Saklanan yedekler
 
-Eğer sunucu yöneticisi bir yedekleme dizini (`BACKUP_DIR`, bkz. [Sunucu yapılandırması](../../install_setup/configuration/)) ayarladıysa, yedekler sunucuda saklanabilir. Aksi takdirde, bölümde yedeklerin saklanmasının yapılandırılmadığını belirten bir bildirim gösterilir ve yalnızca yüklenen bir dosyadan geri yükleme yapılabilir.
+Sunucu yöneticisi bir yedekleme dizini (`BACKUP_DIR`, bkz. [Sunucu yapılandırması](../../install_setup/configuration/)) ayarladıysa yedekler sunucuda saklanabilir. Aksi takdirde bölümde yedeklerin saklanmasının yapılandırılmadığını belirten bir bildirim gösterilir ve yalnızca yüklenen bir dosyadan geri yükleme kullanılabilir.
 
-Bir yedek oluşturmak için **Yedek Oluştur...** butonuna tıklayın. Yedek, arka planda bir görev olarak oluşturulur ve ardından saklanan yedekler listesinde, tarihi, kişi sayısını ve boyutunu göstererek görünür. Sunucu yalnızca en yeni yedekleri (varsayılan olarak beş) saklar ve daha eski olanları otomatik olarak siler. Günlük olarak oluşturulabilecek yedek sayısı da sınırlıdır.
+Yedek oluşturmak için **Yedek Oluştur...** seçeneğine tıklayın. Yedek bir arka plan görevi olarak oluşturulur ve ardından tarihi, kişi sayısı ve boyutuyla birlikte saklanan yedekler listesinde görünür. Sunucu yalnızca en yeni yedekleri (varsayılan olarak beş tane) saklar ve daha eski olanları otomatik olarak siler. Ayrıca günlük oluşturulabilecek yedek sayısı da sınırlıdır.
 
-Her saklanan yedek için şunları yapabilirsiniz:
+Saklanan her yedek için şunları yapabilirsiniz:
 
-- **İndir**: Başka bir yerde bir kopyasını saklamak için `.tar` dosyası olarak indirin.
-- **Geri Yükle**: Aşağıda açıklandığı gibi geri yükleyin.
-- **Sil**: Onayladıktan sonra silin.
+- Başka bir yerde kopyasını tutmak amacıyla örneğin bir `.tar` dosyası olarak **İndirin**.
+- Aşağıda açıklandığı şekilde **Geri yükleyin**.
+- Onayladıktan sonra **Silin**.
 
-Sunucuda çalışan Gramps Web sürümünden daha yeni bir sürümle yapılmış bir yedek, bir uyarı simgesi ile işaretlenir ve geri yüklenemez.
+Gramps Web'in sunucuda çalışan sürümünden daha yeni bir sürümle oluşturulmuş yedekler bir uyarı simgesiyle işaretlenir ve geri yüklenemez.
 
-## Yedekten Geri Yükle
+## Yedekten geri yükleme
 
-Ağacı saklanan bir yedekten veya yüklenen bir dosyadan geri yükler. Saklanan bir yedeği geri yüklemek için, yanındaki geri yükleme butonuna tıklayın. Bir dosyadan geri yüklemek için, bir Gramps Web yedeği (`.tar`) veya bir Gramps XML dosyası (`.gramps`) seçin ve **Geri Yükle** butonuna tıklayın.
+Ağacı, saklanan bir yedekten veya yüklenen bir dosyadan geri yükler. Saklanan bir yedeği geri yüklemek için yanındaki geri yükleme düğmesine tıklayın. Bir dosyadan geri yüklemek için bir Gramps Web yedeği (`.tar`) veya Gramps XML dosyası (`.gramps`) seçin ve **Geri Yükle** seçeneğine tıklayın.
 
 :::danger
-Verilerin geri yüklenmesi yıkıcı bir değiştirme işlemidir, bir birleştirme değil. Yedekte mevcut olmayan herhangi bir nesne silinir.
+Verilerin geri yüklenmesi birleştirme değil, yıkıcı bir değiştirme işlemidir. Yedekte bulunmayan mevcut tüm nesneler silinir.
 :::
 
-Bir Gramps Web yedeği için, yedeğin ne zaman yapıldığı, hangi ağaç için yapıldığı ve hangi sürümle yapıldığı hakkında bir diyalog gösterilir ve hangi bölümlerin geri yükleneceğini seçmenize olanak tanır:
+Gramps Web yedeği için bir iletişim kutusunda yedeğin ne zaman oluşturulduğu, hangi ağaç için oluşturulduğu ve hangi sürümle oluşturulduğu gösterilir; ayrıca geri yüklenecek bölümleri seçebilirsiniz:
 
-- **Veri** – aile ağacının nesneleri
+- **Veriler** – aile ağacının nesneleri
 - **Ağaç ayarları** – tema renkleri, uygulama başlığı ve ana sayfa notu gibi Yönetim sayfasının ayarları
 - **Kullanıcılar** – ağacın kullanıcıları
 
-Geri yüklemenin neyi değiştireceğini görmek için **Önizleme** butonuna tıklayın. Bir Gramps XML dosyası yalnızca veri içerdiğinden, böyle bir dosya için önizleme hemen başlar. Oturumunuz yeterince taze değilse, yeniden kimlik doğrulamanız istenecektir. Önizleme, arka planda bir görev olarak çalışır ve tamamlandığında, nesne türüne göre (kişiler, aileler, olaylar, yerler, alıntılar, kaynaklar, depolar, medya nesneleri, notlar, etiketler) ve seçilmişse ağaç ayarları ve kullanıcılar için değişiklikleri özetleyen bir diyalog açar:
+Geri yüklemenin neleri değiştireceğini görmek için **Önizleme** seçeneğine tıklayın. Bir Gramps XML dosyası yalnızca veri içerdiğinden, böyle bir dosya için önizleme hemen başlar. Oturumunuz yeterince yeni değilse kimlik doğrulamayı yeniden yapmanız istenir. Önizleme bir arka plan görevi olarak çalışır ve tamamlandığında nesne türlerine göre (kişiler, aileler, olaylar, yerler, alıntılar, kaynaklar, depolar, ortam nesneleri, notlar, etiketler) ve seçilmişse ağaç ayarları ile kullanıcılar için değişiklikleri özetleyen bir iletişim kutusu açar:
 
-- **Ekle** – yedekte mevcut ancak mevcut ağaçta eksik olan nesneler
-- **Güncelle** – her ikisinde de mevcut olan ancak farklı olan nesneler
-- **Sil** – mevcut ağaçta yedekte bulunmayan nesneler
-- **Değişmemiş** – her ikisinde de özdeş olan nesneler
+- **Ekle** – yedekte bulunan ancak mevcut ağaçta bulunmayan nesneler
+- **Güncelle** – her ikisinde de bulunan ancak farklı olan nesneler
+- **Sil** – mevcut ağaçta bulunan ancak yedekte bulunmayan nesneler
+- **Değişmedi** – her ikisinde de aynı olan nesneler
 
-Herhangi bir nesne silinecekse, diyalog kaç tane olduğunu uyarır. Özeti gözden geçirin, ardından değişiklikleri uygulamak için **Geri Yükle** butonuna tıklayın veya iptal etmek için **İptal** butonuna tıklayın.
+Herhangi bir nesne silinecekse iletişim kutusu kaç nesnenin silineceği konusunda uyarır. Özeti inceleyin, ardından değişiklikleri uygulamak için **Geri Yükle** seçeneğine tıklayın veya işlemi iptal etmek için **İptal** seçeneğine tıklayın.
 
-Geri yüklemeden sonra, yedekten eklenen kullanıcılar listelenir. Rastgele bir şifre alırlar, bu nedenle oturum açmadan önce şifrelerini sıfırlamaları gerekir. Sunucuda zaten mevcut olan kullanıcılar asla değiştirilmez. Sunucuda dosyaları eksik olan medya nesneleri de listelenir; bunları [Medya dosyalarını içe aktar](../import-media/) kısmından yükleyin.
+Geri yükleme işleminden sonra yedekten eklenen kullanıcılar listelenir. Bu kullanıcılara rastgele bir parola verilir; bu nedenle oturum açabilmeleri için parolalarını sıfırlamaları gerekir. Sunucuda zaten mevcut olan kullanıcılar hiçbir zaman değiştirilmez. Dosyaları sunucuda eksik olan ortam nesneleri de listelenir; bunları [Ortam dosyalarını içe aktar](../import-media/) aracılığıyla yükleyin.
 
 :::note
-Verilerin geri yüklenmesi yalnızca nesne verilerini ve medya referanslarını geri yükler. İkili medya dosyaları ve ağaç meta verileri (varsayılan kişi, yer işaretleri, ad grupları) etkilenmez.
+Verilerin geri yüklenmesi yalnızca nesne verilerini ve ortam başvurularını geri yükler. İkili ortam dosyalarının kendisi ve ağaç meta verileri (varsayılan kişi, yer imleri, ad grupları) etkilenmez.
 :::
 
 :::tip
-Bunu, kötü bir içe aktarma veya istenmeyen bir toplu düzenleme sonrasında, bir ağacı bilinen iyi bir yedeğe geri almak için kullanın.
+Örneğin hatalı bir içe aktarma veya istenmeyen toplu düzenleme sonrasında bir ağacı bilinen iyi durumdaki bir yedeğe geri döndürmek için bunu kullanın.
 :::
 
-## Gramps XML yedeği olarak
+## Yedek olarak Gramps XML
 
-Eğer yedeklerin saklanması mümkün değilse veya yalnızca aile ağacı verilerinin bir kopyasını saklamak istiyorsanız, ağacı Gramps XML olarak [dışa aktarın](../export/). Böyle bir dosya, [Yedekten Geri Yükle](#restore-from-backup) kısmından da geri yüklenebilir.
+Yedeklerin saklanması kullanılamıyorsa veya yalnızca aile ağacı verilerinin bir kopyasını tutmak istiyorsanız ağacı Gramps XML olarak [dışa aktarın](../export/). Böyle bir dosya [Yedekten geri yükleme](#restore-from-backup) aracılığıyla da geri yüklenebilir.
 
-Gramps Web kullanıcınızın özel kayıtlara erişim izni yoksa, dışa aktarma tam bir yedek olmayacaktır, çünkü özel kayıtları içermeyecektir.
+Gramps Web kullanıcınızın özel kayıtları görüntüleme izni yoksa dışa aktarma tam bir yedek olmayacaktır; çünkü herhangi bir özel kayıt içermeyecektir.

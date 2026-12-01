@@ -1,31 +1,32 @@
 ---
 title: Revizyon Geçmişi
+description: Gramps Web'de aile ağacınızdaki tüm değişikliklerin geçmişini nasıl görüntüleyeceğinizi ve bunları nasıl geri alacağınızı öğrenin.
 ---
 
 Revizyon geçmişi görünümü, aile ağacında yapılan tüm düzenlemeleri gösterir.
 
-Liste görünümü, düzenlemeleri "işlemler" olarak gruplandırılmış şekilde gösterir. Bir işlem, Gramps nesnelerine yapılan bir veya daha fazla ekleme, silme veya değişiklik grubudur. Örneğin, iki mevcut kişinin baba ve anne olarak yer aldığı yeni bir ailenin eklenmesi, bir eklenen aile nesnesi ve iki değiştirilen kişi nesnesi ile bir işlem oluşturur (çünkü bu nesneler yeni aile nesnesine bağlantıyı içerir).
+Liste görünümü, düzenlemeleri "işlemler" halinde gruplandırılmış olarak gösterir. İşlem, Gramps nesnelerine yapılan bir veya daha fazla ekleme, silme ya da değişiklik grubudur. Örneğin, baba ve anne olarak mevcut iki kişiyle yeni bir aile eklemek; bir eklenen aile nesnesi ve iki değiştirilmiş kişi nesnesi içeren bir işlem oluşturur (çünkü bu kişi nesneleri yeni aile nesnesine bağlantıyı içerir).
 
-Bir işleme tıkladığınızda, işlem detay görünümü açılır. Bu görünüm, Gramps nesnesine göre bireysel eklemelerin, silmelerin ve güncellemelerin listesini içerir.
+Bir işleme tıklamak, işlem ayrıntıları görünümünü açar. Bu görünümde, Gramps nesnesine göre yapılan tek tek eklemelerin, silmelerin ve güncellemelerin listesi yer alır.
 
-Bireysel bir değişikliği seçmek, eklemelerin yeşil ve silmelerin kırmızı ile vurgulandığı Gramps nesnesinin ham JSON temsilinin bir görünümünü açar. Farklılıkların üzerinde bulunan bir düğme, sizi doğrudan nesnenin kendi sayfasına götürür.
+Tek tek bir değişikliği seçmek, Gramps nesnesinin ham JSON gösteriminin açıldığı bir görünüm sunar; eklemeler ve silmeler sırasıyla yeşil ve kırmızı renkle vurgulanır. Fark görünümünün üzerindeki bir düğme, sizi doğrudan nesnenin kendi sayfasına götürür.
 
 ## Tek bir nesnenin revizyonları
 
-Belirli bir kişi, aile, olay veya diğer nesnelerin geçmişini görmek için, sayfasını açın ve **Revizyonlar** sekmesine geçin. Bu sekme, o nesneye yapılan her değişikliği, en yenisi en üstte olacak şekilde, değişiklik türü (eklenmiş, güncellenmiş veya silinmiş), değişikliği yapan kullanıcı ve zaman bilgisi ile listeler. Bir girişe tıkladığınızda, ait olduğu işlemi açar; burada farkı inceleyebilir veya geri alabilirsiniz.
+Belirli bir kişinin, ailenin, olayın veya başka bir nesnenin geçmişini görmek için nesnenin sayfasını açın ve **Revizyonlar** sekmesine geçin. Bu sekmede, nesnede yapılan her değişiklik; değişiklik türü (eklendi, güncellendi veya silindi), değişikliği yapan kullanıcı ve değişiklik zamanı ile birlikte en yeniden eskiye doğru listelenir. Bir kayda tıklamak, kaydın ait olduğu işlemi açar; burada farkı inceleyebilir veya işlemi geri alabilirsiniz.
 
-Eski girişleri yüklemek için **Daha fazla göster** butonuna tıklayın; çok uzun bir geçmişe sahip nesneler için yalnızca en son revizyonlar gösterilir. Revizyon geçmişinin kaydedilmesinden önce son değişikliği yapılan nesneler için, sekme yalnızca son değişiklik zamanını gösterir.
+Daha eski kayıtları yüklemek için **Daha fazlasını göster** seçeneğine tıklayın; çok uzun bir geçmişe sahip nesnelerde yalnızca en son revizyonlar gösterilir. Revizyon geçmişi kaydedilmeye başlanmadan önce son kez değiştirilmiş nesnelerde sekme yalnızca son değişikliğin zamanını gösterir.
 
 :::note
-Revizyonlar sekmesi, üyeler ve üstü için görünürdür ve Gramps Web API sürümü 3.22 veya daha yenisini gerektirir.
+Revizyonlar sekmesi, üye ve üzeri yetkiye sahip kullanıcılar tarafından görülebilir ve Gramps Web API sürüm 3.22 veya sonraki bir sürümü gerektirir.
 :::
 
 ## Bir revizyonu geri alma
 
-İşlem detay sayfasında, bir işlemi geri almanıza olanak tanıyan bir **Geri Al** düğmesi bulunur. Bu düğmeye tıkladığınızda, geri almanın temiz bir şekilde yapılıp yapılamayacağı kontrol edilir.
+İşlem ayrıntıları sayfasındaki **Geri al** düğmesi, bu işlemi tersine çevirmenizi sağlar. Bu düğmeye tıkladığınızda, geri alma işleminin sorunsuz bir şekilde gerçekleştirilip gerçekleştirilemeyeceği kontrol edilir.
 
-**Temiz geri alma** – eğer işlemden etkilenen nesnelerden hiçbiri o zamandan beri değiştirilmemişse, geri alma risksiz bir şekilde devam edebilir. Bir onay penceresi gösterilir ve **Geri Al** butonuna tıklamak işlemi geri alır.
+**Sorunsuz geri alma** – işlemden etkilenen nesnelerin hiçbiri o zamandan beri değiştirilmemişse geri alma işlemi risksiz bir şekilde gerçekleştirilebilir. Bir onay iletişim kutusu gösterilir ve **Geri al** seçeneğine tıklamak işlemi tersine çevirir.
 
-**Zorunlu geri alma** – eğer bir veya daha fazla etkilenen nesne sonraki bir işlemle değiştirilmişse, temiz bir geri alma mümkün değildir. Pencere, geri almanın zorlanmasının veri tutarsızlıklarına yol açabileceği konusunda uyarır; çünkü söz konusu nesnelere bağlı sonraki değişiklikler, temel nesneler geri alınsa bile olduğu gibi korunacaktır. Bu durumda, geri almayı iptal edebilir veya yine de devam etmek için **Zorla geri al** butonuna tıklayabilirsiniz.
+**Zorlama gerekli** – etkilenen bir veya daha fazla nesne daha sonraki bir işlem tarafından değiştirilmişse sorunsuz geri alma mümkün değildir. İletişim kutusu, geri almayı zorlamanın veri tutarsızlıklarına yol açabileceği konusunda uyarır; çünkü söz konusu nesnelere bağlı olan sonraki değişiklikler, temel nesneler geri alınmasına rağmen olduğu gibi korunacaktır. Daha sonra işlemi iptal edebilir veya yine de devam etmek için **Geri almayı zorla** seçeneğine tıklayabilirsiniz.
 
-Her iki durumda da geri alma, bir arka plan görevi olarak çalışır ve bir ilerleme göstergesi gösterilir.
+Her iki durumda da geri alma işlemi arka plan görevi olarak çalıştırılır ve bir ilerleme göstergesi görüntülenir.

@@ -1,70 +1,71 @@
 ---
-title: Yksityiset tiedot
+title: Yksityiset tietueet
+description: 'Näin yksityiset tietueet toimivat Gramps Webissä: kuka voi nähdä ne, miten tietueet merkitään yksityisiksi ja mitä tulee ottaa huomioon.'
 ---
 
-Mikä tahansa tietue puussa voidaan merkitä yksityiseksi. Yhdessä [käyttäjäroolien](../../install_setup/users/#user-roles) kanssa tämä päättää, kuka näkee mitä.
+Mikä tahansa puun tietue voidaan merkitä yksityiseksi. Yhdessä [käyttäjäroolien](../../install_setup/users/#user-roles) kanssa tämä määrittää, kuka näkee mitäkin.
 
-## Kuka näkee mitä
+## Kuka näkee mitäkin
 
-Gramps Web ei koskaan ole avoin julkiselle: vain käyttäjät, joilla on tili, voivat nähdä mitään. "Julkinen" Grampsissa tarkoittaa yksinkertaisesti "ei yksityinen", eli näkyvissä kaikille sisäänkirjautuneille käyttäjille puussa.
+Gramps Web ei ole koskaan avoin yleisölle: vain käyttäjät, joilla on tili, voivat nähdä mitään. Grampsissa ”julkinen” tarkoittaa yksinkertaisesti ”ei yksityinen”, eli tietue näkyy kaikille puun kirjautuneille käyttäjille.
 
-| Rooli | Julkiset tiedot | Yksityiset tiedot |
+| Rooli | Julkiset tietueet | Yksityiset tietueet |
 |---|---|---|
-| Vieras | katso | – |
-| Jäsen | katso | katso |
-| Avustaja | katso, lisää | katso, lisää |
-| Toimittaja, Omistaja, Ylläpitäjä | katso, lisää, muokkaa, poista | katso, lisää, muokkaa, poista |
+| Vieras | katselu | – |
+| Jäsen | katselu | katselu |
+| Osallistuja | katselu, lisääminen | katselu, lisääminen |
+| Muokkaaja, omistaja, ylläpitäjä | katselu, lisääminen, muokkaaminen, poistaminen | katselu, lisääminen, muokkaaminen, poistaminen |
 
-Vierailla yksityiset tiedot eivät ole olemassa: ne jätetään pois sivuilta, listoista, hakutuloksista, kaavioista, raporteista, vientitiedostoista ja tekoälyavustajan vastauksista. Tämä toteutuu siellä, missä palvelin lukee tietokantaa, ei piilottamalla asioita sovelluksessa, joten vieras ei voi päästä yksityisiin tietoihin millään muulla tavalla.
+Vieraille yksityisiä tietueita ei ole olemassa: ne jätetään pois sivuilta, luetteloista, hakutuloksista, kaavioista, raporteista, vienneistä ja tekoälyavustajan vastauksista. Tämä varmistetaan palvelimen lukiessa tietokantaa, ei piilottamalla asioita sovelluksessa, joten vieras ei voi saada yksityisiä tietoja käyttöönsä millään muullakaan tavalla.
 
-Tilin, jota ei ole vielä hyväksytty (itse [rekisteröinnin](../registration/) jälkeen), ei voi kirjautua sisään lainkaan.
+Tilit, joita ei ole vielä hyväksytty [itserekisteröitymisen](../registration/) jälkeen, eivät voi kirjautua lainkaan.
 
-Joten jos sukulaiset tai muut vierastilit eivät saisi nähdä tiettyjä tietoja, merkitse ne yksityisiksi. Jos kaikki puun käyttäjät voivat nähdä kaiken, anna heille jäsenrooli (tai korkeampi), eikä mitään tarvitse merkitä yksityiseksi.
+Jos siis sukulaisten tai muiden vierastilin käyttäjien ei pitäisi nähdä tiettyjä tietoja, merkitse ne yksityisiksi. Jos kaikki puun käyttäjät voivat nähdä kaiken, anna heille jäsenrooli (tai korkeampi rooli), eikä mitään tarvitse merkitä yksityiseksi.
 
-## Elävät ihmiset eivät ole automaattisesti yksityisiä
+## Elossa olevia henkilöitä ei merkitä automaattisesti yksityisiksi
 
-Mikään ei tule automaattisesti yksityiseksi – ei edes ihmiset, jotka ovat vielä elossa. Elävien ihmisten tiedot ovat näkyvissä vieraille, kunnes merkitset ne yksityisiksi. Tämä koskee myös tuotuja puita.
+Mitään ei merkitä automaattisesti yksityiseksi – eivät edes vielä elossa olevat henkilöt. Elossa olevien henkilöiden tiedot näkyvät vieraille, kunnes merkitset ne yksityisiksi. Tämä koskee myös tuotuja puita.
 
-Merkitäksesi todennäköisesti elävät ihmiset yksityisiksi Gramps Webissä:
+Voit merkitä Gramps Webissä todennäköisesti elossa olevat henkilöt yksityisiksi seuraavasti:
 
-1. Ihmisluettelossa avaa [edistynyt suodatin](../lists/#advanced-filter) ja lisää ehto "Todennäköisesti elävät ihmiset" (jätä päivämäärä tyhjäksi tänään). Käytä suodatinta.
-2. Napsauta **Valitse**, rastita valintaruutu otsikossa ja valitse **Valitse kaikki**.
-3. Valitse **Yksityisyys**-toiminto ja merkitse tiedot yksityisiksi.
+1. Avaa henkilöluettelossa [suodattimen lisäasetukset](../lists/#advanced-filter) ja lisää ehto ”Todennäköisesti elossa olevat henkilöt” (jätä päivämäärä tyhjäksi, jos haluat käyttää tätä päivää). Käytä suodatinta.
+2. Napsauta **Valitse**, valitse otsikossa oleva valintaruutu ja valitse **Valitse kaikki**.
+3. Valitse **Yksityisyys**-toiminto ja merkitse tietueet yksityisiksi.
 
-"Todennäköisesti elävät" arvioidaan henkilön ja heidän sukulaistensa päivämäärien perusteella. Ihmiset, joilla ei ole käytettävissä olevia päivämääriä, katsotaan eloonjääneiksi. Tarkista tulos ja pidä mielessä, että arvio voi muuttua, kun lisäät tietoja.
+”Todennäköisesti elossa” arvioidaan henkilön ja hänen sukulaistensa päivämäärien perusteella. Henkilöiden, joilla ei ole käyttökelpoisia päivämääriä, katsotaan olevan elossa. Tarkista tulos ja pidä mielessä, että arvio voi muuttua, kun lisäät tietoja.
 
-Henkilön merkitseminen yksityiseksi piilottaa henkilön, mutta ei heidän tapahtumiaan, muistiinpanojaan, medioitaan tai perheitään – katso alla. Gramps Desktopissa on enemmän työkaluja monien liittyvien tietojen yksityisyyden asettamiseen kerralla, joita voit käyttää [Sync-lisäosan](../../administration/sync/) kanssa.
+Henkilön merkitseminen yksityiseksi piilottaa henkilön, mutta ei hänen tapahtumiaan, muistiinpanojaan, mediaansa tai perheitään – katso alla. Gramps Desktopissa on enemmän työkaluja useiden toisiinsa liittyvien tietueiden yksityisyyden määrittämiseen kerralla, ja voit käyttää niitä [Sync-lisäosan](../../administration/sync/) avulla.
 
-Myöhemmin kuolevat ihmiset eivät myöskään tule automaattisesti julkisiksi. Halutaanko se, on sinun päätettävissäsi – monet tutkijat suosivat kerättyjen tietojen pitämistä yksityisinä jonkin aikaa.
+Myöhemmin kuolevat henkilöt eivät myöskään muutu automaattisesti julkisiksi. Se, haluatko näin tapahtuvan, on sinun päätettävissäsi – monet tutkijat haluavat pitää kerätyt tiedot yksityisinä jonkin aikaa.
 
-## Lukkoikoneiden lukeminen
+## Lukkokuvakkeiden tulkitseminen
 
-Käyttäjät, jotka voivat nähdä yksityisiä tietoja, näkevät lukon yksityisten kohteiden vieressä. On kahta tyyppiä:
+Yksityisiä tietoja katsella voivat käyttäjät näkevät yksityisten kohteiden vieressä lukon. Lukkoja on kahdenlaisia:
 
-- **Täytetty lukko** – itse tietue on yksityinen. Esimerkiksi henkilön sivulla täytetty lukko tapahtuman vieressä tarkoittaa, että tapahtuma on yksityinen, ja lapsen vieressä, että lapsi on yksityinen.
-- **Ääriviivalukko** – vain *linkki* on yksityinen, ei tietue, johon se johtaa. Esimerkiksi henkilön linkki tapahtumaan voi olla yksityinen, kun taas itse tapahtuma on julkinen. Tapahtuma on sitten piilotettu kyseisen henkilön sivulta, mutta näkyvissä muualla, kuten muiden osallistujien sivuilla tai tapahtumalistassa.
+- **Täytetty lukko** – itse tietue on yksityinen. Esimerkiksi henkilön sivulla tapahtuman vieressä oleva täytetty lukko tarkoittaa, että tapahtuma on yksityinen, ja lapsen vieressä oleva täytetty lukko tarkoittaa, että lapsi on yksityinen.
+- **Ääriviivalukko** – vain *linkki* on yksityinen, ei tietue, johon se johtaa. Esimerkiksi henkilön linkki tapahtumaan voi olla yksityinen, vaikka itse tapahtuma on julkinen. Tapahtuma piilotetaan tällöin kyseisen henkilön sivulta, mutta se näkyy edelleen muualla, kuten muiden osallistujien sivuilla tai tapahtumaluettelossa.
 
 Jos sekä tietue että sen linkki ovat yksityisiä, näytetään täytetty lukko.
 
-Sama erottelu koskee lapsia (lapsi tai lapsen linkki perheeseen), yhdistyksiä, lähteen arkistointilinkkejä ja medioita galleriassa. Nimet, attribuutit, osoitteet ja URL-osoitteet kuuluvat niiden tietueeseen ja niillä on vain täytetty lukko.
+Sama erottelu koskee lapsia (lasta tai lapsen linkkiä perheeseen), sidoksia, lähteen säilölinkkejä ja galleriassa olevia medioita. Nimet, ominaisuudet, osoitteet ja URL-osoitteet kuuluvat tietueeseensa, ja niiden yhteydessä näkyy vain täytetty lukko.
 
-## Jotain yksityiseksi tekeminen
+## Tietueen merkitseminen yksityiseksi
 
-Tarvitset muokkausoikeudet muuttaaksesi yksityisyyttä.
+Tarvitset muokkausoikeudet yksityisyyden muuttamiseen.
 
-- **Koko tietue**: avaa sen sivu, siirry muokkaustilaan ja napsauta lukko-painiketta työkalupalkissa.
-- **Osa tietuetta** – vaihtoehtoinen nimi, attribuutti, osoite, URL, yhdistys, lapsilinkki tai arkistointilinkki: avaa kyseisen kohteen muokkausdialogi ja kytke **Yksityinen**-kytkin päälle. Pääasiallisella nimellä ei ole kytkintä, koska henkilö muuten näyttäisi olevan "Yksityinen".
-- **Tapahtuma henkilön tai perheen sivulta**: tapahtuman muokkausdialogissa on yksityisyyskytkin itse tapahtumalle. Jos tapahtuma jaetaan muiden kanssa, se voidaan muokata vain sen jälkeen, kun valitset **Muokkaa kaikille**, koska se on yksityinen kaikille heille.
-- **Henkilön linkki tapahtumaan**: tapahtumasivulla avaa osallistujan rivi muokkaustilassa. Yksityisyyskytkin siellä koskee vain kyseisen osallistujan linkkiä, joten tapahtuma pysyy näkyvissä muille osallistujille.
-- **Mediaobjekti galleriassa**: muokkaustilassa napsauta lukkoa laatikon kulmassa.
-- **Monet tietueet kerralla**: valitse ne listasta ja käytä **Yksityisyys**-toimintoa, katso [Listat](../lists/#tags-and-privacy).
+- **Kokonainen tietue**: avaa sen sivu, siirry muokkaustilaan ja napsauta työkalupalkin lukkopainiketta.
+- **Tietueen osa** – vaihtoehtoinen nimi, ominaisuus, osoite, URL-osoite, sidos, lapsilinkki tai säilölinkki: avaa kyseisen kohteen muokkausikkuna ja ota **Yksityinen**-kytkin käyttöön. Ensisijaisella nimellä ei ole tätä kytkintä, koska henkilö näkyisi muuten muodossa ”Yksityinen”.
+- **Henkilön tai perheen sivulla oleva tapahtuma**: tapahtuman muokkausikkunassa on yksityisyyskytkin itse tapahtumalle. Jos tapahtuma on jaettu muiden henkilöiden kanssa, sitä voi muokata vasta, kun valitset **Muokkaa kaikille**, koska tapahtuma muuttuu yksityiseksi kaikkien osalta.
+- **Henkilön linkki tapahtumaan**: avaa tapahtumasivulla osallistujan rivi muokkaustilassa. Siellä oleva yksityisyyskytkin koskee vain kyseisen osallistujan linkkiä, joten tapahtuma säilyy muiden osallistujien näkyvissä.
+- **Galleriassa oleva mediaobjekti**: napsauta muokkaustilassa ruudun kulmassa olevaa lukkoa.
+- **Useita tietueita kerralla**: valitse ne luettelosta ja käytä **Yksityisyys**-toimintoa, katso [Luettelot](../lists/#tags-and-privacy).
 
-Tarkistaaksesi, mitkä tietueet listassa ovat yksityisiä, kytke **Yksityisyys**-sarake päälle listan sarakevalitsimessa.
+Voit tarkistaa, mitkä luettelon tietueet ovat yksityisiä, ottamalla luettelon sarakevalitsimessa käyttöön **Yksityisyys**-sarakkeen.
 
-## Asioita, joita on hyvä pitää mielessä
+## Huomioitavaa
 
-- Tietueen merkitseminen yksityiseksi ei tee siihen linkitettyjä tietueita yksityisiksi. Jos henkilö on yksityinen, heidän tapahtumansa, perheet, joihin he kuuluvat, ja niihin liitetyt muistiinpanot ovat edelleen näkyvissä, elleivät ne ole itse yksityisiä. Käytä edistynyttä suodatinta tai **Yksityisyys**-saraketta tarkistaaksesi liittyvät tietueet.
-- Perheen tai tapahtuman merkitseminen yksityiseksi piilottaa sen, mutta ei sen sisällä olevia ihmisiä.
-- [DNA-ottelut ja Y-DNA-tiedot](../dna-matches/#private-matches) sisältävät oman **Yksityinen**-kytkimen dialogeissaan.
-- Vientitiedostot ja media-arkistot, joita käyttäjä ei voi nähdä yksityisiä tietoja, eivät sisällä yksityisiä tietueita tai tiedostoja.
-- Yksityisyys on Grampsin ominaisuus, joten Gramps Desktopissa merkittyjen yksityisten tietueiden on oltava yksityisiä myös Gramps Webissä ja päinvastoin.
+- Tietueen merkitseminen yksityiseksi ei merkitse siihen linkitettyjä tietueita yksityisiksi. Jos henkilö on yksityinen, hänen tapahtumansa, perheet, joihin hän kuuluu, ja häneen liitetyt muistiinpanot näkyvät edelleen, ellei niitä ole merkitty yksityisiksi. Tarkista toisiinsa liittyvät tietueet suodattimen lisäasetusten tai **Yksityisyys**-sarakkeen avulla.
+- Perheen tai tapahtuman merkitseminen yksityiseksi piilottaa sen, mutta ei siihen kuuluvia henkilöitä.
+- [DNA-osumat ja Y-DNA-tiedot](../dna-matches/#private-matches) sisältävät omissa valintaikkunoissaan **Yksityinen**-kytkimen.
+- Käyttäjän, joka ei voi tarkastella yksityisiä tietoja, tekemät viennit ja media-arkistot eivät sisällä yksityisiä tietueita tai tiedostoja.
+- Yksityisyys on Grampsin ominaisuus, joten Gramps Desktopissa yksityisiksi merkityt tietueet ovat yksityisiä myös Gramps Webissä ja päinvastoin.

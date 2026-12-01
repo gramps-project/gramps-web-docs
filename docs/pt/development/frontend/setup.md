@@ -1,28 +1,30 @@
 ---
-title: Configuração de desenvolvimento frontend
+title: Configuração do desenvolvimento do frontend
+description: Como configurar um ambiente de desenvolvimento para o frontend do Gramps Web e executar o servidor de desenvolvimento.
 ---
 
-Esta página descreve os passos necessários para começar com o desenvolvimento frontend.
+Esta página descreve as etapas necessárias para começar o desenvolvimento do frontend. 
 
 ## Pré-requisitos
 
-A configuração de desenvolvimento recomendada utiliza o Visual Studio Code com devcontainers. Essa abordagem criará um ambiente de desenvolvimento pré-configurado com todas as ferramentas que você precisa.
+A configuração de desenvolvimento recomendada usa o Visual Studio Code com contêineres de desenvolvimento. Essa abordagem criará um ambiente de desenvolvimento pré-configurado com todas as ferramentas necessárias.
 
-Veja [Configuração de desenvolvimento backend](../../backend/setup/#prerequisites) para os pré-requisitos necessários.
+Consulte [Configuração do desenvolvimento do backend](../../backend/setup/#prerequisites) para ver os pré-requisitos necessários.
 
-## Começando
+## Primeiros passos
 
-1. Abra o [repositório frontend do Gramps Web](https://github.com/gramps-project/gramps-web) e clique em "fork"
-2. Clone seu repositório forked para sua máquina local usando Git
-3. Abra o repositório clonado no Visual Studio Code. Quando solicitado, selecione "Reabrir no Container" ou abra manualmente a paleta de comandos (Ctrl+Shift+P ou Cmd+Shift+P) e selecione "Dev Containers: Rebuild and Reopen in Container".
-4. Aguarde a construção e o início do dev container. Isso pode levar alguns minutos, especialmente na primeira vez.
+1. Abra o [repositório do frontend do Gramps Web](https://github.com/gramps-project/gramps-web) e clique em "fork"
+2. Clone o repositório bifurcado para sua máquina local usando o Git
+3. Abra o repositório clonado no Visual Studio Code. Quando solicitado, selecione "Reopen in Container" ou abra manualmente a paleta de comandos (Ctrl+Shift+P ou Cmd+Shift+P) e selecione "Dev Containers: Rebuild and Reopen in Container".
+4. Aguarde até que o contêiner de desenvolvimento seja criado e iniciado. Isso pode levar alguns minutos, especialmente na primeira vez.
 
-## Executando o servidor de desenvolvimento frontend
 
-Para executar o servidor de desenvolvimento frontend e visualizar o impacto de suas alterações no navegador, você pode usar as tarefas predefinidas no dev container.
+## Executar o servidor de desenvolvimento do frontend
 
-Para que isso funcione, você primeiro precisa iniciar uma instância do [backend da API Gramps Web](../../backend/setup/#tasks). A maneira mais fácil de fazer isso é usar o dev container do backend e [executar a tarefa "Serve Web API"](../../backend/setup/#tasks) em uma janela separada do VS Code.
+Para executar o servidor de desenvolvimento do frontend e visualizar no navegador o impacto das suas alterações, você pode usar as tarefas predefinidas no contêiner de desenvolvimento.
 
-Uma vez que o backend esteja em execução, você pode executar o servidor de desenvolvimento frontend selecionando "Tasks: Run Task" na paleta de comandos (Ctrl+Shift+P ou Cmd+Shift+P) e, em seguida, escolhendo "Serve Gramps Web frontend".
+Para que isso funcione, primeiro você precisa iniciar uma instância do [backend da API Web do Gramps](../../backend/setup/#tasks). A maneira mais fácil de fazer isso é usar o contêiner de desenvolvimento do backend e [executar a tarefa "Serve Web API"](../../backend/setup/#tasks) em uma janela separada do VS Code.
 
-Isso iniciará o servidor de desenvolvimento frontend na porta 8001, que você pode acessar em seu navegador em `http://localhost:8001`. O navegador será recarregado automaticamente quando você fizer alterações no código frontend, permitindo que você veja o impacto de suas alterações imediatamente.
+Quando o backend estiver em execução, você poderá executar o servidor de desenvolvimento do frontend selecionando "Tasks: Run Task" na paleta de comandos (Ctrl+Shift+P ou Cmd+Shift+P) e, em seguida, escolhendo "Serve Gramps Web frontend".
+
+Isso iniciará o servidor de desenvolvimento do frontend na porta 8001, que você poderá acessar no navegador em `http://localhost:8001`. O navegador será recarregado automaticamente quando você fizer alterações no código do frontend, permitindo que você veja imediatamente o impacto das suas alterações.

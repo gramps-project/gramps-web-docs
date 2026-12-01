@@ -1,7 +1,8 @@
 ---
 title: Tradução
+description: Como traduzir o Gramps Web para o seu idioma com o Weblate.
 ---
 
-Gramps Web aproveita as traduções do Gramps Desktop fornecidas pela comunidade em mais de 40 idiomas. As strings adicionais que são necessárias apenas para o aplicativo Web são traduzidas via Weblate.
+O Gramps Web utiliza as traduções do Gramps Desktop fornecidas pela comunidade para mais de 40 idiomas. As strings adicionais necessárias apenas para o aplicativo Web são traduzidas por meio do Weblate.
 
-Para contribuir, siga [as instruções na Wiki do Gramps](https://gramps-project.org/wiki/index.php/Translating_Gramps_using_Weblate) para começar com o Weblate para Gramps. Uma vez autenticado, você pode começar a traduzir strings tanto para o Gramps Desktop quanto para o Gramps Web.
+Para contribuir, siga [as instruções no Gramps Wiki](https://gramps-project.org/wiki/index.php/Translating_Gramps_using_Weblate) para começar a usar o Weblate com o Gramps. Depois de se autenticar, você poderá começar a traduzir strings tanto para o Gramps Desktop quanto para o Gramps Web.

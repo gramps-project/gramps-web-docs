@@ -1,83 +1,84 @@
 ---
-title: Työskentely DNA-yhteensopivuuksien kanssa
+title: DNA-osumien käsitteleminen
+description: Autosomaalisten DNA-osumatietojen syöttäminen, tarkasteleminen ja muokkaaminen Gramps Webissä sekä suhdearvioiden tarkistaminen sukupuuta vasten.
 ---
 
-DNA-yhteensopivuudet ovat DNA-segmenttejä, jotka ovat samat kahden henkilön välillä, ja ne tunnistetaan merkkien, niin kutsuttujen SNP:iden (yksittäisten nukleotidipolyformismien, ääntämys "snips") avulla.
+DNA-osumat ovat kahden henkilön välillä yhteneviä DNA-segmenttejä, jotka tunnistetaan markkereiden eli SNP:iden (lyhenne sanoista single nucleotide polymorphisms, lausutaan &ldquo;snips&rdquo;) perusteella.
 
-Tämän tiedon saamiseksi tarvitset pääsyn DNA-testiin, joka on ladattu yhteensopivuustietokantaan, joka mahdollistaa DNA-segmenttien yhteensopivuustietojen tarkastelun (esim. MyHeritage, Gedmatch, FamilytreeDNA). Gramps Web ei itse suorita yhteensopivuutta, sillä sillä on vain pääsy ladattuihin tietoihin.
+Näiden tietojen hankkimiseksi sinulla täytyy olla käytettävissäsi DNA-testi, joka on ladattu osumatietokantaan, jossa DNA-segmenttien osumatietoja voi tarkastella (esim. MyHeritage, Gedmatch, FamilytreeDNA). Gramps Web ei suorita osumien etsimistä itse, sillä sillä on käytettävissään vain lataamasi tiedot.
 
-## DNA-yhteensopivuustietojen syöttäminen
+## DNA-osumatietojen syöttäminen
 
-Syöttääksesi DNA-yhteensopivuustietoja, tarvitset [muokkausoikeudet](../../install_setup/users/), sillä tiedot tallennetaan muistiin Gramps-tietokannassa. DNA-näkymä, johon pääsee päävalikosta, tarjoaa kätevän tavan syöttää nämä tiedot oikeassa muodossa.
+DNA-osumatietojen syöttämiseen tarvitset [muokkausoikeudet](../../install_setup/users/), koska tiedot tallennetaan muistiinpanona Gramps-tietokantaan. Päävalikosta avattava DNA-näkymä tarjoaa kätevän tavan syöttää nämä tiedot oikeassa muodossa.
 
-Syöttääksesi uuden yhteensopivuuden, napsauta + -painiketta oikeassa alakulmassa. Avautuvassa valintaikkunassa valitse kaksi henkilöä. Huomaa, että "Ensimmäistä henkilöä" ja "Toista henkilöä" käsitellään eri tavalla: yhteensopivuus tallennetaan assosiaationa ensimmäisestä toiselle henkilölle. Vain ensimmäinen henkilö on valittavissa DNA-yhteensopivuusnäkymässä ja kromosomiselain. Tyypillisesti ensimmäinen henkilö on se, jonka DNA-testiin sinulla on pääsy, ja toinen henkilö on kaukaisempi sukulainen.
+Voit syöttää uuden osuman napsauttamalla oikeassa alakulmassa olevaa +-painiketta. Valitse avautuvassa valintaikkunassa kaksi henkilöä. Huomaa, että &ldquo;First person&rdquo;- ja &ldquo;Second person&rdquo; -henkilöitä käsitellään eri tavalla: osuma tallennetaan ensimmäisestä henkilöstä toiseen henkilönä osoittavana assosiaationa. Vain ensimmäinen henkilö voidaan valita DNA-osumanäkymää ja kromosomiselainta varten. Tyypillisesti ensimmäinen henkilö on se, jonka DNA-testi on käytettävissäsi, ja toinen henkilö on kaukaisempi sukulainen.
 
-Jos toista henkilöä ei ole tietokannassa, sinun on ensin luotava se käyttämällä "Luo henkilö" -painiketta käyttöliittymän oikeassa yläkulmassa. Kun olet luonut henkilön, voit palata DNA-yhteensopivuusnäkymään ja valita juuri luodun henkilön.
+Jos toinen henkilö ei ole tietokannassa, sinun täytyy luoda hänet ensin käyttöliittymän oikeassa yläkulmassa olevan &ldquo;Create person&rdquo; -painikkeen avulla. Kun olet luonut henkilön, voit palata DNA-osumanäkymään ja valita juuri luodun henkilön.
 
-Seuraavaksi liitä raakadata tekstikenttään. Datan tulisi olla pilkulla tai tabilla eroteltu taulukko yhteensopivuuksista, joka tyypillisesti sisältää kromosomin numeron, yhteensopivuuden aloitus- ja lopetuspaikan, yhteensopivuuden SNP:iden määrän ja yhteensopivuuden pituuden sentimorganien (cM) yksiköissä. Voit myös raahata ja pudottaa tiedoston, jossa on yhteensopivuustiedot, tekstikenttään.
+Liitä seuraavaksi raakatiedot tekstikenttään. Tietojen pitäisi olla pilkulla tai sarkaimella eroteltu osumataulukko, joka sisältää tyypillisesti kromosomin numeron, osuman alku- ja loppusijainnin, osuman SNP:iden määrän sekä osuman pituuden sentimorganeina (cM). Voit myös vetää ja pudottaa osumatiedoston tekstikenttään.
 
-Minimalistinen esimerkki tällaisesta taulukosta on:
+Tällaisen taulukon vähimmäisesimerkki on:
 
 ```csv
-Kromosomi,Aloituspaikka,Lopetuspaikka,Sentimorganit,SNP:t
+Chromosome,Start Location,End Location,Centimorgans,SNPs
 6,6358001,18115715,19.6,7424
 7,150135758,154205894,10.9,2816
 ```
 
-Jos muoto on voimassa, esikatselu näytetään tekstikentän alapuolella taulukkona.
+Jos muoto on kelvollinen, tekstikentän alapuolella näytetään esikatselu taulukkona. 
 
-Lopuksi napsauta "Tallenna" -painiketta tallentaaksesi yhteensopivuuden tietokantaan.
+Tallenna osuma lopuksi tietokantaan napsauttamalla &ldquo;Save&rdquo;-painiketta.
 
-## DNA-yhteensopivuustietojen tarkastelu
+## DNA-osumatietojen tarkasteleminen
 
-DNA-yhteensopivuusnäkymässä on avattava valikko, joka mahdollistaa jokaisen tietokannassa olevan henkilön valitsemisen, jolla on liittyvä DNA-yhteensopivuus. Kun henkilö on valittu, heidän yhteensopivuutensa luetellaan taulukossa: yhteensopivuuden nimi, heidän suhteensa valittuun henkilöön, jaettu DNA:n kokonaispituus sentimorganina (cM), ja jaettujen segmenttien määrä sekä suurimman näistä segmenteistä pituus.
+DNA-osumanäkymässä on avattava valikko, jonka avulla voit valita jokaisen tietokannassa olevan henkilön, jolla on liitetty DNA-osuma. Kun henkilö on valittu, hänen osumansa luetellaan taulukossa: osuman nimi, hänen suhteensa valittuun henkilöön, jaetun DNA:n kokonaispituus sentimorganeina (cM), jaettujen segmenttien määrä sekä näistä segmenteistä pisimmän pituus.
 
-Yhteensopivuuksille, jotka on jo sijoitettu puuhun, suhde-sarake näyttää puussa tallennetun suhteen (automaattisesti määritetty Gramps-tietokannasta). Yhteensopivuuksille, jotka eivät ole sukua valitulle henkilölle puussa, se näyttää suhteen, joka on arvioitu jaetun DNA:n perusteella, merkitty "≈".
+Osumissa, jotka on jo sijoitettu sukupuuhun, suhdesarakkeessa näytetään sukupuuhun tallennettu suhde (määritetään automaattisesti Gramps-tietokannasta). Jos osumalla ei ole sukupuussa sukulaisuussuhdetta valittuun henkilöön, siinä näytetään jaetun DNA:n perusteella arvioitu suhde, jonka merkkinä on "≈".
 
-Napsauttamalla yhteensopivuutta avataan sen sivu, jossa on yhteenveto jaetusta DNA:sta, [suhteen arvio](#relationship-estimate), kaavio suhteesta puussa ja segmenttiluettelo. Jokainen segmentti näyttää, onko se isän vai äidin puolella. Puoli voidaan joko syöttää manuaalisesti (antamalla `P` isän puolelle tai `M` äidin puolelle sarakkeeseen nimeltä `Puoli` raakadatassa) tai määrittää automaattisesti viimeisimmän yhteisen esi-isän perusteella. Segmenttien vieressä oleva latauspainike tallentaa ne CSV-tiedostona muodossa, jonka yhteensopivuusdialogi hyväksyy.
+Napsauttamalla osumaa avaat sen sivun, jossa on yhteenveto jaetusta DNA:sta, [suhdearvio](#relationship-estimate), kaavio sukupuussa olevasta suhteesta sekä segmenttiluettelo. Jokaisesta segmentistä näytetään, onko se isän- vai äidinpuoleinen. Puolen voi joko syöttää manuaalisesti (antamalla `P` isänpuoleiselle tai `M` äidinpuoleiselle puolelle raakadatan `Side`-nimiseen sarakkeeseen) tai määrittää automaattisesti viimeisimmän yhteisen esivanhemman perusteella. Segmenttien vieressä oleva latauspainike tallentaa ne CSV-tiedostona muodossa, jonka osumavalintaikkuna hyväksyy.
 
-## Suhteen arvio
+## Suhdearvio
 
-Jaettu DNA ei ole todiste tietystä suhteesta: kahden sukulaisen jakaman DNA:n määrä vaihtelee paljon, ja eri suhteet limittyvät. Gramps Web näyttää siksi joukon mahdollisia suhteita niiden todennäköisyyksineen, jotka on laskettu jaettujen segmenttien määrän ja pituuden perusteella (vaatii Gramps Web API 3.26 tai uudemman).
+Jaettu DNA ei todista tiettyä sukulaisuussuhdetta: kahden sukulaisen jakaman DNA:n määrä vaihtelee paljon, ja eri suhteet menevät päällekkäin. Gramps Web näyttää siksi mahdollisten suhteiden vaihteluvälin todennäköisyyksineen, jotka lasketaan jaettujen segmenttien lukumäärän ja pituuksien perusteella (edellyttää Gramps Web API:n versiota 3.26 tai uudempaa).
 
-Suhteet on ryhmitelty niiden *asteen* mukaan:
+Suhteet ryhmitellään niiden *asteen* perusteella:
 
-- **Vanhempi tai lapsi** ja **Täysveli** näytetään omana ryhmänään.
-- **Sukulainen asteen 2** sisältää puolisisarukset, isovanhemmat ja lastenlapset sekä tädit, sedät, serkut ja veljenpojat.
-- **Sukulainen asteen 3** sisältää ensimmäiset serkut, iso-isovanhemmat, iso-tädit ja iso-sedät sekä puolitädit ja -sedät.
-- Jokainen seuraava aste on noin yhden sukupolven verran kauempana, esim. ensimmäiset serkut, jotka on poistettu kerran, ovat asteen 4 ja toiset serkut ovat asteen 5. Asteet 9 ja yli ryhmitellään "9+".
+- **Vanhempi tai lapsi** ja **Täyssisarus** näytetään omina ryhminään.
+- **2. asteen sukulainen** sisältää puolisisarukset, isovanhemmat ja lapsenlapset sekä tädit, sedät, enot, sisarusten tyttäret ja sisarusten pojat.
+- **3. asteen sukulainen** sisältää serkut, isoisovanhemmat ja isoisoisovanhemmat, isotädit ja -sedät sekä puolitädit ja -sedät.
+- Jokainen seuraava aste tarkoittaa suurin piirtein yhtä sukupolvea suurempaa etäisyyttä; esimerkiksi serkun lapsi tai vanhemman serkku on 4. astetta ja pikkuserkku on 5. astetta. Asteet 9 ja sitä suuremmat ryhmitellään muodossa "9+".
 
-Suhteet, joilla on sama aste, jakavat keskimäärin suunnilleen saman määrän DNA:ta, joten pelkkä DNA ei voi erottaa niitä toisistaan. Käytä ihmisten ikää päätöksenteossa – 30-vuotias asteen 2 sukulainen 60-vuotiaasta on todennäköisemmin sisarentytär kuin isovanhempi.
+Saman asteen suhteissa jaetun DNA:n määrä on keskimäärin suunnilleen sama, joten pelkkä DNA ei voi erottaa niitä toisistaan. Käytä henkilöiden ikiä valitaksesi niiden välillä – 30-vuotias 60-vuotiaan 2. asteen sukulainen on todennäköisemmin sisaruksen lapsi kuin isovanhempi.
 
-Arvio on luotettavin läheisille sukulaisille. Kaukaisissa suhteissa yhteensopivuudet jakavat vain muutaman segmentin, ja todennäköisyydet jakautuvat useisiin asteisiin.
+Arvio on luotettavin läheisten sukulaisten kohdalla. Kaukaisissa suhteissa osumat jakavat vain muutaman segmentin, ja todennäköisyydet jakautuvat usean asteen kesken.
 
-### Puun tarkistaminen DNA:n perusteella
+### Sukupuun tarkistaminen DNA:ta vasten
 
-Jos yhteensopivuus on sijoitettu puuhun, Gramps Web tarkistaa, sopiiko jaettu DNA siellä tallennettuun suhteeseen. Jos DNA on erittäin epätodennäköistä kyseiselle suhteelle, varoitusikoni näytetään yhteensopivuustaulukossa ja varoitus yhteensopivuussivulla. Sulkujen sisällä oleva numero, esim. "1 : 500", vertaa kuinka todennäköistä DNA on tallennetulle suhteelle verrattuna siihen, kuinka todennäköistä se on todennäköisimmälle suhteelle.
+Jos osuma on sijoitettu sukupuuhun, Gramps Web tarkistaa, vastaako jaettu DNA siihen tallennettua suhdetta. Jos DNA on kyseisen suhteen kannalta hyvin epätodennäköinen, osumataulukossa näytetään varoituskuvake ja osumasivulla varoitus. Sulkeissa oleva luku, esimerkiksi "1 : 500", vertaa DNA:n todennäköisyyttä tallennetussa suhteessa sen todennäköisyyteen todennäköisimmässä suhteessa.
 
-Varoitus on syy tarkastella tarkemmin, ei todiste virheestä. Yleisiä syitä ovat:
+Varoitus on syy tarkastella asiaa lähemmin, ei todiste virheestä. Yleisiä syitä ovat:
 
-- virhe puussa, kuten väärä vanhempi,
-- väärin määritetty vanhemmuus, esim. tuntematon adoptointi tai eri biologinen isä,
-- puutteelliset yhteensopivuustiedot, esimerkiksi jos vain korkeimman kynnyksen ylittäviä segmenttejä on kopioitu testauspalvelusta,
-- suhteet useamman kuin yhden linjan kautta, esim. ihmiset, jotka ovat sukua sekä äidin että isän kautta ("sukupuuromahdus"), jotka jakavat enemmän DNA:ta kuin odotettiin.
+- sukupuussa oleva virhe, kuten väärä vanhempi,
+- väärin määritetty vanhemmuus, esimerkiksi tuntematon adoptio tai eri biologinen isä,
+- puutteelliset osumatiedot, esimerkiksi jos testauspalvelusta kopioitiin vain tietyn korkean raja-arvon ylittävät segmentit,
+- useamman kuin yhden sukulinjan kautta muodostuvat suhteet, esimerkiksi henkilöt, jotka ovat sukua sekä äitinsä että isänsä kautta ("pedigree collapse") ja jakavat siksi odotettua enemmän DNA:ta.
 
-Suhteita, jotka eivät ole syntyperäisiä, kuten adoptoinnin kautta, ei tarkisteta.
+Suhteita, jotka eivät perustu syntyperään, kuten adoption kautta muodostuneita suhteita, ei tarkisteta.
 
-## Yhteensopivuuden muokkaaminen
+## Osuman muokkaaminen
 
-Muokataksesi yhteensopivuutta, avaa sen sivu ja napsauta muokkauspainiketta tai paina `e`. Huomaa, että voit muuttaa raakadataa, mutta et yhteensopivuuteen liittyviä henkilöitä – sinun on poistettava yhteensopivuus ja luotava uusi, jos haluat muuttaa henkilöitä.
+Voit muokata osumaa avaamalla sen sivun ja napsauttamalla muokkauspainiketta tai painamalla `e`. Huomaa, että voit muuttaa raakatietoja, mutta et osumaan liitettyjä henkilöitä – jos haluat vaihtaa henkilöt, sinun täytyy poistaa osuma ja luoda uusi.
 
-## Yksityiset yhteensopivuudet
+## Yksityiset osumat
 
-Yhteensopivuuden lisäämiseen ja muokkaamiseen tarkoitetuissa valintaikkunoissa on **Yksityinen** kytkin. Yksityinen yhteensopivuus, mukaan lukien sen segmentit, on piilotettu käyttäjiltä, jotka eivät voi nähdä yksityisiä tietoja. Yksityiset yhteensopivuudet on merkitty lukolla kaikille muille. Katso [Yksityiset tiedot](../privacy/) lisätietoja yksityisyydestä.
+Osuman lisäämiseen ja muokkaamiseen tarkoitetuissa valintaikkunoissa on **Private**-kytkin. Yksityinen osuma segmentteineen piilotetaan käyttäjiltä, jotka eivät voi tarkastella yksityisiä tietueita. Yksityiset osumat merkitään kaikille muille lukkokuvakkeella. Lisätietoja yksityisyydestä on kohdassa [Yksityiset tietueet](../privacy/).
 
-## Työskentely yhteensopivuustietojen kanssa Gramps Desktopissa
+## Osumatietojen käsitteleminen Gramps Desktopissa
 
-DNA-yhteensopivuustiedot tallennetaan muistiin Gramps-tietokannassa. Muoto on yhteensopiva 
-[DNA Segment Map -lisäosan](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
-kanssa, joka on saatavilla Gramps Desktopille. Sen wiki-sivulla on lisätietoja siitä, miten tiedot hankitaan, miten niitä tulkitaan ja miten tiedot syötetään Grampsiin.
+DNA-osumatiedot tallennetaan muistiinpanona Gramps-tietokantaan. Muoto on yhteensopiva Gramps Desktopille saatavilla olevan
+[DNA Segment Map Addon -lisäosan](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
+kanssa. Sen wikisivulla on lisätietoja tietojen hankkimisesta, tulkitsemisesta ja syöttämisestä Grampsiin.
 
 :::note
-Gramps Web API v2.8.0 toi mukanaan muutoksia, jotka hyväksyvät laajemman valikoiman raakadataa DNA-yhteensopivuuksista, mikä ei ole vielä saatavilla Gramps Desktop -lisäosassa. Gramps Desktop -lisäosa päivitetään tulevaisuudessa tukemaan samoja muotoja.
+Gramps Web API v2.8.0:n myötä tehtiin muutoksia, jotka mahdollistavat laajemman valikoiman raakoja DNA-osumatietoja, joita Gramps Desktopin lisäosa ei vielä tue. Gramps Desktopin lisäosa päivitetään tulevaisuudessa tukemaan samoja muotoja.
 :::

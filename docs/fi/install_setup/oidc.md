@@ -1,272 +1,274 @@
 ---
 title: OIDC-todennus
+description: Kuinka käyttäjät voivat kirjautua Gramps Webiin OpenID Connect -palveluntarjoajien, kuten Googlen, Microsoftin, Keycloakin, Authentikin tai Authelian, avulla sekä määrittää roolien yhdistämisen.
 ---
 
-Gramps Web tukee OpenID Connect (OIDC) -todennusta, joka mahdollistaa käyttäjien kirjautuvan sisään käyttäen ulkoisia identiteettipalveluja. Tämä sisältää sisäänrakennetut palveluntarjoajat Google ja Microsoft sekä mukautetut OIDC-palveluntarjoajat, kuten Keycloak, Authentik ja Authelia.
+Gramps Web tukee OpenID Connect (OIDC) -todennusta, jonka ansiosta käyttäjät voivat kirjautua ulkoisten identiteetintarjoajien avulla. Tuettuihin kuuluvat sisäänrakennetut Google- ja Microsoft-palveluntarjoajat sekä mukautetut OIDC-palveluntarjoajat, kuten Keycloak, Authentik ja Authelia.
 
-:::caution[GitHubia OIDC-palveluntarjoajana ei enää tueta]
-Jos sinulla on asetettuna `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` aikaisemmasta versiosta, poista ne – niitä ei enää oteta huomioon, ja käyttäjät, jotka ovat aiemmin kirjautuneet GitHubin kautta, eivät voi enää kirjautua tällä tavalla. GitHub on OAuth 2.0 -palveluntarjoaja, ei OpenID Connect -palveluntarjoaja, eikä se koskaan palauttanut väitettä, johon Gramps Web luottaa identiteetissä, joten se ei ollut koskaan täysin luotettava.
+:::caution[GitHubia ei enää tueta OIDC-palveluntarjoajana]
+Jos olet määrittänyt `OIDC_GITHUB_CLIENT_ID`- tai `OIDC_GITHUB_CLIENT_SECRET`-asetuksen aiemmassa versiossa, poista se – asetukset ohitetaan nyt, eivätkä aiemmin GitHubin kautta kirjautuneet käyttäjät voi enää kirjautua sillä tavalla. GitHub on OAuth 2.0 -palveluntarjoaja, ei OpenID Connect -palveluntarjoaja, eikä se koskaan palauttanut tunnistamiseen tarvittavaa claim-arvoa, joten se ei ole koskaan ollut täysin luotettava.
 :::
 
 ## Yleiskatsaus
 
-OIDC-todennus mahdollistaa:
+OIDC-todennuksen avulla voit:
 
-- Ulkoisten identiteettipalvelujen käytön käyttäjätodennuksessa
-- Useiden todennuspalveluntarjoajien tukemisen samanaikaisesti
-- OIDC-ryhmien/roolien kartoittamisen Gramps Web -käyttäjärooleihin
-- Yksittäisen sisäänkirjautumisen (SSO) ja yksittäisen uloskirjautumisen toteuttamisen
-- Paikallisen käyttäjänimen/salasanan todennuksen valinnaisen poistamisen käytöstä
+- käyttää ulkoisia identiteetintarjoajia käyttäjien todentamiseen
+- tukea useita todennuspalveluntarjoajia samanaikaisesti
+- yhdistää OIDC-ryhmiä/rooleja Gramps Webin käyttäjärooleihin
+- ottaa käyttöön kertakirjautumisen (SSO) ja kertakirjautumisen ulos (Single Sign-Out)
+- halutessasi poistaa käytöstä paikallisen käyttäjänimi-/salasanatodennuksen
 
-## Konfigurointi
+## Määritys
 
-OIDC-todennuksen mahdollistamiseksi sinun on määritettävä asianmukaiset asetukset Gramps Web -konfiguraatiotiedostossasi tai ympäristömuuttujissa. Katso [Palvelimen konfigurointi](../configuration/#settings-for-oidc-authentication) -sivulta täydellinen luettelo käytettävissä olevista OIDC-asetuksista.
+Ota OIDC-todennus käyttöön määrittämällä asianmukaiset asetukset Gramps Webin määritystiedostossa tai ympäristömuuttujissa. Täydellinen luettelo käytettävissä olevista OIDC-asetuksista on [palvelimen määrityksiä](../configuration/#settings-for-oidc-authentication) käsittelevällä sivulla.
 
 :::note
-Kun käytät ympäristömuuttujia, muista liittää jokaisen asetuksen nimen eteen `GRAMPSWEB_` (esim. `GRAMPSWEB_OIDC_ENABLED`). Katso [Konfiguraatiotiedosto vs. ympäristömuuttujat](../configuration/#configuration-file-vs-environment-variables) lisätietoja varten.
+Kun käytät ympäristömuuttujia, muista lisätä jokaisen asetuksen nimen eteen etuliite `GRAMPSWEB_` (esimerkiksi `GRAMPSWEB_OIDC_ENABLED`). Lisätietoja on kohdassa [Määritystiedosto ja ympäristömuuttujat](../configuration/#configuration-file-vs-environment-variables).
 :::
 
 ### Sisäänrakennetut palveluntarjoajat
 
-Gramps Webillä on sisäänrakennettu tuki suosituimmille identiteettipalveluntarjoajille. Käyttääksesi niitä, sinun tarvitsee vain antaa asiakastunnus ja asiakassalaisuus:
+Gramps Web tukee valmiiksi yleisiä identiteetintarjoajia. Niiden käyttämiseen tarvitset vain asiakastunnuksen ja asiakkaan salaisuuden:
 
 - **Google**: `OIDC_GOOGLE_CLIENT_ID` ja `OIDC_GOOGLE_CLIENT_SECRET`
 - **Microsoft**: `OIDC_MICROSOFT_CLIENT_ID` ja `OIDC_MICROSOFT_CLIENT_SECRET`
 
-Voit määrittää useita palveluntarjoajia samanaikaisesti. Järjestelmä tunnistaa automaattisesti, mitkä palveluntarjoajat ovat käytettävissä konfiguraatiotietojen perusteella.
+Voit määrittää useita palveluntarjoajia samanaikaisesti. Järjestelmä tunnistaa automaattisesti käytettävissä olevat palveluntarjoajat määritysarvojen perusteella.
 
-:::tip[Microsoft: yksittäiset käyttöönotot]
-Sisäänrakennettu Microsoft-palveluntarjoaja käyttää monivuokraista `/common` -päätepistettä ja hyväksyy kirjautumiset mihin tahansa Microsoft-tiliin suunnitellusti. Jos haluat sallia vain oman vuokralaisesi käyttäjät, käytä [mukautettua OIDC-palveluntarjoajaa](#custom-oidc-providers) oman vuokralaisesi erityisellä myöntäjä-URL-osoitteella, joka pitää myöntäjän vahvistamisen aktiivisena ja rajoittaa kirjautumiset kyseiseen vuokralaisiin.
+:::tip[Microsoft: yhden vuokraajan käyttöönotot]
+Sisäänrakennettu Microsoft-palveluntarjoaja käyttää usean vuokraajan `/common`-päätepistettä ja hyväksyy suunnitellusti kirjautumiset miltä tahansa Microsoft-tililtä. Jos haluat sallia käyttäjät vain omasta vuokraajastasi, käytä sen sijaan [mukautettua OIDC-palveluntarjoajaa](#custom-oidc-providers) vuokraajakohtaisen issuer-URL-osoitteesi kanssa. Tällöin issuer-tarkistus pysyy käytössä ja kirjautumiset rajoitetaan kyseiseen vuokraajaan.
 :::
 
 ### Mukautetut OIDC-palveluntarjoajat
 
-Mukautettuja OIDC-palveluntarjoajia (kuten Keycloak, Authentik, Authelia tai yksittäinen Microsoft Entra -vuokralainen) varten käytä näitä asetuksia:
+Käytä mukautettujen OIDC-palveluntarjoajien (kuten Keycloak, Authentik, Authelia tai yhden vuokraajan Microsoft Entra -vuokraaja) kanssa seuraavia asetuksia:
 
-| Avain                  | Kuvaus                                                                 |
-|-----------------------|------------------------------------------------------------------------|
-| `OIDC_ENABLED`        | Boolean, onko OIDC-todennus käytössä. Aseta arvoksi `True`.           |
-| `OIDC_ISSUER`        | Palveluntarjoajasi myöntäjä-URL-osoite. Löydetään `<issuer>/.well-known/openid-configuration`. |
-| `OIDC_CLIENT_ID`      | Asiakastunnus OIDC-palveluntarjoajallesi                               |
-| `OIDC_CLIENT_SECRET`  | Asiakassalaisuus OIDC-palveluntarjoajallesi                           |
-| `OIDC_NAME`           | Mukautettu näyttönimi (valinnainen, oletusarvo "OIDC")                 |
-| `OIDC_SCOPES`         | OAuth-alueet (valinnainen, oletusarvo "openid email profile")          |
-| `OIDC_USERNAME_CLAIM` | Väite, jota käytetään käyttäjänimen luomiseen (valinnainen, oletusarvo "preferred_username") |
-| `OIDC_PKCE`           | Käytetäänkö PKCE:tä, katso [PKCE](#pkce) (valinnainen, otetaan automaattisesti käyttöön, jos palveluntarjoaja tukee sitä) |
+Key | Description
+----|-------------
+`OIDC_ENABLED` | Totuusarvo, joka ilmaisee, otetaanko OIDC-todennus käyttöön. Aseta arvoksi `True`.
+`OIDC_ISSUER` | Palveluntarjoajasi issuer-URL-osoite. Discovery haetaan osoitteesta `<issuer>/.well-known/openid-configuration`.
+`OIDC_CLIENT_ID` | OIDC-palveluntarjoajasi asiakastunnus
+`OIDC_CLIENT_SECRET` | OIDC-palveluntarjoajasi asiakkaan salaisuus
+`OIDC_NAME` | Mukautettu näyttönimi (valinnainen, oletusarvo on "OIDC")
+`OIDC_SCOPES` | OAuth-rajaukset (valinnainen, oletusarvo on "openid email profile")
+`OIDC_USERNAME_CLAIM` | Käyttäjänimen luomiseen käytettävä claim (valinnainen, oletusarvo on "preferred_username")
+`OIDC_PKCE` | Käytetäänkö PKCE:tä, katso [PKCE](#pkce) (valinnainen, otetaan automaattisesti käyttöön, jos palveluntarjoaja tukee sitä)
 
 ### PKCE
 
-Gramps Web API 3.23:sta alkaen Gramps Web tukee [PKCE:tä](https://datatracker.ietf.org/doc/html/rfc7636) (Proof Key for Code Exchange, `S256`-menetelmä) valtuutuskoodin virrassa. Jotkut identiteettipalveluntarjoajat, kuten Pocket ID, voidaan määrittää *vaatimaan* PKCE:tä asiakkaalta ja hylkäämään kirjautumiset, jotka eivät käytä sitä. Vanhemmat versiot Gramps Web API:sta eivät koskaan käytä PKCE:tä, joten tällaisella asiakkaalla kirjautumiset epäonnistuvat.
+Gramps Web API 3.23 -versiosta lähtien Gramps Web tukee [PKCE:tä](https://datatracker.ietf.org/doc/html/rfc7636) (Proof Key for Code Exchange, `S256`-menetelmä) valtuutuskoodivirrassa. Jotkin identiteetintarjoajat, kuten Pocket ID, voidaan määrittää *vaatimaan* PKCE:tä asiakkaalta ja hylkäämään kirjautumiset, joissa sitä ei käytetä. Gramps Web API:n vanhemmat versiot eivät koskaan käytä PKCE:tä, joten kirjautumiset tällaisella asiakkaalla epäonnistuvat.
 
-Se, käytetäänkö PKCE:tä, päätetään kirjautumisen yhteydessä seuraavasti:
+PKCE:n käyttö päätetään kirjautumisen yhteydessä seuraavasti:
 
-- Jos `OIDC_PKCE` on asetettu arvoksi `True`, PKCE:tä käytetään.
-- Jos `OIDC_PKCE` on asetettu arvoksi `False`, PKCE:tä ei käytetä, vaikka palveluntarjoaja tukisi sitä.
-- Jos `OIDC_PKCE` ei ole asetettu tai se on asetettu tyhjäksi, PKCE:tä käytetään, jos palveluntarjoajan löytöasiakirja (`/.well-known/openid-configuration`) listaa `S256` arvona `code_challenge_methods_supported`, eikä sitä käytetä muuten.
+- Jos `OIDC_PKCE` on asetettu arvoon `True`, PKCE:tä käytetään.
+- Jos `OIDC_PKCE` on asetettu arvoon `False`, PKCE:tä ei käytetä, vaikka palveluntarjoaja tukisi sitä.
+- Jos `OIDC_PKCE`-asetusta ei ole määritetty tai se on tyhjä, PKCE:tä käytetään, jos palveluntarjoajan discovery-asiakirjan (`/.well-known/openid-configuration`) `code_challenge_methods_supported`-kentässä luetellaan `S256`; muussa tapauksessa sitä ei käytetä.
 
-Useimmissa asetuksissa sinun ei tarvitse asettaa mitään. Aseta `OIDC_PKCE` arvoksi `True`, jos palveluntarjoajasi vaatii PKCE:tä, mutta ei mainitse `S256`:ta löytöasiakirjassaan, ja arvoksi `False`, jos palveluntarjoajasi mainitsee `S256`:n, mutta käsittelee sen väärin. Ympäristömuuttujina boolean-arvojen on oltava pienillä kirjaimilla (`GRAMPSWEB_OIDC_PKCE=true`), katso [Konfigurointi](../configuration/).
+Useimmissa määrityksissä sinun ei tarvitse asettaa mitään. Aseta `OIDC_PKCE` arvoon `True`, jos palveluntarjoajasi vaatii PKCE:tä mutta ei ilmoita `S256`-tukea discovery-asiakirjassaan, ja arvoon `False`, jos palveluntarjoajasi ilmoittaa `S256`-tuen mutta käsittelee sitä virheellisesti. Ympäristömuuttujina totuusarvojen on oltava pieniä kirjaimia (`GRAMPSWEB_OIDC_PKCE=true`); katso [Määritykset](../configuration/).
 
-Sisäänrakennetuissa palveluntarjoajissa vastaavat vaihtoehdot ovat `OIDC_GOOGLE_PKCE` ja `OIDC_MICROSOFT_PKCE`.
+Sisäänrakennettujen palveluntarjoajien vastaavat asetukset ovat `OIDC_GOOGLE_PKCE` ja `OIDC_MICROSOFT_PKCE`.
 
-PKCE-koodin vahvistin säilytetään käyttäjän istunnossa uudelleenohjauksen ja palautteen välillä, joten tämä ei vaadi muutoksia uudelleenohjaus-URL-osoitteisiin.
+PKCE-koodin verifioija säilytetään käyttäjän istunnossa palveluntarjoajalle tehtävän uudelleenohjauksen ja callback-kutsun välillä, joten uudelleenohjaus-URL-osoitteisiin ei tarvita muutoksia.
 
-### Monipuu-asetukset
+### Usean puun määritykset
 
-Monipuisella palvelimella käyttäjä, joka kirjautuu sisään identiteetillä, joka on jo linkitetty Gramps Web -tiliin, kirjautuu kyseisen tilin puuhun, joten tavallinen kirjautumissivu toimii heille.
+Usean puun palvelimella käyttäjä, joka kirjautuu identiteetillä, joka on jo yhdistetty Gramps Web -tiliin, kirjataan kyseisen tilin puuhun, joten tavallinen kirjautumissivu toimii hänelle.
 
-Luo *uusi* tili OIDC-identiteetillä, Gramps Web tarvitsee tietää, mihin puuhun sen tulisi kuulua. Uusien käyttäjien on siksi aloitettava puun rekisteröintilinkistä (`/register/<tree_id>`, katso [Rekisteröintilinkki](../../administration/users/#registration-link-multi-tree-setup-only)) tai puun kirjautumissivulta (`/login/<tree_id>`). Molemmat tarjoavat määritetyt palveluntarjoajat. Tuntemattomalla identiteetillä kirjautuminen tavalliselta kirjautumissivulta hylätään viestillä, joka osoittaa rekisteröintilinkkiin. Tämä vaatii Gramps Web API 3.25.3:n ja Gramps Web 26.11.2:n tai uudemman.
+Jos haluat luoda *uuden* tilin OIDC-identiteetillä, Gramps Webin on tiedettävä, mihin puuhun tilin tulee kuulua. Uusien käyttäjien on siksi aloitettava puun rekisteröintilinkistä (`/register/<tree_id>`, katso [Rekisteröintilinkki](../../administration/users/#registration-link-multi-tree-setup-only)) tai puun kirjautumissivulta (`/login/<tree_id>`). Molemmissa näkyvät määritetyt palveluntarjoajat. Tuntemattomalla identiteetillä tavalliselta kirjautumissivulta kirjautuminen hylätään viestillä, joka ohjaa rekisteröintilinkkiin. Tämä edellyttää Gramps Web API 3.25.3:a ja Gramps Web 26.11.2:ta tai uudempaa.
 
-Kulissien takana kirjautuminen alkaa seuraavasti:
+Taustalla kirjautuminen alkaa seuraavasti:
 
 ```
 GET /api/oidc/login/?provider=<id>&tree=<tree_id>
 ```
 
-missä `tree` on valinnainen, ellei uutta tiliä luoda. Puun ID:n antaminen, joka ei ole olemassa, epäonnistuttaa kirjautumisen. Yksittäisellä puupalvelimella `tree` on valinnainen, mutta jos se annetaan, sen on vastattava määritettyä `TREE`:tä.
+`tree` on valinnainen, ellei uutta tiliä luoda. Jos annettu puun tunnus ei ole olemassa, kirjautuminen epäonnistuu. Yhden puun palvelimella `tree` on valinnainen, mutta jos se annetaan, sen on vastattava määritettyä `TREE`-arvoa.
 
-OIDC-identiteetti on sidottu tarkalleen yhteen Gramps Web -tiliin, joka puolestaan kuuluu tarkalleen yhteen puuhun – kirjautuminen eri puuhun epäonnistuu sen sijaan, että tiliä siirrettäisiin. Yhtä identiteettiä palveluntarjoajalla ei voi linkittää useisiin tiliin; käyttäjät, jotka tarvitsevat pääsyä useisiin puihin, tarvitsevat erilliset identiteetit palveluntarjoajalla (esim. erilliset käyttäjänimet tai tilit).
+OIDC-identiteetti yhdistetään täsmälleen yhteen Gramps Web -tiliin, joka puolestaan kuuluu täsmälleen yhteen puuhun – kirjautuminen eri puuhun epäonnistuu sen sijaan, että tili siirrettäisiin. Yhtä palveluntarjoajan identiteettiä ei voi yhdistää useiden puiden tileihin. Jos käyttäjän on käytettävä useita puita, hän tarvitsee palveluntarjoajalle erilliset identiteetit (esimerkiksi eri käyttäjänimet tai tilit).
 
 :::caution
-Sivuston ylläpitäjätili, jolla ei ole liitettyä puuta (katso [ylläpitäjätilin luominen](../../administration/owner/)), ei voi syntyä OIDC:n kautta, koska OIDC-kirjautumisen kautta luotu tili kuuluu aina puuhun. Luo tällaiset tilit paikallisella käyttäjänimellä ja salasanalla.
+Sivuston ylläpitäjätiliä, johon ei liity puuta (katso [ylläpitäjätilin luominen](../../administration/owner/)), ei voi luoda OIDC:n kautta, koska OIDC-kirjautumisella luotu tili kuuluu aina puuhun. Luo tällaiset tilit paikallisella käyttäjänimellä ja salasanalla.
 :::
 
 ### Natiivisovellukset
 
-Natiivisovellukset, kuten Gramps Webin mobiilisovellukset, voivat antaa käyttäjän kirjautua järjestelmän selaimessa ja vastaanottaa tuloksen sovelluksen `https`-linkissä. Gramps Web API 3.26:sta alkaen tämä toimii, jos linkki on lueteltu `OIDC_ALLOWED_REDIRECT_URIS`-asetuksessa, esim.
+Natiivisovellukset, kuten Gramps Webin mobiilisovellukset, voivat antaa käyttäjän kirjautua järjestelmän selaimessa ja vastaanottaa tuloksen sovelluksen `https`-linkissä. Gramps Web API 3.26 -versiosta lähtien tämä toimii, jos linkki on lueteltu `OIDC_ALLOWED_REDIRECT_URIS`-asetuksessa, esimerkiksi:
 
 ```
 GRAMPSWEB_OIDC_ALLOWED_REDIRECT_URIS='["https://app.example.com/oidc-callback"]'
 ```
 
-Sovelluksen dokumentaatio kertoo, mikä linkki lisätään. Identiteettipalveluntarjoajalla rekisteröidyt uudelleenohjaus-URL-osoitteet pysyvät samoina.
+Sovelluksen ohjeissa kerrotaan, mikä linkki on lisättävä. Identiteetintarjoajalle rekisteröidyt uudelleenohjaus-URL-osoitteet pysyvät samoina.
 
 ## Vaaditut uudelleenohjaus-URL-osoitteet
 
-Kun määrität OIDC-palveluntarjoajaasi, sinun on rekisteröitävä seuraava uudelleenohjaus-URL-osoite:
+Kun määrität OIDC-palveluntarjoajaa, sinun on rekisteröitävä seuraava uudelleenohjaus-URL-osoite:
 
-**OIDC-palveluntarjoajille, jotka tukevat jokerimerkkejä: (esim. Authentik)**
+**Wildcard-merkkejä tukevat OIDC-palveluntarjoajat (esimerkiksi Authentik)**
 
 - `https://your-gramps-backend.com/api/oidc/callback/*`
 
-Missä `*` on regex-jokerimerkki. Riippuen palveluntarjoajasi regex-tulkista tämä voi olla myös `.*` tai vastaava. Varmista, että regex on käytössä, jos palveluntarjoajasi vaatii sitä (esim. Authentik).
+`*` on säännöllisen lausekkeen wildcard-merkki. Palveluntarjoajan säännöllisten lausekkeiden tulkinnasta riippuen tämä voi olla myös `.*` tai vastaava.
+Varmista, että säännölliset lausekkeet ovat käytössä, jos palveluntarjoaja niitä vaatii (esimerkiksi Authentik).
 
-**OIDC-palveluntarjoajille, jotka eivät tue jokerimerkkejä: (esim. Authelia)**
+**Wildcard-merkkejä tukemattomat OIDC-palveluntarjoajat (esimerkiksi Authelia)**
 
 - `https://your-gramps-backend.com/api/oidc/callback/custom`
 
-Puu ei koskaan ole osa uudelleenohjaus-URL-osoitetta, edes monipuupalvelimilla – se kulkee erikseen istunnossa, koska palveluntarjoajat vaativat, että uudelleenohjaus-URL-osoitteen on vastattava tarkasti rekisteröityä.
+Puu ei koskaan kuulu uudelleenohjaus-URL-osoitteeseen, edes usean puun palvelimilla – se välitetään erikseen istunnossa, koska palveluntarjoajat edellyttävät, että uudelleenohjaus-URL vastaa rekisteröityä osoitetta täsmälleen.
 
-## Roolikartoitus
+## Roolien yhdistäminen
 
-Gramps Web voi automaattisesti kartoittaa OIDC-ryhmiä tai -rooleja identiteettipalveluntarjoajaltasi Gramps Web -käyttäjärooleihin. Tämä mahdollistaa käyttäjäoikeuksien hallinnan keskitetysti identiteettipalveluntarjoajassasi. Roolikartoitus toimii samalla tavalla kaikilla palveluntarjoajilla, sekä sisäänrakennetuilla että mukautetuilla.
+Gramps Web voi yhdistää identiteetintarjoajan OIDC-ryhmät tai roolit automaattisesti Gramps Webin käyttäjärooleihin. Näin voit hallita käyttäjäoikeuksia keskitetysti identiteetintarjoajassa. Roolien yhdistäminen toimii samalla tavalla kaikilla palveluntarjoajilla, sekä sisäänrakennetuilla että mukautetuilla.
 
-### Konfigurointi
+### Määritys
 
-Käytä näitä asetuksia roolikartoituksen määrittämiseen:
+Määritä roolien yhdistäminen seuraavilla asetuksilla:
 
-| Avain                  | Kuvaus                                                                 |
-|-----------------------|------------------------------------------------------------------------|
-| `OIDC_ROLE_CLAIM`     | Väitteen nimi OIDC-todistuksessa, joka sisältää käyttäjän ryhmät/roolit. Oletusarvo "groups". Pistepolut ovat tuettuja, esim. `realm_access.roles`. |
-| `OIDC_GROUP_ADMIN`    | Ryhmän/roolin nimi OIDC-palveluntarjoajaltasi, joka vastaa Grampsin "Admin" -roolia |
-| `OIDC_GROUP_OWNER`    | Ryhmän/roolin nimi OIDC-palveluntarjoajaltasi, joka vastaa Grampsin "Owner" -roolia |
-| `OIDC_GROUP_EDITOR`   | Ryhmän/roolin nimi OIDC-palveluntarjoajaltasi, joka vastaa Grampsin "Editor" -roolia |
-| `OIDC_GROUP_CONTRIBUTOR` | Ryhmän/roolin nimi OIDC-palveluntarjoajaltasi, joka vastaa Grampsin "Contributor" -roolia |
-| `OIDC_GROUP_MEMBER`   | Ryhmän/roolin nimi OIDC-palveluntarjoajaltasi, joka vastaa Grampsin "Member" -roolia |
-| `OIDC_GROUP_GUEST`    | Ryhmän/roolin nimi OIDC-palveluntarjoajaltasi, joka vastaa Grampsin "Guest" -roolia |
+Key | Description
+----|-------------
+`OIDC_ROLE_CLAIM` | OIDC-tunnisteessa olevan claim-kentän nimi, joka sisältää käyttäjän ryhmät/roolit. Oletusarvo on "groups". Pisteellisiä polkuja tuetaan, esimerkiksi `realm_access.roles`.
+`OIDC_GROUP_ADMIN` | OIDC-palveluntarjoajan ryhmän/roolin nimi, joka yhdistetään Grampsin "Admin"-rooliin
+`OIDC_GROUP_OWNER` | OIDC-palveluntarjoajan ryhmän/roolin nimi, joka yhdistetään Grampsin "Owner"-rooliin
+`OIDC_GROUP_EDITOR` | OIDC-palveluntarjoajan ryhmän/roolin nimi, joka yhdistetään Grampsin "Editor"-rooliin
+`OIDC_GROUP_CONTRIBUTOR` | OIDC-palveluntarjoajan ryhmän/roolin nimi, joka yhdistetään Grampsin "Contributor"-rooliin
+`OIDC_GROUP_MEMBER` | OIDC-palveluntarjoajan ryhmän/roolin nimi, joka yhdistetään Grampsin "Member"-rooliin
+`OIDC_GROUP_GUEST` | OIDC-palveluntarjoajan ryhmän/roolin nimi, joka yhdistetään Grampsin "Guest"-rooliin
 
-### Roolikartoituksen käyttäytyminen
+### Roolien yhdistämisen toiminta
 
-Jos mitään `OIDC_GROUP_*` -asetusta ei ole määritetty, roolikartoitus on pois käytöstä ja roolit hallitaan manuaalisesti Gramps Webissä; uusia OIDC-tilejä luodaan tällöin poistettuina ja ne tarvitsevat olemassa olevan omistajan tai ylläpitäjän hyväksynnän (katso [Ensimmäinen kirjautuminen ja käynnistys](#first-login-and-bootstrapping) alla).
+Jos yhtäkään `OIDC_GROUP_*`-asetusta ei ole määritetty, roolien yhdistäminen ei ole käytössä ja rooleja hallitaan manuaalisesti Gramps Webissä. Tällöin uudet OIDC-tilit luodaan käytöstä poistettuina, ja olemassa olevan omistajan tai ylläpitäjän on hyväksyttävä ne (katso jäljempänä [Ensimmäinen kirjautuminen ja käyttöönotto](#first-login-and-bootstrapping)).
 
-Kun roolikartoitus on määritetty, jokaisessa kirjautumisessa:
+Kun roolien yhdistäminen on määritetty, jokaisella kirjautumiskerralla:
 
-- Jos rooliväite on läsnä ja käyttäjä kuuluu kartoitettuun ryhmään, hän saa vastaavan roolin.
-- Jos rooliväite on läsnä, mutta käyttäjä ei kuulu kartoitettuun ryhmään, hänen roolinsa asetetaan poistettuna. Tämä on oletusarvoinen sulkeva virhe, ei virhe – Gramps Web ei voi päätellä roolia ryhmälle, jota se ei tunnista.
-- Jos rooliväite puuttuu kokonaan todistuksesta, olemassa olevaa roolia ei muuteta; uusi tili oletusarvoisesti jää poistettuna.
+- Jos rooliclaim on mukana ja käyttäjä kuuluu yhdistettyyn ryhmään, hänelle määritetään vastaava rooli.
+- Jos rooliclaim on mukana mutta käyttäjä ei kuulu mihinkään yhdistettyyn ryhmään, hänen roolikseen asetetaan disabled. Tämä on vikasulkeinen oletus, ei virhe – Gramps Web ei voi päätellä roolia ryhmälle, jota se ei tunnista.
+- Jos rooliclaim puuttuu tunnisteesta kokonaan, nykyinen rooli säilytetään; uuden tilin oletusrooli on silti disabled.
 
-:::caution[Google ei lähetä ryhmiä koskevaa väitettä]
-Googlen tokenit eivät koskaan sisällä `groups`-väitettä, joten roolikartoituksen ollessa käytössä Google-kirjautumiset kuuluvat yllä olevaan "väite puuttuu" -kategoriaan: olemassa olevat käyttäjät säilyttävät roolinsa, mutta uudet Google-käyttäjät luodaan poistettuina ja tarvitsevat manuaalista hyväksyntää. Pidä tämä mielessä ennen kuin otat roolikartoituksen käyttöön vain toista palveluntarjoajaa varten – se ei itsessään poista olemassa olevia Google-käyttäjiä.
+:::caution[Google ei lähetä groups-claimia]
+Googlen tunnisteet eivät koskaan sisällä `groups`-claimia, joten roolien yhdistämisen ollessa käytössä Google-kirjautumiset kuuluvat edellä kuvattuun "claim puuttuu" -tapaukseen: olemassa olevat käyttäjät säilyttävät roolinsa, mutta uudet Google-käyttäjät luodaan käytöstä poistettuina ja ne on hyväksyttävä manuaalisesti. Ota tämä huomioon ennen kuin otat roolien yhdistämisen käyttöön vain toiselle palveluntarjoajalle – se ei itsessään poista olemassa olevien Google-käyttäjien käyttöoikeuksia.
 :::
 
-Microsoft Entra palauttaa sovellustyöt ja ryhmäjäsenyydet vain ID-tokenissa, ei käyttäjätietopäätepisteestä. Gramps Web yhdistää ID-tokenin väitteet käyttäjätietovastaukseen, jotta `OIDC_ROLE_CLAIM` toimii samalla tavalla kuin muilla palveluntarjoajilla; missä molemmat sisältävät väitteen, käyttäjätietojen arvo on ensisijainen.
+Microsoft Entra palauttaa sovellusroolit ja ryhmäjäsenyydet vain ID-tunnisteessa, ei userinfo-päätepisteestä. Gramps Web yhdistää ID-tunnisteen claim-arvot userinfo-vastaukseen, jotta `OIDC_ROLE_CLAIM` toimii samalla tavalla kuin muilla palveluntarjoajilla. Jos claim esiintyy molemmissa, userinfo-arvo on etusijalla.
 
-## Ensimmäinen kirjautuminen ja käynnistys
+## Ensimmäinen kirjautuminen ja käyttöönotto
 
-Uudet OIDC:n kautta luodut tilit alkavat olla poistettuina, ellei roolikartoitus myönnä niille roolia (katso yllä). Uudessa instanssissa kukaan ei voi hyväksyä poistettua tiliä, ja jos `OIDC_DISABLE_LOCAL_AUTH` on myös käytössä, ei ole salasanaa, johon turvautua.
+OIDC:n kautta luodut uudet tilit ovat aluksi käytöstä poistettuja, ellei roolien yhdistäminen määritä niille roolia (katso edellä). Uudessa instanssissa kukaan ei voi hyväksyä käytöstä poistettua tiliä, ja jos myös `OIDC_DISABLE_LOCAL_AUTH` on käytössä, varalle ei ole salasanakirjautumista.
 
-:::caution[Määritä omistaja/ylläpitäjäryhmä ennen ensimmäistä kirjautumista]
-Ennen kuin kukaan kirjautuu OIDC:n kautta ensimmäistä kertaa, aseta `OIDC_GROUP_OWNER` (tai `OIDC_GROUP_ADMIN`) ja varmista, että ensimmäinen käyttäjä kuuluu kyseiseen ryhmään palveluntarjoajalla. Muuten instanssia ei voida käynnistää OIDC:n kautta lainkaan.
+:::caution[Määritä omistaja-/ylläpitäjäryhmä ennen ensimmäistä kirjautumista]
+Ennen kuin kukaan kirjautuu OIDC:n kautta ensimmäistä kertaa, määritä `OIDC_GROUP_OWNER` (tai `OIDC_GROUP_ADMIN`) ja varmista, että ensimmäinen käyttäjä kuuluu kyseiseen ryhmään palveluntarjoajalla. Muutoin instanssia ei voi ottaa käyttöön OIDC:n kautta lainkaan.
 :::
 
 ## Tilit ja käyttäjänimet
 
-OIDC:n kautta luoduille tileille annetaan generoitu käyttäjänimi, joka määritetään kerran tilin luomisen yhteydessä eikä sitä muuteta myöhemmillä kirjautumisilla:
+OIDC:n kautta luodut tilit saavat muodostetun käyttäjänimen, joka määritetään tilin luonnin yhteydessä eikä sitä muuteta myöhemmillä kirjautumiskerroilla:
 
-- Sisäänrakennetut palveluntarjoajat: `<provider>_<claim value>`, esim. `microsoft_alice@contoso.com`
-- Mukautettu palveluntarjoaja: pelkkä väitearvo, esim. `alice`
+- Sisäänrakennetut palveluntarjoajat: `<provider>_<claim value>`, esimerkiksi `microsoft_alice@contoso.com`
+- Mukautettu palveluntarjoaja: pelkkä claim-arvo, esimerkiksi `alice`
 
-Numeroinen liite lisätään, jos on yhteensopimattomuus. OIDC:n kautta luodun tilin käyttäjänimeä ei voi muuttaa myöhemmin; sen sijaan koko nimi ja sähköpostiosoite päivitetään jokaisella kirjautumisella.
+Törmäystilanteessa perään lisätään numeerinen pääte. OIDC:n kautta luodun tilin käyttäjänimeä ei voi myöhemmin nimetä uudelleen. Sen sijaan koko nimi ja sähköpostiosoite päivitetään jokaisella kirjautumiskerralla.
 
-OIDC-kirjautuminen ei koskaan liity olemassa olevaan paikalliseen tiliin, joka sattuu jakamaan sen sähköpostiosoitteen – tämä on tarkoituksellista, koska tilien yhdistäminen sähköpostin perusteella on tilin kaappaamisen vektori. Käyttäjä, jolla on jo paikallinen tili, saa toisen, erillisen tilin ensimmäisellä kerralla, kun hän kirjautuu OIDC:n kautta, ellei hän ensin yhdistä palveluntarjoajaa tiliinsä.
+OIDC-kirjautuminen ei koskaan liitä itseään olemassa olevaan paikalliseen tiliin, jolla sattuu olemaan sama sähköpostiosoite – tämä on tarkoituksellista, koska tilien yhdistäminen sähköpostiosoitteen perusteella mahdollistaisi tilin haltuunoton. Käyttäjä, jolla on jo paikallinen tili, saa ensimmäisellä OIDC-kirjautumiskerralla toisen, erillisen tilin, ellei hän ensin yhdistä palveluntarjoajaa tiliinsä.
 
-Gramps Web API 3.24:stä alkaen käyttäjät voivat yhdistää OIDC-identiteettejä olemassa olevaan tiliinsä ja luetella ja irrottaa niitä [Käyttäjäasetukset > Liitetyt kirjautumistavat](../../user-guide/settings/#linked-sign-in-methods) -kohdassa. Yhdistäminen vaatii äskettäisen kirjautumisen ja vahvistetaan käyttäjän omalla tokenilla, joten se toimii myös silloin, kun etupääte on eri alkuperä kuin API. Identiteetti voi kuulua vain yhteen tiliin; yhdistääkseen sellaisen, jolla on jo oma tili, ylläpitäjän on ensin poistettava se tili (sen muokkaukset säilyvät, mutta versiohistoria ei enää näytä sen nimeä). Viimeistä yhdistettyä identiteettiä voidaan irrottaa vain tilin nykyisellä salasanalla, eikä lainkaan, jos `OIDC_DISABLE_LOCAL_AUTH` on asetettu.
+Gramps Web API 3.24 -versiosta lähtien käyttäjät voivat yhdistää OIDC-identiteettejä olemassa olevaan tiliinsä sekä luetella ja poistaa niiden yhdistämisen kohdassa [Käyttäjäasetukset > Yhdistetyt kirjautumistavat](../../user-guide/settings/#linked-sign-in-methods). Yhdistäminen edellyttää äskettäistä kirjautumista ja vahvistetaan käyttäjän omalla tunnisteella, joten se toimii myös silloin, kun käyttöliittymä on eri alkuperässä kuin API. Identiteetti voi kuulua vain yhdelle tilille. Jos haluat yhdistää identiteetin, jolla on jo oma tili, ylläpitäjän on ensin poistettava kyseinen tili (sen muokkaukset säilyvät, mutta versiohistoriassa ei enää näy sen nimeä). Viimeisen yhdistetyn identiteetin voi poistaa vain tilin nykyisellä salasanalla, eikä sitä voi poistaa lainkaan, jos `OIDC_DISABLE_LOCAL_AUTH` on määritetty.
 
-Palveluntarjoajan sähköpostiosoitteet tallennetaan vain, jos palveluntarjoaja merkitsee ne vahvistetuiksi (tai jättää `email_verified`-väitteen kokonaan pois); muuten kirjautuminen etenee ilman sähköpostiosoitteen tallentamista. Koska sähköpostiosoitteiden ei tarvitse olla ainutlaatuisia (koska Gramps Web API 3.22), osoite tallennetaan, vaikka toinen tili käyttäisi sitä jo.
+Palveluntarjoajan sähköpostiosoitteet tallennetaan vain, jos palveluntarjoaja merkitsee ne vahvistetuiksi (tai jättää `email_verified`-claimin kokonaan pois). Muussa tapauksessa kirjautuminen jatkuu ilman sähköpostiosoitteen tallentamista. Koska sähköpostiosoitteiden ei tarvitse olla yksilöllisiä (Gramps Web API 3.22 -versiosta lähtien), osoite tallennetaan, vaikka toinen tili käyttäisi sitä jo.
 
-## OIDC-ulosskirjautuminen
+## OIDC:stä uloskirjautuminen
 
-Gramps Web tukee Yksittäistä uloskirjautumista (SSO-ulosskirjautuminen) OIDC-palveluntarjoajille. `GET /api/oidc/logout/` etsii palveluntarjoajan `end_session_endpoint`-päätepisteen ja palauttaa sen `logout_url`-arvona vastauksessa; Gramps Webin etupääte navigoi selaimessa sinne, jotta istunto todella päättyy identiteettipalveluntarjoajalla. `logout_url` on `null`, kun palveluntarjoajalla ei ole `end_session_endpoint`-päätepistettä.
+Gramps Web tukee OIDC-palveluntarjoajien kertakirjautumisesta uloskirjautumista (Single Sign-Out, SSO logout). `GET /api/oidc/logout/` etsii palveluntarjoajan `end_session_endpoint`-päätepisteen ja palauttaa sen vastauksessa `logout_url`-arvona. Gramps Webin käyttöliittymä siirtyy selaimella kyseiseen osoitteeseen päättääkseen istunnon identiteetintarjoajalla. `logout_url` on `null`, jos palveluntarjoajalla ei ole `end_session_endpoint`-päätepistettä.
 
-:::caution[Tokenit eivät vanhene uloskirjautuessa]
-Uloskirjautuminen päättää vain selaimen istunnon; tällä hetkellä ei ole tapaa peruuttaa Gramps Webin tokenia, joka on jo myönnetty. Tokenit pysyvät voimassa, kunnes ne vanhenevat (`JWT_ACCESS_TOKEN_EXPIRES`, oletusarvo 15 minuuttia pääsytokeneille), riippumatta siitä, onko käyttäjä sen jälkeen kirjautunut ulos Gramps Webistä tai identiteettipalveluntarjoajalta.
+:::caution[Tunnisteita ei kumota uloskirjautumisen yhteydessä]
+Uloskirjautuminen päättää vain selainistunnon. Jo myönnettyä Gramps Web -tunnistetta ei tällä hetkellä voi kumota. Tunnisteet pysyvät voimassa vanhenemiseensa asti (`JWT_ACCESS_TOKEN_EXPIRES`, oletusarvoisesti käyttöoikeustunnisteille 15 minuuttia) riippumatta siitä, onko käyttäjä sen jälkeen kirjautunut ulos Gramps Webistä tai identiteetintarjoajalta.
 :::
 
-## Vianetsintä
+## Vianmääritys
 
-Aloita kohdasta, jossa kirjautuminen pysähtyy, ja seuraa haaraa. Gramps Web kirjaa epäonnistuneen palautteen syyn (etsi `OIDC callback error for provider` palvelinlokista), joka on yleensä tarkempi kuin selainikkunassa näkyvä viesti.
+Aloita kohdasta, jossa kirjautuminen pysähtyy, ja seuraa vastaavaa haaraa. Gramps Web kirjaa epäonnistuneen callback-kutsun syyn (etsi palvelimen lokista tekstiä `OIDC callback error for provider`). Syy on yleensä tarkempi kuin selaimessa näkyvä viesti.
 
 **1. Puuttuuko kirjautumispainike?**
 
-- Tarkista `<BASE_URL>/api/oidc/config/`. Jos `enabled` on `false` tai `providers` on tyhjää, OIDC:tä ei ole määritetty: `OIDC_ENABLED` on asetettava arvoksi `True`, ja mukautetun palveluntarjoajan on oltava sekä `OIDC_ISSUER` että `OIDC_CLIENT_ID` asetettuna.
-- Sisäänrakennettu palveluntarjoaja (Google, Microsoft) on rekisteröity vain, jos sekä sen asiakastunnus että asiakassalaisuus on asetettu.
-- Tarkista palvelinlokista käynnistyksen yhteydessä `Could not load discovery document`. Tämä tarkoittaa, että palvelin ei voinut tavoittaa `<issuer>/.well-known/openid-configuration` (tai `OIDC_OPENID_CONFIG_URL`). Se yrittää uudelleen ensimmäisellä käytöllä, mutta Gramps Web -säilön on pystyttävä ratkaisemaan ja saavuttamaan myöntäjä-URL-osoite itse, ei vain selaimesi.
+- Tarkista `<BASE_URL>/api/oidc/config/`. Jos `enabled` on `false` tai `providers` on tyhjä, OIDC:tä ei ole määritetty: `OIDC_ENABLED`-asetuksen on oltava `True`, ja mukautettu palveluntarjoaja tarvitsee sekä `OIDC_ISSUER`- että `OIDC_CLIENT_ID`-asetuksen.
+- Sisäänrakennettu palveluntarjoaja (Google, Microsoft) rekisteröidään vain, jos sekä sen asiakastunnus että asiakkaan salaisuus on määritetty.
+- Tarkista palvelimen käynnistyksen aikaisesta lokista teksti `Could not load discovery document`. Tämä tarkoittaa, ettei palvelin voinut käyttää osoitetta `<issuer>/.well-known/openid-configuration` (tai `OIDC_OPENID_CONFIG_URL`). Järjestelmä yrittää uudelleen ensimmäisellä käyttökerralla, mutta Gramps Web -säilön on pystyttävä ratkaisemaan ja saavuttamaan issuer-URL itse, ei vain selaimesi.
 
-**2. Saako selain virheen heti, kun se lähetetään palveluntarjoajalle?**
+**2. Näkyykö selaimessa virhe heti palveluntarjoajalle siirtymisen jälkeen?**
 
-Virhe näkyy identiteettipalveluntarjoajalta ennen kuin kirjaudut sisään.
+Identiteetintarjoaja näyttää virheen ennen kirjautumista.
 
-- *"uudelleenohjaus-URL-osoitteen yhteensopimattomuus"* (tai vastaava): palveluntarjoajalla rekisteröity uudelleenohjaus-URL-osoitteen on vastattava tarkasti, mukaan lukien protokolla, isäntä, portti ja palveluntarjoajan ID. Katso [Vaaditut uudelleenohjaus-URL-osoitteet](#required-redirect-uris). Huomaa, että se on rakennettu `BASE_URL`:sta, joten väärä `BASE_URL` antaa väärän uudelleenohjaus-URL-osoitteen.
-- *PKCE-virhe* (esimerkiksi `invalid_request`, "koodin haaste vaaditaan" tai puuttuva `code_challenge`-parametri): palveluntarjoaja vaatii PKCE:tä, mutta Gramps Web ei lähettänyt sitä. Siirry [PKCE-haaraan](#pkce-branch) alla.
+- *"redirect URI mismatch"* (tai vastaava): palveluntarjoajalle rekisteröidyn uudelleenohjaus-URL-osoitteen on vastattava täsmälleen, mukaan lukien skeema, isäntä, portti ja palveluntarjoajan tunnus. Katso [Vaaditut uudelleenohjaus-URL-osoitteet](#required-redirect-uris). Huomaa, että URL muodostetaan `BASE_URL`-arvosta, joten virheellinen `BASE_URL` tuottaa virheellisen uudelleenohjaus-URL:n.
+- *PKCE-virhe* (esimerkiksi `invalid_request`, "code challenge required" tai puuttuva `code_challenge`-parametri): palveluntarjoaja vaatii PKCE:tä, mutta Gramps Web ei lähettänyt sitä. Siirry alla olevaan [PKCE-haaraan](#pkce-branch).
 
-**3. Hyväksyykö palveluntarjoaja kirjautumisen, mutta Gramps Web näyttää sitten virheen?**
+**3. Hyväksyykö palveluntarjoaja kirjautumisen, mutta Gramps Web näyttää sen jälkeen virheen?**
 
-- *`mismatching_state`, tai virhe mainitsee istunnon tai tilan*: selain ei lähettänyt takaisin Gramps Webin asettamaa istuntokekoa, kun kirjautuminen alkoi. Tämä keksi kuljettaa myös PKCE-koodin vahvistinta. Varmista, että selainosoite vastaa `BASE_URL`:ia (sama protokolla ja isäntä), että käänteinen välityspalvelin siirtää keksejä ja alkuperäisen isännän läpi, ja että kirjautuminen aloitetaan ja päätetään samassa selainvälilehdessä tai ikkunassa.
-- *`OIDC authentication failed for <provider>` (HTTP 401)*: tarkista palvelinlokista taustasyy. Yleisiä syitä ovat väärä asiakassalaisuus, myöntäjä-URL-osoite, joka ei vastaa tokenien `iss`-väitettä, ja palveluntarjoajan palauttama virhe palautteessa (esimerkiksi PKCE, katso alla).
-- *Liian monta yritystä*: kirjautumis- ja palautepisteet ovat nopeusrajoitettuja (5 pyyntöä minuutissa). Odota minuutti ja yritä uudelleen.
+- *`mismatching_state`, tai virheessä mainitaan istunto tai state*: selain ei lähettänyt takaisin istuntoevästettä, jonka Gramps Web asetti kirjautumisen alkaessa. Tämä eväste sisältää myös PKCE-koodin verifioijan. Varmista, että selaimen osoite vastaa `BASE_URL`-arvoa (sama skeema ja isäntä), että käänteisvälityspalvelin välittää evästeet ja alkuperäisen isännän eteenpäin ja että kirjautuminen aloitetaan ja viimeistellään samassa selaimen välilehdessä tai ikkunassa.
+- *`OIDC authentication failed for <provider>` (HTTP 401)*: tarkista palvelimen lokista taustalla oleva syy. Yleisiä syitä ovat virheellinen asiakkaan salaisuus, issuer-URL, joka ei vastaa tunnisteiden `iss`-claimia, sekä palveluntarjoajan callback-kutsuun palauttama virhe (esimerkiksi PKCE, katso alla).
+- *Liian monta yritystä*: kirjautumis- ja callback-päätepisteiden käyttöä rajoitetaan (5 pyyntöä minuutissa). Odota minuutti ja yritä uudelleen.
 
-**4. Onko kirjautuminen onnistunut, mutta näet "Tili tarkistuksessa" tai et voi tehdä mitään?**
+**4. Onnistuuko kirjautuminen, mutta näet tekstin "Account Under Review" tai et voi tehdä mitään?**
 
-Uudet tilit luodaan poistettuina, ellei roolikartoitus myönnä niille roolia. Katso [Ensimmäinen kirjautuminen ja käynnistys](#first-login-and-bootstrapping) ja [Roolikartoituksen käyttäytyminen](#role-mapping-behavior). Ylläpitäjä voi myös aktivoida tilin kohdassa Asetukset > Hallinta > Hallitse käyttäjiä.
+Uudet tilit luodaan käytöstä poistettuina, ellei roolien yhdistäminen määritä niille roolia. Katso [Ensimmäinen kirjautuminen ja käyttöönotto](#first-login-and-bootstrapping) sekä [Roolien yhdistämisen toiminta](#role-mapping-behavior). Ylläpitäjä voi myös aktivoida tilin kohdassa Settings > Administration > Manage users.
 
 ### PKCE-haara
 
-Gramps Web päättää, käytetäänkö PKCE:tä, kun kirjautuminen alkaa (katso [PKCE](#pkce)). Selvittääksesi, mitä tapahtui asetuksellesi, käy läpi nämä kysymykset järjestyksessä:
+Gramps Web päättää PKCE:n käytöstä kirjautumisen alkaessa (katso [PKCE](#pkce)). Selvitä määrityksesi toiminta käymällä seuraavat kysymykset läpi järjestyksessä:
 
-1. **Onko `OIDC_PKCE` asetettu?** (Sisäänrakennetuilla palveluntarjoajilla, `OIDC_GOOGLE_PKCE` tai `OIDC_MICROSOFT_PKCE`.)
+1. **Onko `OIDC_PKCE` määritetty?** (Sisäänrakennetuilla palveluntarjoajilla `OIDC_GOOGLE_PKCE` tai `OIDC_MICROSOFT_PKCE`.)
     - `True`: PKCE:tä käytetään. Siirry kysymykseen 3.
-    - `False`: PKCE on tarkoituksella pois päältä, ja palveluntarjoajan löytöasiakirjaa ei oteta huomioon. Jos palveluntarjoajasi vaatii PKCE:tä, poista asetus tai aseta se arvoksi `True`.
-    - Ei asetettu tai tyhjää: jatka kysymykseen 2.
-2. **Sisältääkö löytöasiakirja `S256`:n?** Avaa `<issuer>/.well-known/openid-configuration` ja etsi `S256` arvosta `code_challenge_methods_supported`.
+    - `False`: PKCE on tarkoituksellisesti pois käytöstä ja palveluntarjoajan discovery-asiakirja ohitetaan. Jos palveluntarjoajasi vaatii PKCE:tä, poista asetus tai aseta sen arvoksi `True`.
+    - Ei määritetty tai tyhjä: jatka kysymykseen 2.
+2. **Luetellaanko discovery-asiakirjassa `S256`?** Avaa `<issuer>/.well-known/openid-configuration` ja etsi `S256` kohdasta `code_challenge_methods_supported`.
     - Kyllä: PKCE:tä käytetään automaattisesti. Jatka kysymykseen 3.
-    - Ei, tai kenttä puuttuu: PKCE:tä **ei** käytetä. Aseta `OIDC_PKCE` arvoksi `True`, jos palveluntarjoajasi vaatii sitä. Tarkista myös palvelinlokista `Could not check the provider for PKCE support`, mikä tarkoittaa, että löytöasiakirjaa ei voitu noutaa ja PKCE:tä ei siksi otettu käyttöön.
-3. **Lähetettiinkö PKCE todella?** Aloita kirjautuminen ja katso palveluntarjoajan kirjautumissivun osoitetta (tai ensimmäistä uudelleenohjausta selaimesi verkko-välilehdessä). Sen tulisi sisältää `code_challenge=` ja `code_challenge_method=S256`.
-    - Läsnä, mutta kirjautuminen epäonnistuu edelleen palautteessa: palveluntarjoaja hylkäsi koodin vahvistimen. Istuntokeksi on voinut kadota uudelleenohjauksen ja palautteen välillä (katso haara 3 yllä), tai palveluntarjoaja ei tue `S256`:ta, jolloin aseta `OIDC_PKCE` arvoksi `False`, jos palveluntarjoaja ei vaadi PKCE:tä.
-    - Poissa: yllä olevia asetuksia ei sovellettu. Tarkista, että ympäristömuuttujalla on oikea etuliite ja pienet kirjaimet (esimerkiksi `GRAMPSWEB_OIDC_PKCE=true` Dockerissa; `True` ei lueta boolean-arvona), käynnistä palvelin uudelleen ja tarkista konfiguraatio uudelleen.
+    - Ei tai kenttä puuttuu: PKCE:tä **ei** käytetä. Aseta `OIDC_PKCE` arvoon `True`, jos palveluntarjoajasi vaatii sitä. Tarkista myös palvelimen lokista teksti `Could not check the provider for PKCE support`. Se tarkoittaa, ettei discovery-asiakirjaa voitu noutaa, joten PKCE jätettiin pois käytöstä.
+3. **Lähetettiinkö PKCE todella?** Aloita kirjautuminen ja tarkastele palveluntarjoajan kirjautumissivun osoitetta (tai selaimesi verkkovälilehden ensimmäistä uudelleenohjausta). Sen pitäisi sisältää `code_challenge=` ja `code_challenge_method=S256`.
+    - Mukana, mutta kirjautuminen epäonnistuu silti callbackissa: palveluntarjoaja hylkäsi koodin verifioijan. Istuntoeväste on saattanut kadota uudelleenohjauksen ja callbackin välillä (katso haara 3 edellä), tai palveluntarjoaja ei tue `S256`:ta. Aseta tällöin `OIDC_PKCE` arvoon `False`, jos palveluntarjoaja ei vaadi PKCE:tä.
+    - Puuttuu: edellä kuvattuja asetuksia ei otettu käyttöön. Tarkista, että ympäristömuuttujalla on oikea etuliite ja pieniä kirjaimia käyttävä arvo (esimerkiksi Dockerissa `GRAMPSWEB_OIDC_PKCE=true`; arvoa `True` ei tulkita totuusarvoksi), käynnistä palvelin uudelleen ja tarkista määritys uudelleen.
 
 :::note
-Kun PKCE on otettu käyttöön palveluntarjoajalla *valinnaisena* tai ei ollenkaan, kirjautumiset toimivat riippumatta siitä, lähettääkö Gramps Web haasteen vai ei. Vain palveluntarjoajat (tai asiakkaat), jotka on määritetty *vaatimaan* PKCE:tä, tekevät tästä asetuksesta merkityksellisen.
+Kun PKCE on palveluntarjoajalla valinnainen tai sitä ei ole otettu käyttöön lainkaan, kirjautumiset toimivat riippumatta siitä, lähettääkö Gramps Web haasteen. Tämä asetus on merkityksellinen vain palveluntarjoajille (tai asiakkaille), jotka on määritetty *vaatimaan* PKCE:tä.
 :::
 
-## Esimerkkikonfiguraatiot
+## Esimerkkimääritykset
 
 ### Mukautettu OIDC-palveluntarjoaja (Keycloak)
 
 ```python
-TREE="Perheeni puu"
+TREE="My Family Tree"
 BASE_URL="https://mytree.example.com"
-SECRET_KEY="..."  # salainen avain
+SECRET_KEY="..."  # your secret key
 USER_DB_URI="sqlite:////path/to/users.sqlite"
 
-# Mukautettu OIDC-konfiguraatio
+# Custom OIDC Configuration
 OIDC_ENABLED=True
 OIDC_ISSUER="https://auth.example.com/realms/myrealm"
 OIDC_CLIENT_ID="gramps-web"
 OIDC_CLIENT_SECRET="your-client-secret"
-OIDC_NAME="Perhe SSO"
+OIDC_NAME="Family SSO"
 OIDC_SCOPES="openid email profile"
-OIDC_AUTO_REDIRECT=True  # Valinnainen: ohjaa automaattisesti SSO-kirjautumiseen
-OIDC_DISABLE_LOCAL_AUTH=True  # Valinnainen: poista käyttäjänimi/salasana -kirjautuminen käytöstä
+OIDC_AUTO_REDIRECT=True  # Optional: automatically redirect to SSO login
+OIDC_DISABLE_LOCAL_AUTH=True  # Optional: disable username/password login
 
-# Valinnainen: Roolikartoitus OIDC-ryhmistä Grampsin rooleihin
-OIDC_ROLE_CLAIM="groups"  # tai "roles" riippuen palveluntarjoajastasi
+# Optional: Role mapping from OIDC groups to Gramps roles
+OIDC_ROLE_CLAIM="groups"  # or "roles" depending on your provider
 OIDC_GROUP_ADMIN="gramps-admins"
 OIDC_GROUP_EDITOR="gramps-editors"
 OIDC_GROUP_MEMBER="gramps-members"
 
 EMAIL_HOST="mail.example.com"
 EMAIL_PORT=465
-EMAIL_USE_SSL=True  # Käytä implisiittistä SSL:ää portissa 465
+EMAIL_USE_SSL=True  # Use implicit SSL for port 465
 EMAIL_HOST_USER="gramps@example.com"
-EMAIL_HOST_PASSWORD="..." # SMTP-salasana
+EMAIL_HOST_PASSWORD="..." # your SMTP password
 DEFAULT_FROM_EMAIL="gramps@example.com"
 ```
 
 ### Sisäänrakennettu palveluntarjoaja (Google)
 
 ```python
-TREE="Perheeni puu"
+TREE="My Family Tree"
 BASE_URL="https://mytree.example.com"
-SECRET_KEY="..."  # salainen avain
+SECRET_KEY="..."  # your secret key
 USER_DB_URI="sqlite:////path/to/users.sqlite"
 
 # Google OAuth
@@ -279,17 +281,17 @@ OIDC_GOOGLE_CLIENT_SECRET="your-google-client-secret"
 Voit ottaa käyttöön useita OIDC-palveluntarjoajia samanaikaisesti:
 
 ```python
-TREE="Perheeni puu"
+TREE="My Family Tree"
 BASE_URL="https://mytree.example.com"
-SECRET_KEY="..."  # salainen avain
+SECRET_KEY="..."  # your secret key
 USER_DB_URI="sqlite:////path/to/users.sqlite"
 
-# Mukautettu palveluntarjoaja
+# Custom provider
 OIDC_ENABLED=True
 OIDC_ISSUER="https://auth.example.com/realms/myrealm"
 OIDC_CLIENT_ID="gramps-web"
 OIDC_CLIENT_SECRET="your-client-secret"
-OIDC_NAME="Yrityksen SSO"
+OIDC_NAME="Company SSO"
 
 # Google OAuth
 OIDC_GOOGLE_CLIENT_ID="your-google-client-id"
@@ -302,7 +304,7 @@ OIDC_MICROSOFT_CLIENT_SECRET="your-microsoft-client-secret"
 
 ### Pocket ID
 
-Luo OIDC-asiakas Pocket ID:ssä uudelleenohjaus-URL-osoitteella `<BASE_URL>/api/oidc/callback/custom` (katso [Vaaditut uudelleenohjaus-URL-osoitteet](#required-redirect-uris)). Jos otat käyttöön "Vaadi PKCE" asiakkaalle, mitään lisäkonfiguraatiota Gramps Webille ei tarvita, koska Pocket ID mainitsee PKCE-tuen löytöasiakirjassaan. Määritä sitten:
+Luo Pocket ID:ssä OIDC-asiakas, jonka uudelleenohjaus-URL on `<BASE_URL>/api/oidc/callback/custom` (katso [Vaaditut uudelleenohjaus-URL-osoitteet](#required-redirect-uris)). Jos otat asiakkaalle käyttöön asetuksen "Require PKCE", Gramps Webin lisämäärityksiä ei tarvita, koska Pocket ID ilmoittaa PKCE-tuesta discovery-asiakirjassaan. Määritä sen jälkeen:
 
 ```
 GRAMPSWEB_OIDC_ENABLED=True
@@ -314,15 +316,15 @@ GRAMPSWEB_OIDC_NAME=Pocket ID
 
 ### Authelia
 
-Yhteisön tekemä OIDC-asetusten opas Gramps Webille on saatavilla [virallisella Authelia-dokumentaatiosivustolla](https://www.authelia.com/integration/openid-connect/clients/gramps/).
+Yhteisön laatima OIDC-määritysopas Gramps Webille on saatavilla [Authelian virallisella dokumentaatiosivustolla](https://www.authelia.com/integration/openid-connect/clients/gramps/).
 
 ### Keycloak
 
-Suurin osa Keycloak-konfiguraatiosta voidaan jättää oletusarvoihinsa (*Asiakas → Luo asiakas → Asiakastodennus PÄÄLLÄ*).
-On muutamia poikkeuksia:
+Suurimman osan Keycloakin määrityksistä voi jättää oletusarvoihinsa (*Client → Create client → Client authentication ON*).
+Poikkeuksia on muutama:
 
-1. **OpenID-alue** – `openid`-aluetta ei sisällytetä oletusarvoisesti kaikissa Keycloak-versioissa. Ongelmien välttämiseksi lisää se manuaalisesti: *Asiakas → [Gramps-asiakas] → Asiakkaan alueet → Lisää alue → Nimi: `openid` → Aseta oletusarvoksi.*
-2. **Roolit** – Roolit voidaan määrittää joko asiakastasolla tai globaalisti per alue.
+1. **OpenID-scope** – `openid`-scope ei sisälly oletusarvoisesti kaikkiin Keycloak-versioihin. Ongelmat vältät lisäämällä sen manuaalisesti: *Client → [Gramps client] → Client scopes → Add scope → Name: `openid` → Set as default.*
+2. **Roolit** – Roolit voidaan määrittää joko asiakastasolla tai maailmanlaajuisesti realm-kohtaisesti.
 
-    * Jos käytät asiakasrooleja, aseta `OIDC_ROLE_CLAIM` -konfiguraatioasetukseksi: `resource_access.[gramps-client-name].roles`
-    * Jotta roolit näkyvät Grampsille, siirry *Asiakkaan alueet* (ylätason osio, ei tietyn asiakkaan alla), sitten: *Roolit → Mappers → asiakasroolit → Lisää käyttäjätietoihin → PÄÄLLÄ.*
+    * Jos käytät asiakasrooleja, määritä `OIDC_ROLE_CLAIM`-määritysasetukseksi: `resource_access.[gramps-client-name].roles`
+    * Jotta roolit näkyvät Grampsille, siirry kohtaan *Client Scopes* (ylätason osio, ei tietyn asiakkaan alla) ja valitse: *Roles → Mappers → client roles → Add to userinfo → ON.*

@@ -1,37 +1,38 @@
 ---
-title: Use o blog embutido
+title: Use o blog integrado
+description: Como escrever e publicar histórias sobre a história da sua família com o blog integrado do Gramps Web.
 ---
 
-O blog é destinado a apresentar histórias sobre sua pesquisa de história familiar.
+O blog foi criado para apresentar histórias sobre a sua pesquisa de história da família.
 
-No banco de dados do Gramps, as postagens do blog são representadas como fontes com uma nota anexada, contendo o texto do blog e, opcionalmente, arquivos de mídia para as imagens da postagem do blog. O Gramps Web trata cada fonte com a tag `Blog` como um artigo de blog.
+No banco de dados do Gramps, as publicações do blog são representadas como fontes com uma nota anexada, contendo o texto do blog e, opcionalmente, arquivos de mídia para as imagens da publicação. O Gramps Web trata toda fonte com uma etiqueta `Blog` como um artigo do blog.
 
-## Adicionar uma postagem no blog
+## Adicionar uma publicação ao blog
 
-A maneira mais rápida de escrever uma postagem é o formulário dedicado **Nova Postagem no Blog** no Gramps Web. Abra-o a partir do botão azul **+** na página do Blog ou do menu **Adicionar** (ícone de mais) na barra superior do aplicativo, escolhendo **Postagem no Blog**.
+A maneira mais rápida de escrever uma publicação é usar o formulário dedicado **Nova publicação do blog** no Gramps Web. Abra-o pelo botão azul **+** na página do Blog ou pelo menu **Adicionar** (ícone de adição) na barra superior do aplicativo, escolhendo **Publicação do blog**.
 
-O formulário possui campos para:
+O formulário tem os seguintes campos:
 
-- **Título** – o título da postagem (obrigatório)
-- **Autor** – quem a escreveu
-- **Conteúdo** – um editor de texto rico para a própria postagem
-- **Mídia** – um ou mais objetos de mídia. O primeiro se torna a imagem de pré-visualização exibida acima do texto; todos eles aparecem como uma galeria abaixo.
-- **Tags** e um interruptor **privado**, como para qualquer outro objeto
+- **Título** – o título da publicação (obrigatório)
+- **Autor** – quem escreveu
+- **Conteúdo** – um editor de rich text para a própria publicação
+- **Mídia** – um ou mais objetos de mídia. O primeiro se torna a imagem de pré-visualização exibida acima do texto; todos aparecem como uma galeria abaixo dele.
+- **Etiquetas** e uma opção **privado**, como para qualquer outro objeto
 
-Salvar o formulário cria a fonte subjacente, a nota e a tag `Blog` para você, conforme descrito [abaixo](#relação-entre-blog-e-fontes).
+Salvar o formulário cria a fonte, a nota e a etiqueta `Blog` subjacentes para você, conforme descrito [abaixo](#relation-between-blog-and-sources).
 
-### Adicionando uma postagem manualmente
+### Adicionar uma publicação manualmente
 
-Você também pode criar uma postagem construindo os objetos subjacentes você mesmo. Esta é a única maneira de fazê-lo no Gramps Desktop ([sincronizado](../../administration/sync/) com o Gramps Web), e os passos são os mesmos em ambos os aplicativos:
+Você também pode criar uma publicação construindo os objetos subjacentes por conta própria. Essa é a única maneira de fazer isso no Gramps Desktop ([sincronizado](../../administration/sync/) com o Gramps Web), e as etapas são as mesmas em ambos os aplicativos:
 
-- Adicione uma nova fonte. O título da fonte será o título da sua postagem no blog, o autor da fonte será o autor da postagem.
-- Opcionalmente, associe a fonte a um repositório correspondente ao seu blog no Gramps Web.
-- Adicione uma nova nota à fonte. Escreva sua postagem no blog e copie o texto para a nota.
-- Opcionalmente, adicione um ou mais arquivos de mídia à sua fonte. O primeiro arquivo de mídia será considerado a imagem de pré-visualização da postagem exibida acima do texto. Todos os arquivos de mídia serão mostrados abaixo do texto como uma galeria.
-- Adicione o rótulo `Blog` à fonte (crie-o se não existir).
+- Adicione uma nova fonte. O título da fonte será o título da sua publicação do blog, e o autor da fonte será o autor da publicação.
+- Opcionalmente, associe a fonte a um repositório correspondente ao seu blog do Gramps Web
+- Adicione uma nova nota à fonte. Escreva a sua publicação do blog e copie o texto para a nota.
+- Opcionalmente, adicione um ou mais arquivos de mídia à sua fonte. O primeiro arquivo de mídia será usado como a imagem de pré-visualização da publicação, exibida acima do texto. Todos os arquivos de mídia serão exibidos abaixo do texto como uma galeria.
+- Adicione o rótulo `Blog` à fonte (crie-o se ele não existir)
 
-## Relação entre blog e fontes
+## Relação entre o blog e as fontes
 
-Uma vez que as postagens do blog são apenas fontes, todos os artigos do blog também aparecem na lista de fontes e aparecem como fontes nas pesquisas. Na visualização da fonte, há um botão "mostrar no blog" que o levará à visualização do blog para essa postagem. A URL da postagem do blog também contém o ID do Gramps da fonte correspondente, então um artigo em `seudominio.com/blog/S0123` corresponde à fonte em `seudominio.com/source/S0123`.
+Como as publicações do blog são apenas fontes, todos os artigos do blog também aparecem na lista de fontes e são exibidos como fontes nas pesquisas. Na visualização da fonte, há um botão "mostrar no blog" que levará você à visualização do blog dessa publicação. A URL da publicação do blog também contém o ID do Gramps da fonte correspondente; portanto, um artigo em `yourdomain.com/blog/S0123` corresponde à fonte em `yourdomain.com/source/S0123`.
 
-Na parte inferior de cada postagem do blog, há um botão "detalhes" que o levará à visualização da fonte.
+Na parte inferior de cada publicação do blog, há um botão "detalhes" que levará você à visualização da fonte.

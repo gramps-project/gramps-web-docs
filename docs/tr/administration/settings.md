@@ -1,49 +1,50 @@
 ---
 title: Yönetim Ayarları
+description: Gramps Web'in ağaç sahipleri ve yöneticiler tarafından kullanılabilen Yönetim ayarları sayfasındaki her aracın nerede bulunacağı.
 ---
 
-**Ayarlar > Yönetim** sayfası, üst uygulama çubuğundaki kullanıcı simgesi aracılığıyla erişilebilir. Bu sayfa yalnızca Sahip veya Yönetici rolüne sahip kullanıcılara açıktır ve aile ağacı veritabanını yönetmek için araçlar sağlar.
+**Ayarlar > Yönetim** sayfasına, üst uygulama çubuğundaki kullanıcı simgesi aracılığıyla erişebilirsiniz. Bu sayfa yalnızca Sahip veya Yönetici rolüne sahip kullanıcılar tarafından kullanılabilir ve aile ağacı veritabanını yönetmeye yönelik araçlar sağlar.
 
-Sayfa, katlanabilir bölümlere düzenlenmiştir. Bir bölüm başlığına tıklayarak genişletebilirsiniz. Bu sayfa, bölümleri ve her birinin açıklandığı bağlantıları listeler.
+Sayfa, daraltılabilir bölümler halinde düzenlenmiştir. Genişletmek için bir bölüm başlığına tıklayın. Bu sayfada bölümler ve her birinin açıklandığı yerlere bağlantılar listelenir.
 
-## Veri
+## Veriler
 
-- <span id="usage-quotas"></span>[Kullanım kotaları](../import/#usage-quotas) – insanlar ve medya depolama için mevcut kullanım
-- <span id="import-data"></span>[Veri içe aktarma](../import/) – bir aile ağacı dosyası yükleme
-- <span id="media-file-status"></span>[Medya dosyası durumu](../import-media/#media-file-status) – eksik kontrol toplamları veya dosyaları olan medya nesneleri
-- <span id="import-media-archive"></span>[Medya arşivini içe aktarma](../import-media/) – eksik medya dosyalarını tamamlamak için bir ZIP dosyası yükleme
+- <span id="usage-quotas"></span>[Kullanım kotaları](../import/#usage-quotas) – kişi sayısı ve medya depolama sınırlarına göre mevcut kullanım
+- <span id="import-data"></span>[Verileri içe aktar](../import/) – bir aile ağacı dosyası yükleyin
+- <span id="media-file-status"></span>[Medya dosyası durumu](../import-media/#media-file-status) – eksik sağlama toplamlarına veya dosyalara sahip medya nesneleri
+- <span id="import-media-archive"></span>[Medya arşivini içe aktar](../import-media/) – eksik medya dosyalarını tamamlamak için bir ZIP dosyası yükleyin
 
 ## Arama dizini
 
-- <span id="manage-search-index"></span>[Arama dizinini yönet](../search-index/) – dizin durumunu kontrol et ve yeniden oluştur
+- <span id="manage-search-index"></span>[Arama dizinini yönet](../search-index/) – dizin durumunu kontrol edin ve yeniden oluşturun
 
 ## Ağaç ayarları
 
-- <span id="family-tree-name"></span>[Aile Ağacı adı](../customization/#family-tree-name) – temel Gramps veritabanının adını değiştir
-- <span id="researcher-information"></span>[Araştırmacı Bilgileri](../customization/#researcher-information) – birincil araştırmacının iletişim bilgileri, dışa aktarımlara gömülü
+- <span id="family-tree-name"></span>[Aile ağacı adı](../customization/#family-tree-name) – temel Gramps veritabanını yeniden adlandırın
+- <span id="researcher-information"></span>[Araştırmacı bilgileri](../customization/#researcher-information) – dışa aktarılan dosyalara eklenen birincil araştırmacının iletişim bilgileri
 
 ## Özelleştirme
 
-- <span id="theme-colors"></span>[Tema renkleri](../customization/#theme-colors) – ana ve vurgu rengi
+- <span id="theme-colors"></span>[Tema renkleri](../customization/#theme-colors) – birincil ve vurgu rengi
 - <span id="app-title"></span>[Uygulama başlığı](../customization/#app-title) – tarayıcıda ve üst uygulama çubuğunda gösterilen başlık
 - <span id="home-page-note"></span>[Ana sayfa notu](../customization/#home-page-note) – ana sayfada gösterilen bir not
-- <span id="home-page-image"></span>[Ana sayfa resmi](../customization/#home-page-image) – ana sayfada gösterilen bir resim
-- <span id="exportimport-settings"></span>[Dışa Aktarma/Içe Aktarma ayarları](../customization/#exportimport-settings) – ağaç ayarlarını JSON dosyası olarak kopyala
+- <span id="home-page-image"></span>[Ana sayfa görseli](../customization/#home-page-image) – ana sayfada gösterilen bir görsel
+- <span id="exportimport-settings"></span>[Dışa aktarma/İçe aktarma ayarları](../customization/#exportimport-settings) – ağaç ayarlarını JSON dosyası olarak kopyalayın
 
 ## Aile Ağacı İşleme
 
-- <span id="check-and-repair-database"></span>[Veritabanını Kontrol Et ve Onar](../check-repair/#check-and-repair-database) – veritabanı tutarsızlıklarını bul ve düzelt
-- <span id="verify-the-data"></span>[Veriyi Doğrula](../check-repair/#verify-the-data) – olağandışı yaşlar gibi mantıksız verileri bul
+- <span id="check-and-repair-database"></span>[Veritabanını denetle ve onar](../check-repair/#check-and-repair-database) – veritabanı tutarsızlıklarını bulun ve düzeltin
+- <span id="verify-the-data"></span>[Verileri doğrula](../check-repair/#verify-the-data) – olağandışı yaşlar gibi akla yatkın olmayan verileri bulun
 
 ## Etiketler
 
-- <span id="manage-tags"></span>[Etiketleri yönet](../../user-guide/tags/#managing-tags) – etiket oluştur, yeniden adlandır, renk değiştir ve sil
+- <span id="manage-tags"></span>[Etiketleri yönet](../../user-guide/tags/#managing-tags) – etiketler oluşturun, yeniden adlandırın, renklerini değiştirin ve silin
 
 ## Yedeklemeler
 
-- <span id="stored-backups"></span>[Saklanan yedeklemeler](../backups/#stored-backups) – sunucuda tutulan yedeklemeler
-- <span id="restore-from-backup"></span>[Yedekten Geri Yükle](../backups/#restore-from-backup) – ağacı bir yedek veya Gramps XML dosyası ile değiştir
+- <span id="stored-backups"></span>[Depolanan yedeklemeler](../backups/#stored-backups) – sunucuda tutulan yedeklemeler
+- <span id="restore-from-backup"></span>[Yedekten geri yükle](../backups/#restore-from-backup) – ağacı bir yedekleme veya Gramps XML dosyasıyla değiştirin
 
-## Tehlike Bölgesi
+## Tehlikeli Bölge
 
-- <span id="delete-all-objects"></span>[Tüm nesneleri sil](../import/#delete-all-objects) – ağacı temizle veya belirli nesne türlerini kaldır
+- <span id="delete-all-objects"></span>[Tüm nesneleri sil](../import/#delete-all-objects) – ağacı temizleyin veya belirli nesne türlerini kaldırın

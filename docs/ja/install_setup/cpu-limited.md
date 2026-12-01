@@ -1,26 +1,35 @@
 ---
-title: CPUとメモリ使用量の制限
+title: CPU とメモリの使用量を制限する
+description: Gunicorn と Celery のワーカー数を制限して、Gramps Web サーバーの CPU とメモリの使用量を削減する方法です。
 ---
 
-推奨されるDockerベースのセットアップでは、Gramps Webは[Gunicorn](https://gunicorn.org/)を使用してバックエンドを提供し、[Celery](https://docs.celeryq.dev)を使用してバックグラウンドタスクを処理します。いずれの場合も、複数のワーカープロセスを並行して実行できるため、ユーザーの視点からアプリケーションがより応答性を持つようになります。しかし、ワーカーの数を増やすと、使用されるRAMの量も増加します（アプリケーションがアイドル状態のときでも）し、リクエストを並行して処理できるようにすると、高いCPU使用率につながる可能性があります（特に多くのユーザーが同時にアプリケーションを使用している場合）。GunicornとCeleryの両方は、並行ワーカーの数を制限することを許可します。
+推奨される Docker ベースのセットアップでは、Gramps Web はバックエンドの提供に [Gunicorn](https://gunicorn.org/) を、
+バックグラウンドタスクに [Celery](https://docs.celeryq.dev) を使用します。どちらの場合も、複数のワーカー
+プロセスを並列で実行できるため、ユーザーの視点ではアプリケーションの応答性が向上します。
+ただし、ワーカー数を増やすと、アプリケーションがアイドル状態であっても使用する RAM の量が増加し、
+リクエストを並列で処理できるようにすると CPU 使用率が高くなる可能性があります（特に多くのユーザーが
+同時にアプリケーションを使用している場合）。Gunicorn と Celery はどちらも、並列ワーカー数を制限できます。
 
-## システム情報の取得
+## システムに関する情報を取得する
 
-Linuxでは、次のコマンドを使用してシステムで利用可能なコアの数を確認できます。
+Linux では、次のコマンドを使用してシステムで利用可能なコア数を確認できます。
 
 ```bash
 lscpu | grep CPU
 ```
 
-利用可能なメモリとスワップスペースを確認するには、次のコマンドを使用します。
+使用可能なメモリとスワップ領域の容量を確認するには、次を使用します。
 
 ```bash
 free -h
 ```
 
-## Gunicornワーカーの数の制限
 
-デフォルトのGramps Web Dockerイメージを使用する場合、Gunicornワーカーの数を設定する最も簡単な方法は、環境変数`GUNICORN_NUM_WORKERS`を設定することです。例えば、`docker-compose.yml`ファイルの「environment」セクションで宣言します。
+## Gunicorn ワーカー数を制限する
+
+デフォルトの Gramps Web Docker イメージを使用している場合、Gunicorn ワーカー数を設定する最も簡単な方法は、
+環境変数 `GUNICORN_NUM_WORKERS` を設定することです。たとえば、`docker-compose.yml` ファイルの
+「environment」内で宣言します。
 
 ```yaml
 services:
@@ -29,23 +38,23 @@ services:
       GUNICORN_NUM_WORKERS: 2
 ```
 
-理想的なワーカーの数を決定するには、[Gunicornのドキュメント](https://docs.gunicorn.org/en/stable/design.html#how-many-workers)を参照してください。
+理想的なワーカー数を決定するには、[Gunicorn のドキュメント](https://docs.gunicorn.org/en/stable/design.html#how-many-workers)を参照してください。
 
 :::note
-Dockerイメージは`--preload`オプションを使用してGunicornを起動するため、ワーカーは読み込まれたアプリケーションのメモリを共有し、各追加ワーカーは少ないメモリを必要とします。Gunicornコマンドをオーバーライドする場合は、この利点を享受するために`--preload`を維持してください。
+Docker イメージは `--preload` オプションを使用して Gunicorn を起動するため、ワーカーは読み込まれたアプリケーションのメモリを共有し、追加のワーカーごとに必要なメモリが少なくなります。Gunicorn のコマンドを上書きする場合は、このメリットを得るために `--preload` を維持してください。
 :::
 
-## Celeryワーカーの数の制限
+## Celery ワーカー数を制限する
 
-Celeryワーカーの数を設定するには、Docker Composeファイルの`concurrency`設定を調整します。
+Celery ワーカー数を設定するには、Docker compose ファイルの `concurrency` 設定を調整します。
 
 ```yaml
   grampsweb_celery:
     command: celery -A gramps_webapi.celery worker --loglevel=INFO --concurrency=2
 ```
 
-理想的なワーカーの数を決定するには、[Celeryのドキュメント](https://docs.celeryq.dev/en/stable/userguide/workers.html#concurrency)を参照してください。
+理想的なワーカー数を決定するには、[Celery のドキュメント](https://docs.celeryq.dev/en/stable/userguide/workers.html#concurrency)を参照してください。
 
 :::note
-`concurrency`フラグが省略されると（これはv2.5.0までのGramps Webドキュメントでのケースでした）、システムで利用可能なCPUコアの数にデフォルト設定され、かなりの量のメモリを消費する可能性があります。
+`concurrency` フラグを省略すると（Gramps Web のドキュメントで v2.5.0 までそうなっていました）、システムで利用可能な CPU コア数がデフォルト値として使用されるため、大量のメモリを消費する可能性があります。
 :::

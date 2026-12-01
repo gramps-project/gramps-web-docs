@@ -1,21 +1,22 @@
 ---
-title: Kromozom Tarayıcı
+title: Kromozom Tarayıcısı
+description: Gramps Web'in kromozom tarayıcısında bir kişinin eşleşmeleriyle paylaştığı DNA segmentlerini nasıl görüntüleyeceğinizi öğrenin.
 ---
 
-Kromozom tarayıcı, bir kişinin DNA eşleşmelerini görselleştirmek için kullanılan bir araçtır. Diğer kişilerle paylaşılan DNA segmentlerini kromozomlar üzerinde renkli çubuklar olarak gösterir.
+Kromozom tarayıcısı, bir kişinin DNA eşleşmelerini görselleştirmenizi sağlayan bir araçtır. Ağaçtaki diğer kişilerle paylaşılan DNA segmentlerini kromozomlar üzerinde renkli çubuklar olarak gösterir.
 
-Bunu DNA görünümündeki “Kromozom Tarayıcı” sekmesi altında bulabilirsiniz.
+Bu bölümü DNA görünümündeki &ldquo;Chromosome Browser&rdquo; sekmesinde bulabilirsiniz.
 
-Her kromozom için, üstteki (açık mavi) çubuk babadan miras alınan kopyayı, alttaki (açık kırmızı) çubuk ise anneden miras alınan kopyayı temsil eder. Paylaşılan segmentler, bunların üstünde renkli çubuklar olarak gösterilir. Hangi tarafın (baba veya anne) bilinmediği segmentler, ikisinin arasında ayrı bir şeritte gösterilir. Birden fazla eşleşmenin segmentleri örtüştüğünde, her segmentin görünür kalmasını sağlamak için ayrı, daha ince şeritlerde çizilir.
+Her kromozom için üstteki (açık mavi) çubuk babadan, alttaki (açık kırmızı) çubuk ise anneden miras alınan kopyayı temsil eder. Paylaşılan segmentler bunların üzerinde renkli çubuklar olarak gösterilir. Hangi taraftan (baba veya anne) geldikleri bilinmeyen segmentler, ikisinin arasındaki ayrı bir izde gösterilir. Birden fazla eşleşmenin segmentleri çakıştığında, her segmentin görünür kalması için ayrı ve daha ince şeritlerde çizilir.
 
-Efsanede bir eşleşmenin adına tıkladığınızda, yalnızca bu kişinin paylaşılan segmentleri gösterilir.
+Açıklamadaki bir eşleşmenin adına tıkladığınızda yalnızca bu kişinin paylaşılan segmentleri gösterilir.
 
-## Ortak Atalara Göre Gruplama
+## Ortak atalara göre gruplama
 
-Efsanenin üzerinde, segmentleri **Eşleşmeler** ve **Ortak Atalar** olarak renklendirme arasında geçiş yapabilirsiniz. Ortak atalar ile, seçilen kişiyle aynı en son ortak atalardan gelen eşleşmeler aynı renk ve efsanede bir satır paylaşır. Bu, kromozomların hangi at çiftinden miras alındığını hızlıca gösterir – aynı tarafta bir grup ile örtüşen başka bir eşleşmenin segmenti muhtemelen aynı atalardan gelmektedir, bu da yeni, bilinmeyen bir eşleşmeyi yerleştirmeye yardımcı olur.
+Açıklamanın üstünde, segmentlerin renklendirilmesini **Matches** ve **Common ancestors** seçenekleri arasında değiştirebilirsiniz. Ortak atalara göre görünümde, seçilen kişiyle aynı en yakın ortak atalardan gelen eşleşmeler bir rengi ve açıklamada bir satırı paylaşır. Bu, kromozomların hangi bölümlerinin hangi ata çiftinden miras alındığını bir bakışta gösterir – aynı tarafta bir grubun segmentleriyle çakışan başka bir eşleşmenin segmenti muhtemelen aynı atalardan gelir; bu da yeni ve bilinmeyen bir eşleşmenin konumlandırılmasına yardımcı olur.
 
-Gruplar, en yakın ilişkiye göre sıralanmıştır. Bilinen ortak ataları olmayan eşleşmeler "Bilinmeyen" altında gruplanır. Birden fazla hat üzerinden akraba olan bir eşleşme, en yakın olanına göre gruplanır.
+Gruplar, en yakın akrabalık ilişkisi ilk sırada olacak şekilde düzenlenir. Bilinen ortak ataları olmayan eşleşmeler "Unknown" altında gruplanır. Birden fazla soy hattı üzerinden akraba olan bir eşleşme, en yakın soy hattına göre gruplanır.
 
-## Grafiği Kaydetme
+## Grafiği kaydetme
 
-Grafiği kaydetmek için, kişi seçici yanında bulunan indirme butonuna tıklayın. Bu, beyaz bir arka plana ve her eşleşmenin toplam paylaşılan sentimorganlarını içeren efsaneye sahip bir SVG dosyası indirir. Efsanede bir eşleşme veya grup seçilmişse, yalnızca o dahil edilir.
+Grafiği kaydetmek için kişi seçicisinin yanındaki indirme düğmesine tıklayın. Bu işlem, beyaz arka plana ve açıklamaya sahip bir SVG dosyası indirir; açıklamada her eşleşmenin toplam paylaşılan santimorgan değeri de yer alır. Açıklamada bir eşleşme veya grup seçilmişse yalnızca o eşleşme ya da grup dahil edilir.

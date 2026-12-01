@@ -1,21 +1,22 @@
 ---
-title: Kromosomiselain
+title: Kromosomiselaimen
+description: Kuinka voit tarkastella DNA-segmenttejä, jotka henkilö jakaa osumiensa kanssa Gramps Webin kromosomiselaimessa.
 ---
 
-Kromosomiselain on työkalu, jolla voi visualisoida henkilön DNA-yhteensopivuuksia. Se näyttää DNA-segmentit, jotka on jaettu muiden ihmisten kanssa puussa värillisinä palkkeina kromosomeilla.
+Kromosomiselain on työkalu henkilön DNA-osumien visualisointiin. Se näyttää DNA-segmentit, jotka jaetaan puun muiden henkilöiden kanssa, kromosomeilla värillisinä palkkeina.
 
-Voit löytää sen DNA-näkymän &ldquo;Kromosomiselain&rdquo; -välilehdeltä.
+Löydät sen DNA-näkymän &ldquo;Kromosomiselain&rdquo;-välilehdeltä.
 
-Jokaiselle kromosomille ylempi (vaaleansininen) palkki edustaa isältä perittyä kopiota, alempi (vaaleanpunainen) palkki äidiltä perittyä kopiota. Jaetut segmentit näkyvät värillisinä palkkeina näiden päällä. Segmentit, joiden puoli (isän tai äidin) ei ole tiedossa, näkyvät erillisellä radalla kahden välin. Kun usean yhteensopivuuden segmentit menevät päällekkäin, ne piirretään erillisille, ohuemmille kaistoille, jotta jokainen segmentti pysyy näkyvissä.
+Kunkin kromosomin ylempi (vaaleansininen) palkki edustaa isältä perittyä kopiota ja alempi (vaaleanpunainen) palkki äidiltä perittyä kopiota. Jaetut segmentit näytetään näiden päällä värillisinä palkkeina. Segmentit, joiden puolta (isän- tai äidinpuoleista) ei tunneta, näytetään erillisellä raidalla niiden välissä. Kun useiden osumien segmentit menevät päällekkäin, ne piirretään erillisille, ohuemmille kaistoille, jotta jokainen segmentti pysyy näkyvissä.
 
-Napsauttamalla yhteensopivuuden nimeä legendassa näytetään vain tämän henkilön jaetut segmentit.
+Kun napsautat osuman nimeä selitteessä, vain tämän henkilön jaetut segmentit näytetään.
 
-## Ryhmittely yhteisten esi-isien mukaan
+## Ryhmittely yhteisten esivanhempien mukaan
 
-Legendan yläpuolella voit vaihtaa segmenttien väritystä **Yhteensopivuuksien** ja **Yhteisten esi-isien** mukaan. Yhteisten esi-isien kanssa ne yhteensopivuudet, jotka laskeutuvat valitun henkilön kanssa samoista viimeisimmistä yhteisistä esi-isistä, jakavat värin ja rivin legendassa. Tämä näyttää yhdellä silmäyksellä, mitkä kromosomien osat on peritty miltä esi-isäparilta – toisen yhteensopivuuden segmentti, joka menee päällekkäin saman puolen ryhmän segmenttien kanssa, tulee todennäköisesti samoilta esi-isiltä, mikä auttaa sijoittamaan uuden, tuntemattoman yhteensopivuuden.
+Selitteen yläpuolella voit vaihtaa segmenttien värityksen **Osumien** ja **Yhteisten esivanhempien** välillä. Kun käytetään yhteisiä esivanhempia, osumat, jotka polveutuvat samoista lähimmistä yhteisistä esivanhemmista valitun henkilön kanssa, jakavat saman värin ja rivin selitteessä. Tämä näyttää yhdellä silmäyksellä, mitkä kromosomien osat on peritty miltäkin esivanhempien parilta – toisen osuman segmentti, joka menee samalla puolella päällekkäin ryhmän segmenttien kanssa, on todennäköisesti peräisin samoilta esivanhemmilta, mikä auttaa sijoittamaan uuden, tuntemattoman osuman.
 
-Ryhmiä järjestetään lähimmän sukulaisuuden mukaan ensin. Yhteensopivuudet, joilla ei ole tunnettuja yhteisiä esi-isiä, ryhmitellään "Tuntemattomaksi". Yhteensopivuus, joka on sukua useiden linjojen kautta, ryhmitellään lähimmän mukaan.
+Ryhmät on järjestetty lähimmän sukulaisuuden mukaan. Osumat, joilla ei ole tunnettuja yhteisiä esivanhempia, ryhmitellään kohtaan ”Tuntematon”. Osuma, joka on sukua useita linjoja pitkin, ryhmitellään lähimmän sukulaisuuden mukaan.
 
 ## Kaavion tallentaminen
 
-Tallentaaksesi kaavion, napsauta latauspainiketta henkilön valitsimen vieressä. Se lataa SVG-tiedoston, jossa on valkoinen tausta ja legenda, mukaan lukien jokaisen yhteensopivuuden kokonaisjaetut sentimorganit. Jos legendassa on valittuna yhteensopivuus tai ryhmä, vain se sisältyy.
+Voit tallentaa kaavion napsauttamalla henkilönvalitsimen vieressä olevaa latauspainiketta. Se lataa SVG-tiedoston, jossa on valkoinen tausta ja selite, mukaan lukien kunkin osuman jakamien sentimorganien kokonaismäärä. Jos selitteessä valitaan osuma tai ryhmä, mukaan otetaan vain kyseinen osuma tai ryhmä.

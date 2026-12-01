@@ -1,11 +1,12 @@
 ---
-title: Utilizzo di Gramps Web per la genealogia DNA
+title: Utilizzare Gramps Web per la genealogia del DNA
+description: Cosa possono dirti il DNA autosomico, il cromosoma Y e il DNA mitocondriale nella genealogia e cosa ti serve per lavorare con le corrispondenze del DNA autosomico in Gramps Web.
 ---
 
-Ci sono tre rami della genealogia DNA a seconda del tipo di DNA utilizzato:
+Esistono tre rami della genealogia del DNA, a seconda del tipo di DNA utilizzato:
 
-- I cromosomi autosomali (numerati da 1 a 22) sono ereditati da padre e madre, quindi la probabilità di ereditare un pezzo di DNA da un dato antenato diminuisce esponenzialmente con il numero di generazioni. Questo li rende utili per trovare gradi di separazione con i parenti quando c'è un antenato comune relativamente recente (pochi generazioni).
-- Il cromosoma Y viene trasmesso solo da padre a figlio, quindi può essere utilizzato per tracciare la linea paterna.
-- Il DNA mitocondriale viene trasmesso da madre a figlia, quindi può essere utilizzato per tracciare la linea materna.
+- I cromosomi autosomici (numerati da 1 a 22) vengono ereditati dal padre e dalla madre, quindi la probabilità di ereditare una porzione di DNA da un determinato antenato diminuisce esponenzialmente con il numero di generazioni. Questo li rende utili per individuare i gradi di separazione con i parenti quando esiste un antenato comune relativamente recente (poche generazioni).
+- Il cromosoma Y viene trasmesso esclusivamente dal padre al figlio, quindi può essere utilizzato per tracciare la linea paterna.
+- Il DNA mitocondriale viene trasmesso dalla madre alla figlia, quindi può essere utilizzato per tracciare la linea materna.
 
-Attualmente, Gramps Web fornisce strumenti per lavorare con [corrispondenze da test di DNA autosomale](../dna-matches/). Per ottenere questi dati, è necessario avere accesso a un test di DNA che è caricato su un database di corrispondenza che consente di visualizzare i dati di corrispondenza dei segmenti di DNA (ad es. MyHeritage, Gedmatch, FamilytreeDNA). Gramps Web non esegue la corrispondenza stessa, poiché ha solo accesso ai dati che carichi.
+Attualmente, Gramps Web fornisce strumenti per lavorare con le [corrispondenze dei test del DNA autosomico](../dna-matches/). Per ottenere questi dati, devi avere accesso a un test del DNA caricato in un database di corrispondenze che consenta di visualizzare i dati delle corrispondenze dei segmenti di DNA (ad esempio MyHeritage, Gedmatch, FamilytreeDNA). Gramps Web non esegue direttamente le corrispondenze, poiché ha accesso solo ai dati che carichi.

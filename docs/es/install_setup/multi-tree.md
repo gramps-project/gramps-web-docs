@@ -1,61 +1,66 @@
 ---
-title: Configuración para alojar múltiples árboles
+title: Configuración para alojar varios árboles
+description: Cómo alojar varios árboles genealógicos independientes en un único servidor de Gramps Web y cómo añadir árboles y usuarios a ellos.
 ---
 
-Por defecto, Gramps Web solo permite acceder a una única base de datos de árbol genealógico (“árbol”), especificada en el archivo de configuración.
+De forma predeterminada, Gramps Web solo permite acceder a una única base de datos de árbol genealógico (&ldquo;árbol&rdquo;), especificada en el archivo de configuración.
 
-Sin embargo, a partir de la versión 0.7.0 del backend de la API de Gramps Web, también es posible servir múltiples árboles desde una única instalación. Sin embargo, cada usuario está (actualmente) vinculado a un solo árbol, por lo que esta configuración no es adecuada para compartir árboles entre usuarios, sino para alojar múltiples instancias aisladas de Gramps Web.
+Sin embargo, a partir de la versión 0.7.0 del backend de la API de Gramps Web, también es posible servir varios árboles desde una única instalación. No obstante, cada usuario está vinculado (actualmente) a un único árbol, por lo que esta configuración no está pensada para compartir árboles entre usuarios, sino para alojar varias instancias aisladas de Gramps Web.
 
-## Habilitar soporte para múltiples árboles
+## Activar la compatibilidad con varios árboles
 
-Para habilitar el soporte para múltiples árboles, la opción de configuración `TREE` debe establecerse en un único asterisco `*`, por ejemplo, en un archivo de configuración:
+Para activar la compatibilidad con varios árboles, la opción de configuración `TREE` debe establecerse en un único asterisco `*`, por ejemplo, en un archivo de configuración:
 
 ```python
 TREE = "*"
 ```
 
-Esto hará que todos los árboles en el directorio de la base de datos de Gramps del servidor sean accesibles (dadas las suficientes permisos de usuario). La ID del árbol es el nombre del subdirectorio. Puedes listar los árboles existentes (nombres e IDs) con el comando
+Esto hará que todos los árboles del directorio de bases de datos de Gramps del servidor sean accesibles (siempre que los permisos de usuario sean suficientes). El ID del árbol es el nombre del subdirectorio. Puedes enumerar los árboles existentes (nombres e ID) con el comando
 
 ```bash
 python -m gramps_webapi --config /app/config/config.cfg tree list
 ```
 
-Además, debes establecer la opción de configuración `MEDIA_PREFIX_TREE` en `True` para asegurarte de que los archivos multimedia se almacenen en subcarpetas separadas. ¡De lo contrario, los usuarios pueden acceder a archivos multimedia que pertenecen a un árbol para el cual no tienen permiso!
+Además, deberías establecer la opción de configuración `MEDIA_PREFIX_TREE` en `True` para garantizar que los archivos multimedia se almacenen en subcarpetas independientes. De lo contrario, los usuarios podrán acceder a archivos multimedia pertenecientes a un árbol para el que no tienen permiso.
 
-## Agregar una cuenta de usuario a un árbol específico
+## Añadir una cuenta de usuario a un árbol específico
 
-Para agregar un usuario a un árbol específico, simplemente agrega la opción de línea de comandos `--tree TREEID` al comando de agregar usuario. También puedes hacer un POST al endpoint `/users/` con la propiedad `tree` establecida en la carga útil JSON.
+Para añadir un usuario a un árbol específico, simplemente añade la opción de línea de comandos `--tree TREEID` al comando para añadir usuarios. También puedes hacer POST al endpoint `/users/` con la propiedad `tree` establecida en la carga JSON.
 
-Los nombres de usuario deben ser únicos en *todos* los árboles. Las direcciones de correo electrónico no tienen que ser únicas (desde la API de Gramps Web 3.22), por lo que la misma persona puede, por ejemplo, tener cuentas en varios árboles utilizando una única dirección de correo electrónico.
+Los nombres de usuario deben ser únicos en *todos* los árboles. Las direcciones de correo electrónico no tienen que ser únicas (desde Gramps Web API 3.22), por lo que la misma persona puede, por ejemplo, tener cuentas en varios árboles utilizando una única dirección de correo electrónico.
 
-## Crear un nuevo árbol
+## Crear un árbol nuevo
 
-Para crear un nuevo árbol, se recomienda hacer un POST al endpoint `/trees/` en lugar de usar la CLI de Gramps. Esto utilizará un UUIDv4 como ID de árbol, lo que proporciona una seguridad adicional ya que el nombre no puede ser adivinado. Los árboles recién creados utilizan el backend de base de datos establecido en la opción de configuración `NEW_DB_BACKEND`: SQLite (el predeterminado) o SharedPostgreSQL. Consulta [Usando una base de datos PostgreSQL](../postgres/) para más detalles.
+Para crear un árbol nuevo, se recomienda hacer POST al endpoint `/trees/` en lugar de utilizar la CLI de Gramps. Esto utilizará un UUIDv4 como ID del árbol, lo que proporciona seguridad adicional, ya que el nombre no se puede adivinar. Los árboles recién creados utilizan el backend de base de datos establecido en la opción de configuración `NEW_DB_BACKEND`: SQLite (la opción predeterminada) o SharedPostgreSQL. Consulta [Usar una base de datos PostgreSQL](../postgres/) para obtener más información.
+
 
 ## Autorizar
 
-Para autorizar (obtener un token), solo se necesita el nombre de usuario y la contraseña, como en el modo de un solo árbol, ya que la ID del árbol es conocida para cada usuario, por lo que no es necesario proporcionarla.
+Para autorizarte (obtener un token), solo son necesarios el nombre de usuario y la contraseña, al igual que en el modo de un solo árbol, ya que el ID del árbol se conoce para cada usuario, por lo que no es necesario proporcionarlo.
+
 
 ## Migrar archivos multimedia existentes
 
-Si deseas migrar una instancia existente de Gramps Web a soporte de múltiples árboles y estás utilizando archivos multimedia locales, simplemente puedes moverlos a una subcarpeta de la ubicación original con la ID del árbol como nombre.
+Si quieres migrar una instancia existente de Gramps Web a la compatibilidad con varios árboles y utilizas archivos multimedia locales, simplemente puedes moverlos a una subcarpeta de la ubicación original cuyo nombre sea el ID del árbol.
 
-Si estás utilizando archivos multimedia alojados en S3, puedes usar el script proporcionado en el directorio `scripts` del repositorio `gramps-web-api`:
+Si utilizas archivos multimedia alojados en S3, puedes usar el script incluido en el directorio `scripts` del repositorio `gramps-web-api`:
 
 ```bash
 python scripts/s3_rename.py BUCKET_NAME TREE_ID
 ```
 
-Esto asume que las claves de acceso relevantes ya están configuradas como variables de entorno.
+Esto supone que las claves de acceso correspondientes ya están establecidas como variables de entorno.
 
-## Migrar base de datos de usuarios existente
 
-Si deseas habilitar el soporte para múltiples árboles y reutilizar usuarios existentes, necesitas asignarlos a un árbol específico. Puedes usar el siguiente comando proporcionado para este propósito,
+## Migrar la base de datos de usuarios existente
+
+Si quieres activar la compatibilidad con varios árboles y reutilizar los usuarios existentes, debes asignarlos a un árbol específico. Puedes utilizar el siguiente comando proporcionado para este fin:
 
 ```bash
 python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 ```
 
+
 ## Personalizar el frontend
 
-La página de registro accesible desde la página de inicio de sesión no funciona en una configuración de múltiples árboles, ya que se necesita especificar un árbol para el registro. Por lo tanto, es aconsejable establecer `hideRegisterLink` en `true` en la [configuración del frontend](../frontend-config/).
+La página de registro accesible desde la página de inicio de sesión no funciona en una configuración con varios árboles, ya que es necesario especificar un árbol para el registro. Por lo tanto, se recomienda establecer `hideRegisterLink` en `true` en la [configuración del frontend](../frontend-config/).

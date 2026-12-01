@@ -1,104 +1,105 @@
 ---
 title: Harita
+description: Gramps Web haritasında aile ağacınızdaki yerleri tarihsel haritalar, özel katmanlar ve zaman kaydırıcısıyla nasıl keşfedeceğiniz.
 ---
 
-Harita sayfası, aile ağacınızdaki tüm yerleri coğrafi harita üzerinde etkileşimli işaretçiler olarak gösterir. Kenar çubuğundan erişilebilir.
+Harita sayfası, aile ağacınızdaki tüm yerleri coğrafi bir harita üzerinde etkileşimli işaretçiler olarak görüntüler. Bu sayfaya kenar çubuğundan erişebilirsiniz.
 
 ## Yer işaretçileri
 
-Sadece Gramps veritabanında GPS koordinatları saklanan yerler haritada gösterilir. Koordinatları olmayan yerler sessizce atlanır. GPS koordinatları, yer detay sayfasında ayarlanabilir (yeri düzenleyin ve enlem ile boylam alanlarını doldurun).
+Yalnızca Gramps veritabanında GPS koordinatları kayıtlı olan yerler haritada gösterilir. Koordinatı olmayan yerler sessizce atlanır. GPS koordinatları, yer ayrıntıları sayfasında ayarlanabilir (yeri düzenleyin ve enlem ile boylam alanlarını doldurun).
 
-:::note
-Haritanızda birçok yer eksikse, bir yer detay sayfasını açın ve enlem ile boylamın ayarlanıp ayarlanmadığını kontrol edin. Koordinatları, yerin düzenleme görünümünden doğrudan ekleyebilir veya düzeltebilirsiniz.
+:::tip
+Yerlerinizin çoğu haritada görünmüyorsa bir yer ayrıntıları sayfası açın ve enlem ile boylamın ayarlanıp ayarlanmadığını kontrol edin. Koordinatları doğrudan yerin düzenleme görünümünden ekleyebilir veya düzeltebilirsiniz.
 :::
 
-Koordinatları olan her yer bir işaretçi olarak gösterilir. Bir işaretçiye tıkladığınızda, yerin adını ve bağlantılı olayları ile kişileri gösteren bir özet kartı açılır. Karttaki yer adına tıklayarak tam yer detay sayfasını açabilirsiniz.
+Koordinatları olan her yer bir işaretçi olarak gösterilir. Bir işaretçiye tıklamak, yer adını ve bu yerle bağlantılı etkinlikleri ve kişileri gösteren bir özet kartı açar. Tam yer ayrıntıları sayfasını açmak için karttaki yer adına tıklayın.
 
 ## Arama
 
-Haritanın sol üst köşesindeki arama kutusu, yazdıkça arama yapar ve sonuçları üç başlık altında gruplar:
+Haritanın sol üst köşesindeki arama kutusu siz yazdıkça arama yapar ve sonuçları üç başlık altında gruplandırır:
 
-- **Yerler** – aile ağacınızdaki yerler. Birini seçmek, haritayı o yere kaydırır ve işaretçisini vurgular.
-- **Kişiler** – aile ağacınızdaki kişiler. Birini seçmek, haritayı [aşağıda](#bir-kisinin-harita-üzerinde-takibi) açıklanan kişi görünümüne geçirir.
-- **Dış** – [OpenStreetMap](https://www.openstreetmap.org/) üzerindeki dünya genelindeki konumlar. Birini seçmek, haritayı o konuma kaydırır ve yakınlaştırır; ağaçtaki yerleri filtrelemez veya değiştirmez.
+- **Yerler** – aile ağacınızdaki yerler. Birini seçtiğinizde harita o yere kaydırılır ve ilgili işaretçi vurgulanır.
+- **Kişiler** – aile ağacınızdaki kişiler. Birini seçtiğinizde harita, [aşağıda](#haritada-bir-kişiyi-takip-etme) açıklanan kişi görünümüne geçer.
+- **Harici** – dünyanın herhangi bir yerindeki [OpenStreetMap](https://www.openstreetmap.org/) konumları. Birini seçtiğinizde harita yalnızca o konuma kaydırılır ve yakınlaştırılır; aile ağacınızdaki yerleri filtrelemez veya değiştirmez.
 
-Dış sonuçlar, bir yere koordinat eklerken de faydalıdır: buradan konumu kontrol edebilir ve enlem ile boylamı girmeden önce nerede olduğunu görebilirsiniz.
+Harici sonuçlar, bir yere koordinat eklerken de kullanışlıdır: enlem ve boylamını girmeden önce konumun nerede olduğunu görmek için burada arayabilirsiniz.
 
-## Bir kişiyi harita üzerinde takip etme
+## Haritada bir kişiyi takip etme
 
-Bir kişiyi seçmek – haritanın arama kutusundan veya bir kişinin detay sayfasındaki **Haritada Aç** butonuyla – o kişinin olaylarıyla bağlantılı yerleri gösterir – ailelerinin olayları, örneğin evlilikler gibi – kronolojik sırayla çizgilerle birleştirilmiştir. Her çizgi boyunca küçük oklar, seyahat yönünü gösterir, böylece bir kişinin yaşamını doğumundan ölümüne kadar harita üzerinde takip edebilirsiniz.
+Haritanın arama kutusundan veya bir kişinin ayrıntıları sayfasındaki **Haritada aç** düğmesiyle bir kişi seçtiğinizde, o kişinin etkinlikleriyle bağlantılı yerler (evlilik gibi aile etkinlikleri de dahil) kronolojik sırayla çizgilerle birleştirilir. Her çizgi üzerindeki küçük oklar hareket yönünü gösterir; böylece kişinin yaşamını doğumdan ölüme kadar harita üzerinde takip edebilirsiniz.
 
-Bir yer detay sayfasındaki yerler de **Haritada Aç** butonuna sahiptir ve bu buton, haritayı o yerin merkezine alır.
+Yer ayrıntıları sayfalarındaki yerlerde de **Haritada aç** düğmesi bulunur; bu düğme, haritayı o yerin merkezine alarak açar.
 
-## Zaman kaydırıcı
+## Zaman kaydırıcısı
 
-Sayfanın altındaki zaman kaydırıcı, hangi yer işaretçilerinin gösterileceğini, ilişkili olayların yılına göre filtreler:
+Sayfanın altındaki zaman kaydırıcısı, ilişkili etkinliklerinin yılına göre hangi yer işaretçilerinin gösterileceğini filtreler:
 
-- Bir yılı seçmek için kaydırıcıyı sürükleyin.
-- Sadece seçilen zaman diliminde yer alan olaylarla bağlantılı yerler gösterilir.
-- Bu, atalarınızın tarih boyunca belirli bir noktada nerede yaşadığını takip etmek için kullanılabilir.
+- Bir yıl seçmek için tutamacı sürükleyin.
+- Yalnızca seçilen zaman aralığına denk gelen etkinliklerle bağlantılı yerler gösterilir.
+- Atalarınızın belirli bir tarihî dönemde nerede yaşadığını izlemek için bunu kullanın.
 
 ## Harita katmanları
 
-Bir katman değiştirici butonu (yığılmış katmanlar simgesi, sol alt) iki temel harita arasında seçim yapmanıza olanak tanır. Altında, "Kendi haritalarınız" altında kendi harita katmanlarınızı listeler (bkz. [Özel harita örtüleri](#özel-harita-örtüleri) ve [Yerlerin harita dosyaları](#yerlerin-harita-dosyaları)) ve "Dış" altında [Wikidata binaları](#wikidata-binaları) katmanını, her birini açıp kapatabileceğiniz şekilde gösterir.
+Bir katman değiştirici düğmesi (üst üste katmanlar simgesi, sol alt) iki temel harita arasında seçim yapmanızı sağlar. Bunların altında, "Haritalarınız" altında kendi harita katmanlarınız ([Özel harita katmanları](#özel-harita-katmanları) ve [Yerlerin harita dosyaları](#yerlerin-harita-dosyaları) bölümlerine bakın) ve "Harici" altında [Wikidata binaları](#wikidata-binaları) katmanı listelenir; bu katmanların her birini açıp kapatabilirsiniz.
 
-Her iki temel haritanın etiketleri, Gramps Web'de seçtiğiniz dilde gösterilir; harita verisinin o dilde bir adı varsa, aksi takdirde yerel adı gösterilir.
+Her iki temel haritanın etiketleri, harita verilerinin seçtiğiniz dilde bir adı varsa Gramps Web'de seçtiğiniz dilde, aksi durumda yerel adıyla gösterilir.
 
 ### Temel Harita
 
-Varsayılan katman, [OpenFreeMap](https://openfreemap.org) tarafından desteklenmektedir (açık mod için Liberty tarzı, koyu mod için koyu tarz). Bu, yerleri bulmak için uygun modern genel amaçlı bir haritadır.
+Açık mod için Liberty stili, koyu mod için koyu stil kullanan [OpenFreeMap](https://openfreemap.org) tarafından sağlanan varsayılan katmandır. Yerleri bulmaya uygun, modern ve genel amaçlı bir haritadır.
 
 ### Tarihsel Harita
 
-Temel haritayı [OpenHistoricalMap](https://www.openhistoricalmap.org) (OHM) ile değiştirir; bu, dünyanın farklı zaman dilimlerinde nasıl göründüğünü haritalayan topluluk destekli bir projedir – bunu OpenStreetMap'in tarihsel bir karşıtı olarak düşünebilirsiniz.
+Temel haritayı [OpenHistoricalMap](https://www.openhistoricalmap.org) (OHM) üzerine geçirir. OHM, dünyayı farklı zaman noktalarında var olduğu hâliyle haritalayan, topluluk tarafından yürütülen bir projedir; bunu OpenStreetMap'in tarihsel karşılığı olarak düşünebilirsiniz.
 
-Tarihsel Harita katmanı aktif olduğunda, zaman kaydırıcı aynı zamanda harita karolarını da filtreler: OHM, haritanın seçilen yılda nasıl göründüğünü render eder, bu nedenle tarihsel sınırlar, yer adları ve özellikler modern olanların yerine gösterilir. Bu, hem atalarınızın konumunu hem de çağdaş coğrafi ve siyasi bağlamı tek bir görünümde görmenizi sağlar.
+Tarihsel Harita katmanı etkin olduğunda zaman kaydırıcısı harita döşemelerini de filtreler: OHM, haritayı seçilen yılda göründüğü şekliyle oluşturur; böylece modern olanlar yerine tarihsel sınırlar, yer adları ve özellikler gösterilir. Bu, hem atanızın konumunu hem de o döneme ait coğrafi ve siyasi bağlamı tek bir görünümde görmenizi sağlar.
 
 :::note
-OpenHistoricalMap kapsamı bölge ve döneme göre değişir. Seyrek katkılara sahip alanlar veya dönemler sınırlı tarihsel detay gösterebilir. Eksik veya yanlış tarihsel veriler fark ederseniz, [OpenHistoricalMap'e katkıda bulunmayı](https://www.openhistoricalmap.org) düşünün – herkesin düzenleyebileceği açık bir topluluk projesidir.
+OpenHistoricalMap kapsamı bölgeye ve döneme göre değişir. Katkıların az olduğu alanlar veya dönemler sınırlı tarihsel ayrıntı gösterebilir. Eksik ya da hatalı tarihsel veriler fark ederseniz [OpenHistoricalMap'e katkıda bulunmayı](https://www.openhistoricalmap.org) düşünebilirsiniz; bu, herkesin düzenleyebildiği açık bir topluluk projesidir.
 :::
 
-## Özel harita örtüleri
+## Özel harita katmanları
 
-Yerleşik temel katmanların yanı sıra, Gramps'ta **Medya** nesnesi olarak saklanan herhangi bir taranmış tarihsel harita görüntüsünü, canlı harita üzerinde konumlandırılmış özel bir örtü haline getirebilirsiniz. Bu, eski şehir planları, pariş haritaları veya modern veya tarihsel coğrafya ile doğrudan karşılaştırmak istediğiniz mülk haritaları için faydalıdır.
+Yerleşik temel katmanlara ek olarak, Gramps'te **Medya** nesnesi olarak saklanan taranmış herhangi bir tarihsel harita görüntüsünü canlı harita üzerinde konumlandırılmış özel bir katmana dönüştürebilirsiniz. Bu özellik, modern veya tarihsel coğrafyayla doğrudan karşılaştırmak istediğiniz eski şehir planlarının, cemaat haritalarının veya mülkiyet haritalarının taranmış görüntüleri için kullanışlıdır.
 
-### Bir görüntüyü coğrafi referanslama
+### Bir görüntüyü coğrafi olarak referanslandırma
 
-1. Taranmış harita görüntüsü için medya nesnesini açın ve düzenleme moduna geçin.
-2. "Harita" sekmesini açın ve **Koordinatları Düzenle**'ye tıklayın. Bu, bir harita ile birlikte görüntüyü içeren bir coğrafi referanslama iletişim kutusu açar.
-3. **Haritada bir nokta seçin**'e tıklayın, ardından görüntüdeki bir noktanın karşılık gelmesi gereken haritadaki konuma tıklayın. Bir nokta seçildiği anda görüntü haritada ilk kez yerleştirilir.
-4. Görüntüyü yeniden boyutlandırmak için **Ölçek** kaydırıcısını ve konumlandırma sırasında temel haritayı görmeniz için **Opaklık** kaydırıcısını kullanın.
-5. **Görüntüyü Hizala**'ya tıklayın ve görüntüyü tam olarak hizalamak için haritada tekrar tıklayın.
-6. Görüntü, altındaki coğrafya ile eşleşene kadar ölçek, opaklık ve hizalama adımlarını tekrarlayın, ardından kaydedin.
+1. Taranmış harita görüntüsünün medya nesnesini açın ve düzenleme moduna geçin.
+2. "Harita" sekmesini açın ve **Koordinatları düzenle** seçeneğine tıklayın. Bu işlem, görüntüyü bir haritanın yanında gösteren bir coğrafi referanslandırma iletişim kutusu açar.
+3. **Haritada bir nokta seç** seçeneğine tıklayın, ardından görüntüdeki bir noktanın karşılık gelmesi gereken harita konumuna tıklayın. Bir nokta seçilir seçilmez görüntü ilk kez harita üzerinde konumlandırılır.
+4. Görüntüyü yeniden boyutlandırmak için **Ölçek** kaydırıcısını, konumlandırma sırasında temel haritayı görüntünün içinden görmek için **Opaklık** kaydırıcısını kullanın.
+5. **Görüntüyü hizala** seçeneğine tıklayın ve sabitlenen nokta tam olarak hizalanacak şekilde görüntüyü kaydırmak için haritaya tekrar tıklayın.
+6. Görüntü altta bulunan coğrafyayla eşleşene kadar ölçek, opaklık ve hizalama adımlarını tekrarlayın, ardından kaydedin.
 
-Arka planda, bu, görüntünün köşe koordinatlarını medya nesnesindeki `map:bounds` niteliğinde saklar.
+Arka planda bu işlem, görüntünün köşe koordinatlarını medya nesnesindeki bir `map:bounds` özniteliğinde saklar.
 
-### Harita sayfasında örtüleri görüntüleme
+### Harita sayfasında katmanları görüntüleme
 
-Bir medya nesnesi bu şekilde coğrafi referanslandığında, otomatik olarak Harita sayfasında açılıp kapatılabilir bir katman olarak kullanılabilir hale gelir. Katman değiştiriciyi açın (yığılmış katmanlar simgesi, sol alt) ve her örtüyü temel haritadan bağımsız olarak gösterip gizleyin. Örtüler, medya nesnesinin başlığına göre listelenir.
+Bir medya nesnesi bu şekilde coğrafi olarak referanslandırıldıktan sonra Harita sayfasında otomatik olarak açılıp kapatılabilir bir katman hâline gelir. Her bir katmanı temel haritadan bağımsız olarak göstermek veya gizlemek için katman değiştiriciyi (üst üste katmanlar simgesi, sol alt) açın. Katmanlar medya nesnesinin başlığıyla listelenir.
 
-Her örtünün adının altında bir opaklık kaydırıcısı vardır, böylece temel haritayı onun üzerinden görebilirsiniz.
+Her katmanın adının altında bir opaklık kaydırıcısı bulunur; böylece temel haritayı katmanın içinden görebilirsiniz.
 
 ## Yerlerin harita dosyaları
 
-Yerler, medya nesneleri olarak harita dosyaları eklenebilir – örneğin bir parişin, bir bölgenin veya bir mülkün sınırları veya bir rota. Desteklenen dosya türleri KML (`.kml`), GeoJSON (`.geojson`) ve GPX (`.gpx`) dosyalarıdır.
+Yerlere medya nesneleri olarak harita dosyaları eklenebilir; örneğin bir cemaatin, bölgenin veya mülkün sınırları ya da bir rota. Desteklenen dosyalar KML (`.kml`), GeoJSON (`.geojson`) ve GPX (`.gpx`) dosyalarıdır.
 
-Haritada bir yeri seçtiğinizde, harita dosyaları haritanın üstünde çizilir ve dosyada varsa renkler kullanılır. Bu, koordinatları olmayan yerler için de çalışır: harita, dosyaların kapsadığı alana yakınlaştırılır. Yer seçili olduğu sürece, dosyaları "Kendi haritalarınız" altında katman değiştiricide listelenir ve her birini kapatabilirsiniz.
+Haritada bir yer seçtiğinizde, o yerin harita dosyaları, dosyada renk bilgisi varsa bu renkler kullanılarak haritanın üzerine çizilir. Bu özellik koordinatı olmayan yerler için de çalışır: bu durumda harita, dosyaların kapsadığı alana yakınlaştırılır. Yer seçili olduğu sürece dosyaları, her birini kapatabileceğiniz katman değiştiricide "Haritalarınız" altında listelenir.
 
-Bir yerin harita dosyasını eklemek için, onu diğer [medya dosyaları](../media/) gibi yerin galerisine ekleyin.
+Bir yere harita dosyası eklemek için dosyayı diğer [medya dosyaları](../media/) gibi yerin galerisine ekleyin.
 
 ## Wikidata binaları
 
-"Wikidata binaları" katmanı, [Wikidata](https://www.wikidata.org/) üzerinde kaydedilen binaları gösterir; örneğin kiliseler, çiftlikler veya şehir evleri. Varsayılan olarak kapalıdır ve "Dış" altında katman değiştiricide açılabilir. Binalar, harita yeterince yakınlaştırıldığında gösterilir. Zaman kaydırıcı aktif olduğunda, yalnızca seçilen zamanda var olan binalar gösterilir.
+"Wikidata binaları" katmanı, [Wikidata](https://www.wikidata.org/) içinde kayıtlı kiliseler, çiftlikler veya şehir evleri gibi binaları gösterir. Varsayılan olarak kapalıdır ve katman değiştiricide "Harici" altında açılabilir. Binalar yalnızca harita yeterince yakınlaştırıldığında gösterilir. Zaman kaydırıcısı etkin olduğunda yalnızca seçilen zamanda var olan binalar gösterilir.
 
-Bir binaya tıklayarak, Wikidata'dan ne zaman inşa edildiği veya yıkıldığı, adresleri, sakinleri ve sahipleri gibi detaylarını görebilirsiniz.
+Bir binaya tıklayarak Wikidata'daki ayrıntılarını (örneğin ne zaman inşa edildiği veya yıkıldığı, adresleri, sakinleri ve sahipleri) görebilirsiniz.
 
 ### Bir binayı yer olarak kaydetme
 
-Nesne ekleyebilen kullanıcılar, binanın detaylarında **Yeri kaydet** butonunu görür. Bu, yeni bir yer için formu açar; bina adını kendi dilinizde, bir yer türünü (`Çiftlik` çiftlikler için, aksi takdirde `Bina`), koordinatlarını ve Wikidata öğesine bir bağlantıyı önceden doldurur. Formu tamamlayın, örneğin kapsayıcı yeri seçerek ve kaydedin.
+Nesne ekleyebilen kullanıcılar, binanın ayrıntılarında **Yer olarak kaydet** düğmesini görür. Bu düğme, yeni bir yer formunu açar ve formu binanın dilinizdeki adı, bir yer türü (çiftlikler için `Farm`, diğerleri için `Building`), koordinatları ve Wikidata öğesine bağlantıyla önceden doldurur. Örneğin kapsayan yeri seçerek formu tamamlayın ve kaydedin.
 
-Eğer ağaçınızdaki bir yer, binanın bulunduğu aynı konumdaysa, buton **Kaydedilen yeri aç** olarak değişir ve o yeri gösterir.
+Ağacınızdaki bir yer binayla aynı konumdaysa düğmenin metni **Kaydedilmiş yeri aç** olur ve bu yeri gösterir.
 
 :::note
-Sunucu yöneticisi, `mapWikidata` seçeneği ile [ön uç yapılandırması](../../install_setup/frontend-config/) aracılığıyla Wikidata binaları katmanını kaldırabilir.
+Sunucu yöneticisi, [frontend yapılandırmasının](../../install_setup/frontend-config/) `mapWikidata` seçeneğini kullanarak Wikidata binaları katmanını kaldırabilir.
 :::

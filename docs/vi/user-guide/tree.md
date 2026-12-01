@@ -1,80 +1,81 @@
 ---
-title: Cây Gia Đình
+title: Cây gia phả
+description: 'Cách xem và điều hướng các biểu đồ cây gia phả tương tác của Gramps Web: cây tổ tiên, cây hậu duệ, biểu đồ đồng hồ cát, biểu đồ mối quan hệ và biểu đồ hình quạt.'
 ---
 
-Trang Cây Gia Đình có thể truy cập từ thanh bên và hiển thị các biểu đồ tương tác tập trung vào một người được chọn. Năm loại biểu đồ có sẵn thông qua các tab ở đầu trang.
+Bạn có thể truy cập trang Cây gia phả từ thanh bên. Trang này hiển thị các biểu đồ tương tác tập trung vào một người được chọn. Có năm loại biểu đồ, có thể truy cập qua các tab ở đầu trang.
 
-## Chọn người khởi đầu
+## Chọn người bắt đầu
 
-Tất cả các biểu đồ bắt đầu từ người hiện đang được chọn trong cây (hiển thị trong thanh công cụ). Người hiện tại được tập trung sẽ được làm nổi bật với bóng đổ. Sử dụng nút **Người Nhà** để quay lại người nhà của bạn, hoặc nút **Quay Lại** để trở về người đã xem trước đó. Nhấp vào thẻ của một người trong bất kỳ biểu đồ nào sẽ làm trung tâm lại biểu đồ vào người đó.
+Tất cả biểu đồ đều bắt đầu từ người hiện được chọn trong cây (hiển thị trên thanh công cụ). Người đang ở vị trí trung tâm được làm nổi bật bằng bóng đổ. Sử dụng nút **Người chính** để quay lại người chính của bạn hoặc nút **Quay lại** để trở về người đã xem trước đó. Nhấp vào thẻ của một người trong bất kỳ biểu đồ nào sẽ đưa người đó vào vị trí trung tâm của biểu đồ.
 
-Nếu chưa có người nhà nào được thiết lập, trang sẽ cung cấp nút **Đặt Người Nhà** để tìm kiếm và chọn một người trực tiếp. Nếu cây chưa chứa bất kỳ người nào, người dùng có vai trò Biên tập viên hoặc cao hơn sẽ thấy nút **Người Mới** – người đầu tiên được tạo trong một cây trống sẽ tự động trở thành người nhà của bạn, vì vậy biểu đồ sẽ được hiển thị ngay lập tức.
+Nếu chưa đặt người chính, trang sẽ cung cấp nút **Đặt người chính** để bạn tìm kiếm và chọn trực tiếp một người. Nếu cây chưa có người nào, người dùng có vai trò Biên tập viên trở lên sẽ thấy nút **Người mới** – người đầu tiên được tạo trong một cây trống sẽ tự động trở thành người chính của bạn, vì vậy biểu đồ được hiển thị ngay lập tức.
 
 ## Các loại biểu đồ
 
-### Cây Tổ Tiên
+### Cây tổ tiên
 
-Một biểu đồ phả hệ hiển thị tổ tiên của người được chọn. Cha mẹ xuất hiện bên trái (hoặc bên phải, tùy thuộc vào bố cục), ông bà xa hơn, và cứ như vậy.
+Biểu đồ phả hệ hiển thị tổ tiên của người được chọn. Cha mẹ xuất hiện ở bên trái (hoặc bên phải, tùy thuộc vào bố cục), ông bà ở xa hơn, v.v.
 
-### Cây Hậu Duệ
+### Cây hậu duệ
 
-Hiển thị hậu duệ của người được chọn – con cái, cháu chắt, và cứ như vậy.
+Hiển thị hậu duệ của người được chọn – con, cháu và các thế hệ tiếp theo.
 
-### Biểu Đồ Cát
+### Biểu đồ đồng hồ cát
 
-Kết hợp tổ tiên ở trên và hậu duệ ở dưới người được chọn trong một cái nhìn duy nhất.
+Kết hợp tổ tiên ở phía trên và hậu duệ ở phía dưới người được chọn trong một chế độ xem duy nhất.
 
-### Biểu Đồ Mối Quan Hệ
+### Biểu đồ mối quan hệ
 
-Hiển thị con đường mối quan hệ giữa hai người. Người được chọn là một điểm cuối; nhấp vào bất kỳ người nào khác trong biểu đồ để thiết lập điểm cuối thứ hai và hiển thị con đường mối quan hệ ngắn nhất giữa họ.
+Hiển thị đường quan hệ giữa hai người. Người được chọn là một đầu mút; hãy nhấp vào bất kỳ người nào khác trong biểu đồ để đặt đầu mút thứ hai và hiển thị đường quan hệ ngắn nhất giữa họ.
 
-Mỗi cặp đôi được nối với nhau bằng một nút gia đình nhỏ giữa hai đối tác. Di chuột qua nó, hoặc nhấp hoặc chạm vào nó, để xem chi tiết về gia đình – chẳng hạn như ngày và địa điểm kết hôn và con cái – mà không rời khỏi biểu đồ. Nút **Mở** trong bản xem trước dẫn đến trang của gia đình. Nút của một cặp đôi chưa kết hôn có viền đứt nét.
+Mỗi cặp đôi được nối bằng một nút gia đình nhỏ nằm giữa hai người. Di chuột qua, hoặc nhấp hay chạm vào nút này để xem thông tin chi tiết về gia đình – chẳng hạn như ngày và nơi kết hôn, cùng các con – mà không cần rời khỏi biểu đồ. Nút **Mở** trong phần xem trước sẽ dẫn đến trang của gia đình. Nút của một cặp đôi chưa kết hôn có đường viền nét đứt.
 
 :::note
-Cùng một người có thể xuất hiện nhiều lần trong biểu đồ – ví dụ khi ai đó đã kết hôn nhiều lần và xuất hiện trong nhiều đơn vị gia đình dọc theo con đường. Điều này là có chủ ý, không phải là lỗi.
+Cùng một người có thể xuất hiện nhiều lần trong biểu đồ – ví dụ khi một người đã kết hôn nhiều lần và xuất hiện trong nhiều đơn vị gia đình trên đường quan hệ. Đây là chủ ý, không phải lỗi.
 :::
 
-### Biểu Đồ Quạt
+### Biểu đồ hình quạt
 
-Một biểu đồ phả hệ hình tròn. Tổ tiên tỏa ra từ người được chọn ở giữa.
+Biểu đồ phả hệ dạng tròn. Tổ tiên tỏa ra ngoài từ người được chọn ở trung tâm.
 
-Nút **Màu** trong thanh công cụ tô màu các đoạn theo một thuộc tính của mỗi người: số sự kiện hoặc ghi chú, năm sinh, năm mất, tuổi, họ, tôn giáo, hoặc tần suất tổ tiên (tần suất xuất hiện của một người trong biểu đồ). Tô màu theo họ sử dụng họ của tên khai sinh của người đó, hoặc của tên chính nếu không có tên khai sinh. Để xóa màu, hãy xóa chip hiển thị màu đã chọn.
+Nút **Màu** trên thanh công cụ sẽ tô màu các phân đoạn theo một thuộc tính của từng người: số sự kiện hoặc ghi chú, năm sinh, năm mất, tuổi, họ, tôn giáo hoặc tần suất tổ tiên (mức độ thường xuyên một người xuất hiện trong biểu đồ). Việc tô màu theo họ sử dụng họ trong tên khai sinh của người đó hoặc tên chính nếu không có tên khai sinh. Để xóa màu, hãy xóa chip hiển thị màu đã chọn.
 
-## Di chuyển đến người thân và mở rộng nhánh
+## Di chuyển đến người thân và mở rộng các nhánh
 
-Trong Cây Tổ Tiên và Biểu Đồ Quạt, người được chọn có một nút hình mũi tên mở ra một menu các con cái của họ. Trong Cây Hậu Duệ, nó mở ra một menu các bậc phụ huynh của họ. Chọn một người từ menu sẽ làm trung tâm biểu đồ vào họ.
+Trong Cây tổ tiên và Biểu đồ hình quạt, người được chọn có một nút hình chữ V mở ra menu gồm các con của họ. Trong Cây hậu duệ, nút này mở menu gồm cha mẹ của họ. Chọn một người trong menu sẽ đưa người đó vào vị trí trung tâm của biểu đồ.
 
-Trong Cây Tổ Tiên, Cây Hậu Duệ và Biểu Đồ Cát, những người ở rìa biểu đồ mà cha mẹ hoặc con cái của họ không được hiển thị có một mũi tên ở bên nơi nhánh của họ tiếp tục. Nhấp vào nó sẽ thêm một thế hệ nữa vào nhánh đó, trong khi người được chọn vẫn giữ nguyên. Bằng cách này, bạn có thể xem tất cả ông bà và sau đó chỉ theo một dòng xa hơn. Các nhánh đã mở rộng sẽ được đặt lại khi bạn chọn một người khác hoặc chuyển sang biểu đồ khác.
+Trong Cây tổ tiên, Cây hậu duệ và Biểu đồ đồng hồ cát, những người ở rìa biểu đồ mà cha mẹ hoặc con chưa được hiển thị sẽ có một nút hình chữ V ở phía mà nhánh của họ tiếp tục. Nhấp vào nút này sẽ thêm một thế hệ vào nhánh đó, trong khi người được chọn vẫn giữ nguyên. Nhờ vậy, bạn có thể xem tất cả ông bà rồi chỉ theo dõi thêm một dòng về phía trước. Các nhánh đã mở rộng sẽ được đặt lại khi bạn chọn người khác hoặc chuyển sang biểu đồ khác.
 
 ## Điều khiển điều hướng
 
-Tất cả các loại biểu đồ chia sẻ một thanh công cụ với các nút sau:
+Tất cả các loại biểu đồ đều có chung một thanh công cụ với các nút sau:
 
-- **Người Nhà** – quay lại người nhà của bạn
-- **Quay Lại** – quay lại người đã được trung tâm trước đó
-- **Chi Tiết Người** – mở trang hồ sơ đầy đủ của người hiện tại được trung tâm
-- **Tùy Chọn** – mở một hộp thoại để điều chỉnh các tùy chọn hiển thị cụ thể cho biểu đồ (xem bên dưới)
+- **Người chính** – quay lại người chính của bạn
+- **Quay lại** – trở về người trước đó đã ở vị trí trung tâm
+- **Chi tiết người** – mở trang hồ sơ đầy đủ của người hiện đang ở vị trí trung tâm
+- **Tùy chọn** – mở hộp thoại để điều chỉnh các tùy chọn hiển thị dành riêng cho biểu đồ (xem bên dưới)
 
-Tất cả các biểu đồ hỗ trợ **kéo** (nhấp và kéo) và **phóng to** (cuộn bánh xe hoặc chụm).
+Tất cả biểu đồ đều hỗ trợ **di chuyển** (nhấp và kéo) và **thu phóng** (con lăn chuột hoặc chụm hai ngón tay).
 
 ## Tùy chọn biểu đồ
 
-Hộp thoại **Tùy Chọn** (biểu tượng bánh răng trong thanh công cụ) cho phép bạn điều chỉnh các tùy chọn sau, tùy thuộc vào loại biểu đồ:
+Hộp thoại **Tùy chọn** (biểu tượng bánh răng trên thanh công cụ) cho phép bạn điều chỉnh các tùy chọn sau, tùy thuộc vào loại biểu đồ:
 
-- **Số Thế Hệ Tổ Tiên Tối Đa** – số thế hệ tổ tiên để hiển thị
-- **Số Thế Hệ Hậu Duệ Tối Đa** – số thế hệ hậu duệ để hiển thị
-- **Số Bậc Tách Biệt Tối Đa** – đối với Biểu Đồ Mối Quan Hệ, chiều dài tối đa của con đường để tìm kiếm. Các giá trị cao có thể làm cho biểu đồ chậm tải trên các cây lớn.
-- **Số Hình Ảnh Tối Đa Hiển Thị** – giới hạn số ảnh hồ sơ hiển thị trong biểu đồ để cải thiện hiệu suất
-- **Định Dạng Hiển Thị Tên** – kiểm soát cách hiển thị tên trên thẻ người
+- **Số thế hệ tổ tiên tối đa** – số thế hệ tổ tiên cần hiển thị
+- **Số thế hệ hậu duệ tối đa** – số thế hệ hậu duệ cần hiển thị
+- **Bậc phân cách tối đa** – đối với Biểu đồ mối quan hệ, độ dài đường dẫn tối đa cần tìm. Giá trị cao có thể khiến biểu đồ tải chậm trên các cây lớn.
+- **Số lượng hình ảnh hiển thị tối đa** – giới hạn số ảnh hồ sơ được hiển thị trong biểu đồ để đảm bảo hiệu suất
+- **Định dạng hiển thị tên** – kiểm soát cách tên được hiển thị trên các thẻ người
 
-Nhấp vào **Đặt Lại** để khôi phục các mặc định, hoặc **Đóng** để áp dụng các thay đổi của bạn.
+Nhấp vào **Đặt lại** để khôi phục các giá trị mặc định hoặc **Đóng** để áp dụng các thay đổi.
 
-Cài đặt tùy chọn biểu đồ được lưu trong bộ nhớ cục bộ của trình duyệt, vì vậy chúng sẽ tồn tại qua các phiên trên cùng một thiết bị.
+Các cài đặt tùy chọn biểu đồ được lưu trong bộ nhớ cục bộ của trình duyệt, nên vẫn được giữ nguyên giữa các phiên trên cùng một thiết bị.
 
 ## Loại biểu đồ mặc định
 
-Loại biểu đồ được hiển thị khi bạn lần đầu mở trang Cây Gia Đình có thể được cấu hình trong [Cài Đặt Người Dùng](../settings/). Mặc định bạn chọn sẽ áp dụng trên tất cả các thiết bị của bạn.
+Bạn có thể cấu hình loại biểu đồ được hiển thị khi lần đầu mở trang Cây gia phả trong [Cài đặt người dùng](../settings/). Loại mặc định bạn chọn sẽ được áp dụng trên tất cả thiết bị của bạn.
 
 ## Chỉnh sửa cây
 
-Người dùng có vai trò Biên tập viên hoặc cao hơn có thể thêm và liên kết người trực tiếp từ Cây Tổ Tiên. Xem [Chỉnh sửa cây gia đình](../tree-edit/) để biết chi tiết.
+Người dùng có vai trò Biên tập viên trở lên có thể thêm và liên kết người trực tiếp từ Cây tổ tiên. Xem [Chỉnh sửa cây gia phả](../tree-edit/) để biết chi tiết.

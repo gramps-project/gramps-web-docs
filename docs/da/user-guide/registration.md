@@ -1,33 +1,35 @@
 ---
 title: Registrering
+description: Sådan registrerer du en ny brugerkonto på en Gramps Web-instans og får den aktiveret af træejeren.
 ---
 
-I en enkelt-træ installation kan enhver registrere en ny konto på en Gramps Web instans, men den skal aktiveres manuelt af en site-ejer, før den kan bruges til at logge ind.
+I en installation med ét træ kan alle registrere en ny konto på en Gramps Web-instans, men den skal aktiveres manuelt af en webstedsejer, før den kan bruges til at logge ind.
 
-I en multi-træ installation kræver brugerne desuden træ-ID'et for at tilmelde sig; i praksis betyder det, at de kan tilmelde sig ved hjælp af et registreringslink delt af træejeren.
+I en installation med flere træer skal brugere desuden bruge træets ID for at tilmelde sig; i praksis betyder det, at de kan tilmelde sig ved hjælp af et registreringslink, som træejeren har delt.
 
-## 1. Find registreringsformular
+## 1. Find registreringsformularen
 
-På loginformularen på Gramps Web's startside er der normalt et link "Registrer ny konto".
+På loginformularen på Gramps Webs startside er der normalt et link med teksten "Registrer en ny konto".
 
-Hvis dette link mangler, er registrering enten deaktiveret på denne server, eller det er en multi-træ installation af Gramps Web. I begge tilfælde, kontakt træejeren, som kan oprette en konto til dig eller sende dig et registreringslink.
+Hvis dette link mangler, er registrering enten deaktiveret på denne server, eller også er det en installation af Gramps Web med flere træer. Kontakt i begge tilfælde træejeren, som kan oprette en konto til dig eller sende dig et registreringslink.
 
-Hvis serveren understøtter login med en ekstern konto (såsom Google, Microsoft eller din organisations single sign-on), tilbyder registreringssiden også disse. Valg af en af dem opretter din konto uden en adgangskode og uden e-mailbekræftelsen nedenfor. Medmindre serveren automatisk tildeler roller, skal kontoen stadig aktiveres af træejeren (trin 4).
+Hvis serveren understøtter login med en ekstern konto (f.eks. Google, Microsoft eller din organisations single sign-on), tilbyder registreringssiden også disse muligheder. Hvis du vælger en af dem, oprettes din konto uden en adgangskode og uden den e-mailbekræftelse, der er beskrevet nedenfor. Medmindre serveren automatisk tildeler roller, skal kontoen stadig aktiveres af træejeren (trin 4).
 
-Træejeren kan finde og kopiere registreringslinket under Indstillinger/Administration.
+Træejeren kan finde og kopiere registreringslinket under Settings/Administration.
 
-## 2. Indsend registreringsformular
+## 2. Indsend registreringsformularen
 
-Registreringsformularen har fire obligatoriske felter: brugernavn, adgangskode, e-mailadresse og fuldt navn. Når alle fire felter er udfyldt, skal du klikke på "indsend" for at starte registreringsprocessen.
+Registreringsformularen har fire obligatoriske felter: brugernavn, adgangskode, e-mailadresse og fulde navn. Når alle fire felter er udfyldt, skal du klikke på "submit" for at starte registreringsprocessen.
 
-## 3. Bekræft e-mailadresse
 
-Efter formularen er indsendt, vil en automatiseret e-mail blive sendt til den angivne e-mailadresse med et e-mailbekræftelseslink. Klik på det for at åbne en bekræftelsesside.
+## 3. Bekræft e-mailadressen
 
-Hvis bekræftelses-e-mailen ikke ankommer (og du har tjekket din Spam-mappe), kan det være, at e-mail ikke er blevet konfigureret korrekt af Gramps Web serveradministrator.
+Når formularen er indsendt, sendes der en automatisk e-mail til den angivne e-mailadresse med et link til bekræftelse af e-mailadressen. Når du klikker på det, åbnes en bekræftelsesside.
 
-## 4. Aktiver konto
+Hvis bekræftelses-e-mailen ikke ankommer (og du har kontrolleret mappen Spam), kan det skyldes, at e-mail ikke er konfigureret korrekt af administratoren af Gramps Web-serveren.
 
-Efter e-mailadressen er blevet bekræftet, vil træejeren modtage en e-mailnotifikation og kan aktivere den nye brugerkonto ved at gå til sektionen "Brugeradministration" på indstillingssiden (tilgængelig via brugerikonet i den øverste app-bar) og ændre brugerrollen fra "deaktiveret" til en af de [andre roller](../../install_setup/users/).
+## 4. Aktivér kontoen
 
-Bemærk, at den nye bruger *ikke* vil modtage en automatiseret notifikation om, at deres konto er blevet aktiveret, så det er tilrådeligt for administratoren at informere dem personligt.
+Når e-mailadressen er blevet bekræftet, modtager træejeren en e-mailnotifikation og kan aktivere den nye brugerkonto ved at gå til sektionen "User administration" på indstillingssiden (som er tilgængelig via brugerikonet i den øverste applinje) og ændre brugerrollen fra "disabled" til en af de [andre roller](../../install_setup/users/).
+
+Bemærk, at den nye bruger *ikke* modtager en automatisk notifikation om, at kontoen er blevet aktiveret, så det anbefales, at administratoren underretter brugeren personligt.

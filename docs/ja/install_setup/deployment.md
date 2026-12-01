@@ -1,55 +1,59 @@
 ---
-title: Gramps WebのDockerによるデプロイ
+title: Docker を使用した Gramps Web のデプロイ
+description: Docker Compose を使用して自分のサーバーで Gramps Web をセルフホストするための手順ガイドです。
 ---
 
-Gramps Webを自分のサーバー（または仮想サーバー）でホストする最も便利な方法は、Docker Composeを使用することです。
+Gramps Web を自分のサーバー（または仮想サーバー）でホストする最も便利な方法は、Docker Compose を使用することです。
 
-DockerとDocker Composeがすでにシステムにインストールされていると仮定します。ホストシステムとしてWindows、Mac OS、またはLinuxを使用できます。サポートされているアーキテクチャには、x86-64（デスクトップシステム）だけでなく、Raspberry PiのようなARMシステムも含まれており、これは低コストでありながら（十分に）強力なWebサーバーとして機能します。
+Docker と Docker Compose はすでにシステムにインストールされているものとします。ホストシステムには Windows、Mac OS、Linux を使用できます。サポートされているアーキテクチャには、x86-64（デスクトップシステム）だけでなく、Raspberry Pi などの ARM システムも含まれます。Raspberry Pi は、低コストでありながら十分に高性能な Web サーバーとして利用できます。
 
 :::note
-サーバーにGrampsをインストールする必要はありません。これはDockerイメージに含まれています。
+Docker イメージに Gramps が含まれているため、サーバーに Gramps をインストールする必要はありません。
 :::
 
-## ステップ1: Dockerの設定
+## ステップ 1: Docker の設定
 
-サーバーに`docker-compose.yml`という名前の新しいファイルを作成し、以下の内容を挿入します: [docker-compose.yml](https://raw.githubusercontent.com/gramps-project/gramps-web-docs/main/examples/docker-compose-base/docker-compose.yml)。
+サーバー上に `docker-compose.yml` という名前の新しいファイルを作成し、次の内容を挿入します: [docker-compose.yml](https://raw.githubusercontent.com/gramps-project/gramps-web-docs/main/examples/docker-compose-base/docker-compose.yml)。
 
-これにより、コンテナを再起動してもすべての関連データが保持されるように、6つの名前付きボリュームが生成されます。
 
-`GRAMPSWEB_BASE_URL`をGramps Webにアクセスするアドレスに設定します。例: `https://gramps.mydomain.com`。これは、パスワードリセットなどのメール内のリンクを構築するために使用されます。メールを送信するために、[設定](../configuration/)で説明されているメール設定も追加してください。
+
+
+これにより、コンテナを再起動したときにすべての関連データが保持されるよう、6 つの名前付きボリュームが生成されます。
+
+`GRAMPSWEB_BASE_URL` を、Gramps Web にアクセスするアドレス（例: `https://gramps.mydomain.com`）に設定します。これは、パスワードリセットなどのメール内のリンクを生成するために使用されます。メールを送信するには、[設定](../configuration/)で説明されているメール設定も追加します。
 
 :::caution
-上記の設定により、APIがホストマシンのポート80で**SSL/TLS保護なし**で利用可能になります。これはローカルテストには使用できますが、インターネットに直接公開しないでください。完全に安全ではありません！
+上記の設定では、ホストマシンのポート 80 で **SSL/TLS による保護なし** に API が利用可能になります。ローカルテストには使用できますが、これをインターネットに直接公開しないでください。完全に安全ではありません。
 :::
 
-## ステップ2: SSL/TLSでの安全なアクセス
+## ステップ 2: SSL/TLS によるアクセスの保護
 
-Web APIは**必ず**HTTPS経由で公開インターネットに提供されなければなりません。いくつかのオプションがあります。例えば、
+Web API は、HTTPS 経由でパブリックインターネットに提供する**必要があります**。いくつかの方法があります。例:
 
-- SSL/TLSを自動的に含むDockerホスティングを使用する
-- Let's Encrypt証明書を使用したNginxリバースプロキシを使用する
+- SSL/TLS が自動的に含まれる Docker ホスティングを使用する
+- Let's Encrypt 証明書を使用した Nginx リバースプロキシを使用する
 
-前者の設定方法については、[Let's Encryptを使用したDocker](../lets_encrypt/)を参照してください。
+前者の設定方法については、[Let's Encrypt を使用した Docker](../lets_encrypt/)を参照してください。
 
-Gramps Webをローカルネットワークでのみ使用する予定の場合、このステップはスキップできます。
+Gramps Web をローカルネットワーク上でのみ使用する予定の場合は、この手順を省略できます。
 
-## ステップ3: サーバーの起動
+## ステップ 3: サーバーの起動
 
-次のコマンドを実行します。
+次を実行します。
 
 ```
 docker compose up -d
 ```
 
-初回実行時、アプリは初回ウィザードを表示し、以下の操作を行うことができます。
+初回の起動時に、アプリには初回起動ウィザードが表示され、次の操作を行えます。
 
-- オーナー（管理者）ユーザーのアカウントを作成する
+- 所有者（管理者）ユーザーのアカウントを作成する
 - Gramps XML（`.gramps`）形式の家系図をインポートする
 
-## ステップ4: メディアファイルのアップロード
+## ステップ 4: メディアファイルのアップロード
 
-メディアファイルをアップロードするためのいくつかのオプションがあります。
+メディアファイルをアップロードする方法はいくつかあります。
 
-- Gramps Webと同じサーバーに保存されているファイルを使用する場合、名前付きボリュームの代わりにDockerコンテナにディレクトリをマウントできます。つまり、`gramps_media:/app/media`の代わりに`/home/server_user/gramps_media/:/app/media`を使用し、そこにメディアファイルをアップロードします。
-- [S3にホストされたメディアファイル](../s3/)を使用する場合、S3メディアアップローダーアドオンを使用できます。
-- おそらく最も便利なオプションは、[Gramps Web Sync](../../administration/sync/)を使用することです。
+- Gramps Web と同じサーバーに保存されているファイルを使用する場合は、名前付きボリュームを使用する代わりに、ディレクトリを Docker コンテナにマウントできます。つまり、`gramps_media:/app/media` の代わりに `/home/server_user/gramps_media/:/app/media` を使用し、そこにメディアファイルをアップロードします。
+- [S3 でホストされているメディアファイル](../s3/)を使用する場合は、S3 メディアアップローダーアドオンを使用できます。
+- おそらく最も便利な方法は、[Gramps Web Sync](../../administration/sync/)を使用することです。

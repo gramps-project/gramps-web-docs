@@ -1,83 +1,86 @@
 ---
-title: AIチャットの設定
+title: AI チャットの設定
+description: ホスト型またはローカルの大規模言語モデル（OpenAI、Mistral、Ollama など）を使用して Gramps Web の AI チャットアシスタントを設定する方法です。
 ---
 
 :::note
-AIチャットにはGramps Web APIバージョン2.5.0以上が必要です。バージョン3.6.0では、よりインテリジェントな対話のためのツール呼び出し機能が導入されました。
+AI チャットには Gramps Web API バージョン 2.5.0 以降が必要です。バージョン 3.6.0 では、よりインテリジェントな対話のためのツール呼び出し機能が導入されました。
 :::
 
-Gramps Web APIは、ツール呼び出しを使用して系譜データベースに関する質問を行うための大規模言語モデル（LLM）をサポートしています。
+Gramps Web API は、大規模言語モデル（LLM）のツール呼び出しを使用して、系譜データベースに関する質問に対応できます。
 
 ## 仕組み
 
-AIアシスタントは、系譜データを直接照会するための専門的なツールを使用します。これらのツールにより、アシスタントはデータベースをフルテキスト検索し、特定の基準で人々/イベント/家族/場所をフィルタリングし、個人間の関係を計算し、メモを含む完全な記録を取得することができます。アシスタントは、検索した記録に基づいて回答し、回答内でそれらへのリンクを提供します。アシスタントは、一般的な知識からではなく、ツリーからのみ回答します。ツリーに記録がない場合、アシスタントはその旨を伝えます。存在しないオブジェクトやユーザーにとってプライベートなオブジェクトへのリンクは、そのテキストに置き換えられます。
+AI アシスタントは、専用のツールを使用して系譜データを直接検索します。これらのツールにより、アシスタントは全文検索でデータベースを検索したり、特定の条件で人物・イベント・家族・場所を絞り込んだり、個人間の関係を計算したり、メモを含む完全な記録を取得したりできます。アシスタントは、検索した記録に基づいて回答し、回答内でそれらへのリンクを提示します。回答は一般的な知識ではなく、ツリー内の情報のみに基づきます。ツリーに記録されていない場合、アシスタントはその旨を回答します。存在しないオブジェクト、またはユーザーに対して非公開のオブジェクトへのリンクは、そのテキストに置き換えられます。
 
-AIチャットにはベクトル埋め込みモデルは必要ありません。Gramps Web APIのバージョン3.24以前では、*意味検索*（情報強化生成、RAG）が使用されており、質問の意味をデータベース内のすべてのオブジェクトに対して計算された数値ベクトルのインデックスと比較していました。意味検索はGramps Web API 3.25で削除され、`VECTOR_EMBEDDING_MODEL`、`VECTOR_EMBEDDING_BASE_URL`、および`VECTOR_EMBEDDING_API_KEY`の設定は無視され、構成から削除できます。
+AI チャットにはベクトル埋め込みモデルは必要ありません。3.24 より前の Gramps Web API のバージョンでは、*セマンティック検索*（検索拡張生成、RAG）も使用されていました。これは、質問の意味を、データベース内のすべてのオブジェクトについて計算された数値ベクトルのインデックスと比較する機能です。セマンティック検索は Gramps Web API 3.25 で削除されました。`VECTOR_EMBEDDING_MODEL`、`VECTOR_EMBEDDING_BASE_URL`、`VECTOR_EMBEDDING_API_KEY` 設定は無視されるため、設定から削除できます。
 
-Gramps Web APIでチャットエンドポイントを有効にするには、2つのステップが必要です。
+Gramps Web API でチャットエンドポイントを有効にするには、次の 2 つの手順が必要です。
 
-1. 必要な依存関係のインストール、
-2. LLMプロバイダーの設定。
+1. 必要な依存関係をインストールする
+2. LLM プロバイダーを設定する
 
-これらの2つのステップについては、以下で順に説明します。最後に、オーナーまたは管理者は[チャット機能にアクセスできるユーザーを設定する](../users/#configuring-who-can-use-ai-chat)必要があります。
+この 2 つの手順について、以下で順に説明します。最後に、所有者または管理者が、ユーザー設定の [チャット機能にアクセスできるユーザーを設定する](../users/#configuring-who-can-use-ai-chat) 必要があります。
 
 ## 必要な依存関係のインストール
 
-Gramps Webの標準Dockerイメージには、AIチャットに必要なすべての依存関係が事前にインストールされています。
+Gramps Web の標準 Docker イメージには、AI チャットに必要なすべての依存関係があらかじめインストールされています。
 
-`pip`を使用してGramps Web APIをインストールする場合（Dockerイメージを使用する場合は必要ありません）、必要な依存関係は以下のコマンドでインストールされます。
+`pip` を使用して Gramps Web API をインストールする場合（Docker イメージを使用する場合は不要）、次のコマンドで必要な依存関係をインストールします。
 
 ```bash
 pip install gramps_webapi[ai]
 ```
 
-## LLMプロバイダーの設定
 
-LLMとの通信には、OpenAI互換APIをサポートするPydantic AIフレームワークが使用されます。これにより、Ollamaを介してローカルにデプロイされたLLM（[OllamaのOpenAI互換性](https://ollama.com/blog/openai-compatibility)を参照）や、OpenAI、Anthropic、Hugging Face TGI（テキスト生成推論）などのホスティングAPIを使用できます。LLMは、設定パラメーター`LLM_MODEL`と`LLM_BASE_URL`を介して構成されます。
+## LLM プロバイダーの設定
 
-OpenAI互換APIの他に、Pydantic AIのプロバイダー固有のモデルプレフィックスは、OpenAI、Anthropic、Google、Mistral、Groq、AWS Bedrock、Ollamaに使用できます。Cohere、Hugging Face、xAIなどの他のプロバイダーはインストールされていませんが、Hugging Face Inference ProvidersはOpenAI互換エンドポイント（`LLM_BASE_URL`を`https://router.huggingface.co/v1`に設定）を介して使用できます。
+LLM との通信には Pydantic AI フレームワークを使用します。このフレームワークは OpenAI 互換 API をサポートしています。これにより、Ollama を介してローカルにデプロイした LLM（[Ollama の OpenAI 互換性](https://ollama.com/blog/openai-compatibility)を参照）や、OpenAI、Anthropic、Hugging Face TGI（Text Generation Inference）などのホスト型 API を使用できます。LLM は設定パラメーター `LLM_MODEL` と `LLM_BASE_URL` を介して設定します。
 
-モデルサーバーが応答の長さを制限していない場合は、`LLM_MAX_OUTPUT_TOKENS`をモデルが応答ごとに生成できる最大トークン数に設定してください（[設定](../configuration/)を参照）。
+OpenAI 互換 API に加えて、Pydantic AI のプロバイダー固有のモデルプレフィックスを、OpenAI、Anthropic、Google、Mistral、Groq、AWS Bedrock、Ollama に使用できます。Cohere、Hugging Face、xAI などのその他のプロバイダーはインストールされません。ただし、Hugging Face Inference Providers は、OpenAI 互換エンドポイント（`LLM_BASE_URL` を `https://router.huggingface.co/v1` に設定）を介して使用できます。
 
-### OpenAI APIを介したホスティングされたLLMの使用
+モデルサーバーが応答の長さを制限しない場合は、`LLM_MAX_OUTPUT_TOKENS` に、モデルが 1 回の応答で生成できるトークンの最大数を設定してください（[設定](../configuration/)を参照）。
 
-OpenAI APIを使用する場合、`LLM_BASE_URL`は設定しなくてもよく、`LLM_MODEL`はOpenAIモデルの1つ（例：`gpt-4o-mini`）に設定する必要があります。LLMはツール呼び出しを使用して質問に回答します：専門的なツールを使用してデータベースを直接照会し、見つけた記録に基づいて回答します。深い系譜学や歴史的知識は必要ありません。したがって、小さな/安価なモデルで十分かどうか試すことができます。
+### OpenAI API を介してホスト型 LLM を使用する
 
-また、アカウントにサインアップし、APIキーを取得して、`OPENAI_API_KEY`環境変数に保存する必要があります。
+OpenAI API を使用する場合、`LLM_BASE_URL` は未設定のままにできます。一方、`LLM_MODEL` には、`gpt-4o-mini` などの OpenAI モデルを設定する必要があります。LLM はツール呼び出しを使用して質問に回答します。専用のツールを使用してデータベースを直接検索し、見つかった記録に基づいて回答します。深い系譜学または歴史学の知識は必要ありません。そのため、小型または低価格のモデルで十分かどうかを試すことができます。
+
+また、アカウントを登録し、API キーを取得して、`OPENAI_API_KEY` 環境変数に保存する必要があります。
 
 :::note
-`LLM_MODEL`は設定パラメーターです。環境変数を介して設定したい場合は、`GRAMPSWEB_LLM_MODEL`を使用してください（[設定](../configuration/)を参照）。`OPENAI_API_KEY`は設定パラメーターではなく、Pydantic AIライブラリによって直接使用される環境変数であるため、プレフィックスを付けないでください。
+`LLM_MODEL` は設定パラメーターです。環境変数を介して設定する場合は、`GRAMPSWEB_LLM_MODEL` を使用してください（[設定](../configuration/)を参照）。`OPENAI_API_KEY` は設定パラメーターではなく、Pydantic AI ライブラリが直接使用する環境変数なので、プレフィックスを付けないでください。
 :::
 
-### Mistral AIの使用
+### Mistral AI の使用
 
-Mistral AIのホスティングモデルを使用するには、`LLM_MODEL`を設定する際にモデル名の前に`mistral:`を付けます。
+Mistral AI のホスト型モデルを使用するには、`LLM_MODEL` を設定する際に、モデル名の前に `mistral:` を付けます。
 
-Mistral AIアカウントにサインアップし、APIキーを取得して、`MISTRAL_API_KEY`環境変数に保存する必要があります。Pydantic AIは自動的に正しいMistral APIエンドポイントを使用するため、`LLM_BASE_URL`を設定する必要はありません。
+Mistral AI アカウントを登録し、API キーを取得して、`MISTRAL_API_KEY` 環境変数に保存する必要があります。Pydantic AI が正しい Mistral API エンドポイントを自動的に使用するため、`LLM_BASE_URL` を設定する必要はありません。
 
-環境変数を使用してdocker composeを使用する際の例の設定：
+環境変数を使用して docker compose で設定する場合の例です。
 ```yaml
 environment:
   GRAMPSWEB_LLM_MODEL: mistral:mistral-large-latest
   MISTRAL_API_KEY: your-mistral-api-key-here
 ```
 
-### Ollamaを介したローカルLLMの使用
 
-[Ollama](https://ollama.com/)は、LLMをローカルで実行する便利な方法です。詳細についてはOllamaのドキュメントを参照してください。LLMはかなりの計算リソースを必要とし、最小のモデルを除いて、GPUサポートなしではおそらく遅すぎることに注意してください。アシスタントはツール呼び出しに依存しているため、ツールをサポートするモデルを選択してください。例えば、[`qwen2.5`](https://ollama.com/library/qwen2.5)のようなモデルです。最初は`qwen2.5:7b`のような小さなバリアントから始め、回答が十分でない場合は大きなものを試してください。コミュニティと経験を共有してください！
+### Ollama を介してローカル LLM を使用する
 
-Docker ComposeでGramps Webをデプロイする際には、Ollamaサービスを追加し、Gramps Webをそれにポイントできます：
+[Ollama](https://ollama.com/) は、LLM をローカルで実行するための便利なツールです。詳細については、Ollama のドキュメントを参照してください。LLM の実行には大きな計算リソースが必要であり、最小サイズのモデル以外は、GPU のサポートがないとおそらく遅すぎることに注意してください。アシスタントはツール呼び出しに依存するため、[`qwen2.5`](https://ollama.com/library/qwen2.5) など、ツールをサポートするモデルを選択してください。まずは `qwen2.5:7b` のような小さいバリアントから始め、回答が十分でない場合は、より大きなモデルを試してください。ぜひ経験をコミュニティと共有してください。
+
+Docker Compose で Gramps Web をデプロイする場合は、Ollama サービスを追加し、Gramps Web がそのサービスを指すように設定できます。
 
 ```yaml
 services:
   grampsweb: &grampsweb
-    # ... 既存の設定 ...
+    # ... existing config ...
     environment:
       GRAMPSWEB_LLM_MODEL: ollama:qwen2.5:7b
       GRAMPSWEB_LLM_BASE_URL: http://ollama:11434/v1/
 
   grampsweb_celery: &grampsweb_celery
-    # ... 既存の設定 ...
+    # ... existing config ...
     environment:
       GRAMPSWEB_LLM_MODEL: ollama:qwen2.5:7b
       GRAMPSWEB_LLM_BASE_URL: http://ollama:11434/v1/
@@ -94,37 +97,37 @@ volumes:
   ollama_data:
 ```
 
-サービスを起動した後、Ollamaにモデルをプルします：
+サービスを起動したら、モデルを Ollama に取り込みます。
 
 ```bash
 docker compose exec ollama ollama pull qwen2.5:7b
 ```
 
-いくつかの注意点：
+次の点に注意してください。
 
-- `LLM_MODEL`をOllamaモデル名に設定し、そのタグ（コロンの後の部分、例：`7b`）を付けて、`ollama:`をプレフィックスとして付けます。このプレフィックスにより、Pydantic AIはモデルに対してOllama固有の設定を使用します。これが推奨される設定です。
-- `LLM_BASE_URL`は`/v1/`で終わる必要があります。例：`http://ollama:11434/v1/`。
-- `ollama:`プレフィックスを使用する場合、`OPENAI_API_KEY`や`OLLAMA_BASE_URL`環境変数は必要ありません。`LLM_BASE_URL`が設定されていない場合、Gramps Webは`OLLAMA_BASE_URL`にフォールバックします。
-- 代わりにプレフィックスを省略（例：`LLM_MODEL: qwen2.5:7b`）し、Ollamaを一般的なOpenAI互換APIを介して使用することもできます。この場合、`OPENAI_API_KEY`環境変数を`ollama`（空でない任意の値）に設定する必要があります。
+- `LLM_MODEL` には、`ollama:` を前に付けた Ollama モデル名を、タグ（コロンの後の部分、例：`7b`）を含めて設定します。このプレフィックスにより、Pydantic AI はモデルに Ollama 固有の設定を使用します。これが推奨される設定です。
+- `LLM_BASE_URL` は `/v1/` で終わる必要があります。例：`http://ollama:11434/v1/`。
+- `ollama:` プレフィックスを使用する場合、`OPENAI_API_KEY` も `OLLAMA_BASE_URL` 環境変数も必要ありません。`LLM_BASE_URL` が設定されていない場合、Gramps Web は `OLLAMA_BASE_URL` にフォールバックします。
+- 別の方法として、プレフィックスを省略（例：`LLM_MODEL: qwen2.5:7b`）し、汎用の OpenAI 互換 API を介して Ollama を使用することもできます。この場合は、`OPENAI_API_KEY` 環境変数を `ollama` に設定する必要があります（空でない値であれば何でも使用できます）。
 
-Ollamaに関する問題をトラブルシューティングするには、Ollamaサービスの環境で環境変数`OLLAMA_DEBUG=1`を設定してデバッグログを有効にできます。
+Ollama の問題をトラブルシューティングするには、Ollama サービスの環境で環境変数 `OLLAMA_DEBUG=1` を設定して、デバッグログを有効にできます。
 
 :::note
-Gramps Web AIチャットにOllamaを使用している場合は、コミュニティをサポートするために、欠けている詳細をこのドキュメントに追加してください。
+Gramps Web AI チャットで Ollama を使用している場合は、このドキュメントに不足している詳細を追加して、コミュニティを支援してください。
 :::
 
-### 他のプロバイダーの使用
+### その他のプロバイダーの使用
 
-他のプロバイダーのドキュメントを提出し、コミュニティと経験を共有してください！
+その他のプロバイダーについてのドキュメントをぜひ投稿し、経験をコミュニティと共有してください。
 
 ## オプション機能
 
-### 質問に画像を含める
+### 質問内の画像
 
-モデルが画像を受け入れる場合、`LLM_VISION`を`True`に設定して、ユーザーが質問に画像を添付できるようにします。たとえば、記録のスキャン（Gramps Web API 3.26以上）。画像は、モデルに送信される前に、長辺が最大1568ピクセルになるように縮小されます。モデルが本当に画像入力をサポートしていることを確認してください：多くの小さなローカルモデルはサポートしておらず、プロバイダーは画像を含む質問を拒否します。
+モデルが画像を受け付ける場合は、`LLM_VISION` を `True` に設定すると、ユーザーが質問に画像（記録のスキャン画像など）を添付できるようになります（Gramps Web API 3.26 以降）。画像はモデルに送信される前に、長辺が最大 1568 ピクセルになるよう縮小されます。モデルが本当に画像入力をサポートしていることを確認してください。多くの小型ローカルモデルは画像入力をサポートしていないため、プロバイダーによって画像付きの質問が拒否される場合があります。
 
-### アシスタントに変更を提案させる
+### アシスタントによる変更の提案を許可する
 
-`LLM_ALLOW_WRITE_PROPOSALS`を`True`に設定すると（Gramps Web API 3.26以上）、アシスタントは[ツリーに変更を提案する](../../user-guide/chat/#letting-the-assistant-change-your-tree)ことができ、ユーザーはそれをレビューした後に適用します。アシスタント自体はデータベースに書き込むことはありません。提案は、オブジェクトを追加、編集、削除できるユーザー、すなわちエディター以上のユーザーにのみ提供され、チャットを使用できるユーザーに限ります。
+`LLM_ALLOW_WRITE_PROPOSALS` を `True` に設定すると（Gramps Web API 3.26 以降）、アシスタントは[ツリーへの変更を提案](../../user-guide/chat/#letting-the-assistant-change-your-tree)できるようになり、ユーザーは内容を確認した後に適用できます。アシスタント自体がデータベースに書き込むことはありません。提案は、オブジェクトの追加、編集、削除を許可されているユーザー、つまり編集者以上の権限を持ち、かつチャットの使用を許可されているユーザーにのみ提示されます。
 
-正しい提案を書くことは、質問に答えるよりもモデルにとって難しいため、ユーザーに対して有効にする前にモデルでテストしてください。追加のツールにより、モデルへの各リクエストも若干大きくなります。
+モデルにとって、正しい提案を作成することは質問に回答することより難しいため、ユーザーに対して有効にする前に、お使いのモデルでテストしてください。また、追加のツールによって、モデルへの各リクエストが多少大きくなります。

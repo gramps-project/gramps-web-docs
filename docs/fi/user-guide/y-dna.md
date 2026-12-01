@@ -1,47 +1,49 @@
 ---
-title: Gramps Webin käyttö Y-DNA-analyysissä
+title: Gramps Webin käyttö Y-DNA-analyysiin
+description: Miten Gramps Web määrittää henkilön Y-DNA-haploryhmän raakojen SNP-tietojen perusteella ja näyttää hänen isälinjansa Y-kromosomipuussa.
 ---
 
 :::note[Huomautus]
-Tämä ominaisuus vaatii Gramps Web API -version 3.3.0 tai uudemman ja Gramps Web -frontend-version 25.9.0 tai uudemman.
+Tämä ominaisuus edellyttää Gramps Web API:n versiota 3.3.0 tai uudempaa ja Gramps Web -käyttöliittymän versiota 25.9.0 tai uudempaa.
 :::
 
-Gramps Webin Y-DNA-näkymä voi käyttää raakadataa Y-kromosomin yksittäisistä nukleotidipolymorfismeista (SNP) määrittääkseen henkilön todennäköisimmän Y-DNA-haplogrupi ja näyttää johdetut esi-isät ihmisen Y-kromosomipuussa aikahaarukoiden kanssa.
+Gramps Webin Y-DNA-näkymä voi käyttää Y-kromosomin raakoja yhden nukleotidin polymorfismien (SNP) tietoja määrittääkseen henkilön todennäköisimmän Y-DNA-haploryhmän ja näyttääkseen johdetut esi-isät ihmisen Y-kromosomipuussa sekä ajoitusarviot.
 
-## Kuinka hankkia ja tallentaa Y-DNA SNP -data
+## Y-DNA:n SNP-tietojen hankkiminen ja tallentaminen
 
-Hankkiaksesi Y-DNA SNP -datan, sinun on suoritettava Y-DNA-testi geenitestipalvelun kautta. Tulos esitetään mutaatioiden (SNP) joukkona, joista kukin on tunnistettu merkkijonolla (esim. `R-BY44535`) ja `+` tai `-` -merkillä, joka osoittaa, onko mutaatio läsnä vai poissa. Gramps Web odottaa kaikkien testattujen SNP:iden merkkijonoa muodossa `SNP1+, SNP2-, SNP3+,...`, joka tallennetaan henkilön attribuuttina mukautetulla tyypillä `Y-DNA` (isot ja pienet kirjaimet huomioiden). Voit joko luoda tämän attribuutin manuaalisesti Gramps Webissä tai Gramps Desktopissa tai siirtyä Y-DNA-näkymään Gramps Webissä ja napsauttaa sinistä "Lisää" -painiketta, valita henkilön, johon tiedot lisätään, ja liittää SNP-merkkijonon. Joka tapauksessa tiedot tallennetaan henkilön attribuuttina Gramps-tietokantaasi.
+Y-DNA:n SNP-tietojen hankkimiseksi sinun on teetettävä Y-DNA-testi geneettisiä testejä tarjoavalla palvelulla. Tulos esitetään mutaatiojoukkona (esimerkiksi `R-BY44535`), jossa jokainen mutaatio tunnistetaan merkkijonolla ja `+`- tai `-`-merkillä, joka osoittaa, onko mutaatio olemassa vai ei. Gramps Web odottaa, että kaikkien testattujen SNP:iden merkkijono muodossa `SNP1+, SNP2-, SNP3+,...` tallennetaan henkilön attribuuttiin, jonka mukautettu tyyppi on `Y-DNA` (kirjainkoko merkitsee). Voit joko luoda tämän attribuutin manuaalisesti Gramps Webissä tai Gramps Desktopissa tai siirtyä Gramps Webin Y-DNA-näkymään, napsauttaa sinistä ”Lisää”-painiketta, valita henkilön, jolle haluat lisätä tiedot, ja liittää SNP-merkkijonon. Joka tapauksessa tiedot tallennetaan henkilön attribuuttina Gramps-tietokantaan.
 
-[Katso alla](#instructions-for-obtaining-snp-data-from-testing-services) ohjeet siitä, kuinka hankkia SNP-data eri testauspalveluista.
+[Katso alta](#instructions-for-obtaining-snp-data-from-testing-services) ohjeet SNP-tietojen hankkimiseen eri testauspalveluista.
 
-## Kuinka se toimii
+## Miten se toimii
 
-Kun henkilöllä on `Y-DNA`-attribuutti, joka sisältää SNP-datan, Gramps Web käyttää avointa lähdekoodia [yclade](https://github.com/DavidMStraub/yclade) Python-kirjastoa määrittääkseen henkilön todennäköisen sijainnin ihmisen Y-kromosomipuussa. Puu on luotu [YFull](https://www.yfull.com/) -projektin toimesta kymmenien tuhansien Y-DNA-testien perusteella. Huomaa, että Gramps Web käyttää paikallista kopiota YFull-puusta, joten mitään tietoja ei lähetetä kolmansille osapuolille.
+Kun henkilöllä on SNP-tiedot sisältävä `Y-DNA`-attribuutti, Gramps Web käyttää avoimen lähdekoodin [yclade](https://github.com/DavidMStraub/yclade)-Python-kirjastoa määrittääkseen henkilön todennäköisimmän sijainnin ihmisen Y-kromosomipuussa. Puun on luonut [YFull](https://www.yfull.com/)-projekti kymmenientuhansien Y-DNA-testien perusteella. Huomaa, että Gramps Web käyttää paikallista kopiota YFullin puusta, joten tietoja ei lähetetä kolmansille osapuolille.
 
-Puu kuljetaan juuresta lehtiin, ja jokaisessa solmussa verrataan siihen liittyviä SNP:itä henkilön positiivisesti ja negatiivisesti testattuihin SNP:ihin, ja asianmukaista haaraa seurataan.
+Puu käydään läpi juuresta lehtiin, ja jokaisessa solmussa kyseiseen solmuun liittyviä SNP:itä verrataan henkilön positiivisesti ja negatiivisesti testattuihin SNP:ihin, minkä jälkeen seurataan asianmukaista haaraa.
 
-Lopullinen tulos on kladien peräkkäisyys puun juuresta (Y-kromosomaalinen "Adam" [Y-chromosomal "Adam"](https://en.wikipedia.org/wiki/Y-chromosomal_Adam)) kaikkein johdetuimpaan kladiin, joka on yhdenmukainen henkilön SNP-datan kanssa. Jokaisella kladilla on arvioitu ikä, joka perustuu YFull-tietokannan näytteiden ikään, jotka kuuluvat kyseiseen kladiin.
+Lopputulos on peräkkäinen joukko kladeja puun juuresta ([Y-kromosomaalinen ”Aatami”](https://en.wikipedia.org/wiki/Y-chromosomal_Adam)) johdetuimpaan kladiin, joka on henkilön SNP-tietojen kanssa yhteensopiva. Jokaisella kladilla on arvioitu ikä, joka perustuu YFull-tietokannassa kyseiseen kladiin kuuluvien näytteiden ikiin.
 
-Koska Y-kromosomit periytyvät isältä pojalle, tämä peräkkäisyys vastaa otetta henkilön patrilineaarisesta sukupuusta.
+Koska Y-kromosomit periytyvät isältä pojalle, tämä peräkkäisyys vastaa otetta henkilön isälinjaisesta esipolvesta.
 
-## Kuinka tulkita tuloksia
+## Tulosten tulkitseminen
 
-Tärkein tieto on henkilön todennäköisin haplogruppi, joka näkyy sivun yläosassa. Nimi on linkitetty vastaavalle sivulle [YFull](https://www.yfull.com/) -verkkosivustolla, joka sisältää lisätietoja, kuten testattujen näytteiden alkuperämaan, jotka kuuluvat kyseiseen haplogrupiin.
+Tärkein tieto on henkilön todennäköisin haploryhmä, joka näytetään sivun yläosassa. Nimi on linkitetty vastaavalle sivulle [YFull](https://www.yfull.com/)-verkkosivustolla. Sivulla on lisätietoja, kuten kyseiseen haploryhmään kuuluvien testattujen näytteiden alkuperämaa.
 
-Gramps Webissä näkyvässä patrilineaarisessa esi-isäpuussa testatun henkilön yläpuolella oleva laatikko on kaikkien testattujen näytteiden viimeisin yhteinen esi-isä (MRCA), jotka kuuluvat henkilön haplogrupiin. Tälle esi-isälle näytettävä päivämäärä on hänen arvioitu syntymäaikansa. Hänen yläpuolellaan oleva esi-isä on se esi-isä, jossa tämä haplogruppia määrittävä mutaatio ilmestyi ensimmäisen kerran.
+Gramps Webissä näkyvässä isälinjan esipolvipuussa testatun henkilön yläpuolella suoraan oleva laatikko on kaikkien henkilön haploryhmään kuuluvien testattujen näytteiden viimeisin yhteinen esi-isä (MRCA). Tälle esi-isälle näytetty päivämäärä on hänen arvioitu likimääräinen syntymäaikansa. Hänen yläpuolellaan oleva esi-isä on se esi-isä, jonka kohdalla tämän haploryhmän määrittävä mutaatio ilmaantui ensimmäisen kerran.
 
-Y-kromosomien hitaasta mutaatiotahtista johtuen MRCA voi olla monia satoja vuosia menneisyydessä. Harvinaisten haplogruppejen (eli haplogruppejen, joissa vain muutama henkilö on testattu tähän mennessä) kohdalla se voi olla jopa tuhansia vuosia.
+Y-kromosomien hitaan mutaationopeuden vuoksi MRCA voi olla satojen vuosien takana. Harvinaisissa haploryhmissä (eli haploryhmissä, joista on tähän mennessä testattu vain vähän ihmisiä) se voi olla jopa tuhansien vuosien takana.
 
-MRCA:n ja testatun henkilön välillä kaavio näyttää isälinjan niin pitkälle kuin se on dokumentoitu puussasi: isä, hänen isänsä ja niin edelleen, vanhin ensin. Viivan yläpuolella oleva katkoviiva vanhimman dokumentoidun esi-isän kohdalla tarkoittaa sukupolvia, joita ei ole dokumentoitu, arvioidulla määrällä. Vain biologisia isiä seurataan – viiva pysähtyy adoptiovanhemman tai isäpuolen kohdalla, koska he eivät siirtäneet Y-kromosomia. Napsauta henkilöä viivalla avataksesi heidän sivunsa.
+MRCA:n ja testatun henkilön välillä kaavio näyttää isälinjan niin pitkälle kuin se on puussasi dokumentoitu: isän, hänen isänsä ja niin edelleen, vanhimmasta alkaen. Vanhimman dokumentoidun esi-isän yläpuolella oleva katkoviiva edustaa dokumentoimattomia sukupolvia, ja niiden lukumäärästä esitetään arvio. Seurannassa ovat vain biologiset isät – linja päättyy adoptioisään tai isäpuoleen, koska he eivät ole periyttäneet Y-kromosomia. Avaa henkilön sivu napsauttamalla linjassa olevaa henkilöä.
 
-Jokaisen kladilaatikon kuvake avaa kyseisen kladin YFull-verkkosivustolla.
+Kunkin kladilaatikon kuvake avaa kyseisen kladin YFull-verkkosivustolla.
 
-## Y-DNA-datan yksityisyys
+## Yksityiset Y-DNA-tiedot
 
-Y-DNA-datan lisäämiseen ja muokkaamiseen tarkoitetuissa dialogeissa on **Yksityinen** kytkin. Yksityiset Y-DNA-tiedot ovat piilossa käyttäjiltä, jotka eivät voi nähdä yksityisiä tietueita. Katso [Yksityiset tietueet](../privacy/).
+Y-DNA-tietojen lisäämiseen ja muokkaamiseen tarkoitetuissa valintaikkunoissa on **Yksityinen**-kytkin. Yksityiset Y-DNA-tiedot piilotetaan käyttäjiltä, jotka eivät voi tarkastella yksityisiä tietueita. Katso [Yksityiset tietueet](../privacy/).
 
-## Ohjeet SNP-datan hankkimiseksi testauspalveluista
+
+## Ohjeet SNP-tietojen hankkimiseen testauspalveluista
 
 ### [YSEQ](https://www.yseq.net/)
 
-Kun olet kirjautunut sisään "Oma tili", siirry kohtaan "Tulokseni / Näytä alleelit" ja siirry sivun alaosaan. Tekstikenttä "Alleelilista tiivistetty" on lisätty erityisesti Gramps Webiä varten ja se on juuri oikeassa muodossa liitettäväksi `Y-DNA`-attribuuttiin.
+Kun olet kirjautunut sisään ”Oma tili” -osioon, siirry kohtaan ”Omat tulokset / Näytä alleelini” ja navigoi sivun alareunaan. Tekstikenttä ” Alleeliluettelo tiivis” on lisätty erityisesti Gramps Webiä varten, ja sen sisältö on täsmälleen oikeassa muodossa liitettäväksi `Y-DNA`-attribuuttiin.

@@ -1,34 +1,35 @@
 ---
 title: Haku
+description: Kuinka löydät ihmisiä, paikkoja, lähteitä ja muita tietueita Gramps Webin kokotekstihaulla sekä haun syntaksi.
 ---
 
-Hakusivu on saatavilla napsauttamalla suurennuslasikuvaketta ylävalikkopalkissa tai painamalla `s` [näppäinoikoreittiä](../shortcuts/).
+Hakusivulle pääset napsauttamalla suurennuslasikuvaketta sovelluksen yläpalkissa tai painamalla `s` [pikanäppäintä](../shortcuts/).
 
-## Koko tekstin haku
+## Kokotekstihaku
 
-Kirjoita kysely hakukenttään. Tulokset näkyvät kirjoittaessasi, toisesta merkistä alkaen; paina Enter etsiäksesi yksittäistä merkkiä. Gramps Web etsii kaikista objektityypeistä – ihmiset, perheet, tapahtumat, paikat, lähteet, viittaukset, arkistot, muistiinpanot ja media – ja palauttaa osumat, jotka on järjestetty merkityksellisyyden mukaan. Tyhjentääksesi haun, napsauta tyhjennä-painiketta kentässä tai paina Escape.
+Kirjoita kysely hakukenttään. Tulokset näkyvät kirjoittaessasi toisesta merkistä alkaen; hae yhden merkin sisältävällä kyselyllä painamalla Enter-näppäintä. Gramps Web hakee kaikista kohdetyypeistä – ihmisistä, perheistä, tapahtumista, paikoista, lähteistä, viittauksista, arkistoista, muistiinpanoista ja mediasta – ja palauttaa osumat merkityksellisyyden mukaan järjestettyinä. Tyhjennä haku napsauttamalla kentän tyhjennyspainiketta tai painamalla Escape-näppäintä.
 
-Jokainen tulos näyttää objektityypin, sen nimen ja joitakin yksityiskohtia, esimerkiksi henkilön syntymän ja kuoleman, perheen avioliiton, lähteen kirjoittajan tai muistiinpanon ensimmäisen rivin. Napsauta mitä tahansa tulosta avataksesi vastaavan yksityiskohtasivun.
+Jokaisessa tuloksessa näkyvät kohdetyyppi, sen nimi ja joitakin tietoja, kuten henkilön syntymä ja kuolema, perheen avioliitto, lähteen tekijä tai muistiinpanon ensimmäinen rivi. Avaa vastaava tietosivu napsauttamalla mitä tahansa tulosta.
 
-## Hakusyntaksi
+## Haun syntaksi
 
-- **Kaikkien sanojen on vastattava.** `Müller Berlin` löytää objekteja, jotka sisältävät molemmat sanat.
-- **`or`** löytää objekteja, jotka sisältävät joko sanan, esim. `Meyer or Maier`. `and` voidaan myös kirjoittaa sanojen väliin, mutta sillä ei ole merkitystä.
-- `or` koskee suoraan vierekkäisiä sanoja: `Meyer or Maier Berlin` tarkoittaa "(Meyer tai Maier) ja Berlin". Sulkuja ei tueta.
-- **Lainausmerkit** vastaavat lausetta, eli sanoja tässä järjestyksessä: `"Johann Georg"`.
-- **Jokerimerkki:** perässä oleva `*` vastaa mitä tahansa loppua, esim. `Mey*` vastaa "Meyer", "Meyers", "Meyerhofer" jne. Tämä toimii myös lauseissa: `"Johann Georg"*`.
-- **Viimeinen sana on täydellinen.** Jos kysely päättyy kirjaimeen tai numeroon, sitä haetaan ikään kuin se päättyisi `*`, joten `Anna Smi` löytää jo "Anna Smith". Etsiäksesi viimeistä sanaa tarkasti, päätä kysely välilyönnillä tai laita sana lainausmerkkeihin. Sama pätee objektivalitsimien hakukenttiin ja [karttaan](../map/#search).
-- `or` ja `and` tunnistetaan kaikissa kirjainkoolla. Etsiäksesi yhtä näistä sanoista itsestään, laita se lainausmerkkeihin.
-- Sanoja ei voi sulkea pois; ei ole "not".
+- **Kaikkien sanojen on täsmättävä.** `Müller Berlin` löytää kohteet, jotka sisältävät molemmat sanat.
+- **`or`** löytää kohteet, jotka sisältävät jommankumman sanan, esimerkiksi `Meyer or Maier`. Sanojen väliin voi kirjoittaa myös `and`, mutta sillä ei ole vaikutusta.
+- `or` koskee suoraan sen vieressä olevia sanoja: `Meyer or Maier Berlin` tarkoittaa "(Meyer or Maier) and Berlin". Sulkeita ei tueta.
+- **Lainausmerkit** täsmäävät lauseeseen eli sanoihin tässä järjestyksessä: `"Johann Georg"`.
+- **Jokerimerkki:** lopussa oleva `*` täsmää mihin tahansa loppuosaan, esimerkiksi `Mey*` täsmää sanoihin "Meyer", "Meyers", "Meyerhofer" jne. Tämä toimii myös lauseissa: `"Johann Georg"*`.
+- **Viimeinen sana täydennetään.** Jos kysely päättyy kirjaimeen tai numeroon, se haetaan ikään kuin kysely päättyisi merkkiin `*`, joten `Anna Smi` löytää jo nimen "Anna Smith". Jos haluat hakea viimeisen sanan täsmälleen, päätä kysely välilyöntiin tai kirjoita sana lainausmerkkeihin. Sama koskee kohdetyyppien valitsinten hakukenttiä ja [karttaa](../map/#search).
+- `or` ja `and` tunnistetaan kirjainkoosta riippumatta. Jos haluat hakea jompaakumpaa näistä sanoista itsestään, kirjoita se lainausmerkkeihin.
+- Sanoja ei voi jättää pois; "not"-toimintoa ei ole.
 
 ## Mitä haku löytää
 
-- Aksenttien ei tarvitse vastata: "Müller" löytää myös "Muller", ja "muller" löytää "Müller".
-- Perheitä ja tapahtumia löydetään myös heidän ihmistensä nimillä, esim. "Müller" löytää kaikkien nimeltä Müller olevien perheiden ja tapahtumien. Nämä tulokset sijoitetaan suoran osuman alapuolelle.
-- Vakio-tyypit löytyvät nimilläsi käyttöliittymäkielessäsi, esim. "Taufe" löytää kasteet saksankielisessä käyttöliittymässä.
-- Alaviivat erottavat sanoja, joten "microfilm" löytää median tiedoston nimeltä `scanned_microfilm.png`.
-- Käyttäjät, jotka eivät voi nähdä yksityisiä tietueita, eivät löydä objekteja yksityisten tietojen kautta, kuten perhettä yksityisen jäsenen nimen kautta.
+- Aksenttimerkkien ei tarvitse täsmätä: "Müller" löytää myös sanan "Muller", ja "muller" löytää sanan "Müller".
+- Perheet ja tapahtumat löytyvät myös niiden henkilöiden nimillä, esimerkiksi "Müller" löytää kaikkien Müller-nimisten henkilöiden perheet ja tapahtumat. Nämä tulokset sijoitetaan suorien osumien alapuolelle.
+- Vakiotyypit löytyvät niiden käyttöliittymässä käytetyillä nimillä, esimerkiksi "Taufe" löytää kasteet saksankielisessä käyttöliittymässä.
+- Alaviivat erottavat sanat, joten "microfilm" löytää mediatiedoston nimeltä `scanned_microfilm.png`.
+- Käyttäjät, jotka eivät voi tarkastella yksityisiä tietueita, eivät löydä kohteita yksityisten tietojen kautta, kuten perhettä yksityisen jäsenen nimen perusteella.
 
-## Suodatus objektityypin mukaan
+## Suodatus kohdetyypin mukaan
 
-Hakukentän alapuolella on kytkinpainikkeet jokaiselle objektityypille (Ihmiset, Perheet, Tapahtumat, Paikat, …), joiden avulla voit rajoittaa tuloksia yhteen tai useampaan tiettyyn tyyppiin. Oletusarvoisesti kaikkia tyyppejä haetaan. Yhden tai useamman kytkimen aktivoiminen rajoittaa tuloksia vain näihin tyyppeihin.
+Hakukentän alapuolella olevilla kunkin kohdetyypin vaihtopainikkeilla (Ihmiset, Perheet, Tapahtumat, Paikat, …) voit rajata tulokset yhteen tai useampaan tiettyyn tyyppiin. Oletusarvoisesti haku tehdään kaikista tyypeistä. Yhden tai useamman vaihtopainikkeen aktivointi rajoittaa tulokset vain kyseisiin tyyppeihin.

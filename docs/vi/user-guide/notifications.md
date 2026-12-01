@@ -1,23 +1,24 @@
 ---
 title: Thông báo
+description: Cách theo dõi các thay đổi do người dùng khác thực hiện và tiến trình của các tác vụ nền, chẳng hạn như nhập và báo cáo, trong phần thông báo của Gramps Web.
 ---
 
-Biểu tượng chuông ở thanh ứng dụng trên cùng mở ra thông báo. Một biểu tượng cho biết số lượng thông báo chưa đọc. Menu liệt kê các tác vụ đang chạy và các thông báo mới nhất; **Hiện tất cả** mở toàn bộ nhật ký thông báo. Trên các màn hình nhỏ, chuông sẽ mở nhật ký trực tiếp.
+Biểu tượng chuông trên thanh ứng dụng phía trên mở phần thông báo. Huy hiệu trên chuông hiển thị số lượng thông báo chưa đọc. Menu liệt kê các tác vụ đang chạy và các thông báo mới nhất; **Hiển thị tất cả** mở toàn bộ nhật ký thông báo. Trên màn hình nhỏ, biểu tượng chuông mở trực tiếp nhật ký.
 
-Thông báo liên quan đến:
+Thông báo bao gồm:
 
-- **Thay đổi bởi người dùng khác.** Khi người dùng khác thay đổi cây trong khi bạn đang sử dụng Gramps Web, một thông báo sẽ cho biết ai đã thay đổi cái gì, ví dụ: "Chỉnh sửa Người" hoặc "12 thay đổi". Nhấp vào nó để mở thay đổi trong [lịch sử sửa đổi](../revisions/). Những thay đổi không có người dùng Gramps Web, chẳng hạn như những thay đổi được thực hiện trực tiếp trên cơ sở dữ liệu chia sẻ với Gramps Desktop, sẽ được hiển thị mà không có tên. Điều này chỉ có sẵn cho những người dùng có thể xem lịch sử sửa đổi (thành viên và cao hơn).
-- **Tác vụ nền** – chẳng hạn như nhập và xuất, tạo báo cáo, nhận diện văn bản OCR, nâng cấp cơ sở dữ liệu, xóa hoặc chỉnh sửa nhiều đối tượng, và xây dựng lại chỉ mục tìm kiếm – hiển thị trạng thái của chúng (ví dụ: đang chờ, đã bắt đầu, đang tiến hành) và thông báo cho bạn khi chúng hoàn thành hoặc thất bại.
-- **Lỗi** đã xảy ra trong phiên của bạn – yêu cầu API thất bại, lỗi tác vụ nền, lỗi lưu, hoặc lỗi cấp trình duyệt.
+- **Các thay đổi do người dùng khác thực hiện.** Khi người dùng khác thay đổi cây trong lúc bạn đang sử dụng Gramps Web, một thông báo cho biết ai đã thay đổi nội dung gì, ví dụ: "Chỉnh sửa người" hoặc "12 thay đổi". Nhấp vào đó để mở thay đổi trong [lịch sử sửa đổi](../revisions/). Các thay đổi không có người dùng Gramps Web, chẳng hạn như các thay đổi được thực hiện trực tiếp đối với cơ sở dữ liệu dùng chung bằng Gramps Desktop, sẽ được hiển thị mà không có tên. Tính năng này chỉ dành cho người dùng có thể xem lịch sử sửa đổi (thành viên trở lên).
+- **Các tác vụ nền** – chẳng hạn như nhập và xuất, tạo báo cáo, nhận dạng văn bản OCR, nâng cấp cơ sở dữ liệu, xóa hoặc chỉnh sửa nhiều đối tượng và xây dựng lại chỉ mục tìm kiếm – hiển thị trạng thái của chúng (ví dụ: đang chờ, đã bắt đầu, đang tiến hành) và thông báo cho bạn khi chúng hoàn tất hoặc thất bại.
+- **Các lỗi** xảy ra trong phiên của bạn – yêu cầu API không thành công, lỗi tác vụ nền, lỗi lưu hoặc lỗi ở cấp trình duyệt.
 
-Các xuất khẩu đã hoàn thành và lưu trữ phương tiện có thể được tải xuống từ thông báo của chúng, ngay cả sau khi bạn đã rời khỏi [Trang Xuất](../../administration/export/).
+Bạn có thể tải xuống các tệp xuất và kho lưu trữ phương tiện đã hoàn tất từ thông báo tương ứng, kể cả sau khi bạn đã rời khỏi [trang Xuất](../../administration/export/).
 
-Một số thông báo bao gồm chi tiết có cấu trúc, chẳng hạn như thông báo lỗi của một tác vụ thất bại. Nhấp vào một mục như vậy trong nhật ký thông báo sẽ mở một hộp thoại với phân tích dữ liệu lỗi và một nút **Sao chép JSON**. Điều này hữu ích khi báo cáo một lỗi, vì JSON chứa thông tin lỗi chính xác từ máy chủ.
+Một số thông báo bao gồm thông tin chi tiết có cấu trúc, chẳng hạn như thông báo lỗi của một tác vụ không thành công. Nhấp vào một mục như vậy trong nhật ký thông báo sẽ mở một hộp thoại phân tích dữ liệu lỗi và nút **Sao chép JSON**. Điều này hữu ích khi báo cáo lỗi, vì JSON chứa thông tin lỗi chính xác từ máy chủ.
 
-Sử dụng **Xóa tất cả** trong nhật ký thông báo để xóa tất cả thông báo.
+Sử dụng **Xóa tất cả** trong nhật ký thông báo để loại bỏ tất cả thông báo.
 
-Các tác vụ thay đổi toàn bộ cây, chẳng hạn như nhập, khôi phục, xóa tất cả đối tượng, hoặc xây dựng lại chỉ mục tìm kiếm, không thể chạy cùng một lúc. Nếu bạn bắt đầu một tác vụ trong khi một tác vụ khác đang chạy, một thông báo sẽ cho biết rằng một tác vụ khác đã đang chạy trên cây này, và tác vụ đang chạy sẽ được hiển thị với tiến trình của nó.
+Các tác vụ làm thay đổi toàn bộ cây, chẳng hạn như nhập, khôi phục, xóa tất cả đối tượng hoặc xây dựng lại chỉ mục tìm kiếm, không thể chạy đồng thời. Nếu bạn bắt đầu một tác vụ trong khi một tác vụ khác đang chạy, một thông báo cho biết đã có một tác vụ khác đang chạy trên cây này, và tác vụ đang chạy sẽ được hiển thị cùng với tiến trình của nó.
 
 :::note
-Các thông báo chỉ được lưu trữ trong bộ nhớ và sẽ bị xóa khi bạn tải lại trang. Gramps Web chỉ kiểm tra các thay đổi của người dùng khác khi nó đang mở, vì vậy các thay đổi được thực hiện trong khi bạn vắng mặt sẽ không được báo cáo; xem [Lịch sử sửa đổi](../revisions/) cho những thay đổi đó.
+Thông báo chỉ được lưu trong bộ nhớ và sẽ bị xóa khi bạn tải lại trang. Gramps Web chỉ kiểm tra các thay đổi do người dùng khác thực hiện trong khi đang mở, vì vậy các thay đổi được thực hiện khi bạn vắng mặt sẽ không được báo cáo; hãy xem [Lịch sử sửa đổi](../revisions/) để biết các thay đổi đó.
 :::

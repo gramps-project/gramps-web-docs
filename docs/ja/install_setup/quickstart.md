@@ -1,20 +1,21 @@
 ---
 title: ローカルで試す
+description: 単一の Docker コマンドを使用して、自分のコンピューターで Gramps Web を試す方法です。
 ---
 
-ローカルコンピュータ（Linux、Mac、またはWindows）でGramps Webを試すには、Gramps Desktopのインストールに干渉せずに、次のコマンドを使用してDockerを利用できます。
+Gramps Desktop のインストールに影響を与えずに、ローカルコンピューター（Linux、Mac、または Windows）で Gramps Web を試すには、次のコマンドで Docker を使用できます。
 
 ```bash
 docker run -p "5055:5000" -e GRAMPSWEB_TREE=new ghcr.io/gramps-project/grampsweb:latest
 ```
 
-これにより、新しい空のGramps Webインスタンスが[http://localhost:5055](http://localhost:5055)でアクセス可能になり、ここで管理者ユーザーを作成し、Gramps XMLファイルをインポートできます。
+これにより、新しく空の Gramps Web インスタンスが [http://localhost:5055](http://localhost:5055) で利用可能になり、管理者ユーザーを作成して Gramps XML ファイルをインポートできます。
 
 :::note
-この簡単なセットアップでは、長時間のタスクを別のプロセスで実行することができないため、大きなGramps XMLファイルのインポートは、初回実行アシスタントのタイムアウトにより失敗する可能性があります。
+この単純なセットアップでは、長時間実行されるタスクを別のプロセスで実行できないため、初回実行アシスタントで大きな Gramps XML ファイルをインポートすると、タイムアウトにより失敗する可能性があります。
 :::
 
-コンピュータからメディアファイルを使用するには、次のコマンドでGrampsメディアフォルダーをコンテナにマウントできます。
+コンピューター上のメディアファイルを使用するには、次のコマンドで Gramps メディアフォルダーをコンテナにマウントできます。
 
 ```bash
 docker run -p "5055:5000" -e GRAMPSWEB_TREE=new \
@@ -22,4 +23,4 @@ docker run -p "5055:5000" -e GRAMPSWEB_TREE=new \
   ghcr.io/gramps-project/grampsweb:latest
 ```
 
-この操作は、コンテナを再起動したときにデータベースに加えた変更を保持しないことに注意してください。Gramps Webを適切に設定するには、[デプロイメント](../deployment/)についての説明を読み続けてください。
+コンテナを再起動すると、データベースに加えた変更は保持されないことに注意してください。Gramps Web を適切にセットアップするには、[デプロイメント](../deployment/) の説明を引き続きお読みください。

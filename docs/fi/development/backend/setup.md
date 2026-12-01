@@ -1,16 +1,17 @@
 ---
-title: Backend-kehityksen asetukset
+title: Taustajärjestelmän kehitysympäristön määrittäminen
+description: Gramps Web API:n kehitysympäristön määrittäminen Dockerilla, VS Codella ja kehityskonteilla sekä tehtävien suorittaminen ja virheenkorjaus.
 ---
 
-Tällä sivulla luetellaan vaiheet, jotka tarvitaan [Gramps Web API](https://github.com/gramps-project/gramps-web-api/) -sovelluksen, Gramps Webin taustapalvelimen, kehittämisen aloittamiseksi.
+Tällä sivulla luetellaan vaiheet, joita tarvitaan [Gramps Web API:n](https://github.com/gramps-project/gramps-web-api/) eli Gramps Webin taustajärjestelmän (palvelinkomponentin) kehittämisen aloittamiseen.
 
 
-## Esivaatimukset
+## Edellytykset
 
-Suositeltu kehitysympäristö käyttää Visual Studio Codea devcontainerien kanssa. Tämä lähestymistapa luo esikonfiguroidun kehitysympäristön, jossa on kaikki tarvittavat työkalut. Aloittaaksesi tarvitset seuraavat ainesosat:
+Suositeltu kehitysympäristö käyttää Visual Studio Codea ja kehityskontteja. Tällä tavalla luodaan valmiiksi määritetty kehitysympäristö, joka sisältää kaikki tarvitsemasi työkalut. Aloittamiseen tarvitset seuraavat osat:
 
 - [Docker](https://docs.docker.com/get-docker/)
-- [Visual Studio Code](https://code.visualstudio.com/) asennettuna [Dev Containers -laajennuksella](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
+- [Visual Studio Code](https://code.visualstudio.com/), johon on asennettu [Dev Containers -laajennus](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
 - [Git](https://git-scm.com)
 
 Voit käyttää käyttöjärjestelmänä Linuxia, macOS:ää tai Windowsia.
@@ -18,59 +19,59 @@ Voit käyttää käyttöjärjestelmänä Linuxia, macOS:ää tai Windowsia.
 
 ## Aloittaminen
 
-1. Avaa [Gramps Web API -varasto](https://github.com/gramps-project/gramps-web-api) ja napsauta "fork"
-2. Kloonaa forkattu varasto paikalliselle koneellesi Gitin avulla
-3. Avaa kloonattu varasto Visual Studio Codessa. Kun sinua kehotetaan, valitse "Avaa uudelleen kontissa" tai avaa manuaalisesti komentoikkuna (Ctrl+Shift+P tai Cmd+Shift+P) ja valitse "Dev Containers: Uudelleenrakennus ja avaa uudelleen kontissa".
-4. Odota, että devcontainer rakennetaan ja käynnistyy. Tämä voi kestää muutaman minuutin, erityisesti ensimmäisellä kerralla.
+1. Avaa [Gramps Web API -repositorio](https://github.com/gramps-project/gramps-web-api) ja napsauta "fork"
+2. Kloonaa haarautettu repositoriosi paikalliselle tietokoneellesi Gitillä
+3. Avaa kloonattu repositorio Visual Studio Codessa. Kun sitä pyydetään, valitse "Reopen in Container" tai avaa komentopaletti manuaalisesti (Ctrl+Shift+P tai Cmd+Shift+P) ja valitse "Dev Containers: Rebuild and Reopen in Container".
+4. Odota, että kehityskontti muodostetaan ja käynnistyy. Tämä voi kestää muutaman minuutin, erityisesti ensimmäisellä kerralla.
 
-    **Kun Dev Containerin rakentaminen on onnistunut, komento palauttaa:**
+    **Kun Dev Container -kontin muodostaminen on onnistunut, komento palauttaa seuraavan:**
 
     `Successfully installed gramps-webapi-x.x.x.`
 
     :::note
-    Uudelleenrakentaminen Visual Studio Codessa:
+    Kontin muodostaminen uudelleen Visual Studio Codessa:
 
-    - Jos olet kontissa, käytä "Uudelleenrakennus kontissa" komentoikkunassa.
+    - Jos olet kontissa, käytä komentopalettikomentoa "Rebuild in container".
 
-    - Jos olet kansiorakenteessa (eli et ole kontissa), käytä "Uudelleenrakennus ja avaa uudelleen kontissa" komentoikkunassa.
+    - Jos olet kansio­näkymässä (eli et ole kontissa), käytä komentopalettikomentoa "Rebuild and Reopen in Container".
     :::
 
 ## Tehtävät
 
-Jos muokkaat vain taustakoodia, sinun ei välttämättä tarvitse käynnistää verkkopalvelinta - yksikkötestit käyttävät Flask-testiasiakasta, joka mahdollistaa pyyntöjen simuloimisen API:lle ilman, että palvelimen tarvitsee olla käynnissä.
+Jos muokkaat vain taustajärjestelmän koodia, sinun ei välttämättä tarvitse käynnistää verkkopalvelinta – yksikkötestit käyttävät Flaskin testiasiakasta, jolla API:lle lähetettyjä pyyntöjä voidaan simuloida ilman käynnissä olevaa palvelinta.
 
-Kuitenkin palvelimen käynnistäminen on hyödyllistä, jos
+Palvelimen suorittaminen on kuitenkin hyödyllistä, jos
 
 - haluat kokeilla muutoksiasi oikeilla HTTP-pyynnöillä (katso [manuaaliset kyselyt](../queries/)), 
 - haluat esikatsella muutosten vaikutusta koko Gramps Web -sovellukseen tai
-- haluat myös tehdä samanaikaisia muutoksia etupäähän (katso [etupään kehityksen asetukset](../../frontend/setup/)).
+- haluat tehdä samanaikaisesti muutoksia myös käyttöliittymään (katso [käyttöliittymän kehitysympäristön määrittäminen](../../frontend/setup/)).
 
-Palvelimen käynnistäminen on yksinkertaistettu devcontainerissa ennalta määritellyillä tehtävillä. Voit suorittaa nämä tehtävät komentoikkunasta (Ctrl+Shift+P tai Cmd+Shift+P) valitsemalla "Tehtävät: Suorita tehtävä" ja sitten valitsemalla jonkin seuraavista:
-- "Palvelin Web API" - käynnistää Flaskin kehityspalvelimen portissa 5555 debug-lokitus käytössä
-- "Käynnistä Celery-työntekijä" - käynnistää Celery-työntekijän taustatehtävien käsittelyyn.
+Palvelimen suorittamista on yksinkertaistettu kehityskontissa ennalta määritetyillä tehtävillä. Voit suorittaa nämä tehtävät komentopalettia käyttäen (Ctrl+Shift+P tai Cmd+Shift+P) valitsemalla "Tasks: Run Task" ja valitsemalla sitten jonkin seuraavista:
+- "Serve Web API" – käynnistää Flaskin kehityspalvelimen portissa 5555 virheenkorjauslokituksen ollessa käytössä
+- "Start Celery worker" – käynnistää Celery-työntekijän taustatehtävien käsittelyä varten.
 
 
 ## Virheenkorjaus
 
-Virheenkorjaus voi joskus olla haastavaa, erityisesti monimutkaisen käyttäytymisen jäljittämisessä tai hienovaraisten ongelmien tunnistamisessa. Tämän helpottamiseksi voit virheenkorjata sekä käynnissä olevan API-instanssin että yksittäiset testitapaukset suoraan Visual Studio Codessa.
+Virheenkorjaus voi joskus olla haastavaa, erityisesti silloin, kun yrität jäljittää monimutkaista toimintaa tai tunnistaa hienovaraisia ongelmia. Tämän helpottamiseksi voit korjata virheitä sekä käynnissä olevassa API-instanssissa että yksittäisissä testitapauksissa suoraan Visual Studio Codessa.
 
 ### Gramps Web API:n virheenkorjaus
 
-Virheenkorjataksesi käynnissä olevan API:n:
+Voit korjata käynnissä olevan API:n virheitä seuraavasti:
 
-1. Avaa Visual Studio Code ja siirry **Suorita ja virheenkorjaa** -näkymään.  
-2. Valitse **"Web API"** -konfiguraatio pudotusvalikosta.  
+1. Avaa Visual Studio Code ja siirry **Run and Debug** -näkymään.  
+2. Valitse avattavasta valikosta **"Web API"** -määritys.  
 3. Aloita virheenkorjaus.  
-4. Kun lähetät pyyntöjä taustalle (manuaalisesti tai Gramps Web -käyttöliittymän kautta), suoritus pysähtyy kaikissa koodissa asettamissasi katkaisupisteissä.  
-   Tämä mahdollistaa muuttujien tarkastelun, ohjausvirran ja muiden ajonaikaisten yksityiskohtien tarkastelun.
+4. Kun lähetät pyyntöjä taustajärjestelmälle (joko manuaalisesti tai Gramps Web -käyttöliittymän kautta), suoritus pysähtyy koodiin asettamiisi keskeytyskohtiin.  
+   Näin voit tarkastella muuttujia, ohjausvuota ja muita suorituksenaikaisia tietoja.
 
 ### Testitapausten virheenkorjaus
 
-Virheenkorjataksesi tietyn testitapauksen:
+Voit korjata tietyn testitapauksen virheitä seuraavasti:
 
-1. Avaa testitiedosto, jota haluat virheenkorjata (esimerkiksi `test_people.py`).  
-2. Visual Studio Codessa avaa **Suorita ja virheenkorjaa** -näkymä.  
-3. Valitse **"Nykyinen testitiedosto"** -konfiguraatio.  
-4. Aloita virheenkorjaus — suoritus pysähtyy kaikissa katkaisupisteissä, jotka on asetettu kyseisessä testitiedostossa.  
+1. Avaa testitiedosto, jonka virheitä haluat korjata (esimerkiksi `test_people.py`).  
+2. Avaa Visual Studio Codessa **Run and Debug** -näkymä.  
+3. Valitse **"Current Test File"** -määritys.  
+4. Aloita virheenkorjaus – suoritus pysähtyy kyseiseen testitiedostoon asetettuihin keskeytyskohtiin.  
 
-Tämä asetus mahdollistaa testilogiikan läpikäymisen, muuttujien arvojen tarkastelun ja testivirheiden tai odottamattomien tulosten paremman ymmärtämisen.
+Tämän määrityksen avulla voit käydä testilogiikan vaihe vaiheelta läpi, tutkia muuttujien arvoja ja ymmärtää paremmin testien epäonnistumisia tai odottamattomia tuloksia.

@@ -1,104 +1,105 @@
 ---
 title: Mappa
+description: Come esplorare sulla mappa di Gramps Web i luoghi del tuo albero genealogico, con mappe storiche, sovrapposizioni personalizzate e un cursore temporale.
 ---
 
-La pagina Mappa visualizza tutti i luoghi nel tuo albero genealogico come marcatori interattivi su una mappa geografica. È accessibile dalla barra laterale.
+La pagina Mappa mostra tutti i luoghi del tuo albero genealogico come marker interattivi su una mappa geografica. È accessibile dalla barra laterale.
 
-## Marcatori di luogo
+## Marker dei luoghi
 
-Solo i luoghi che hanno coordinate GPS memorizzate nel database di Gramps vengono mostrati sulla mappa. I luoghi senza coordinate vengono omessi silenziosamente. Le coordinate GPS possono essere impostate nella pagina dei dettagli del luogo (modifica il luogo e compila i campi di latitudine e longitudine).
+Sulla mappa vengono mostrati solo i luoghi che hanno coordinate GPS memorizzate nel database di Gramps. I luoghi senza coordinate vengono omessi senza notifiche. Puoi impostare le coordinate GPS nella pagina dei dettagli del luogo (modifica il luogo e compila i campi della latitudine e della longitudine).
 
 :::tip
-Se molti dei tuoi luoghi mancano dalla mappa, apri una pagina di dettagli del luogo e controlla se la latitudine e la longitudine sono impostate. Puoi aggiungere o correggere le coordinate direttamente dalla vista di modifica del luogo.
+Se molti dei tuoi luoghi mancano dalla mappa, apri la pagina dei dettagli di un luogo e verifica che latitudine e longitudine siano impostate. Puoi aggiungere o correggere le coordinate direttamente dalla vista di modifica del luogo.
 :::
 
-Ogni luogo con coordinate è mostrato come un marcatore. Cliccando su un marcatore si apre una scheda di riepilogo che mostra il nome del luogo e i suoi eventi e persone collegati. Clicca sul nome del luogo nella scheda per aprire la pagina completa dei dettagli del luogo.
+Ogni luogo con coordinate viene mostrato come marker. Facendo clic su un marker si apre una scheda riepilogativa che mostra il nome del luogo e gli eventi e le persone a esso collegati. Fai clic sul nome del luogo nella scheda per aprire la pagina completa dei dettagli del luogo.
 
 ## Ricerca
 
-La casella di ricerca nell'angolo in alto a sinistra della mappa cerca mentre digiti e raggruppa i risultati sotto tre intestazioni:
+La casella di ricerca nell'angolo superiore sinistro della mappa esegue la ricerca mentre digiti e raggruppa i risultati sotto tre intestazioni:
 
-- **Luoghi** – luoghi nel tuo albero genealogico. Selezionandone uno, la mappa si sposta su di esso e ne evidenzia il marcatore.
-- **Persone** – persone nel tuo albero genealogico. Selezionandone una, la mappa passa alla vista della persona descritta [di seguito](#seguire-una-persona-sulla-mappa).
-- **Esterni** – località da [OpenStreetMap](https://www.openstreetmap.org/), per qualsiasi luogo nel mondo. Selezionandone una, la mappa si sposta e zooma su quella località; non filtra né cambia i luoghi del tuo albero.
+- **Luoghi** – luoghi nel tuo albero genealogico. Selezionandone uno, la mappa si sposta su di esso e ne evidenzia il marker.
+- **Persone** – persone nel tuo albero genealogico. Selezionandone una, la mappa passa alla vista della persona descritta [qui sotto](#following-a-person-across-the-map).
+- **Esterni** – località da [OpenStreetMap](https://www.openstreetmap.org/), ovunque nel mondo. Selezionandone una, la mappa si sposta e ingrandisce semplicemente quella località; i luoghi del tuo albero non vengono filtrati né modificati.
 
-I risultati esterni sono anche utili quando si aggiungono coordinate a un luogo: puoi cercare qui la località per vedere dove si trova prima di inserire la sua latitudine e longitudine.
+I risultati esterni sono utili anche quando aggiungi coordinate a un luogo: puoi cercare qui la località per vedere dove si trova prima di inserire latitudine e longitudine.
 
 ## Seguire una persona sulla mappa
 
-Selezionare una persona – dalla casella di ricerca della mappa, o con il pulsante **Apri nella mappa** nella pagina dei dettagli di una persona – mostra i luoghi collegati agli eventi di quella persona – inclusi gli eventi delle loro famiglie, come i matrimoni – uniti da linee in ordine cronologico. Piccole frecce lungo ogni linea indicano la direzione del viaggio, così puoi seguire la vita di una persona dalla nascita fino alla morte sulla mappa.
+Selezionando una persona – dalla casella di ricerca della mappa o con il pulsante **Apri nella mappa** nella pagina dei dettagli della persona – vengono mostrati i luoghi collegati agli eventi di quella persona, inclusi gli eventi delle sue famiglie, come i matrimoni, uniti da linee in ordine cronologico. Piccole frecce lungo ogni linea indicano la direzione dello spostamento, così puoi seguire la vita di una persona dalla nascita alla morte attraverso la mappa.
 
-I luoghi in una pagina di dettagli del luogo hanno anche un pulsante **Apri nella mappa**, che apre la mappa centrata su quel luogo.
+Anche i luoghi nella pagina dei dettagli di un luogo hanno un pulsante **Apri nella mappa**, che apre la mappa centrata su quel luogo.
 
-## Slider temporale
+## Cursore temporale
 
-Lo slider temporale in fondo alla pagina filtra quali marcatori di luogo vengono mostrati in base all'anno dei loro eventi associati:
+Il cursore temporale nella parte inferiore della pagina filtra i marker dei luoghi visualizzati in base all'anno degli eventi associati:
 
 - Trascina il cursore per selezionare un anno.
-- Vengono mostrati solo i luoghi collegati a eventi che rientrano nella finestra temporale selezionata.
-- Usa questo per tracciare dove vivevano i tuoi antenati in un particolare momento della storia.
+- Vengono mostrati solo i luoghi collegati a eventi che rientrano nell'intervallo temporale selezionato.
+- Usalo per seguire i luoghi in cui vivevano i tuoi antenati in un determinato momento storico.
 
 ## Livelli della mappa
 
-Un pulsante di selezione dei livelli (icona dei livelli impilati, in basso a sinistra) ti consente di scegliere tra due mappe di base. Sotto di esse, elenca i tuoi livelli di mappa sotto "Le tue mappe" (vedi [Sovrapposizioni di mappe personalizzate](#sovrapposizioni-di-mappe-personalizzate) e [File di mappa dei luoghi](#file-di-mappa-dei-luoghi)) e il livello [Wikidata buildings](#wikidata-buildings) sotto "Esterni", ognuno dei quali può essere attivato o disattivato.
+Un pulsante per la selezione dei livelli (icona dei livelli sovrapposti, in basso a sinistra) ti consente di scegliere tra due mappe di base. Sotto di esse, elenca i tuoi livelli della mappa nella sezione "Le tue mappe" (vedi [Sovrapposizioni personalizzate della mappa](#custom-map-overlays) e [File della mappa dei luoghi](#map-files-of-places)) e il livello [Edifici Wikidata](#wikidata-buildings) nella sezione "Esterni"; ciascuno può essere attivato e disattivato.
 
-Le etichette di entrambe le mappe di base sono mostrate nella lingua che hai selezionato in Gramps Web, dove i dati della mappa hanno un nome in quella lingua, e nel nome locale altrimenti.
+Le etichette di entrambe le mappe di base vengono mostrate nella lingua selezionata in Gramps Web, quando i dati della mappa hanno un nome in quella lingua, e altrimenti nel nome locale.
 
 ### Mappa di base
 
-Il livello predefinito, alimentato da [OpenFreeMap](https://openfreemap.org) (stile Liberty per la modalità chiara, stile scuro per la modalità scura). Questa è una mappa moderna di uso generale adatta per localizzare luoghi.
+Il livello predefinito, fornito da [OpenFreeMap](https://openfreemap.org) (stile Liberty per la modalità chiara, stile scuro per la modalità scura). È una moderna mappa generica, adatta a individuare i luoghi.
 
 ### Mappa storica
 
-Cambia la mappa di base in [OpenHistoricalMap](https://www.openhistoricalmap.org) (OHM), un progetto guidato dalla comunità che mappa il mondo com'era in diversi momenti nel tempo – pensala come un corrispettivo storico di OpenStreetMap.
+Passa dalla mappa di base a [OpenHistoricalMap](https://www.openhistoricalmap.org) (OHM), un progetto gestito dalla comunità che mappa il mondo così com'era in diversi momenti storici: consideralo una controparte storica di OpenStreetMap.
 
-Quando il livello della Mappa storica è attivo, lo slider temporale filtra anche le tessere della mappa: OHM rende la mappa com'era nell'anno selezionato, quindi i confini storici, i nomi dei luoghi e le caratteristiche sono mostrati invece di quelli moderni. Questo rende possibile vedere sia la posizione del tuo antenato sia il contesto geografico e politico contemporaneo in un'unica vista.
+Quando il livello Mappa storica è attivo, il cursore temporale filtra anche le tessere della mappa: OHM visualizza la mappa così come appariva nell'anno selezionato, mostrando confini, nomi dei luoghi ed elementi storici invece di quelli moderni. In questo modo puoi vedere in un'unica vista sia il luogo in cui viveva il tuo antenato sia il contesto geografico e politico dell'epoca.
 
 :::note
-La copertura di OpenHistoricalMap varia per regione e periodo. Aree o epoche con contributi scarsi potrebbero mostrare dettagli storici limitati. Se noti dati storici mancanti o inaccurati, considera di [contribuire a OpenHistoricalMap](https://www.openhistoricalmap.org) – è un progetto comunitario aperto che chiunque può modificare.
+La copertura di OpenHistoricalMap varia in base alla regione e al periodo. Le aree o le epoche con pochi contributi potrebbero mostrare dettagli storici limitati. Se noti dati storici mancanti o imprecisi, valuta la possibilità di [contribuire a OpenHistoricalMap](https://www.openhistoricalmap.org): è un progetto aperto della comunità che chiunque può modificare.
 :::
 
-## Sovrapposizioni di mappe personalizzate
+## Sovrapposizioni personalizzate della mappa
 
-Oltre ai livelli di base integrati, puoi trasformare qualsiasi immagine di mappa storica scansionata – memorizzata in Gramps come oggetto **Media** – in una sovrapposizione personalizzata posizionata sulla mappa live. Questo è utile per le scansioni di vecchi piani di città, mappe parrocchiali o mappe di proprietà che desideri confrontare direttamente con la geografia moderna o storica.
+Oltre ai livelli di base integrati, puoi trasformare qualsiasi immagine di una mappa storica scansionata, memorizzata in Gramps come oggetto **Media**, in una sovrapposizione personalizzata posizionata sulla mappa attuale. È utile per scansioni di antiche mappe cittadine, mappe parrocchiali o mappe catastali che vuoi confrontare direttamente con la geografia moderna o storica.
 
 ### Georeferenziare un'immagine
 
-1. Apri l'oggetto media per l'immagine della mappa scansionata e passa alla modalità di modifica.
-2. Apri la scheda "Mappa" e clicca su **Modifica coordinate**. Questo apre una finestra di dialogo di georeferenziazione con l'immagine accanto a una mappa.
-3. Clicca su **Seleziona un punto sulla mappa**, quindi clicca sulla posizione sulla mappa a cui un punto sull'immagine dovrebbe corrispondere. L'immagine viene posizionata sulla mappa per la prima volta non appena viene selezionato un punto.
-4. Usa il cursore **Scala** per ridimensionare l'immagine e il cursore **Opacità** per vedere la mappa di base attraverso di essa mentre posizioni.
-5. Clicca su **Allinea l'immagine** e clicca di nuovo sulla mappa per spostare l'immagine in modo che il punto fissato si allinei precisamente.
-6. Ripeti i passaggi di scala, opacità e allineamento fino a quando l'immagine non corrisponde alla geografia sottostante, quindi salva.
+1. Apri l'oggetto multimediale dell'immagine della mappa scansionata e passa alla modalità di modifica.
+2. Apri la scheda "Mappa" e fai clic su **Modifica coordinate**. Si apre una finestra di dialogo per la georeferenziazione, con l'immagine accanto a una mappa.
+3. Fai clic su **Seleziona un punto sulla mappa**, quindi fai clic sulla posizione della mappa a cui dovrebbe corrispondere un punto dell'immagine. L'immagine viene posizionata sulla mappa per la prima volta non appena selezioni un punto.
+4. Usa il cursore **Scala** per ridimensionare l'immagine e il cursore **Opacità** per vedere la mappa di base attraverso l'immagine durante il posizionamento.
+5. Fai clic su **Allinea l'immagine** e fai nuovamente clic sulla mappa per spostare l'immagine in modo che il punto fissato sia perfettamente allineato.
+6. Ripeti i passaggi relativi a scala, opacità e allineamento finché l'immagine non corrisponde alla geografia sottostante, quindi salva.
 
-Dietro le quinte, questo memorizza le coordinate degli angoli dell'immagine in un attributo `map:bounds` sull'oggetto media.
+Dietro le quinte, le coordinate degli angoli dell'immagine vengono memorizzate nell'attributo `map:bounds` dell'oggetto multimediale.
 
 ### Visualizzare le sovrapposizioni nella pagina Mappa
 
-Una volta che un oggetto media è stato georeferenziato in questo modo, diventa automaticamente disponibile come livello attivabile nella pagina Mappa. Apri il selettore di livelli (icona dei livelli impilati, in basso a sinistra) per mostrare o nascondere ciascuna sovrapposizione indipendentemente dalla mappa di base. Le sovrapposizioni sono elencate con il titolo dell'oggetto media.
+Dopo che un oggetto multimediale è stato georeferenziato in questo modo, diventa automaticamente disponibile come livello attivabile o disattivabile nella pagina Mappa. Apri il selettore dei livelli (icona dei livelli sovrapposti, in basso a sinistra) per mostrare o nascondere ogni sovrapposizione indipendentemente dalla mappa di base. Le sovrapposizioni sono elencate in base al titolo dell'oggetto multimediale.
 
-Ogni sovrapposizione ha un cursore di opacità sotto il suo nome, così puoi vedere la mappa di base attraverso di essa.
+Ogni sovrapposizione ha un cursore dell'opacità sotto il proprio nome, così puoi vedere la mappa di base attraverso di essa.
 
-## File di mappa dei luoghi
+## File della mappa dei luoghi
 
-I luoghi possono avere file di mappa allegati come oggetti media – ad esempio i confini di una parrocchia, di un distretto o di una tenuta, o un percorso. Sono supportati file KML (`.kml`), GeoJSON (`.geojson`) e GPX (`.gpx`).
+I luoghi possono avere file della mappa allegati come oggetti multimediali, ad esempio i confini di una parrocchia, di un distretto o di una proprietà, oppure un percorso. Sono supportati i file KML (`.kml`), GeoJSON (`.geojson`) e GPX (`.gpx`).
 
-Quando selezioni un luogo sulla mappa, i suoi file di mappa vengono disegnati sopra la mappa, utilizzando i colori memorizzati nel file dove li ha. Questo funziona anche per i luoghi senza coordinate: la mappa si zooma quindi sull'area coperta dai file. Mentre il luogo è selezionato, i suoi file sono elencati nel selettore di livelli sotto "Le tue mappe", dove puoi disattivarli ciascuno.
+Quando selezioni un luogo sulla mappa, i relativi file della mappa vengono disegnati sopra la mappa, usando i colori memorizzati nel file, quando presenti. Funziona anche per i luoghi senza coordinate: in tal caso la mappa esegue lo zoom sull'area coperta dai file. Mentre il luogo è selezionato, i relativi file sono elencati nel selettore dei livelli sotto "Le tue mappe", dove puoi disattivare ciascuno di essi.
 
-Per aggiungere un file di mappa a un luogo, aggiungilo alla galleria del luogo come qualsiasi altro [file multimediale](../media/).
+Per aggiungere un file della mappa a un luogo, aggiungilo alla galleria del luogo come qualsiasi altro [file multimediale](../media/).
 
-## Wikidata buildings
+## Edifici Wikidata
 
-Il livello "Wikidata buildings" mostra edifici registrati in [Wikidata](https://www.wikidata.org/), come chiese, fattorie o case di città. È disattivato per impostazione predefinita e può essere attivato nel selettore di livelli sotto "Esterni". Gli edifici vengono mostrati solo quando la mappa è sufficientemente ingrandita. Quando lo slider temporale è attivo, vengono mostrati solo gli edifici esistenti al momento selezionato.
+Il livello "Edifici Wikidata" mostra gli edifici registrati in [Wikidata](https://www.wikidata.org/), come chiese, fattorie o case cittadine. È disattivato per impostazione predefinita e può essere attivato nel selettore dei livelli sotto "Esterni". Gli edifici vengono mostrati solo quando la mappa è sufficientemente ingrandita. Quando il cursore temporale è attivo, vengono mostrati solo gli edifici esistenti nel momento selezionato.
 
-Clicca su un edificio per vedere i suoi dettagli da Wikidata, come quando è stato costruito o demolito, i suoi indirizzi, occupanti e proprietari.
+Fai clic su un edificio per visualizzarne i dettagli da Wikidata, ad esempio quando è stato costruito o demolito, i suoi indirizzi, gli occupanti e i proprietari.
 
 ### Salvare un edificio come luogo
 
-Gli utenti che possono aggiungere oggetti vedono un pulsante **Salva come luogo** nei dettagli dell'edificio. Questo apre il modulo per un nuovo luogo, precompilato con il nome dell'edificio nella tua lingua, un tipo di luogo (`Fattoria` per le fattorie, altrimenti `Edificio`), le sue coordinate e un link all'elemento di Wikidata. Completa il modulo, ad esempio selezionando il luogo circostante, e salvalo.
+Gli utenti che possono aggiungere oggetti vedono un pulsante **Salva come luogo** nei dettagli dell'edificio. Il pulsante apre il modulo per un nuovo luogo, precompilato con il nome dell'edificio nella tua lingua, un tipo di luogo (`Farm` per le fattorie, altrimenti `Building`), le coordinate e un collegamento all'elemento Wikidata. Completa il modulo, ad esempio selezionando il luogo contenitore, e salvalo.
 
-Se un luogo nel tuo albero si trova nella stessa posizione dell'edificio, il pulsante legge **Apri luogo salvato** invece e mostra quel luogo.
+Se un luogo del tuo albero si trova nella stessa posizione dell'edificio, il pulsante riporta invece **Apri luogo salvato** e mostra quel luogo.
 
 :::note
-L'amministratore del server può rimuovere il livello degli edifici di Wikidata con l'opzione `mapWikidata` della [configurazione del frontend](../../install_setup/frontend-config/).
+L'amministratore del server può rimuovere il livello degli edifici Wikidata con l'opzione `mapWikidata` della [configurazione del frontend](../../install_setup/frontend-config/).
 :::

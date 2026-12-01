@@ -1,12 +1,13 @@
 ---
-title: 'Gramps Web разработка: обзор'
+title: 'Разработка Gramps Web: обзор'
+description: Обзор двух компонентов Gramps Web — серверной части Gramps Web API на Python и интерфейса на JavaScript — и принципов их версионирования.
 ---
 
 Gramps Web — это веб-приложение, состоящее из двух компонентов, которые разрабатываются отдельно:
 
-- **Gramps Web API** — это RESTful API, написанное на Python и основанное на Flask. Исходный код размещен на [github.com/gramps-project/gramps-web-api](https://github.com/gramps-project/gramps-web-api/). Оно управляет доступом к базе данных и генеалогическими функциями, непосредственно используя библиотеку Gramps на Python. Это служит бэкендом Gramps Web. Для документации по разработке смотрите [Backend](../backend/).
-- **Gramps Web Frontend** — это веб-приложение на Javascript, которое служит фронтендом для Gramps Web. Исходный код размещен на [github.com/gramps-project/gramps-web](https://github.com/gramps-project/gramps-web/). Для документации по разработке смотрите [Frontend](../frontend/).
+- **Gramps Web API** — это RESTful API, написанный на Python и основанный на Flask. Исходный код размещён на сайте [github.com/gramps-project/gramps-web-api](https://github.com/gramps-project/gramps-web-api/). Он управляет доступом к базе данных и генеалогическими функциями, напрямую используя библиотеку Gramps для Python. Он выполняет роль серверной части Gramps Web. Документацию по разработке см. в разделе [Серверная часть](../backend/).
+- **Gramps Web Frontend** — это веб-приложение на Javascript, выполняющее роль интерфейса Gramps Web. Исходный код размещён на сайте [github.com/gramps-project/gramps-web](https://github.com/gramps-project/gramps-web/). Документацию по разработке см. в разделе [Интерфейс](../frontend/).
 
-Примечание о версионировании: Gramps Web API и фронтенд Gramps Web имеют независимое версионирование. В настоящее время "Gramps Web" — объединенное приложение — не имеет отдельного номера версии. Оба проекта придерживаются [SemVer](https://semver.org/).
+Примечание о версионировании: Gramps Web API и интерфейс Gramps Web версионируются независимо друг от друга. В настоящее время «Gramps Web» &ndash; объединённое приложение &ndash; не имеет отдельного номера версии. Оба проекта следуют [SemVer](https://semver.org/).
 
-Если вы не являетесь разработчиком на Python или Javascript, но все же хотите внести свой вклад в Gramps Web, ознакомьтесь с разделом [Contribute](../../contribute/contribute/).
+Если вы не разработчик на Python или Javascript, но всё же хотите внести вклад в Gramps Web, ознакомьтесь с разделом [Внести вклад](../../contribute/contribute/).

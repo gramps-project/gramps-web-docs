@@ -1,31 +1,32 @@
 ---
-title: Gramps Web'e nasıl katkıda bulunabilirsiniz
+title: Gramps Web'e nasıl katkıda bulunulur
+description: 'Gramps Web''e katkıda bulunma yolları: çeviri yapma, forumda soruları yanıtlama, belgeleri iyileştirme ve arka uç, ön uç ya da senkronizasyon eklentisini geliştirme.'
 ---
 
-Gramps Web'e katkıda bulunmayı düşündüğünüz için teşekkürler! Becerilerinize ve ilgi alanlarınıza bağlı olarak, yardımcı olabileceğiniz birçok yol var.
+Gramps Web'e katkıda bulunmayı düşündüğünüz için teşekkür ederiz! Becerilerinize ve ilgi alanlarınıza bağlı olarak yardımcı olabileceğiniz birçok yol vardır.
 
 ## Gramps Web'i kendi dilinize çevirmeye yardımcı olun
 
-Gramps ve Gramps Web, birkaç düzine farklı dili desteklemektedir. Uygulamayı çevirmek için herhangi bir programlama becerisi gerekmemektedir. Çeviriler için güçlü Weblate çevrimiçi aracını kullanıyoruz. Başlamak için talimatlar için lütfen [buraya](../../development/frontend/translation/) bakın.
+Gramps ve Gramps Web, onlarca farklı dili destekler. Uygulamanın çevirisine yardımcı olmak için herhangi bir programlama becerisi gerekmez. Çeviriler için güçlü çevrimiçi Weblate aracını kullanıyoruz. Başlangıç ​​için talimatları [burada](../../development/frontend/translation/) bulabilirsiniz.
 
 
 ## Diğer kullanıcıların sorularını yanıtlamaya yardımcı olun
 
-Eğer zaten Gramps Web kullanıyorsanız, yeni kullanıcıların sorularına yanıt bulmalarına yardımcı olmak için resmi Gramps Discourse forumunun [Gramps Web kategorisi](https://gramps.discourse.group/c/gramps-web/) üzerindeki tartışmalara katkıda bulunun.
+Gramps Web'i zaten kullanıyorsanız, resmi Gramps Discourse forumundaki [Gramps Web kategorisinde](https://gramps.discourse.group/c/gramps-web/) tartışmalara katkıda bulunarak yeni kullanıcıların sorularına yanıt bulmalarına yardımcı olun.
 
-## Belgeleri geliştirmeye yardımcı olun
+## Belgelerin iyileştirilmesine yardımcı olun
 
-Göz attığınız belge sitesi [Github'ta](https://github.com/gramps-project/gramps-web-docs) barındırılmaktadır. Onu geliştirmek için katkılarınız çok değerlidir. Sadece o depoya bir pull request gönderin.
+Şu anda görüntülemekte olduğunuz belge sitesi [Github'da](https://github.com/gramps-project/gramps-web-docs) barındırılmaktadır. İyileştirme katkılarınız memnuniyetle karşılanır. Bu depoya bir pull request göndermeniz yeterlidir.
 
-## Arka uç geliştirmeye katkıda bulunun (Python)
+## Arka uç geliştirmesine katkıda bulunun (Python)
 
-Eğer bir Python programcısıysanız, Gramps Web'i destekleyen [Gramps Web API](https://github.com/gramps-project/gramps-web-api/) geliştirmesine katkıda bulunun. Başlamak için talimatlar için [Arka uç geliştirme](../../development/backend/) sayfasına bakın.
+Python programcısıysanız, Gramps Web'i çalıştıran arka uç olan [Gramps Web API'sinin](https://github.com/gramps-project/gramps-web-api/) geliştirilmesine katkıda bulunun. Başlangıç için talimatlar için [Arka uç geliştirme](../../development/backend/) sayfasına bakın.
 
 
-## Ön uç geliştirmeye katkıda bulunun (Javascript)
+## Ön uç geliştirmesine katkıda bulunun (Javascript)
 
-Eğer bir web programcısıysanız, [Gramps Web'in duyarlı ön yüzü](https://github.com/gramps-project/gramps-web/) geliştirmesine katkıda bulunun. Başlamak için talimatlar için [Ön uç geliştirme](../../development/frontend/) sayfasına bakın.
+Web programcısıysanız, [Gramps Web'in duyarlı ön yüzünün](https://github.com/gramps-project/gramps-web/) geliştirilmesine katkıda bulunun. Başlangıç için talimatlar için [Ön uç geliştirme](../../development/frontend/) sayfasına bakın.
 
 ## Sync eklentisine katkıda bulunun (Python)
 
-Eğer Python ve GTK ile geliştirme deneyiminiz varsa, Gramps Web Sync Eklentisi'nin geliştirilmesine katkıda bulunun. İyileştirme önerileri ve gönderimleri için [geliştirme deposunu](https://github.com/DavidMStraub/gramps-web-sync/) kullanabilirsiniz.
+Python ve GTK ile geliştirme konusunda deneyiminiz varsa The Gramps Web Sync Addon'ın iyileştirilmesine katkıda bulunun. İyileştirmeler önermek ve göndermek için [geliştirme deposunu](https://github.com/DavidMStraub/gramps-web-sync/) kullanabilirsiniz.

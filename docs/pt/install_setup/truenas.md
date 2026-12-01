@@ -1,94 +1,100 @@
 ---
 title: Configuração do TrueNAS
+description: Como instalar o Gramps Web como um aplicativo Docker Compose no TrueNAS Community Edition 25.04 ou posterior.
 ---
 
 Este guia explica como configurar o Gramps Web no TrueNAS Community Edition 25.04.
 
 :::caution
-Este guia é destinado ao TrueNAS Community Edition 25.04 ou posterior, que introduziu um novo sistema de aplicativos baseado em Docker Compose. Ele não se aplica a versões anteriores do TrueNAS.
+Este guia destina-se ao TrueNAS Community Edition 25.04 ou posterior, que introduziu um novo sistema de aplicativos baseado em Docker Compose. Ele não se aplica a versões anteriores do TrueNAS.
 :::
 
 ## Pré-requisitos
 
 - TrueNAS Community Edition 25.04 ou posterior
 - Familiaridade básica com a interface web do TrueNAS
-- Um conjunto de dados para armazenar os dados do Gramps Web
+- Um dataset para armazenar os dados do Gramps Web
 
-## Visão Geral
+## Visão geral
 
-O TrueNAS Community Edition 25.04 introduziu um novo sistema de aplicativos baseado em Docker Compose que substitui a abordagem anterior baseada em Helm chart. Este guia irá orientá-lo na criação de um aplicativo personalizado para o Gramps Web usando Docker Compose.
+O TrueNAS Community Edition 25.04 introduziu um novo sistema de aplicativos baseado em Docker Compose que substitui a abordagem anterior baseada em charts do Helm. Este guia mostrará como criar um aplicativo personalizado para o Gramps Web usando Docker Compose.
 
-## Passo 1: Preparar Armazenamento
+## Etapa 1: Preparar o armazenamento
 
-1. Navegue até **Conjuntos de Dados** na interface web do TrueNAS
-2. Crie um novo conjunto de dados para o Gramps Web (por exemplo, `grampsweb`). Anote o caminho completo para este conjunto de dados, por exemplo, `/mnt/storage/grampsweb`, pois você precisará dele mais tarde.
+1. Navegue até **Datasets** na interface web do TrueNAS
+2. Crie um novo dataset para o Gramps Web (por exemplo, `grampsweb`). Anote o caminho completo para esse dataset, por exemplo, `/mnt/storage/grampsweb`, pois você precisará dele mais tarde.
 
 Crie subdiretórios para os vários componentes:
 - `users` - Banco de dados de usuários
 - `database` - Arquivo(s) do banco de dados do Gramps
 - `media` - Arquivos de mídia
 
-## Passo 2: Criar o Aplicativo Docker Compose
 
-1. Navegue até **Aplicativos** na interface web do TrueNAS
-2. Clique em **Descobrir Aplicativos**
+
+## Etapa 2: Criar o aplicativo Docker Compose
+
+1. Navegue até **Apps** na interface web do TrueNAS
+2. Clique em **Discover Apps**
 3. Pesquise por "Gramps Web" e clique nele
-4. Clique em "Instalar"
+4. Clique em "Install"
 
-Isso o levará à página de configuração do aplicativo.
+Isso levará você à página de configuração do aplicativo.
 
-## Passo 3: Configurar o Aplicativo
+## Etapa 3: Configurar o aplicativo
 
 ### Configuração do Gramps Web
 
-- **Fuso horário:** Defina para o seu fuso horário local (por exemplo, `Europe/Berlin`)
-- **Senha do Redis:** Defina uma senha para o Redis. Isso será usado apenas internamente pelo aplicativo.
-- **Desativar telemetria:** por favor, deixe esta caixa desmarcada – veja [aqui para detalhes](../telemetry/).
-- **Chave secreta:** é crucial que você defina isso como um valor forte e único. Veja [configuração do servidor](../configuration/#existing-configuration-settings) para instruções sobre como gerar uma chave aleatória.
-- **Variáveis de Ambiente Adicionais:** Você precisará definir todas as opções de [configuração adicionais](../configuration/) como variáveis de ambiente prefixadas por `GRAMPSWEB_`. Por favor, verifique a [documentação de configuração](../configuration/) em detalhes – por exemplo, o fato de que valores booleanos precisam ser definidos como `true` ou `false` (tudo em minúsculas) no caso de variáveis de ambiente, um erro comum.
+- **Fuso horário:** Defina o seu fuso horário local (por exemplo, `Europe/Berlin`)
+- **Senha do Redis:** Defina uma senha para o Redis. Ela será usada apenas internamente pelo aplicativo.
+- **Desativar telemetria:** deixe esta caixa desmarcada – consulte [aqui para obter detalhes](../telemetry/).
+- **Chave secreta:** é fundamental que você defina um valor forte e exclusivo. Consulte [configuração do servidor](../configuration/#existing-configuration-settings) para obter instruções sobre como gerar uma chave aleatória.
+- **Variáveis de ambiente adicionais:** Você precisará definir todas as [opções de configuração](../configuration/) adicionais como variáveis de ambiente prefixadas com `GRAMPSWEB_`. Consulte atentamente a [documentação de configuração](../configuration/) – por exemplo, observe que os valores booleanos precisam ser definidos como `true` ou `false` (todos em letras minúsculas) no caso de variáveis de ambiente, um erro comum.
 
-Por favor, **pelo menos** defina o `GRAMPSWEB_BASE_URL` para a URL onde sua instância do Gramps Web será acessível – isso é necessário para o funcionamento adequado.
+Defina **pelo menos** `GRAMPSWEB_BASE_URL` como a URL na qual sua instância do Gramps Web estará acessível – isso é necessário para o funcionamento adequado.
 
-Você também pode querer configurar a configuração de e-mail nesta fase, que é necessária, por exemplo, para redefinições de senha. As variáveis de ambiente relevantes são:
+Você também pode configurar o e-mail nesta etapa, o que é necessário, por exemplo, para redefinições de senha. As variáveis de ambiente relevantes são:
 
 - `GRAMPSWEB_EMAIL_HOST`
 - `GRAMPSWEB_EMAIL_HOST_USER`
 - `GRAMPSWEB_EMAIL_HOST_PASSWORD`
 - `GRAMPSWEB_DEFAULT_FROM_EMAIL`
 
-Todas as configurações podem ser alteradas posteriormente clicando em "Editar" na interface de Aplicativos do TrueNAS.
+Todas as configurações podem ser alteradas posteriormente clicando em "Edit" na interface de Apps do TrueNAS.
 
-### Configuração de Armazenamento
 
-- **Armazenamento de Usuários:** Selecione o caminho para o diretório `users` que você criou anteriormente.
-- **Armazenamento de Índice:** Você pode deixar a configuração padrão "ixVolume (Conjunto de dados criado automaticamente pelo sistema)"
-- **Armazenamento de Cache de Miniaturas:** Você pode deixar a configuração padrão "ixVolume (Conjunto de dados criado automaticamente pelo sistema)"
-- **Armazenamento de Cache:** Você pode deixar a configuração padrão "ixVolume (Conjunto de dados criado automaticamente pelo sistema)"
-- **Armazenamento de Mídia:** Selecione o caminho para o diretório `media` que você criou anteriormente.
-- **Armazenamento do Banco de Dados do Gramps:** Selecione o caminho para o diretório `database` que você criou anteriormente.
+### Configuração do armazenamento
 
-### Configuração de Recursos
+- **Armazenamento de usuários**: Selecione o caminho para o diretório `users` criado anteriormente.
+- **Armazenamento do índice**: Você pode manter a configuração padrão "ixVolume (Dataset created automatically by the system)"
+- **Armazenamento do cache de miniaturas**: Você pode manter a configuração padrão "ixVolume (Dataset created automatically by the system)"
+- **Armazenamento do cache**: Você pode manter a configuração padrão "ixVolume (Dataset created automatically by the system)"
+- **Armazenamento de mídia**: Selecione o caminho para o diretório `media` criado anteriormente.
+- **Armazenamento do banco de dados do Gramps**: Selecione o caminho para o diretório `database` criado anteriormente.
 
-Recomendamos que você aloque pelo menos 2 CPUs e 4096 MB de RAM para garantir um funcionamento suave.
+### Configuração de recursos
 
-## Passo 4: Acessar o Gramps Web
+Recomendamos alocar pelo menos 2 CPUs e 4096 MB de RAM para garantir um funcionamento adequado.
 
-Uma vez que o aplicativo esteja implantado, você pode acessar o Gramps Web clicando no botão "Interface Web" na interface de Aplicativos do TrueNAS. Você deve ver o assistente de integração "Bem-vindo ao Gramps Web".
 
-Se você quiser permitir que os usuários acessem sua interface do Gramps Web, **não** exponha o aplicativo diretamente à internet, mas prossiga para o próximo passo.
+## Etapa 4: Acessar o Gramps Web
 
-## Passo 5: Configurar um Proxy Reverso
+Depois que o aplicativo for implantado, você poderá acessar o Gramps Web clicando no botão "Web UI" na interface de Apps do TrueNAS. Você deverá ver o assistente de integração "Welcome to Gramps Web".
 
-Para expor sua instância do Gramps Web de forma segura para os usuários, é recomendável configurar um proxy reverso. Isso permite que você gerencie certificados SSL/TLS e controle o acesso.
+Se você quiser permitir que os usuários acessem sua interface do Gramps Web, **não** exponha o aplicativo diretamente à Internet; prossiga para a próxima etapa.
 
-A opção mais fácil é usar o aplicativo oficial TrueNAS Nginx Proxy Manager. Pesquise o aplicativo na interface de Aplicativos do TrueNAS e instale-o. Você pode deixar todas as configurações em seus padrões, mas recomendamos que você defina uma variável de ambiente adicional: `DISABLE_IPV6` com valor `true` para evitar possíveis problemas relacionados ao IPv6.
 
-Uma vez implantado, abra a interface web do Nginx Proxy Manager e crie um novo host proxy com as seguintes configurações:
+## Etapa 5: Configurar um proxy reverso
+
+Para expor sua instância do Gramps Web aos usuários com segurança, é recomendável configurar um proxy reverso. Isso permite gerenciar certificados SSL/TLS e controlar o acesso.
+
+A opção mais fácil é usar o aplicativo oficial Nginx Proxy Manager do TrueNAS. Pesquise o aplicativo na interface de Apps do TrueNAS e instale-o. Você pode manter todas as configurações padrão, mas recomendamos definir uma variável de ambiente adicional: `DISABLE_IPV6` com o valor `true` para evitar possíveis problemas relacionados ao IPv6.
+
+Depois de implantado, abra a interface web do Nginx Proxy Manager e crie um novo host de proxy com as seguintes configurações:
 
 - Esquema: `http`
-- Nome do Host / IP de Encaminhamento: o nome do host do seu servidor TrueNAS (por exemplo, `truenas`)
-- Porta de Encaminhamento: a porta atribuída ao seu aplicativo Gramps Web (verifique a interface de Aplicativos do TrueNAS para a porta exata)
-- Na aba "SSL", marque "Forçar SSL"
-- Em "Certificados SSL", selecione "Adicionar Certificado SSL" > "Let's Encrypt" para criar um novo certificado Let's Encrypt para seu domínio.
+- Nome do host / IP de encaminhamento: o nome do host do seu servidor TrueNAS (por exemplo, `truenas`)
+- Porta de encaminhamento: a porta atribuída ao seu aplicativo Gramps Web (consulte a interface de Apps do TrueNAS para verificar a porta exata)
+- Na aba "SSL", marque "Force SSL"
+- Em "SSL Certificates", selecione "Add SSL Certificate" > "Let's Encrypt" para criar um novo certificado Let's Encrypt para o seu domínio.
 
-Por favor, consulte a [documentação do Nginx Proxy Manager](https://nginxproxymanager.com/guide/) para mais detalhes sobre como configurar seu roteador e obter certificados SSL.
+Consulte a [documentação do Nginx Proxy Manager](https://nginxproxymanager.com/guide/) para obter mais detalhes sobre como configurar o roteador e obter certificados SSL.

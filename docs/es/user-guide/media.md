@@ -1,58 +1,59 @@
 ---
-title: Agregar archivos multimedia
+title: Añadir archivos multimedia
+description: Cómo añadir fotos, documentos y otros archivos multimedia a Gramps Web y vincularlos con personas y otros objetos, incluido el reconocimiento de texto (OCR).
 ---
 
-Hay dos formas de agregar un nuevo archivo multimedia (una imagen, un archivo de audio, un archivo de video o cualquier otro archivo), y los archivos multimedia existentes se pueden vincular a nuevos objetos a medida que se crean:
+Hay dos formas de añadir un archivo multimedia nuevo (una imagen, un archivo de audio, un archivo de vídeo o cualquier otro archivo), y los archivos multimedia existentes se pueden vincular a nuevos objetos al crearlos:
 
-## Agregar un nuevo archivo multimedia independiente
+## Añadir un archivo multimedia independiente nuevo
 
-Para agregar un archivo multimedia independiente, haz clic en el ícono + en la barra de aplicaciones superior y selecciona "Objeto multimedia".
+Para añadir un archivo multimedia independiente, haz clic en el icono + de la barra superior de la aplicación y selecciona "Objeto multimedia".
 
-Haz clic en "seleccionar un archivo" para elegir un archivo de tu computadora. En un dispositivo móvil, al hacer clic en este botón, tendrás la opción de tomar una foto directamente con la cámara de tu dispositivo.
+Haz clic en "seleccionar un archivo" para seleccionar un archivo de tu ordenador. En un dispositivo móvil, al hacer clic en este botón tendrás la opción de tomar una foto directamente con la cámara de tu dispositivo.
 
 Opcionalmente,
 
-- ingresa una descripción del archivo multimedia en "título"
-- ingresa una fecha
-- establece el archivo multimedia como privado (lo que lo hará visible solo para usuarios con autorización suficiente)
+- introduce una descripción del archivo multimedia en "título"
+- introduce una fecha
+- establece el archivo multimedia como privado (lo que hará que solo sea visible para usuarios con autorización suficiente)
 
-Haz clic en "agregar" para subir el archivo y crear el objeto multimedia.
+Haz clic en "añadir" para cargar el archivo y crear el objeto multimedia.
 
-## Agregar un nuevo archivo multimedia y vincularlo a otro objeto
+## Añadir un archivo multimedia nuevo y vincularlo a otro objeto
 
-Los siguientes tipos de objetos en Gramps pueden tener objetos multimedia adjuntos: personas, familias, eventos, lugares, fuentes y citas.
+Los siguientes tipos de objetos de Gramps pueden tener objetos multimedia adjuntos: personas, familias, acontecimientos, lugares, fuentes y citas.
 
-En la vista de detalle de cualquier objeto, haz clic en el botón azul de editar en la esquina inferior derecha (si no lo ves, tu usuario no tiene permisos de edición). Haz clic en la pestaña "galería" y haz clic en el botón azul +.
+En la vista detallada de cualquier objeto, haz clic en el botón azul de edición situado abajo a la derecha (si no lo ves, tu usuario no tiene permisos de edición). Haz clic en la pestaña "galería" y, después, en el botón azul +.
 
-Se abrirá un diálogo que ofrece los mismos campos que se describen en la sección anterior. Haz clic en "guardar" para subir el archivo, agregar un nuevo objeto multimedia y vincularlo al objeto visualizado.
+Se abrirá un cuadro de diálogo que ofrece los mismos campos descritos en la sección anterior. Haz clic en "guardar" para cargar el archivo, añadir un objeto multimedia nuevo y vincularlo al objeto que estás viendo.
 
-## Fotos de perfil
+## Imágenes de perfil
 
-La primera imagen en la galería de una persona se utiliza como su foto de perfil. En modo de edición, está marcada con una insignia de "Foto de perfil". Para usar una imagen diferente, muévela a la primera posición con los botones de flecha en las miniaturas de la galería, o arrástrala allí: con el mouse, presiona la miniatura y muévela; en una pantalla táctil, presiónala y mantenla hasta que se recoja.
-Si una persona no tiene medios aún, el modo de edición muestra un marcador de **Agregar foto de perfil** en su lugar. Haz clic en él para subir un nuevo archivo multimedia o seleccionar uno existente.
+La primera imagen de la galería de una persona se utiliza como su imagen de perfil. En el modo de edición, aparece marcada con una insignia de "Imagen de perfil". Para usar una imagen diferente, muévela a la primera posición con los botones de flecha de las miniaturas de la galería o arrástrala hasta allí: con el ratón, pulsa la miniatura y muévela; en una pantalla táctil, mantenla pulsada hasta que puedas moverla.
+Si una persona aún no tiene archivos multimedia, el modo de edición muestra en su lugar un marcador de posición **Añadir imagen de perfil**. Haz clic en él para cargar un archivo multimedia nuevo o seleccionar uno existente.
 
 ## Vincular archivos multimedia existentes al crear un objeto
 
-Cuando creas una nueva persona, familia, evento, lugar, fuente o cita, el formulario tiene una sección "Medios". Allí puedes seleccionar uno o más objetos multimedia existentes, que se vincularán al nuevo objeto cuando lo guardes.
+Cuando creas una persona, una familia, un acontecimiento, un lugar, una fuente o una cita nuevos, el formulario tiene una sección "Multimedia". Allí puedes seleccionar uno o varios objetos multimedia existentes, que se vincularán al objeto nuevo cuando lo guardes.
 
-Cuando creas una persona junto con sus eventos de nacimiento y muerte, los objetos multimedia seleccionados se vinculan solo a la persona, no a los eventos.
+Cuando creas una persona junto con sus acontecimientos de nacimiento y defunción, los objetos multimedia seleccionados se vinculan únicamente a la persona, no a los acontecimientos.
 
-## Navegación de medios
+## Explorar archivos multimedia
 
-La vista de medios muestra los objetos multimedia como una galería de miniaturas o como una lista; la elección se recuerda en tu navegador. Al igual que las otras [vistas de lista](../lists/), se puede ordenar (incluido por fecha), filtrar y usar para seleccionar y eliminar medios en bloque.
+La vista multimedia muestra los objetos multimedia como una galería de miniaturas o como una lista; tu navegador recuerda la elección. Al igual que las demás [vistas de lista](../lists/), se puede ordenar (también por fecha), filtrar y utilizar para seleccionar y eliminar archivos multimedia en bloque.
 
-Hacer clic en una loseta en la galería abre el medio en el lightbox. Usa las teclas de flecha, desliza o haz clic en los botones de flecha para avanzar a través de los resultados filtrados y ordenados, a través de páginas. El botón **Detalles** en el lightbox abre la página del objeto multimedia. Hacer clic en una fila en el diseño de lista abre directamente la página del objeto multimedia.
+Al hacer clic en un elemento de la galería, el archivo multimedia se abre en el visor de imágenes. Usa las teclas de flecha, desliza el dedo o haz clic en los botones de flecha para recorrer los resultados filtrados y ordenados, incluso entre páginas. El botón **Detalles** del visor abre la página del objeto multimedia. Al hacer clic en una fila de la vista de lista, se abre directamente la página del objeto multimedia.
 
-Los videos se muestran con una miniatura y un botón de reproducción. Los archivos de audio y video se pueden reproducir en la página del objeto multimedia, en el lightbox, en [publicaciones de blog](../blog/) y cuando se incrustan en notas.
+Los vídeos se muestran con una miniatura y un botón de reproducción. Los archivos de audio y vídeo se pueden reproducir en la página del objeto multimedia, en el visor de imágenes, en las [entradas del blog](../blog/) y cuando están incrustados en las notas.
 
 ## Reconocimiento de texto (OCR)
 
-Si el administrador del servidor ha habilitado el soporte de OCR, un botón de "Reconocimiento de texto" aparece debajo de la imagen en la vista de detalle de un objeto multimedia.
+Si el administrador del servidor ha activado la compatibilidad con OCR, aparecerá un botón "Reconocimiento de texto" debajo de la imagen en la vista detallada de un objeto multimedia.
 
-Haz clic en "Reconocimiento de texto", elige el idioma del texto mostrado en la imagen y luego haz clic en "Ejecutar". La imagen se procesa con [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) y el texto reconocido se muestra a continuación.
+Haz clic en "Reconocimiento de texto", elige el idioma del texto que aparece en la imagen y, después, haz clic en "Ejecutar". La imagen se procesa con [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) y el texto reconocido se muestra debajo.
 
-Si tu usuario tiene permisos de edición, haz clic en "Guardar como Nota" para crear una nueva nota (de tipo "Transcripción") que contenga el texto reconocido y vincularla al objeto multimedia.
+Si tu usuario tiene permisos de edición, haz clic en "Guardar como nota" para crear una nota nueva (de tipo "Transcripción") que contenga el texto reconocido y vincularla al objeto multimedia.
 
-:::note
-La precisión del OCR depende en gran medida de la calidad de la imagen y del idioma seleccionado. Si el resultado parece incorrecto, prueba con un idioma diferente; por ejemplo, los documentos históricos alemanes a menudo necesitan la variante Fraktur en lugar del alemán estándar.
+:::tip
+La precisión del OCR depende en gran medida de la calidad de la imagen y del idioma seleccionado. Si el resultado parece incorrecto, prueba con otro idioma; por ejemplo, los documentos históricos alemanes suelen necesitar la variante Fraktur en lugar del alemán normal.
 :::

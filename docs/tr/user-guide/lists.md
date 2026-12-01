@@ -1,97 +1,98 @@
 ---
 title: Listeler
+description: Gramps Web'in liste görünümlerinde nesneleri sıralama, filtreleme, silme, etiketleme ve birleştirmenin yanı sıra gelişmiş ve kayıtlı filtreleri kullanma.
 ---
 
-Gramps Web'deki her nesne türünün bir liste görünümü vardır: İnsanlar, Aileler, Olaylar, Yerler, Kaynaklar, Alıntılar, Depolar, Notlar ve Medya. Hepsi aynı şekilde çalışır ve sıralama, filtreleme ve toplu düzenleme için aynı araçları paylaşır.
+Gramps Web'deki her nesne türünün bir liste görünümü vardır: Kişiler, Aileler, Olaylar, Yerler, Kaynaklar, Atıflar, Depolar, Notlar ve Medya. Bunların tümü aynı şekilde çalışır ve toplu sıralama, filtreleme ve düzenleme için aynı araçları paylaşır.
 
 ## Sıralama ve sayfalama
 
-Bir sütun başlığına tıklayarak o sütuna göre sıralama yapabilirsiniz; tekrar tıklarsanız sıralama tersine döner. Sıralama sunucu tarafından gerçekleştirilir, bu nedenle yalnızca baktığınız sayfayı değil, tüm listeyi etkiler.
+O sütuna göre sıralamak için bir sütun başlığına tıklayın; sıralama yönünü tersine çevirmek için tekrar tıklayın. Sıralama sunucu tarafından gerçekleştirilir; bu nedenle yalnızca görüntülediğiniz sayfaya değil, listenin tamamına uygulanır.
 
-Uzun listeler sayfalara bölünmüştür. Aralarına geçmek için alt kısımdaki sayfalama kontrollerini kullanın.
+Uzun listeler sayfalara bölünür. Sayfalar arasında geçiş yapmak için alttaki sayfalama denetimlerini kullanın.
 
-Dar ekranlarda tablo otomatik olarak kompakt bir düzenle geçiş yapar, böylece liste görünümleri telefonda kullanılabilir kalır.
+Dar ekranlarda tablo otomatik olarak kompakt bir düzene geçer; böylece liste görünümleri telefonda da kullanılabilir.
 
-## Sütunları Seçme
+## Sütunları seçme
 
-Liste üzerindeki araç çubuğunun sağ ucundaki dişli simgesine tıklayarak **Sütunlar** iletişim kutusunu açın. Bir sütunu göstermek veya gizlemek için işaretleyin veya işaretini kaldırın. **Sıfırla**, o liste için varsayılan seçimi geri yükler.
+**Sütunlar** iletişim kutusunu açmak için listenin üzerindeki araç çubuğunun sağ ucunda bulunan dişli simgesine tıklayın. Bir sütunu göstermek veya gizlemek için ilgili kutuyu işaretleyin ya da işaretini kaldırın. **Sıfırla**, o liste için varsayılan seçimi geri yükler.
 
-En az bir sütun görünür kalmalıdır, bu nedenle son kalan sütun işaretini kaldıramazsınız.
+En az bir sütun görünür kalmalıdır; bu nedenle görünür kalan son sütunun işareti kaldırılamaz.
 
-Varsayılan sütunların yanı sıra, her liste bir **Etiketler** sütunu ve özel kayıtları görüntüleyebilen kullanıcılar için her özel nesne için bir kilit gösteren bir **Gizlilik** sütunu sunar. Daha önce bir listenin sütun seçimlerini değiştirdiyseniz, **Etiketler** gibi yeni sütunlar otomatik olarak eklenmez; bunları iletişim kutusunda işaretleyin.
+Varsayılan sütunların yanı sıra her listede bir **Etiketler** sütunu ve özel kayıtları görüntüleyebilen kullanıcılar için her özel nesnenin yanında kilit gösteren bir **Gizlilik** sütunu bulunur. Bir listenin sütun seçimini daha önce değiştirdiyseniz, **Etiketler** gibi yeni sütunlar otomatik olarak eklenmez; bunları iletişim kutusundan işaretleyin.
 
-Sütun seçiminiz nesne türüne ve aile ağacına göre hatırlanır. Tarayıcınızda saklanır, bu nedenle diğer kullanıcılar tarafından görünmez – ancak farklı bir tarayıcıya veya cihaza geçildiğinde de takip edilmez.
+Sütun seçiminiz nesne türü ve aile ağacı başına hatırlanır. Seçim tarayıcınızda saklanır; bu nedenle diğer kullanıcılar tarafından görülemez – ancak başka bir tarayıcıya veya cihaza da aktarılmaz.
 
 ## Filtreleme
 
-Filtre panelini açmak için **filtre** butonuna tıklayın. Birleştirilebilen üç filtreleme yöntemi sunar:
+Filtre panelini açmak için **filtre** düğmesine tıklayın. Birleştirilebilen üç filtreleme yöntemi sunulur:
 
-- **Hazır filtreler**, nesne türüne bağlı olarak katlanabilir bölümlerde bulunur. Örneğin, insanlar için isim, doğum yılı, ölüm yılı, çeşitli kişi özellikleri, ilişki sayısı, etiketler ve bir nesnenin özel mi yoksa kamuya açık mı olduğunu filtreleyebilirsiniz. Aileler baba, anne veya bir çocuğun adıyla, kaynaklar yazarla ve yerler ile depolar türlerine göre filtrelenebilir.
-- **Gelişmiş filtre** – hazır filtrelerin ifade edemediği koşullar için bir koşul oluşturucu, [aşağıda](#advanced-filter) açıklanmıştır.
-- **GOQL** – [Gramps Nesne Sorgu Dili](../goql/) için bir ifade yazmak üzere bir metin alanı, sözdizimi vurgulaması ile. İfadeyi yazın ve Enter tuşuna basın veya **Uygula** butonuna tıklayın. İfade geçersizse, alan hata olarak işaretlenir. Bir ifade diğer filtrelerin üzerine uygulanır.
+- Nesne türüne bağlı olarak daraltılabilir bölümlerde bulunan **Hazır filtreler**. Örneğin kişiler için ada, doğum yılına, ölüm yılına, çeşitli kişi özelliklerine, ilişkilendirme sayısına, etiketlere ve bir nesnenin özel ya da herkese açık olup olmadığına göre filtreleme yapabilirsiniz. Aileler baba, anne veya çocuğun adına göre; kaynaklar yazara göre; yerler ve depolar ise türlerine göre filtrelenebilir.
+- **Gelişmiş filtre** – hazır filtrelerle ifade edilemeyen filtreler için, aşağıda açıklanan [koşul oluşturucu](#advanced-filter).
+- **GOQL** – sözdizimi vurgulamalı [Gramps Nesne Sorgu Dili](../goql/) ifadesi için bir metin alanı. İfadeyi yazın ve Enter'a basın veya **Uygula**'ya tıklayın. İfade geçersizse alan hata olarak işaretlenir. Bir ifade diğer filtrelerin üzerine uygulanır.
 
-Aktif filtreler, araç çubuğunun altında bir satırda çipler olarak gösterilir. Tek bir filtreyi kaldırmak için çipin temizleme butonuna tıklayın veya hepsini birden kaldırmak için **Tüm filtreleri temizle** seçeneğini kullanın.
+Etkin filtreler, araç çubuğunun altındaki bir satırda çipler olarak gösterilir. Tek bir filtreyi çipin temizleme düğmesine tıklayarak kaldırın veya tüm filtreleri aynı anda kaldırmak için **Tüm filtreleri temizle** seçeneğini kullanın.
 
 ### Gelişmiş filtre
 
-Filtre panelinin altındaki **Gelişmiş filtre** seçeneğine tıklayarak koşul oluşturucuyu açın. Koşulları, Gramps Masaüstü'nden bilinen filtre kurallarıdır, örneğin "İsimli insanlar" veya "<kişi>nin ataları".
+Koşul oluşturucuyu açmak için filtre panelinin altındaki **Gelişmiş filtre** seçeneğine tıklayın. Oluşturucudaki koşullar, Gramps Desktop'tan bildiğiniz “&lt;ad&gt; değerine sahip kişiler” veya “&lt;kişinin&gt; ataları” gibi filtre kurallarıdır.
 
-- **Koşul ekle** butonuna tıklayarak bir kural seçin. Kurallar kategorilere ayrılmıştır ve isim veya açıklama ile aranabilir.
-- Kuralın parametrelerini doldurun. Her parametreye karşılık gelen bir giriş alanı vardır, örneğin bir tarih alanı, bir etiket seçici veya bir kişi veya yer için bir nesne seçici.
-- Bir grubun koşullarının nasıl birleştirileceğini seçin: **Tüm koşullar**, **Herhangi bir koşul** veya – yanlarındaki menüden – **Tam olarak bir koşul**.
-- Başka bir grubun içine koşul grubu eklemek için **Grup ekle** butonuna tıklayın; kendi birleştirme yöntemine sahip olacaktır.
-- Bir koşul veya grup üzerinde **Değil** seçeneğini seçerek tersini alın.
+- Bir kural seçmek için **Koşul ekle** seçeneğine tıklayın. Kurallar kategoriler halinde gruplandırılmıştır ve ada veya açıklamaya göre aranabilir.
+- Kuralın parametrelerini doldurun. Her parametrenin eşleşen bir girişi vardır; örneğin tarih alanı, etiket seçici veya kişi ya da yer için nesne seçici.
+- Bir grubun koşullarının nasıl birleştirileceğini seçin: **Tüm koşullar**, **Herhangi bir koşul** veya bunların yanındaki menü aracılığıyla **Tam olarak bir koşul**.
+- Kendi birleştirme yöntemiyle başka bir koşul grubu eklemek için **Grup ekle** seçeneğine tıklayın.
+- Tersine çevirmek için bir koşul veya grup üzerinde **Değil** seçeneğini belirleyin.
 
-Listeyi filtrelemek için **Uygula** butonuna tıklayın.
+Listeyi filtrelemek için **Uygula**'ya tıklayın.
 
-Hazır filtreler ve yapılandırıcıyı açtığınızda aktif olan GOQL ifadesi burada koşul olarak görünür. Bir GOQL ifadesi, kendi koşulu olarak da eklenebilir; örneğin, birkaç ifadeyi **Herhangi bir koşul** ile birleştirmek için. Oluşturduğunuz filtre, hazır filtrelerle ifade edilebiliyorsa, uygulandıktan sonra onlarla birlikte gösterilir. Aksi takdirde, tek bir **Gelişmiş filtre** çipi olarak gösterilir ve filtre paneli, yapılandırıcıyı yeniden açmak için bir **Düzenle** butonu sunar.
+Oluşturucuyu açtığınızda etkin olan hazır filtreler ve GOQL ifadesi, burada koşullar olarak görünür. Birden çok ifadeyi **Herhangi bir koşul** ile birleştirmek gibi amaçlarla bir GOQL ifadesi kendi başına bir koşul olarak da eklenebilir. Oluşturduğunuz filtre hazır filtrelerle ifade edilebiliyorsa, uygulama sonrasında bu filtrelerle birlikte gösterilir. Aksi takdirde tek bir **Gelişmiş filtre** çipi olarak gösterilir ve filtre panelinde oluşturucuyu yeniden açmak için bir **Düzenle** düğmesi sunulur.
 
 :::note
-Gramps Masaüstü'nde kaydedilen özel filtrelere atıfta bulunan kurallar yapılandırıcıda mevcut değildir. Kurallar, Gramps Web API 3.24 veya daha yenisi ile dilinizde gösterilir.
+Gramps Desktop'ta kaydedilmiş özel filtrelere başvuran kurallar oluşturucuda kullanılamaz. Gramps Web API 3.24 veya daha yeni sürümlerde kurallar dilinizde gösterilir.
 :::
 
-#### Kaydedilmiş filtreler
+#### Kayıtlı filtreler
 
-Oluşturduğunuz bir filtreyi yeniden kullanmak için, koşul oluşturucuda **Kaydet** butonuna tıklayın ve bir isim verin. Mevcut bir isim altında kaydetmek, o filtreyi değiştirir. **Kaydedilmiş filtreler**, mevcut nesne türü için kaydedilmiş filtreleri listeler; birini seçmek, onu yapılandırıcıya yükler, burada değişiklik yapabilir ve ardından **Uygula** butonuna tıklayabilirsiniz.
+Oluşturduğunuz bir filtreyi yeniden kullanmak için koşul oluşturucuda **Kaydet** seçeneğine tıklayın ve filtreye bir ad verin. Mevcut bir adla kaydetmek o filtrenin yerine geçer. Oluşturucudaki **Kayıtlı filtreler**, geçerli nesne türü için kayıtlı filtreleri listeler; bir filtre seçtiğinizde filtre oluşturucuya yüklenir ve burada **Uygula**'ya tıklamadan önce filtreyi değiştirebilirsiniz.
 
-Kaydedilmiş filtreler, tarayıcınızda, aile ağacı ve nesne türüne göre saklanır, bu nedenle diğer kullanıcılar veya diğer cihazlarınızda mevcut değildir.
+Kayıtlı filtreler tarayıcınızda, aile ağacı ve nesne türü başına saklanır; bu nedenle diğer kullanıcıların kullanımına açık değildir ve diğer cihazlarınızda da bulunmaz.
 
-Bir kaydedilmiş filtre, ağaç değiştiğinde çalışmayı durdurabilir; örneğin, silinmiş bir kişiye atıfta bulunuyorsa (nesne seçici "Bulunamadı" olarak gösterilir). Böyle bir filtre, koşul düzeltilene kadar uygulanamaz veya kaydedilemez.
+Ağaç değiştiğinde, örneğin artık silinmiş bir kişiye başvuruyorsa, kayıtlı bir filtre çalışmayı durdurabilir (bu durumda nesne seçicide “Bulunamadı” gösterilir). Koşul düzeltilene kadar böyle bir filtre uygulanamaz veya kaydedilemez.
 
-## Nesneleri Seçme ve Toplu İşlem Yapma
+## Nesneleri seçme ve toplu olarak işlem yapma
 
-Düzenleme izinlerine sahip kullanıcılar, filtre butonunun yanında bir **Seç** butonu görür. Seçim moduna girmek için tıklayın; bu, her satıra bir onay kutusu ekler.
+Düzenleme izinlerine sahip kullanıcılar, filtre düğmesinin yanında bir **Seç** düğmesi görür. Her satıra bir onay kutusu ekleyen seçim moduna girmek için bu düğmeye tıklayın.
 
-İstediğiniz nesneleri işaretleyin ve seçilen nesne sayısını gösteren bir araç çubuğu ile birlikte bir **Eylem** açılır menüsü ve bir **Uygula** butonu görünür.
+İstediğiniz nesneleri işaretleyin; seçilen nesne sayısını gösteren bir araç çubuğu ile birlikte bir **Eylem** açılır menüsü ve bir **Uygula** düğmesi görünür.
 
-Tablo başlığındaki onay kutusu, mevcut sayfadaki tüm nesneleri seçer. Eğer mevcut filtrelerle daha fazla nesne eşleşiyorsa, araç çubuğu **Tümünü Seç (N)** seçeneğini sunar; bu, tüm N eşleşen nesneyi tüm sayfalarda seçer. Bir satırın işaretini kaldırmak, sayfayı değiştirmek veya filtreleri değiştirmek veya seçim modundan çıkmak bu seçimi sonlandırır.
+Tablo başlığındaki onay kutusu geçerli sayfadaki tüm nesneleri seçer. Geçerli filtrelerle daha fazla nesne eşleşiyorsa araç çubuğunda **Tümünü seç (N)** seçeneği sunulur; bu seçenek tüm sayfalardaki eşleşen N nesnenin tamamını seçer. Bir satırın işaretini kaldırmak, sayfayı veya filtreleri değiştirmek ya da seçim modundan çıkmak bu seçimi sonlandırır.
 
-### Sil
+### Silme
 
-Bir veya daha fazla nesneyi seçin, **Sil** seçeneğini seçin ve **Uygula** butonuna tıklayın. Bir onay iletişim kutusu, işlemi onaylamanızı ister ve bu işlemin geri alınamayacağına dair uyarıda bulunur.
+Bir veya daha fazla nesne seçin, **Sil** seçeneğini belirleyin ve **Uygula**'ya tıklayın. Bir onay iletişim kutusu, işlemin geri alınamayacağı konusunda uyararak onayınızı ister.
 
-On nesneden fazla silme işlemi arka planda bir görev olarak çalışır. İlerleme, **Uygula** butonunun yanında ve [Bildirimler](../notifications/) bölümünde gösterilir ve işlem tamamlandığında liste yeniden yüklenir.
+On nesneden fazlasının silinmesi arka plan görevi olarak çalıştırılır. İlerleme durumu **Uygula** düğmesinin yanında ve [Bildirimler](../notifications/) bölümünde gösterilir; işlem tamamlandığında liste yeniden yüklenir.
 
-:::note
-Silme işlemleri, [revizyon geçmişinde](../revisions/) diğer değişiklikler gibi kaydedilir, bu nedenle yanlış bir toplu silme işlemi, ilgili işlemi geri alarak tersine çevrilebilir.
+:::tip
+Silme işlemleri, diğer tüm değişiklikler gibi [revizyon geçmişine](../revisions/) kaydedilir; bu nedenle yanlışlıkla yapılan toplu silme, ilgili işlemi geri alarak tersine çevrilebilir.
 :::
 
 ### Etiketler ve gizlilik
 
-**Etiket Ekle**, **Etiket Kaldır** ve **Gizlilik** eylemleri, tüm seçilen nesneleri bir kerede değiştirir (Gramps Web API 3.26 veya daha yenisi gerektirir):
+**Etiket ekle**, **Etiketi kaldır** ve **Gizlilik** eylemleri, seçilen tüm nesneleri aynı anda değiştirir (Gramps Web API 3.26 veya daha yeni sürüm gerektirir):
 
-- **Etiket Ekle**, mevcut bir etiketi veya iletişim kutusunda oluşturduğunuz yeni bir etiketi ekler.
-- **Etiket Kaldır**, seçilen nesnelerden mevcut olan bir etiketi kaldırır.
-- **Gizlilik**, seçilen nesneleri özel veya kamuya açık olarak işaretler. Bu yalnızca nesnelerin kendilerini değiştirir, parçalarını veya bağlantılı kayıtları değil – [Özel kayıtlar](../privacy/) bölümüne bakın.
+- **Etiket ekle**, mevcut bir etiketi veya iletişim kutusunda oluşturduğunuz yeni bir etiketi ekler.
+- **Etiketi kaldır**, etikete sahip seçili nesnelerden etiketi kaldırır.
+- **Gizlilik**, seçili nesneleri özel veya herkese açık olarak işaretler. Bu işlem yalnızca nesnelerin kendisini değiştirir; nesnelerin parçalarını veya bağlantı verdikleri kayıtları değiştirmez – [Özel kayıtlar](../privacy/) bölümüne bakın.
 
-Silme işlemlerinde olduğu gibi, on nesneden fazla düzenleme işlemi arka planda bir görev olarak çalışır. Değişiklikler, [revizyon geçmişinde](../revisions/) bir işlem olarak kaydedilir, böylece birlikte geri alınabilirler.
+Silme işleminde olduğu gibi, on nesneden fazlasının düzenlenmesi arka plan görevi olarak çalıştırılır. Değişiklikler [revizyon geçmişine](../revisions/) tek bir işlem olarak kaydedilir; böylece tümü birlikte geri alınabilir.
 
-### Birleştir
+### Birleştirme
 
-**Tam olarak iki** nesne seçin, **Birleştir** seçeneğini seçin ve **Uygula** butonuna tıklayın. Bir iletişim kutusu, hangisinin birleştirilmiş nesne için birincil verileri sağlaması gerektiğini sorar; birincil olarak tutmak istediğinizi tıklayın. Diğer nesnenin verileri buna birleştirilir ve referanslar güncellenir.
+**Tam olarak iki** nesne seçin, **Birleştir** seçeneğini belirleyin ve **Uygula**'ya tıklayın. Bir iletişim kutusu, birleştirilen nesnenin birincil verilerini hangi nesnenin sağlayacağını sorar; birincil olarak korumak istediğiniz nesneye tıklayın. Diğer nesnenin verileri bu nesneyle birleştirilir ve başvurular güncellenir.
 
-Birleştirme işlemi, insanlar, aileler, olaylar, yerler, kaynaklar ve alıntılar için mevcuttur. Depolar, notlar ve medya nesneleri için mevcut değildir.
+Birleştirme kişiler, aileler, olaylar, yerler, kaynaklar ve atıflar için kullanılabilir. Depolar, notlar ve medya nesneleri için kullanılamaz.
 
-Medya görünümünde, seçim hem galeri hem de liste düzeninde çalışır: seçim modunda, bir karoya veya satıra tıklamak onu açar veya kapatır. Medya nesneleri birleştirilemez.
+Medya görünümünde seçim hem galeri hem de liste düzeninde çalışır: seçim modunda bir kutucuğa veya satıra tıklamak seçimini değiştirir. Medya nesneleri birleştirilemez.
 
-Geçerli bir seçim olmadan bir eylem seçerseniz – örneğin yalnızca bir nesne seçilmişse birleştirme – bir iletişim kutusu, neyin gerekli olduğunu açıklar.
+Geçerli bir seçim olmadan bir eylem seçerseniz – örneğin yalnızca bir nesne seçiliyken birleştirme yaparsanız – bir iletişim kutusu neyin gerekli olduğunu açıklar.

@@ -1,31 +1,32 @@
 ---
 title: Muutoshistoria
+description: Näin voit tarkastella sukupuusi kaikkien muutosten historiaa Gramps Webissä ja kumota muutoksia.
 ---
 
-Muutoshistoriankatselu näyttää kaikki muokkaukset, jotka on tehty sukupuuhun.
+Muutoshistoria näyttää kaikki sukupuuhun tehdyt muokkaukset.
 
-Luettelonäkymä näyttää muokkaukset ryhmiteltyinä "transaktioihin". Transaktio on ryhmä yhdestä tai useammasta lisäyksestä, poistosta tai muutoksesta Gramps-objekteihin. Esimerkiksi uuden perheen lisääminen, jossa on kaksi olemassa olevaa henkilöä isänä ja äitinä, luo transaktion, jossa on yksi lisätty perhe-objekti ja kaksi muokattua henkilö-objektia (koska ne sisältävät linkin uuteen perhe-objektiin).
+Luettelonäkymässä muokkaukset on ryhmitelty ”tapahtumiksi”. Tapahtuma on yhden tai useamman Gramps-objektin lisäysten, poistojen tai muutosten ryhmä. Esimerkiksi uuden perheen lisääminen siten, että kaksi olemassa olevaa henkilöä merkitään isäksi ja äidiksi, luo tapahtuman, joka sisältää yhden lisätyn perheobjektin ja kaksi muokattua henkilöobjektia (koska ne sisältävät linkin uuteen perheobjektiin).
 
-Klikkaamalla transaktiota avataan transaktion yksityiskohtanäkymä. Se sisältää luettelon yksittäisistä lisäyksistä, poistosta ja päivityksistä Gramps-objektin mukaan.
+Kun napsautat tapahtumaa, tapahtuman tietonäkymä avautuu. Se sisältää luettelon Gramps-objektikohtaisista lisäyksistä, poistoista ja päivityksistä.
 
-Yksittäisen muutoksen valitseminen avaa näkymän Gramps-objektin raakajson-esityksestä, jossa lisäykset ja poistot on korostettu vihreällä ja punaisella, vastaavasti. Painike diffin yläpuolella vie sinut suoraan objektin omalle sivulle.
+Kun valitset yksittäisen muutoksen, näkyviin tulee Gramps-objektin raakamuotoinen JSON-esitys, jossa lisäykset ja poistot on korostettu vastaavasti vihreällä ja punaisella. Muutosvertailun yläpuolella oleva painike vie sinut suoraan objektin omalle sivulle.
 
 ## Yhden objektin muutokset
 
-Jos haluat nähdä yhden tietyn henkilön, perheen, tapahtuman tai muun objektin historian, avaa sen sivu ja vaihda **Muokkaukset**-välilehteen. Se listaa kaikki muutokset, jotka on tehty kyseiseen objektiin, uusimmasta vanhimpaan, muutoksen tyypin (lisätty, päivitetty tai poistettu), sen käyttäjän, joka sen teki, ja ajankohdan. Klikkaamalla merkintää avataan siihen liittyvä transaktio, jossa voit tarkastella diffiä tai peruuttaa sen.
+Jos haluat nähdä tietyn henkilön, perheen, tapahtuman tai muun objektin historian, avaa sen sivu ja siirry **Muutokset**-välilehdelle. Siinä luetellaan kaikki objektiin tehdyt muutokset uusimmasta alkaen sekä muutoksen tyyppi (lisätty, päivitetty tai poistettu), muutoksen tehnyt käyttäjä ja ajankohta. Kun napsautat merkintää, näkyviin tulee tapahtuma, johon se kuuluu, ja voit tarkastella muutosvertailua tai kumota muutoksen.
 
-Klikkaa **Näytä lisää** ladataksesi vanhempia merkintöjä; erittäin pitkän historian omaaville objekteille näytetään vain uusimmat muokkaukset. Jos objekteja on viimeksi muutettu ennen kuin muutoshistoria tallennettiin, välilehti näyttää vain viimeisen muutoksen ajan.
+Lataa vanhempia merkintöjä napsauttamalla **Näytä lisää**. Jos objektilla on hyvin pitkä historia, näkyviin näytetään vain viimeisimmät muutokset. Jos objektiin on tehty viimeksi muutos ennen muutoshistorian tallennuksen aloittamista, välilehdellä näkyy vain viimeisimmän muutoksen ajankohta.
 
 :::note
-Muokkaukset-välilehti on näkyvissä jäsenille ja sitä korkeammille ja vaatii Gramps Web API -version 3.22 tai uudemman.
+Muutokset-välilehti näkyy jäsenille ja sitä korkeammilla käyttöoikeustasoilla, ja se edellyttää Gramps Web API:n versiota 3.22 tai uudempaa.
 :::
 
-## Muutoksen peruuttaminen
+## Muutoksen kumoaminen
 
-Transaktion yksityiskohtasivulla **Peruuta**-painike mahdollistaa kyseisen transaktion kumoamisen. Klikkaamalla sitä tarkistetaan, voidaanko peruuttaminen suorittaa puhtaasti.
+Tapahtuman tietosivulla oleva **Kumoa**-painike mahdollistaa tapahtuman kumoamisen. Kun napsautat sitä, järjestelmä tarkistaa, voidaanko kumoaminen suorittaa ongelmitta.
 
-**Puhdas peruuttaminen** – jos mikään transaktiossa vaikuttavista objekteista ei ole muuttunut sen jälkeen, peruuttaminen voidaan suorittaa ilman riskiä. Vahvistusdialogi näytetään ja klikkaamalla **Peruuta** kumotaan transaktio.
+**Kumoaminen onnistuu ongelmitta** – jos mitään tapahtuman kohteena olevista objekteista ei ole muokattu sen jälkeen, kumoaminen voidaan suorittaa ilman riskiä. Näkyviin tulee vahvistusikkuna, ja kun napsautat **Kumoa**, tapahtuma kumotaan.
 
-**Pakotettu peruuttaminen** – jos yksi tai useampi vaikuttava objekti on muutettu myöhemmässä transaktiossa, puhdasta peruuttamista ei voida suorittaa. Dialogi varoittaa, että peruuttamisen pakottaminen voi johtaa tietojen epäjohdonmukaisuuksiin, koska myöhemmät muutokset, jotka riippuvat kyseisistä objekteista, säilytetään ennallaan, vaikka taustalla olevat objektit palautetaan. Voit sitten joko peruuttaa tai klikata **Pakota peruuttaminen** jatkaaksesi silti.
+**Pakottaminen vaaditaan** – jos yhtä tai useampaa kohteena olevaa objektia on muokattu myöhemmässä tapahtumassa, kumoaminen ei onnistu ongelmitta. Valintaikkuna varoittaa, että kumoamisen pakottaminen voi aiheuttaa tietojen epäjohdonmukaisuuksia, koska kyseisistä objekteista riippuvat myöhemmät muutokset säilytetään sellaisinaan, vaikka niiden perustana olevat objektit palautetaan aiempaan tilaan. Voit tällöin joko peruuttaa toiminnon tai jatkaa napsauttamalla **Pakota kumoaminen**.
 
-Molemmissa tapauksissa peruuttaminen suoritetaan taustatehtävänä ja edistymisen osoitin näytetään.
+Molemmissa tapauksissa kumoaminen suoritetaan taustatehtävänä, ja näkyviin tulee edistymisen ilmaisin.

@@ -1,60 +1,61 @@
 ---
-title: Copia de seguridad y restauración
+title: Crear y restaurar copias de seguridad
+description: Cómo los propietarios de árboles crean, descargan y restauran copias de seguridad de un árbol genealógico, incluidos sus ajustes y usuarios, en Gramps Web.
 ---
 
-Los propietarios del árbol pueden crear, descargar y restaurar copias de seguridad del árbol en la sección de **Copias de seguridad** de la [Configuración de administración](../settings/).
+Los propietarios de árboles pueden crear, descargar y restaurar copias de seguridad del árbol en la sección **Copias de seguridad** de los [ajustes de administración](../settings/).
 
-Una copia de seguridad contiene los datos del árbol genealógico, incluidos los registros privados, la configuración del árbol y los usuarios del árbol. Los archivos multimedia no están incluidos; consulte [Hacer copia de seguridad de sus archivos multimedia](../export/#back-up-your-media-files).
+Una copia de seguridad contiene los datos del árbol genealógico, incluidos los registros privados, los ajustes del árbol y los usuarios del árbol. Los archivos multimedia no están incluidos; consulta [Crear una copia de seguridad de tus archivos multimedia](../export/#back-up-your-media-files).
 
 ## Copias de seguridad almacenadas
 
-Si el administrador del servidor ha configurado un directorio de copias de seguridad (`BACKUP_DIR`, consulte [Configuración del servidor](../../install_setup/configuration/)), las copias de seguridad se pueden almacenar en el servidor. De lo contrario, la sección muestra un aviso de que el almacenamiento de copias de seguridad no está configurado, y solo se puede restaurar desde un archivo subido.
+Si el administrador del servidor ha establecido un directorio de copias de seguridad (`BACKUP_DIR`, consulta [Configuración del servidor](../../install_setup/configuration/)), las copias de seguridad se pueden almacenar en el servidor. De lo contrario, la sección muestra un aviso indicando que el almacenamiento de copias de seguridad no está configurado y solo está disponible la restauración desde un archivo cargado.
 
-Haga clic en **Hacer copia de seguridad...** para crear una copia de seguridad. Se crea como una tarea en segundo plano y luego aparece en la lista de copias de seguridad almacenadas, con su fecha, el número de personas y su tamaño. El servidor mantiene solo las copias de seguridad más recientes (cinco por defecto) y elimina automáticamente las más antiguas. También hay un límite en el número de copias de seguridad que se pueden crear por día.
+Haz clic en **Crear copia de seguridad...** para crear una copia de seguridad. Se crea como una tarea en segundo plano y luego aparece en la lista de copias de seguridad almacenadas, con su fecha, el número de personas y su tamaño. El servidor conserva únicamente las copias de seguridad más recientes (cinco de forma predeterminada) y elimina automáticamente las más antiguas. El número de copias de seguridad que se pueden crear al día también está limitado.
 
-Para cada copia de seguridad almacenada, puede:
+Para cada copia de seguridad almacenada, puedes:
 
-- **Descargar**la como un archivo `.tar`, por ejemplo, para mantener una copia en otro lugar.
+- **Descargarla** como archivo `.tar`, por ejemplo, para conservar una copia en otro lugar.
 - **Restaurarla**, como se describe a continuación.
 - **Eliminarla**, después de confirmar.
 
-Una copia de seguridad hecha con una versión más nueva de Gramps Web que la que se ejecuta en el servidor está marcada con un ícono de advertencia y no se puede restaurar.
+Una copia de seguridad creada con una versión de Gramps Web más reciente que la que se está ejecutando en el servidor aparece marcada con un icono de advertencia y no se puede restaurar.
 
-## Restaurar desde la copia de seguridad
+## Restaurar desde una copia de seguridad
 
-Restaura el árbol desde una copia de seguridad almacenada o desde un archivo subido. Para restaurar una copia de seguridad almacenada, haga clic en el botón de restauración junto a ella. Para restaurar desde un archivo, seleccione una copia de seguridad de Gramps Web (`.tar`) o un archivo XML de Gramps (`.gramps`) y haga clic en **Restaurar**.
+Restaura el árbol desde una copia de seguridad almacenada o desde un archivo cargado. Para restaurar una copia de seguridad almacenada, haz clic en el botón de restauración que aparece junto a ella. Para restaurar desde un archivo, selecciona una copia de seguridad de Gramps Web (`.tar`) o un archivo XML de Gramps (`.gramps`) y haz clic en **Restaurar**.
 
 :::danger
-Restaurar los datos es un reemplazo destructivo, no una fusión. Cualquier objeto existente que no esté presente en la copia de seguridad se eliminará.
+La restauración de los datos es un reemplazo destructivo, no una combinación. Se elimina cualquier objeto existente que no esté presente en la copia de seguridad.
 :::
 
-Para una copia de seguridad de Gramps Web, se muestra un diálogo que indica cuándo se hizo la copia de seguridad, para qué árbol y con qué versión, y le permite elegir qué partes restaurar:
+En el caso de una copia de seguridad de Gramps Web, un cuadro de diálogo muestra cuándo se creó la copia de seguridad, para qué árbol y con qué versión, y te permite elegir qué partes restaurar:
 
 - **Datos** – los objetos del árbol genealógico
-- **Configuración del árbol** – la configuración de la página de administración, como colores del tema, título de la aplicación y nota de la página de inicio
+- **Ajustes del árbol** – los ajustes de la página de administración, como los colores del tema, el título de la aplicación y la nota de la página de inicio
 - **Usuarios** – los usuarios del árbol
 
-Haga clic en **Vista previa** para ver qué cambiaría la restauración. Un archivo XML de Gramps solo contiene datos, por lo que para tal archivo la vista previa comienza de inmediato. Se le pedirá que se vuelva a autenticar si su sesión no es lo suficientemente reciente. La vista previa se ejecuta como una tarea en segundo plano y, una vez completada, abre un diálogo que resume los cambios por tipo de objeto (personas, familias, eventos, lugares, citas, fuentes, repositorios, objetos multimedia, notas, etiquetas), y para la configuración del árbol y los usuarios si se seleccionaron:
+Haz clic en **Vista previa** para ver qué cambiaría la restauración. Un archivo XML de Gramps solo contiene datos, por lo que, para ese tipo de archivo, la vista previa comienza de inmediato. Se te pedirá que vuelvas a autenticarte si tu sesión no es lo suficientemente reciente. La vista previa se ejecuta como una tarea en segundo plano y, una vez completada, abre un cuadro de diálogo que resume los cambios por tipo de objeto (personas, familias, eventos, lugares, citas, fuentes, repositorios, objetos multimedia, notas y etiquetas), así como los cambios en los ajustes del árbol y los usuarios si se han seleccionado:
 
-- **Agregar** – objetos presentes en la copia de seguridad pero que faltan en el árbol actual
-- **Actualizar** – objetos presentes en ambos que difieren
-- **Eliminar** – objetos en el árbol actual que están ausentes en la copia de seguridad
+- **Añadir** – objetos presentes en la copia de seguridad pero ausentes del árbol actual
+- **Actualizar** – objetos presentes en ambos que son diferentes
+- **Eliminar** – objetos del árbol actual que están ausentes de la copia de seguridad
 - **Sin cambios** – objetos idénticos en ambos
 
-Si se eliminaran objetos, el diálogo advierte cuántos. Revise el resumen y luego haga clic en **Restaurar** para aplicar los cambios, o **Cancelar** para abortar.
+Si se fuera a eliminar algún objeto, el cuadro de diálogo indica cuántos. Revisa el resumen y haz clic en **Restaurar** para aplicar los cambios, o en **Cancelar** para abortar.
 
-Después de la restauración, se enumeran los usuarios que se añadieron desde la copia de seguridad. Obtienen una contraseña aleatoria, por lo que deben restablecer su contraseña antes de poder iniciar sesión. Los usuarios que ya existen en el servidor nunca se modifican. Los objetos multimedia cuyos archivos faltan en el servidor también se enumeran; cárguelos a través de [Importar archivos multimedia](../import-media/).
+Después de la restauración, se muestra una lista de los usuarios que se añadieron desde la copia de seguridad. Reciben una contraseña aleatoria, por lo que deben restablecerla antes de poder iniciar sesión. Los usuarios que ya existen en el servidor nunca se modifican. También se muestran los objetos multimedia cuyos archivos faltan en el servidor; súbelos mediante [Importar archivos multimedia](../import-media/).
 
 :::note
-Restaurar datos solo restaura datos de objetos y referencias multimedia. Los archivos multimedia binarios en sí y los metadatos del árbol (persona predeterminada, marcadores, grupos de nombres) no se ven afectados.
+La restauración de datos solo restaura los datos de los objetos y las referencias multimedia. Los propios archivos multimedia binarios y los metadatos del árbol (persona predeterminada, marcadores y grupos de nombres) no se ven afectados.
 :::
 
 :::tip
-Use esto para retroceder un árbol a una copia de seguridad conocida y buena, por ejemplo, después de una mala importación o una edición masiva no deseada.
+Usa esta función para revertir un árbol a una copia de seguridad conocida y válida, por ejemplo, después de una importación incorrecta o una edición masiva no deseada.
 :::
 
-## Gramps XML como copia de seguridad
+## XML de Gramps como copia de seguridad
 
-Si no está disponible el almacenamiento de copias de seguridad, o si solo desea mantener una copia de los datos del árbol genealógico, [exporte](../export/) el árbol como XML de Gramps. Tal archivo se puede restaurar a través de [Restaurar desde la copia de seguridad](#restore-from-backup) también.
+Si el almacenamiento de copias de seguridad no está disponible o solo quieres conservar una copia de los datos del árbol genealógico, [exporta](../export/) el árbol como XML de Gramps. Este archivo también se puede restaurar mediante [Restaurar desde una copia de seguridad](#restore-from-backup).
 
-Tenga en cuenta que si su usuario de Gramps Web no tiene permiso para ver registros privados, la exportación no será una copia de seguridad completa, ya que no contendrá ningún registro privado.
+Ten en cuenta que, si tu usuario de Gramps Web no tiene permiso para ver registros privados, la exportación no será una copia de seguridad completa, ya que no contendrá ningún registro privado.

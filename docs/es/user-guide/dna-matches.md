@@ -1,83 +1,84 @@
 ---
-title: Trabajando con coincidencias de ADN
+title: Trabajar con coincidencias de ADN
+description: Cómo introducir, ver y editar datos de coincidencias de ADN autosómico en Gramps Web, y cómo comprobar las estimaciones de parentesco con respecto a tu árbol.
 ---
 
-Las coincidencias de ADN son segmentos de ADN que coinciden entre dos individuos, identificados por la presencia de marcadores, los llamados SNPs (el acrónimo de polimorfismos de un solo nucleótido, pronunciado “snips”).
+Las coincidencias de ADN son segmentos de ADN que coinciden entre dos personas, identificados por la presencia de marcadores, los llamados SNP (el acrónimo de polimorfismos de nucleótido único, pronunciado &ldquo;snips&rdquo;).
 
-Para obtener estos datos, necesitas acceso a una prueba de ADN que esté subida a una base de datos de coincidencias que permita ver los datos de coincidencias de segmentos de ADN (por ejemplo, MyHeritage, Gedmatch, FamilytreeDNA). Gramps Web no realiza la coincidencia en sí, ya que solo tiene acceso a los datos que subes.
+Para obtener estos datos, necesitas tener acceso a una prueba de ADN cargada en una base de datos de coincidencias que permita ver los datos de coincidencias de segmentos de ADN (por ejemplo, MyHeritage, Gedmatch o FamilytreeDNA). Gramps Web no realiza las coincidencias por sí mismo, ya que solo tiene acceso a los datos que cargas.
 
-## Ingresando datos de coincidencias de ADN
+## Introducir datos de coincidencias de ADN
 
-Para ingresar datos de coincidencias de ADN, necesitas [permisos de edición](../../install_setup/users/) ya que los datos se almacenan como una nota en la base de datos de Gramps. La vista de ADN, accesible desde el menú principal, proporciona una forma conveniente de ingresar estos datos en el formato correcto.
+Para introducir datos de coincidencias de ADN, necesitas [permisos de edición](../../install_setup/users/) porque los datos se almacenan como una nota en la base de datos de Gramps. La vista de ADN, accesible desde el menú principal, ofrece una forma cómoda de introducir estos datos en el formato correcto.
 
-Para ingresar una nueva coincidencia, haz clic en el botón + en la esquina inferior derecha. En el diálogo que se abre, selecciona a los dos individuos. Ten en cuenta que la “Primera persona” y la “Segunda persona” se tratan de manera diferente: la coincidencia se almacena como una asociación de la primera a la segunda persona. Solo la primera persona será seleccionable para la vista de coincidencias de ADN y el navegador de cromosomas. Típicamente, la primera persona es aquella cuya prueba de ADN tienes acceso y la segunda persona es un pariente más distante.
+Para introducir una coincidencia nueva, haz clic en el botón + situado en la esquina inferior derecha. En el diálogo que se abre, selecciona las dos personas. Ten en cuenta que la «Primera persona» y la «Segunda persona» se tratan de forma diferente: la coincidencia se almacena como una asociación de la primera persona con la segunda. Solo la primera persona se podrá seleccionar en la vista de coincidencias de ADN y en el navegador de cromosomas. Normalmente, la primera persona es aquella cuya prueba de ADN tienes disponible y la segunda persona es un familiar más lejano.
 
-Si la segunda persona no está en la base de datos, necesitas crearla primero utilizando el botón “Crear persona” en la esquina superior derecha de la interfaz de usuario. Una vez que hayas creado a la persona, puedes volver a la vista de coincidencias de ADN y seleccionar a la persona recién creada.
+Si la segunda persona no está en la base de datos, primero debes crearla mediante el botón «Crear persona» situado en la esquina superior derecha de la interfaz de usuario. Una vez creada la persona, puedes volver a la vista de coincidencias de ADN y seleccionar la persona que acabas de crear.
 
-A continuación, pega los datos en bruto en el campo de texto. Los datos deben ser una tabla de coincidencias separada por comas o tabulaciones, que típicamente contenga el número de cromosoma, la posición de inicio y fin de la coincidencia, el número de SNPs en la coincidencia y la longitud de la coincidencia en unidades de centimorganes (cM). También puedes arrastrar y soltar un archivo con los datos de coincidencias en el campo de texto.
+A continuación, pega los datos sin procesar en el campo de texto. Los datos deben ser una tabla de coincidencias separada por comas o tabulaciones, que normalmente contenga el número del cromosoma, las posiciones inicial y final de la coincidencia, el número de SNP de la coincidencia y la longitud de la coincidencia en centimorgan (cM). También puedes arrastrar y soltar un archivo con los datos de coincidencias en el campo de texto.
 
-Un ejemplo mínimo de tal tabla es:
+Un ejemplo mínimo de una tabla de este tipo es:
 
 ```csv
-Cromosoma,Ubicación de inicio,Ubicación de fin,Centimorganes,SNPs
+Chromosome,Start Location,End Location,Centimorgans,SNPs
 6,6358001,18115715,19.6,7424
 7,150135758,154205894,10.9,2816
 ```
 
-Si el formato es válido, se muestra una vista previa debajo del campo de texto como una tabla.
+Si el formato es válido, debajo del campo de texto se muestra una vista previa en forma de tabla. 
 
-Finalmente, haz clic en el botón “Guardar” para almacenar la coincidencia en la base de datos.
+Por último, haz clic en el botón «Guardar» para almacenar la coincidencia en la base de datos.
 
-## Visualizando datos de coincidencias de ADN
+## Ver datos de coincidencias de ADN
 
-La vista de coincidencias de ADN tiene un menú desplegable que permite seleccionar a cada persona en la base de datos que tiene una coincidencia de ADN asociada. Una vez que se selecciona a una persona, sus coincidencias se enumeran en una tabla: el nombre de la coincidencia, su relación con la persona seleccionada, la longitud total de ADN compartido en centimorganes (cM), el número de segmentos compartidos y la longitud del más grande de estos segmentos.
+La vista de coincidencias de ADN tiene un menú desplegable que permite seleccionar a cada persona de la base de datos que tenga una coincidencia de ADN asociada. Una vez seleccionada una persona, sus coincidencias aparecen en una tabla: el nombre de la coincidencia, su parentesco con la persona seleccionada, la longitud total del ADN compartido en centimorgan (cM), el número de segmentos compartidos y la longitud del mayor de estos segmentos.
 
-Para las coincidencias que ya están colocadas en el árbol, la columna de relación muestra la relación registrada en el árbol (determinada automáticamente a partir de la base de datos de Gramps). Para las coincidencias que no están relacionadas con la persona seleccionada en el árbol, muestra la relación estimada a partir del ADN compartido, marcada con "≈".
+Para las coincidencias que ya están ubicadas en el árbol, la columna de parentesco muestra el parentesco registrado en el árbol (determinado automáticamente a partir de la base de datos de Gramps). Para las coincidencias que no tienen parentesco con la persona seleccionada en el árbol, muestra el parentesco estimado a partir del ADN compartido, marcado con «≈».
 
-Hacer clic en una coincidencia abre su página, con un resumen del ADN compartido, la [estimación de relación](#relationship-estimate), un gráfico de la relación en el árbol y la lista de segmentos. Cada segmento muestra si está en el lado paterno o materno. El lado puede ser ingresado manualmente (proporcionando una `P` para paterno o `M` para materno en una columna llamada `Lado` en los datos en bruto) o determinado automáticamente a partir del ancestro común más reciente. El botón de descarga junto a los segmentos los guarda como un archivo CSV en el formato que acepta el diálogo de coincidencias.
+Al hacer clic en una coincidencia, se abre su página, que contiene un resumen del ADN compartido, la [estimación del parentesco](#relationship-estimate), un gráfico del parentesco en el árbol y la lista de segmentos. Cada segmento muestra si corresponde al lado paterno o materno. El lado se puede introducir manualmente (proporcionando una `P` para el lado paterno o una `M` para el lado materno en una columna llamada `Side` en los datos sin procesar) o determinar automáticamente a partir del antepasado común más reciente. El botón de descarga situado junto a los segmentos los guarda como un archivo CSV en el formato que acepta el diálogo de coincidencias.
 
-## Estimación de relación
+## Estimación del parentesco
 
-El ADN compartido no es prueba de una relación específica: la cantidad de ADN que comparten dos parientes varía mucho, y diferentes relaciones se superponen. Por lo tanto, Gramps Web muestra un rango de relaciones posibles con sus probabilidades, calculadas a partir del número y las longitudes de los segmentos compartidos (requiere Gramps Web API 3.26 o más reciente).
+El ADN compartido no demuestra un parentesco específico: la cantidad de ADN que comparten dos familiares varía mucho y los distintos parentescos se solapan. Por ello, Gramps Web muestra un intervalo de posibles parentescos con sus probabilidades, calculadas a partir del número y la longitud de los segmentos compartidos (requiere Gramps Web API 3.26 o posterior).
 
-Las relaciones se agrupan por su *grado*:
+Los parentescos se agrupan por su *grado*:
 
-- **Padre o hijo** y **Hermano completo** se muestran por separado.
-- **Pariente de grado 2** incluye medios hermanos, abuelos y nietos, y tías, tíos, sobrinas y sobrinos.
-- **Pariente de grado 3** incluye primos hermanos, bisabuelos, tías y tíos abuelos, y medios tíos y tías.
-- Cada grado adicional está aproximadamente a una generación más de distancia, por ejemplo, primos hermanos una vez removidos son grado 4 y primos segundos son grado 5. El grado 9 y más allá se agrupan como "9+".
+- **Padre o hijo** y **hermano de padre y madre** se muestran por separado.
+- **Familiar de grado 2** incluye hermanos por parte de padre o madre, abuelos y nietos, así como tíos, tías, sobrinos y sobrinas.
+- **Familiar de grado 3** incluye primos hermanos, bisabuelos, bisabuelas, tíos abuelos, tías abuelas y tíos y tías por parte de padre o madre.
+- Cada grado adicional equivale aproximadamente a una generación más de distancia; por ejemplo, los primos hermanos una vez separados son de grado 4 y los primos segundos son de grado 5. El grado 9 y los posteriores se agrupan como «9+».
 
-Las relaciones con el mismo grado comparten aproximadamente la misma cantidad de ADN en promedio, por lo que el ADN por sí solo no puede diferenciarlas. Usa las edades de las personas para decidir entre ellas: un pariente de grado 2 de 30 años de edad de un individuo de 60 años es más probable que sea un sobrino que un abuelo.
+Los parentescos del mismo grado comparten aproximadamente la misma cantidad de ADN de media, por lo que el ADN por sí solo no permite distinguirlos. Usa las edades de las personas para decidir entre ellos: un familiar de grado 2 de 30 años respecto a una persona de 60 años probablemente sea más una sobrina que una abuela.
 
-La estimación es más confiable para parientes cercanos. Para relaciones distantes, las coincidencias comparten solo unos pocos segmentos, y las probabilidades se distribuyen en varios grados.
+La estimación es más fiable para familiares cercanos. En los parentescos lejanos, las coincidencias comparten pocos segmentos y las probabilidades se distribuyen entre varios grados.
 
-### Verificando el árbol contra el ADN
+### Comprobar el árbol con respecto al ADN
 
-Si la coincidencia está colocada en el árbol, Gramps Web verifica si el ADN compartido se ajusta a la relación registrada allí. Si el ADN es muy poco probable para esa relación, se muestra un ícono de advertencia en la tabla de coincidencias y una advertencia en la página de coincidencia. El número entre paréntesis, por ejemplo, "1 : 500", compara cuán probable es el ADN para la relación registrada con cuán probable es para la relación más probable.
+Si la coincidencia está ubicada en el árbol, Gramps Web comprueba si el ADN compartido encaja con el parentesco registrado allí. Si el ADN es muy improbable para ese parentesco, se muestra un icono de advertencia en la tabla de coincidencias y una advertencia en la página de la coincidencia. El número entre paréntesis, por ejemplo, «1 : 500», compara la probabilidad del ADN para el parentesco registrado con la probabilidad para el parentesco más probable.
 
-Una advertencia es una razón para mirar más de cerca, no prueba de un error. Las causas comunes son:
+Una advertencia es un motivo para examinar la información con más detenimiento, no una prueba de que exista un error. Entre las causas habituales se encuentran:
 
-- un error en el árbol, como un padre equivocado,
-- una paternidad mal atribuida, por ejemplo, una adopción desconocida o un padre biológico diferente,
-- datos de coincidencias incompletos, por ejemplo, si solo se copiaron segmentos por encima de un umbral alto del servicio de pruebas,
-- relaciones a través de más de una línea, por ejemplo, personas relacionadas a través de su madre y padre ("colapso de pedigrí"), que comparten más ADN de lo esperado.
+- un error en el árbol, como un progenitor incorrecto;
+- una atribución errónea de la filiación, por ejemplo, una adopción desconocida o un padre biológico diferente;
+- datos de coincidencias incompletos, por ejemplo, si solo se copiaron del servicio de pruebas los segmentos que superaban un umbral alto;
+- parentescos a través de más de una línea, por ejemplo, personas emparentadas tanto por su madre como por su padre («colapso del pedigrí»), que comparten más ADN del esperado.
 
-Las relaciones que no son por nacimiento, como a través de una adopción, no se verifican.
+Los parentescos que no son de nacimiento, como los derivados de una adopción, no se comprueban.
 
-## Editando una coincidencia
+## Editar una coincidencia
 
-Para editar una coincidencia, abre su página y haz clic en el botón de editar, o presiona `e`. Ten en cuenta que puedes cambiar los datos en bruto, pero no los individuos asociados con la coincidencia; necesitas eliminar la coincidencia y crear una nueva si deseas cambiar a los individuos.
+Para editar una coincidencia, abre su página y haz clic en el botón de edición o pulsa `e`. Ten en cuenta que puedes cambiar los datos sin procesar, pero no las personas asociadas con la coincidencia; si quieres cambiar las personas, debes eliminar la coincidencia y crear una nueva.
 
 ## Coincidencias privadas
 
-Los diálogos para agregar y editar una coincidencia tienen un interruptor de **Privado**. Una coincidencia privada, incluidos sus segmentos, está oculta para los usuarios que no pueden ver registros privados. Las coincidencias privadas están marcadas con un candado para todos los demás. Consulta [Registros privados](../privacy/) para más información sobre la privacidad.
+Los diálogos para añadir y editar una coincidencia tienen un interruptor **Privada**. Una coincidencia privada, incluidos sus segmentos, queda oculta para los usuarios que no pueden ver registros privados. Las coincidencias privadas aparecen marcadas con un candado para todos los demás usuarios. Consulta [Registros privados](../privacy/) para obtener más información sobre la privacidad.
 
-## Trabajando con datos de coincidencias en Gramps Desktop
+## Trabajar con datos de coincidencias en Gramps Desktop
 
 Los datos de coincidencias de ADN se almacenan como una nota en la base de datos de Gramps. El formato es compatible con el 
-[Complemento de Mapa de Segmentos de ADN](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
-disponible para Gramps Desktop. Su página de wiki contiene más detalles sobre cómo obtener los datos, cómo interpretarlos y cómo ingresar los datos en Gramps.
+[complemento DNA Segment Map Addon](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
+disponible para Gramps Desktop. Su página wiki contiene más información sobre cómo obtener los datos, cómo interpretarlos y cómo introducirlos en Gramps.
 
 :::note
-La API de Gramps Web v2.8.0 introdujo algunos cambios para aceptar una gama más amplia de datos de coincidencias de ADN en bruto, que aún no están disponibles en el Complemento de Gramps Desktop. El Complemento de Gramps Desktop se actualizará en el futuro para admitir los mismos formatos también.
+Gramps Web API v2.8.0 introdujo algunos cambios para aceptar un intervalo más amplio de datos de coincidencias de ADN sin procesar, que todavía no está disponible en el complemento de Gramps Desktop. El complemento de Gramps Desktop se actualizará en el futuro para admitir también los mismos formatos.
 :::
