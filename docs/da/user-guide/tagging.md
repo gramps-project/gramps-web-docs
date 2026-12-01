@@ -1,3 +1,7 @@
+---
+title: Tag personer i billeder
+---
+
 Gramps Web giver mulighed for at tagge personer i fotografier, ligesom Gramps Desktop, ved at linke personen og medieobjektet. Dette forenkles af automatiseret ansigtsgenkendelse.
 
 Et område af et billede kan linkes ikke kun til en person, men også til en familie, begivenhed, sted, kilde eller citation – for eksempel en bygning i et foto eller en citation på en scannet side. Et objekt kan have flere områder i det samme billede, for eksempel på en albumsiden med mere end ét foto af den samme person.

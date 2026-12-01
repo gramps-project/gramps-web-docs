@@ -1,9 +1,12 @@
-# TrueNAS Opsætning
+---
+title: TrueNAS Opsætning
+---
 
 Denne guide forklarer, hvordan man opsætter Gramps Web på TrueNAS Community Edition 25.04.
 
-!!! warning
-    Denne guide er beregnet til TrueNAS Community Edition 25.04 eller senere, som introducerede et nyt Docker Compose-baseret appsystem. Den gælder ikke for tidligere versioner af TrueNAS.
+:::caution
+Denne guide er beregnet til TrueNAS Community Edition 25.04 eller senere, som introducerede et nyt Docker Compose-baseret appsystem. Den gælder ikke for tidligere versioner af TrueNAS.
+:::
 
 ## Forudsætninger
 
@@ -40,9 +43,9 @@ Dette vil tage dig til appens konfigurationsside.
 
 - **Tidszone:** Indstil til din lokale tidszone (f.eks. `Europe/Berlin`)
 - **Redis adgangskode:** Indstil en adgangskode til Redis. Denne vil kun blive brugt internt af appen.
-- **Deaktiver telemetri:** venligst lad denne boks være ukontrolleret – se [her for detaljer](telemetry.md).
-- **Hemmelig nøgle:** det er afgørende, at du indstiller dette til en stærk, unik værdi. Se [serverkonfiguration](configuration.md#existing-configuration-settings) for instruktioner om, hvordan man genererer en tilfældig nøgle.
-- **Yderligere miljøvariabler:** Du skal indstille alle yderligere [konfigurationsmuligheder](configuration.md) som miljøvariabler præfiksede med `GRAMPSWEB_`. Tjek venligst [konfigurationsdokumentationen](configuration.md) i detaljer – for eksempel det faktum, at boolske værdier skal indstilles som `true` eller `false` (alt sammen med små bogstaver) i tilfælde af miljøvariabler, en almindelig faldgrube.
+- **Deaktiver telemetri:** venligst lad denne boks være ukontrolleret – se [her for detaljer](../telemetry/).
+- **Hemmelig nøgle:** det er afgørende, at du indstiller dette til en stærk, unik værdi. Se [serverkonfiguration](../configuration/#existing-configuration-settings) for instruktioner om, hvordan man genererer en tilfældig nøgle.
+- **Yderligere miljøvariabler:** Du skal indstille alle yderligere [konfigurationsmuligheder](../configuration/) som miljøvariabler præfiksede med `GRAMPSWEB_`. Tjek venligst [konfigurationsdokumentationen](../configuration/) i detaljer – for eksempel det faktum, at boolske værdier skal indstilles som `true` eller `false` (alt sammen med små bogstaver) i tilfælde af miljøvariabler, en almindelig faldgrube.
 
 Venligst **mindst** indstil `GRAMPSWEB_BASE_URL` til den URL, din Gramps Web-instans vil være tilgængelig på – dette er nødvendigt for korrekt drift.
 

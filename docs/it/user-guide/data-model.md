@@ -1,4 +1,6 @@
-# Come Gramps organizza i dati
+---
+title: Come Gramps organizza i dati
+---
 
 Gramps Web memorizza un albero genealogico non come un grafico, ma come oggetti separati – persone, famiglie, eventi, luoghi, fonti, e così via – che sono collegati tra loro. Una volta che sai come questi oggetti si incastrano, inserire dati diventa prevedibile: qualsiasi cosa tu voglia collegare deve esistere prima.
 
@@ -18,7 +20,7 @@ Gramps Web utilizza lo stesso modello di dati di Gramps Desktop, quindi tutto ci
 | Nota | Testo libero | Una trascrizione, osservazioni di ricerca |
 | Oggetto multimediale | Un file | Una foto, un certificato scansionato |
 
-Ogni tipo di oggetto ha la propria lista in Gramps Web, vedere [Liste](lists.md).
+Ogni tipo di oggetto ha la propria lista in Gramps Web, vedere [Liste](../lists/).
 
 ## Persone e famiglie
 
@@ -30,7 +32,7 @@ I genitori e i figli non sono collegati direttamente tra loro, ma attraverso una
 
 Una persona può essere un figlio in una famiglia e un partner in diverse. Ogni figlio ha una relazione con ciascuno dei genitori, come nascita, adozione o figliastro, e ogni famiglia ha un tipo di relazione, come sposato o unione civile.
 
-Ecco perché "aggiungere genitori" a una persona significa aggiungere la persona come figlio a una famiglia – cosa che il [grafico ad albero](tree-edit.md) fa per te in un solo passaggio.
+Ecco perché "aggiungere genitori" a una persona significa aggiungere la persona come figlio a una famiglia – cosa che il [grafico ad albero](../tree-edit/) fa per te in un solo passaggio.
 
 ## Eventi
 
@@ -49,30 +51,31 @@ Luoghi, fonti, citazioni, repository, note e oggetti multimediali esistono di pe
 - **I luoghi sono annidati.** Un luogo può essere racchiuso da uno più grande – un villaggio da una contea, la contea da un paese – quindi non devi ripetere l'intera gerarchia per ogni villaggio.
 - **Fonti e citazioni sono separate.** Una fonte è il registro parrocchiale nel suo insieme; una citazione è l'entry specifica che supporta un fatto, con la sua pagina, data e la tua fiducia in essa. Molte citazioni possono puntare alla stessa fonte.
 
-Se hai accidentalmente creato lo stesso luogo o fonte due volte, puoi [unire i duplicati](lists.md#merge).
+Se hai accidentalmente creato lo stesso luogo o fonte due volte, puoi [unire i duplicati](../lists/#merge).
 
 ## Modifica della pagina di un oggetto
 
 Nella pagina di una fonte, repository o oggetto multimediale, fai clic sul titolo in modalità modifica per cambiarlo (per un oggetto multimediale, la sua descrizione). Premi Invio, fai clic su ✓, o fai clic altrove per salvare; premi Esc o fai clic su ✕ per annullare.
 
-La maggior parte delle liste nella pagina di un oggetto mantiene l'ordine che dai, ad esempio gli eventi, nomi, attributi, indirizzi, citazioni, o i figli di una famiglia. In modalità modifica, seleziona una riga e spostala con i pulsanti su e giù, o trascinala nella sua nuova posizione: con il mouse, premi la riga e spostala; su un touchscreen, premi e tieni premuta la riga finché non viene sollevata. Premi Esc mentre trascini per annullare. I media nella galleria possono essere riordinati allo stesso modo, vedere [Foto profilo](media.md#profile-pictures).
+La maggior parte delle liste nella pagina di un oggetto mantiene l'ordine che dai, ad esempio gli eventi, nomi, attributi, indirizzi, citazioni, o i figli di una famiglia. In modalità modifica, seleziona una riga e spostala con i pulsanti su e giù, o trascinala nella sua nuova posizione: con il mouse, premi la riga e spostala; su un touchscreen, premi e tieni premuta la riga finché non viene sollevata. Premi Esc mentre trascini per annullare. I media nella galleria possono essere riordinati allo stesso modo, vedere [Foto profilo](../media/#profile-pictures).
 
 ## La Persona Principale
 
-La Persona Principale è la persona da cui partono i grafici dell'albero genealogico e il punto di partenza predefinito per i rapporti. Vedi [Primo accesso](first-login.md) per come impostarlo.
+La Persona Principale è la persona da cui partono i grafici dell'albero genealogico e il punto di partenza predefinito per i rapporti. Vedi [Primo accesso](../first-login/) per come impostarlo.
 
-!!! nota "Diverso da Gramps Desktop"
-    In Gramps Desktop, la Persona Principale è memorizzata nel database dell'albero genealogico, quindi è la stessa per chiunque apra quel database. Gramps Web non lo utilizza. Invece, la Persona Principale è memorizzata nel tuo browser, separatamente per ogni albero: non è condivisa con altri utenti e non ti segue su un browser o dispositivo diverso. Dopo aver importato un albero da Gramps Desktop, o quando utilizzi Gramps Web su un altro dispositivo, devi impostarlo di nuovo.
+:::note[Diverso da Gramps Desktop]
+In Gramps Desktop, la Persona Principale è memorizzata nel database dell'albero genealogico, quindi è la stessa per chiunque apra quel database. Gramps Web non lo utilizza. Invece, la Persona Principale è memorizzata nel tuo browser, separatamente per ogni albero: non è condivisa con altri utenti e non ti segue su un browser o dispositivo diverso. Dopo aver importato un albero da Gramps Desktop, o quando utilizzi Gramps Web su un altro dispositivo, devi impostarlo di nuovo.
+:::
 
 ## Un ordine consigliato
 
 Quando inserisci una nuova famiglia a mano, questo ordine evita di saltare avanti e indietro tra i moduli:
 
 1. **Luoghi e fonti.** Crea i luoghi di cui hai bisogno e, se registri fonti, la fonte da cui stai lavorando.
-2. **Persone.** Aggiungi le persone con le loro date e luoghi di nascita e morte. Questo è più veloce in modalità modifica del grafico dell'albero genealogico, che crea le famiglie per te – vedere [Inizia un nuovo albero](start-tree.md) e [Modifica l'albero genealogico](tree-edit.md).
+2. **Persone.** Aggiungi le persone con le loro date e luoghi di nascita e morte. Questo è più veloce in modalità modifica del grafico dell'albero genealogico, che crea le famiglie per te – vedere [Inizia un nuovo albero](../start-tree/) e [Modifica l'albero genealogico](../tree-edit/).
 3. **Ulteriori eventi.** Apri una famiglia (ad esempio dalla scheda Relazioni di una persona) per aggiungere il matrimonio, e la pagina di una persona per aggiungere altri eventi.
 4. **Citazioni.** Nella scheda Citazioni della fonte della persona, evento o altro oggetto che una fonte supporta, aggiungi una nuova citazione, seleziona la fonte e inserisci la pagina.
-5. **Note e media.** Allegare trascrizioni, foto e scansioni – vedere [Aggiungi file multimediali](media.md).
+5. **Note e media.** Allegare trascrizioni, foto e scansioni – vedere [Aggiungi file multimediali](../media/).
 
 ## Inserimento delle date
 
@@ -91,9 +94,10 @@ Per un Intervallo, uno dei due date ("Da" e "A") può essere lasciato vuoto, qui
 
 I campi **Qualità** e **Calendario** sono sotto **Ulteriori opzioni**, che si apre automaticamente quando una data utilizza uno dei due. La qualità registra come sei arrivato a una data: "Stimato" per una stima informata, "Calcolato" per una data derivata da altre informazioni, come un anno di nascita calcolato da un'età alla morte.
 
-!!! warning "Circa e date stimate coprono 50 anni in entrambe le direzioni"
-    Quando Gramps confronta le date, tratta una data del tipo "circa" – e qualsiasi data con la qualità "Stimato" – come un intervallo che va da 50 anni prima a 50 anni dopo la data fornita. Ad esempio, filtrando la lista delle Persone per persone nate tra il 1840 e il 1860 trova anche una persona nata "circa 1880", perché quella data è considerata coprire il periodo dal 1830 al 1930. Allo stesso modo, "prima" e "dopo" sono considerati estendersi fino a 50 anni prima o dopo la data.
+:::caution[Circa e date stimate coprono 50 anni in entrambe le direzioni]
+Quando Gramps confronta le date, tratta una data del tipo "circa" – e qualsiasi data con la qualità "Stimato" – come un intervallo che va da 50 anni prima a 50 anni dopo la data fornita. Ad esempio, filtrando la lista delle Persone per persone nate tra il 1840 e il 1860 trova anche una persona nata "circa 1880", perché quella data è considerata coprire il periodo dal 1830 al 1930. Allo stesso modo, "prima" e "dopo" sono considerati estendersi fino a 50 anni prima o dopo la data.
 
-    Questo può portare a risultati sorprendenti, quindi usa "circa" e "Stimato" solo quando non puoi restringere la data. Se conosci un periodo più breve, un Intervallo come "tra il 1878 e il 1882" è più preciso.
+Questo può portare a risultati sorprendenti, quindi usa "circa" e "Stimato" solo quando non puoi restringere la data. Se conosci un periodo più breve, un Intervallo come "tra il 1878 e il 1882" è più preciso.
+:::
 
 Il calendario ti consente di inserire una data nel calendario utilizzato nel record originale, come il calendario giuliano, invece di convertirlo tu stesso.

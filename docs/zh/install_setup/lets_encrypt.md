@@ -1,4 +1,6 @@
-# 使用 Let's Encrypt 和 Docker Compose 设置 HTTPS
+---
+title: 使用 Let's Encrypt 和 Docker Compose 设置 HTTPS
+---
 
 当 Gramps Web 公开提供到互联网时，**必须**使用 HTTPS 加密。
 

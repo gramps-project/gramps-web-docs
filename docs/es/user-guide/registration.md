@@ -1,3 +1,7 @@
+---
+title: Registro
+---
+
 En una instalación de un solo árbol, cualquiera puede registrar una nueva cuenta en una instancia de Gramps Web, pero necesitará ser habilitada manualmente por un propietario del sitio antes de que se pueda utilizar para iniciar sesión.
 
 En una instalación de múltiples árboles, los usuarios además requieren el ID del árbol para registrarse; en la práctica, esto significa que pueden registrarse utilizando un enlace de registro compartido por el propietario del árbol.
@@ -24,6 +28,6 @@ Si el correo electrónico de confirmación no llega (y has revisado tu carpeta d
 
 ## 4. Habilitar la cuenta
 
-Después de que se haya confirmado la dirección de correo electrónico, el propietario del árbol recibirá una notificación por correo electrónico y podrá habilitar la nueva cuenta de usuario yendo a la sección "Administración de usuarios" en la página de configuración (accesible a través del ícono de usuario en la barra superior de la aplicación) y cambiando el rol del usuario de "deshabilitado" a cualquiera de los [otros roles](../install_setup/users.md).
+Después de que se haya confirmado la dirección de correo electrónico, el propietario del árbol recibirá una notificación por correo electrónico y podrá habilitar la nueva cuenta de usuario yendo a la sección "Administración de usuarios" en la página de configuración (accesible a través del ícono de usuario en la barra superior de la aplicación) y cambiando el rol del usuario de "deshabilitado" a cualquiera de los [otros roles](../../install_setup/users/).
 
 Ten en cuenta que el nuevo usuario *no* recibirá una notificación automatizada de que su cuenta ha sido habilitada, por lo que es recomendable que el administrador les notifique personalmente.

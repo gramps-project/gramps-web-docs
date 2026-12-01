@@ -1,4 +1,6 @@
-# Brug af Tastaturgenveje
+---
+title: Brug af Tastaturgenveje
+---
 
 Tastaturgenveje giver dig mulighed for hurtigt at navigere gennem Gramps Web uden at bruge din mus, hvilket sparer dig for klik og tid.
 

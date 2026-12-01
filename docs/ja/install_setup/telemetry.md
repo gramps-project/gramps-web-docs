@@ -1,4 +1,6 @@
-# テレメトリー
+---
+title: テレメトリー
+---
 
 Gramps Web API バージョン 3.2.0 以降、Gramps Web はデフォルトで完全に匿名化されたテレメトリーデータを 24 時間ごとに Gramps Web チームが管理する分析エンドポイントに送信します。このページには、収集されるテレメトリーデータ、データの使用方法、および希望する場合の無効化方法に関する情報が含まれています。
 
@@ -45,4 +47,4 @@ Gramps Web API サーバーにリクエストが送信されると、最後の 2
 
 それでも、Gramps Web はユーザーに完全なコントロールを提供しているため、もちろん希望する場合はこの機能を無効にすることができます。
 
-そのためには、単に `DISABLE_TELEMETRY` 設定オプションを `True` に設定してください（例：`GRAMPSWEB_DISABLE_TELEMETRY` 環境変数を `true` に設定することで &ndash; 詳細は [設定ドキュメント](configuration.md) を参照してください）。
+そのためには、単に `DISABLE_TELEMETRY` 設定オプションを `True` に設定してください（例：`GRAMPSWEB_DISABLE_TELEMETRY` 環境変数を `true` に設定することで &ndash; 詳細は [設定ドキュメント](../configuration/) を参照してください）。

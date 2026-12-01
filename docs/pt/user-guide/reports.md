@@ -1,4 +1,6 @@
-# Relatórios
+---
+title: Relatórios
+---
 
 Um relatório é um documento formatado e baixável gerado a partir dos dados da sua árvore genealógica. Os relatórios são os mesmos plugins disponíveis no Gramps Desktop – veja a [página do Gramps Wiki sobre Relatórios](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) para uma visão geral completa. A interface web executa o mesmo mecanismo de relatórios no servidor e entrega o arquivo resultante ao seu navegador.
 
@@ -26,5 +28,6 @@ Clique em um relatório para abrir sua página de opções, que mostra:
 
 Ajuste as opções conforme necessário e clique em **Gerar**. O relatório é gerado no servidor e o arquivo resultante é baixado automaticamente para o seu navegador.
 
-!!! dica
-    A maioria dos relatórios tem como padrão a **pessoa principal do banco de dados** – a pessoa principal definida no banco de dados do Gramps, que pode ser diferente da sua configuração pessoal de pessoa principal no navegador. Se o relatório cobrir a pessoa errada, altere a opção de pessoa nas configurações do relatório.
+:::note
+A maioria dos relatórios tem como padrão a **pessoa principal do banco de dados** – a pessoa principal definida no banco de dados do Gramps, que pode ser diferente da sua configuração pessoal de pessoa principal no navegador. Se o relatório cobrir a pessoa errada, altere a opção de pessoa nas configurações do relatório.
+:::

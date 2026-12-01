@@ -1,8 +1,10 @@
-# Daten importieren
+---
+title: Daten importieren
+---
 
 Du kannst einen bestehenden Stammbaum in Gramps Web übernehmen, indem du eine Datei hochlädst, die aus einem anderen Genealogieprogramm, einem Onlinedienst oder aus Gramps Desktop exportiert wurde.
 
-Der Import hat eine eigene Seite, die Stammbaumeigentümern und Administratoren zur Verfügung steht. Öffne sie mit **Stammbaum importieren** im Abschnitt **Daten** der [Administrationseinstellungen](settings.md) (Benutzersymbol in der oberen App-Leiste ▸ Administration). Solange der Stammbaum noch leer ist, führt auch die Schaltfläche **Stammbaum importieren** der Karte „Erste Schritte“ auf der Startseite, im Stammbaum und in den Listen dorthin.
+Der Import hat eine eigene Seite, die Stammbaumeigentümern und Administratoren zur Verfügung steht. Öffne sie mit **Stammbaum importieren** im Abschnitt **Daten** der [Administrationseinstellungen](../settings/) (Benutzersymbol in der oberen App-Leiste ▸ Administration). Solange der Stammbaum noch leer ist, führt auch die Schaltfläche **Stammbaum importieren** der Karte „Erste Schritte“ auf der Startseite, im Stammbaum und in den Listen dorthin.
 
 ## Welche Datei verwenden?
 
@@ -17,7 +19,7 @@ Der Import hat eine eigene Seite, die Stammbaumeigentümern und Administratoren 
 
 GEDCOM ist das übliche Austauschformat, das fast jedes Genealogieprogramm und jeder Onlinedienst exportieren kann. Suche in deinem Programm oder auf der Website nach einer Option „Exportieren“ oder „Herunterladen“ und wähle GEDCOM, wenn dir mehrere Formate angeboten werden. Die Gramps-Wiki-Seite [Aus einem anderen Genealogieprogramm importieren](https://www.gramps-project.org/wiki/index.php/Import_from_another_genealogy_program) enthält Hinweise zu bestimmten Programmen.
 
-Wenn du Gramps Desktop verwendest, wähle Gramps XML (`.gramps`) statt GEDCOM. Dieses Format enthält alle Gramps-Daten ohne Verluste, und deine Online- und Offline-Stammbäume behalten dieselben Bezeichner, sodass sie [synchronisiert](sync.md) werden können. Siehe unten [Aus Gramps Desktop](#coming-from-gramps-desktop).
+Wenn du Gramps Desktop verwendest, wähle Gramps XML (`.gramps`) statt GEDCOM. Dieses Format enthält alle Gramps-Daten ohne Verluste, und deine Online- und Offline-Stammbäume behalten dieselben Bezeichner, sodass sie [synchronisiert](../sync/) werden können. Siehe unten [Aus Gramps Desktop](#coming-from-gramps-desktop).
 
 ## Eine Stammbaumdatei importieren
 
@@ -27,22 +29,23 @@ Wenn du Gramps Desktop verwendest, wähle Gramps XML (`.gramps`) statt GEDCOM. D
 4. Der Import läuft im Hintergrund, und ein Fortschrittsindikator wird angezeigt. Sobald die Daten importiert wurden, wird der Suchindex aktualisiert. Bei einem großen Stammbaum kann dies eine Weile dauern. Wenn der Import fehlschlägt, wird der Grund angezeigt.
 5. Wenn der Stammbaum noch keine Hauptperson hat, wirst du aufgefordert, eine auszuwählen.
 
-Überprüfe nach Abschluss des Imports das Ergebnis: Vergleiche die Anzahl der Personen im Bereich **Statistiken** auf der Startseite mit der Anzahl in deinem alten Programm und öffne eine dir gut bekannte Familie, um zu prüfen, ob Eltern, Kinder, Daten und Orte wie erwartet übernommen wurden. Wenn die Datei auf Fotos oder andere Mediendateien verweist, füge diese anschließend unter [Mediendateien importieren](import-media.md) auf derselben Seite hinzu.
+Überprüfe nach Abschluss des Imports das Ergebnis: Vergleiche die Anzahl der Personen im Bereich **Statistiken** auf der Startseite mit der Anzahl in deinem alten Programm und öffne eine dir gut bekannte Familie, um zu prüfen, ob Eltern, Kinder, Daten und Orte wie erwartet übernommen wurden. Wenn die Datei auf Fotos oder andere Mediendateien verweist, füge diese anschließend unter [Mediendateien importieren](../import-media/) auf derselben Seite hinzu.
 
-!!! warning
-    Ein normaler Import fügt ausschließlich Daten hinzu: Er erstellt immer neue Objekte und aktualisiert oder löscht niemals vorhandene Objekte – auch dann nicht, wenn Objekte bereits unter derselben Gramps-ID oder demselben Handle in deinem Stammbaum vorhanden sind. Wenn du dieselbe Datei zweimal importierst oder eine Datei importierst, deren Daten sich mit bereits im Stammbaum vorhandenen Daten überschneiden, wird jedes übereinstimmende Objekt dupliziert, anstatt zusammengeführt oder übersprungen zu werden.
+:::caution
+Ein normaler Import fügt ausschließlich Daten hinzu: Er erstellt immer neue Objekte und aktualisiert oder löscht niemals vorhandene Objekte – auch dann nicht, wenn Objekte bereits unter derselben Gramps-ID oder demselben Handle in deinem Stammbaum vorhanden sind. Wenn du dieselbe Datei zweimal importierst oder eine Datei importierst, deren Daten sich mit bereits im Stammbaum vorhandenen Daten überschneiden, wird jedes übereinstimmende Objekt dupliziert, anstatt zusammengeführt oder übersprungen zu werden.
 
-    Wenn du Änderungen, die an anderer Stelle vorgenommen wurden, in einen bereits importierten Stammbaum übernehmen musst, verwende stattdessen [Aus Sicherung wiederherstellen](backups.md#restore-from-backup). Dadurch wird der Stammbaum so ersetzt, dass er der hochgeladenen Datei entspricht, anstatt Daten hinzuzufügen. Dafür benötigst du eine Gramps-XML-Datei oder eine Gramps-Web-Sicherung.
+Wenn du Änderungen, die an anderer Stelle vorgenommen wurden, in einen bereits importierten Stammbaum übernehmen musst, verwende stattdessen [Aus Sicherung wiederherstellen](../backups/#restore-from-backup). Dadurch wird der Stammbaum so ersetzt, dass er der hochgeladenen Datei entspricht, anstatt Daten hinzuzufügen. Dafür benötigst du eine Gramps-XML-Datei oder eine Gramps-Web-Sicherung.
+:::
 
 ## Der Importbericht
 
 Importer melden, was sie nicht vollständig importieren konnten, beispielsweise GEDCOM-Zeilen, die sie nicht verstanden haben, Verweise auf Datensätze, die in der Datei fehlen, oder ein veraltetes Dateiformat. Der Bericht wird unter **Bericht** sowohl im Bestätigungsdialog als auch nach dem Import angezeigt. Lies ihn, bevor du den Import bestätigst: Er erklärt häufig Probleme, die dir sonst erst später im Stammbaum auffallen würden.
 
-Nicht jede Meldung weist auf ein Problem hin – viele GEDCOM-Dateien enthalten programmspezifische Daten, die gemeldet, aber beibehalten werden; siehe [Programmspezifische Daten](#program-specific-data). Mit den Schaltflächen neben dem Bericht kannst du ihn kopieren oder als Textdatei herunterladen, beispielsweise um im [Forum](../help/help.md) um Hilfe zu bitten.
+Nicht jede Meldung weist auf ein Problem hin – viele GEDCOM-Dateien enthalten programmspezifische Daten, die gemeldet, aber beibehalten werden; siehe [Programmspezifische Daten](#program-specific-data). Mit den Schaltflächen neben dem Bericht kannst du ihn kopieren oder als Textdatei herunterladen, beispielsweise um im [Forum](../../help/help/) um Hilfe zu bitten.
 
 ## Nutzungsgrenzen
 
-Der Serveradministrator kann für deinen Stammbaum Grenzen festlegen (siehe [Serverkonfiguration](../install_setup/configuration.md)). Oben im Abschnitt **Daten** wird die aktuelle Nutzung im Verhältnis zu diesen Grenzen angezeigt:
+Der Serveradministrator kann für deinen Stammbaum Grenzen festlegen (siehe [Serverkonfiguration](../../install_setup/configuration/)). Oben im Abschnitt **Daten** wird die aktuelle Nutzung im Verhältnis zu diesen Grenzen angezeigt:
 
 - **Personen** – die Anzahl der Personenobjekte im Stammbaum im Vergleich zum konfigurierten Maximum (∞ bei unbegrenzter Anzahl)
 - **Medienspeicher** – die Gesamtgröße der hochgeladenen Mediendateien im Vergleich zum konfigurierten Speicherkontingent (∞ bei unbegrenztem Speicher)
@@ -65,7 +68,7 @@ Viele Programme fügen GEDCOM eigene Erweiterungen hinzu, die andere Programme n
 
 ### Mediendateien
 
-Eine GEDCOM-Datei enthält Verweise auf Mediendateien (beispielsweise Fotos oder gescannte Dokumente), nicht jedoch die Dateien selbst. Nach dem Import existieren die Medienobjekte in deinem Stammbaum, aber ihre Dateien fehlen. Dies wird unter [Status der Mediendateien](import-media.md#media-file-status) angezeigt. Informationen zum Hinzufügen der Dateien findest du unter [Mediendateien importieren](import-media.md).
+Eine GEDCOM-Datei enthält Verweise auf Mediendateien (beispielsweise Fotos oder gescannte Dokumente), nicht jedoch die Dateien selbst. Nach dem Import existieren die Medienobjekte in deinem Stammbaum, aber ihre Dateien fehlen. Dies wird unter [Status der Mediendateien](../import-media/#media-file-status) angezeigt. Informationen zum Hinzufügen der Dateien findest du unter [Mediendateien importieren](../import-media/).
 
 ## Aus Gramps Desktop
 
@@ -77,7 +80,7 @@ Wenn du Gramps Desktop verwendest, sind zwei Schritte erforderlich, um deine Dat
 2. Medienpfade in relative Pfade umwandeln
     - Verwende den Gramps-Medienverwalter, um [alle Medienpfade von absolut in relativ umzuwandeln](https://gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Convert_paths_from_relative_to_absolute). Beachte, dass Mediendateien außerhalb deines Gramps-Medienverzeichnisses auch bei relativen Pfaden bei der Synchronisierung mit Gramps Web nicht ordnungsgemäß funktionieren.
 
-Exportiere deinen Stammbaum anschließend als Gramps XML (`.gramps`), importiere ihn wie oben beschrieben und [lade deine Mediendateien hoch](import-media.md). Um auf deinem Computer und im Web am selben Stammbaum weiterzuarbeiten, verwende das [Gramps-Web-Sync-Addon](sync.md).
+Exportiere deinen Stammbaum anschließend als Gramps XML (`.gramps`), importiere ihn wie oben beschrieben und [lade deine Mediendateien hoch](../import-media/). Um auf deinem Computer und im Web am selben Stammbaum weiterzuarbeiten, verwende das [Gramps-Web-Sync-Addon](../sync/).
 
 ### Warum werden Gramps-XML-Pakete nicht unterstützt?
 
@@ -91,7 +94,7 @@ Gramps XML (`.gramps`) ist zwar das bevorzugte Format für den Datenimport, Gram
 
 **Fehlerhafte Sonderzeichen.** Siehe [Zeichenkodierung](#character-encoding).
 
-**Fotos fehlen.** Siehe [Mediendateien importieren](import-media.md).
+**Fotos fehlen.** Siehe [Mediendateien importieren](../import-media/).
 
 ### Von vorn beginnen
 
@@ -99,15 +102,17 @@ Wenn beim Import etwas schiefgegangen ist oder du in deinem alten Programm etwas
 
 ### Alle Objekte löschen
 
-!!! danger
-    Das Löschen von Objekten ist **unumkehrbar**. Erstelle eine [Sicherung](backups.md), bevor du fortfährst.
+:::danger
+Das Löschen von Objekten ist **unumkehrbar**. Erstelle eine [Sicherung](../backups/), bevor du fortfährst.
+:::
 
-**Alle Objekte löschen** befindet sich im Abschnitt **Gefahrenzone** der [Administrationseinstellungen](settings.md). Wenn du auf **Löschen** klickst, öffnet sich ein Dialog, in dem du auswählen kannst, was gelöscht werden soll:
+**Alle Objekte löschen** befindet sich im Abschnitt **Gefahrenzone** der [Administrationseinstellungen](../settings/). Wenn du auf **Löschen** klickst, öffnet sich ein Dialog, in dem du auswählen kannst, was gelöscht werden soll:
 
 - **Alle Objekte** – leert den Stammbaum vollständig
 - **Bestimmte Objekttypen** – beispielsweise nur Ereignisse oder nur Medienobjekte
 
 Du wirst aufgefordert, dich zur Bestätigung der Aktion erneut zu authentifizieren (dich erneut anzumelden). Der Löschvorgang läuft als Hintergrundaufgabe, und ein Fortschrittsindikator wird angezeigt.
 
-!!! warning
-    Das Löschen nur einer Teilmenge von Objekttypen (anstatt aller Objekte gleichzeitig) kann bei großen Stammbäumen sehr lange dauern, da der Server alle Beziehungen zwischen den Objekten überprüfen und aktualisieren muss.
+:::caution
+Das Löschen nur einer Teilmenge von Objekttypen (anstatt aller Objekte gleichzeitig) kann bei großen Stammbäumen sehr lange dauern, da der Server alle Beziehungen zwischen den Objekten überprüfen und aktualisieren muss.
+:::

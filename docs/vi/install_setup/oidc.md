@@ -1,9 +1,12 @@
-# Xác thực OIDC
+---
+title: Xác thực OIDC
+---
 
 Gramps Web hỗ trợ xác thực OpenID Connect (OIDC), cho phép người dùng đăng nhập bằng cách sử dụng các nhà cung cấp danh tính bên ngoài. Điều này bao gồm các nhà cung cấp tích hợp sẵn như Google và Microsoft, cũng như các nhà cung cấp OIDC tùy chỉnh như Keycloak, Authentik và Authelia.
 
-!!! warning "GitHub không còn được hỗ trợ như một nhà cung cấp OIDC"
-    Nếu bạn đã thiết lập `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` từ phiên bản trước, hãy xóa chúng – chúng hiện đã bị bỏ qua, và người dùng đã đăng nhập qua GitHub trước đây không thể đăng nhập theo cách đó nữa. GitHub là một nhà cung cấp OAuth 2.0, không phải là nhà cung cấp OpenID Connect, và chưa bao giờ trả về yêu cầu mà Gramps Web dựa vào để xác định danh tính, vì vậy nó chưa bao giờ hoàn toàn đáng tin cậy.
+:::caution[GitHub không còn được hỗ trợ như một nhà cung cấp OIDC]
+Nếu bạn đã thiết lập `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` từ phiên bản trước, hãy xóa chúng – chúng hiện đã bị bỏ qua, và người dùng đã đăng nhập qua GitHub trước đây không thể đăng nhập theo cách đó nữa. GitHub là một nhà cung cấp OAuth 2.0, không phải là nhà cung cấp OpenID Connect, và chưa bao giờ trả về yêu cầu mà Gramps Web dựa vào để xác định danh tính, vì vậy nó chưa bao giờ hoàn toàn đáng tin cậy.
+:::
 
 ## Tổng quan
 
@@ -17,10 +20,11 @@ Xác thực OIDC cho phép bạn:
 
 ## Cấu hình
 
-Để kích hoạt xác thực OIDC, bạn cần cấu hình các thiết lập phù hợp trong tệp cấu hình Gramps Web của bạn hoặc các biến môi trường. Xem trang [Cấu hình Máy chủ](configuration.md#settings-for-oidc-authentication) để biết danh sách đầy đủ các thiết lập OIDC có sẵn.
+Để kích hoạt xác thực OIDC, bạn cần cấu hình các thiết lập phù hợp trong tệp cấu hình Gramps Web của bạn hoặc các biến môi trường. Xem trang [Cấu hình Máy chủ](../configuration/#settings-for-oidc-authentication) để biết danh sách đầy đủ các thiết lập OIDC có sẵn.
 
-!!! info
-    Khi sử dụng các biến môi trường, hãy nhớ thêm tiền tố `GRAMPSWEB_` vào mỗi tên thiết lập (ví dụ: `GRAMPSWEB_OIDC_ENABLED`). Xem [Tệp cấu hình vs. biến môi trường](configuration.md#configuration-file-vs-environment-variables) để biết thêm chi tiết.
+:::note
+Khi sử dụng các biến môi trường, hãy nhớ thêm tiền tố `GRAMPSWEB_` vào mỗi tên thiết lập (ví dụ: `GRAMPSWEB_OIDC_ENABLED`). Xem [Tệp cấu hình vs. biến môi trường](../configuration/#configuration-file-vs-environment-variables) để biết thêm chi tiết.
+:::
 
 ### Các Nhà Cung Cấp Tích Hợp Sẵn
 
@@ -31,8 +35,9 @@ Gramps Web có hỗ trợ tích hợp sẵn cho các nhà cung cấp danh tính 
 
 Bạn có thể cấu hình nhiều nhà cung cấp đồng thời. Hệ thống sẽ tự động phát hiện các nhà cung cấp nào có sẵn dựa trên các giá trị cấu hình.
 
-!!! tip "Microsoft: triển khai một thuê bao"
-    Nhà cung cấp Microsoft tích hợp sẵn sử dụng điểm cuối đa thuê bao `/common` và chấp nhận đăng nhập từ bất kỳ tài khoản Microsoft nào theo thiết kế. Nếu bạn chỉ muốn cho phép người dùng từ thuê bao của riêng mình, hãy sử dụng [nhà cung cấp OIDC tùy chỉnh](#custom-oidc-providers) với URL phát hành cụ thể cho thuê bao của bạn, điều này giữ cho việc xác thực phát hành hoạt động và hạn chế đăng nhập vào thuê bao đó.
+:::tip[Microsoft: triển khai một thuê bao]
+Nhà cung cấp Microsoft tích hợp sẵn sử dụng điểm cuối đa thuê bao `/common` và chấp nhận đăng nhập từ bất kỳ tài khoản Microsoft nào theo thiết kế. Nếu bạn chỉ muốn cho phép người dùng từ thuê bao của riêng mình, hãy sử dụng [nhà cung cấp OIDC tùy chỉnh](#custom-oidc-providers) với URL phát hành cụ thể cho thuê bao của bạn, điều này giữ cho việc xác thực phát hành hoạt động và hạn chế đăng nhập vào thuê bao đó.
+:::
 
 ### Các Nhà Cung Cấp OIDC Tùy Chỉnh
 
@@ -59,7 +64,7 @@ Việc sử dụng PKCE được quyết định khi đăng nhập như sau:
 - Nếu `OIDC_PKCE` được đặt thành `False`, PKCE không được sử dụng, ngay cả khi nhà cung cấp hỗ trợ nó.
 - Nếu `OIDC_PKCE` không được đặt, hoặc được đặt nhưng trống, PKCE sẽ được sử dụng nếu tài liệu khám phá của nhà cung cấp (`/.well-known/openid-configuration`) liệt kê `S256` trong `code_challenge_methods_supported`, và không được sử dụng trong trường hợp khác.
 
-Đối với hầu hết các thiết lập, bạn không cần phải đặt gì cả. Đặt `OIDC_PKCE` thành `True` nếu nhà cung cấp của bạn yêu cầu PKCE nhưng không quảng cáo `S256` trong tài liệu khám phá của nó, và đặt thành `False` nếu nhà cung cấp của bạn quảng cáo `S256` nhưng xử lý sai. Là các biến môi trường, các giá trị boolean phải viết thường (`GRAMPSWEB_OIDC_PKCE=true`), xem [Cấu hình](configuration.md).
+Đối với hầu hết các thiết lập, bạn không cần phải đặt gì cả. Đặt `OIDC_PKCE` thành `True` nếu nhà cung cấp của bạn yêu cầu PKCE nhưng không quảng cáo `S256` trong tài liệu khám phá của nó, và đặt thành `False` nếu nhà cung cấp của bạn quảng cáo `S256` nhưng xử lý sai. Là các biến môi trường, các giá trị boolean phải viết thường (`GRAMPSWEB_OIDC_PKCE=true`), xem [Cấu hình](../configuration/).
 
 Đối với các nhà cung cấp tích hợp sẵn, các tùy chọn tương ứng là `OIDC_GOOGLE_PKCE` và `OIDC_MICROSOFT_PKCE`.
 
@@ -69,7 +74,7 @@ Bộ xác minh mã PKCE được giữ trong phiên của người dùng giữa 
 
 Trên một máy chủ đa cây, một người dùng đăng nhập với một danh tính đã được liên kết với một tài khoản Gramps Web sẽ được đăng nhập vào cây của tài khoản đó, vì vậy trang đăng nhập đơn giản hoạt động cho họ.
 
-Để tạo một tài khoản *mới* với một danh tính OIDC, Gramps Web cần biết cây mà nó nên thuộc về. Do đó, người dùng mới phải bắt đầu từ liên kết đăng ký của cây (`/register/<tree_id>`, xem [Liên kết đăng ký](../administration/users.md#registration-link-multi-tree-setup-only)), hoặc từ trang đăng nhập của cây (`/login/<tree_id>`). Cả hai đều cung cấp các nhà cung cấp đã được cấu hình. Đăng nhập với một danh tính không xác định từ trang đăng nhập đơn giản sẽ bị từ chối với một thông điệp chỉ đến liên kết đăng ký. Điều này yêu cầu Gramps Web API 3.25.3 và Gramps Web 26.11.2 hoặc mới hơn.
+Để tạo một tài khoản *mới* với một danh tính OIDC, Gramps Web cần biết cây mà nó nên thuộc về. Do đó, người dùng mới phải bắt đầu từ liên kết đăng ký của cây (`/register/<tree_id>`, xem [Liên kết đăng ký](../../administration/users/#registration-link-multi-tree-setup-only)), hoặc từ trang đăng nhập của cây (`/login/<tree_id>`). Cả hai đều cung cấp các nhà cung cấp đã được cấu hình. Đăng nhập với một danh tính không xác định từ trang đăng nhập đơn giản sẽ bị từ chối với một thông điệp chỉ đến liên kết đăng ký. Điều này yêu cầu Gramps Web API 3.25.3 và Gramps Web 26.11.2 hoặc mới hơn.
 
 Ở phía sau, việc đăng nhập bắt đầu với:
 
@@ -81,8 +86,9 @@ nơi `tree` là tùy chọn trừ khi một tài khoản mới được tạo. V
 
 Một danh tính OIDC được ràng buộc với chính xác một tài khoản Gramps Web, mà lại thuộc về chính xác một cây – việc đăng nhập vào một cây khác sẽ thất bại thay vì di chuyển tài khoản. Không có cách nào để liên kết một danh tính duy nhất tại nhà cung cấp với các tài khoản trong nhiều cây; người dùng cần truy cập vào nhiều cây cần có các danh tính riêng biệt tại nhà cung cấp (ví dụ: tên người dùng hoặc tài khoản khác nhau).
 
-!!! warning
-    Một tài khoản quản trị viên trang web không có cây liên kết nào (xem [tạo tài khoản quản trị viên](../administration/owner.md)) không thể được tạo qua OIDC, vì một tài khoản được tạo bởi một đăng nhập OIDC luôn thuộc về một cây. Tạo các tài khoản như vậy với tên người dùng và mật khẩu cục bộ.
+:::caution
+Một tài khoản quản trị viên trang web không có cây liên kết nào (xem [tạo tài khoản quản trị viên](../../administration/owner/)) không thể được tạo qua OIDC, vì một tài khoản được tạo bởi một đăng nhập OIDC luôn thuộc về một cây. Tạo các tài khoản như vậy với tên người dùng và mật khẩu cục bộ.
+:::
 
 ### Ứng Dụng Gốc
 
@@ -139,8 +145,9 @@ Khi ánh xạ vai trò được cấu hình, trong mỗi lần đăng nhập:
 - Nếu yêu cầu vai trò có mặt nhưng người dùng không thuộc về nhóm nào đã được ánh xạ, vai trò của họ sẽ được đặt thành bị vô hiệu hóa. Đây là mặc định fail-closed, không phải là lỗi – Gramps Web không thể suy ra một vai trò cho một nhóm mà nó không nhận ra.
 - Nếu yêu cầu vai trò hoàn toàn vắng mặt trong mã thông báo, vai trò hiện có sẽ không thay đổi; một tài khoản mới vẫn mặc định là bị vô hiệu hóa.
 
-!!! warning "Google không gửi yêu cầu nhóm"
-    Các mã thông báo của Google không bao giờ bao gồm yêu cầu `groups`, vì vậy với việc ánh xạ vai trò được kích hoạt, các đăng nhập Google rơi vào trường hợp "yêu cầu vắng mặt" ở trên: người dùng hiện có giữ vai trò của họ, nhưng người dùng Google mới được tạo ra ở trạng thái bị vô hiệu hóa và cần phê duyệt thủ công. Hãy ghi nhớ điều này trước khi kích hoạt ánh xạ vai trò chỉ cho một nhà cung cấp khác – nó không, tự nó, vô hiệu hóa người dùng Google hiện có.
+:::caution[Google không gửi yêu cầu nhóm]
+Các mã thông báo của Google không bao giờ bao gồm yêu cầu `groups`, vì vậy với việc ánh xạ vai trò được kích hoạt, các đăng nhập Google rơi vào trường hợp "yêu cầu vắng mặt" ở trên: người dùng hiện có giữ vai trò của họ, nhưng người dùng Google mới được tạo ra ở trạng thái bị vô hiệu hóa và cần phê duyệt thủ công. Hãy ghi nhớ điều này trước khi kích hoạt ánh xạ vai trò chỉ cho một nhà cung cấp khác – nó không, tự nó, vô hiệu hóa người dùng Google hiện có.
+:::
 
 Microsoft Entra trả về vai trò ứng dụng và thành viên nhóm chỉ trong mã thông báo ID, không từ điểm cuối thông tin người dùng. Gramps Web hợp nhất các yêu cầu của mã thông báo ID vào phản hồi thông tin người dùng để `OIDC_ROLE_CLAIM` hoạt động giống như đối với các nhà cung cấp khác; nơi cả hai đều chứa một yêu cầu, giá trị thông tin người dùng sẽ được ưu tiên.
 
@@ -148,8 +155,9 @@ Microsoft Entra trả về vai trò ứng dụng và thành viên nhóm chỉ tr
 
 Các tài khoản mới được tạo thông qua OIDC bắt đầu ở trạng thái bị vô hiệu hóa trừ khi ánh xạ vai trò gán cho chúng một vai trò (xem ở trên). Trên một phiên bản hoàn toàn mới, không ai có thể phê duyệt một tài khoản bị vô hiệu hóa, và nếu `OIDC_DISABLE_LOCAL_AUTH` cũng được kích hoạt thì không có đăng nhập bằng mật khẩu để quay lại.
 
-!!! warning "Cấu hình một nhóm chủ sở hữu/quản trị viên trước khi đăng nhập đầu tiên"
-    Trước khi bất kỳ ai đăng nhập qua OIDC lần đầu tiên, hãy đặt `OIDC_GROUP_OWNER` (hoặc `OIDC_GROUP_ADMIN`) và đảm bảo rằng người dùng đầu tiên thuộc về nhóm đó tại nhà cung cấp. Nếu không, phiên bản không thể được khởi tạo qua OIDC.
+:::caution[Cấu hình một nhóm chủ sở hữu/quản trị viên trước khi đăng nhập đầu tiên]
+Trước khi bất kỳ ai đăng nhập qua OIDC lần đầu tiên, hãy đặt `OIDC_GROUP_OWNER` (hoặc `OIDC_GROUP_ADMIN`) và đảm bảo rằng người dùng đầu tiên thuộc về nhóm đó tại nhà cung cấp. Nếu không, phiên bản không thể được khởi tạo qua OIDC.
+:::
 
 ## Tài Khoản và Tên Người Dùng
 
@@ -162,7 +170,7 @@ Một hậu tố số sẽ được thêm vào khi có sự trùng lặp. Không
 
 Một đăng nhập OIDC không bao giờ gắn liền với một tài khoản cục bộ hiện có mà tình cờ chia sẻ địa chỉ e-mail của nó – điều này là cố ý, vì việc liên kết các tài khoản bằng e-mail là một vector chiếm đoạt tài khoản. Một người dùng đã có một tài khoản cục bộ sẽ nhận được một tài khoản thứ hai, riêng biệt lần đầu tiên họ đăng nhập qua OIDC, trừ khi họ trước đó liên kết nhà cung cấp với tài khoản của họ.
 
-Kể từ Gramps Web API 3.24, người dùng có thể liên kết các danh tính OIDC với tài khoản hiện có của họ, và liệt kê và hủy liên kết chúng, dưới [Cài Đặt Người Dùng > Các phương thức đăng nhập liên kết](../user-guide/settings.md#linked-sign-in-methods). Việc liên kết yêu cầu một lần đăng nhập gần đây và được xác nhận bằng mã thông báo của chính người dùng, vì vậy nó cũng hoạt động khi frontend ở một nguồn khác với API. Một danh tính chỉ có thể thuộc về một tài khoản; để liên kết một danh tính đã có tài khoản riêng của nó, một quản trị viên trước tiên phải xóa tài khoản đó (các chỉnh sửa của nó vẫn còn, nhưng lịch sử sửa đổi không còn hiển thị tên của nó). Danh tính được liên kết cuối cùng chỉ có thể bị hủy liên kết với mật khẩu hiện tại của tài khoản, và không thể hủy liên kết nếu `OIDC_DISABLE_LOCAL_AUTH` được thiết lập.
+Kể từ Gramps Web API 3.24, người dùng có thể liên kết các danh tính OIDC với tài khoản hiện có của họ, và liệt kê và hủy liên kết chúng, dưới [Cài Đặt Người Dùng > Các phương thức đăng nhập liên kết](../../user-guide/settings/#linked-sign-in-methods). Việc liên kết yêu cầu một lần đăng nhập gần đây và được xác nhận bằng mã thông báo của chính người dùng, vì vậy nó cũng hoạt động khi frontend ở một nguồn khác với API. Một danh tính chỉ có thể thuộc về một tài khoản; để liên kết một danh tính đã có tài khoản riêng của nó, một quản trị viên trước tiên phải xóa tài khoản đó (các chỉnh sửa của nó vẫn còn, nhưng lịch sử sửa đổi không còn hiển thị tên của nó). Danh tính được liên kết cuối cùng chỉ có thể bị hủy liên kết với mật khẩu hiện tại của tài khoản, và không thể hủy liên kết nếu `OIDC_DISABLE_LOCAL_AUTH` được thiết lập.
 
 Địa chỉ e-mail từ nhà cung cấp chỉ được lưu trữ nếu nhà cung cấp đánh dấu chúng là đã xác minh (hoặc hoàn toàn bỏ qua yêu cầu `email_verified`); nếu không, đăng nhập sẽ tiếp tục mà không lưu trữ địa chỉ e-mail. Vì địa chỉ e-mail không cần phải duy nhất (kể từ Gramps Web API 3.22), một địa chỉ sẽ được lưu trữ ngay cả khi một tài khoản khác đã sử dụng nó.
 
@@ -170,8 +178,9 @@ Kể từ Gramps Web API 3.24, người dùng có thể liên kết các danh t�
 
 Gramps Web hỗ trợ Đăng xuất Một lần (SSO logout) cho các nhà cung cấp OIDC. `GET /api/oidc/logout/` tìm kiếm `end_session_endpoint` của nhà cung cấp và trả về nó dưới dạng `logout_url` trong phản hồi; chính frontend của Gramps Web sẽ điều hướng trình duyệt đến đó để thực sự kết thúc phiên tại nhà cung cấp danh tính. `logout_url` là `null` khi nhà cung cấp không có `end_session_endpoint`.
 
-!!! warning "Các mã thông báo không bị thu hồi khi đăng xuất"
-    Đăng xuất chỉ kết thúc phiên trình duyệt; hiện tại không có cách nào để thu hồi một mã thông báo Gramps Web đã được cấp. Các mã thông báo vẫn hợp lệ cho đến khi chúng hết hạn (`JWT_ACCESS_TOKEN_EXPIRES`, mặc định 15 phút cho các mã thông báo truy cập), bất kể người dùng đã đăng xuất tại Gramps Web hay tại nhà cung cấp danh tính.
+:::caution[Các mã thông báo không bị thu hồi khi đăng xuất]
+Đăng xuất chỉ kết thúc phiên trình duyệt; hiện tại không có cách nào để thu hồi một mã thông báo Gramps Web đã được cấp. Các mã thông báo vẫn hợp lệ cho đến khi chúng hết hạn (`JWT_ACCESS_TOKEN_EXPIRES`, mặc định 15 phút cho các mã thông báo truy cập), bất kể người dùng đã đăng xuất tại Gramps Web hay tại nhà cung cấp danh tính.
+:::
 
 ## Khắc Phục Sự Cố
 
@@ -215,8 +224,9 @@ Gramps Web quyết định có sử dụng PKCE khi một đăng nhập bắt đ
     - Có mặt, nhưng đăng nhập vẫn thất bại tại callback: nhà cung cấp đã từ chối bộ xác minh mã. Cookie phiên có thể đã bị mất giữa chuyển hướng và callback (xem nhánh 3 ở trên), hoặc nhà cung cấp không hỗ trợ `S256`, trong trường hợp đó hãy đặt `OIDC_PKCE` thành `False` nếu nhà cung cấp không yêu cầu PKCE.
     - Vắng mặt: các thiết lập ở trên không được áp dụng. Kiểm tra rằng biến môi trường có tiền tố đúng và giá trị viết thường (ví dụ `GRAMPSWEB_OIDC_PKCE=true` trong Docker; `True` không được đọc là boolean), khởi động lại máy chủ và xem lại cấu hình.
 
-!!! note
-    Với PKCE được kích hoạt tại nhà cung cấp là *tùy chọn*, hoặc không được kích hoạt, các đăng nhập hoạt động bất kể Gramps Web có gửi một thách thức hay không. Chỉ các nhà cung cấp (hoặc khách hàng) được cấu hình để *yêu cầu* PKCE mới làm cho thiết lập này có ý nghĩa.
+:::note
+Với PKCE được kích hoạt tại nhà cung cấp là *tùy chọn*, hoặc không được kích hoạt, các đăng nhập hoạt động bất kể Gramps Web có gửi một thách thức hay không. Chỉ các nhà cung cấp (hoặc khách hàng) được cấu hình để *yêu cầu* PKCE mới làm cho thiết lập này có ý nghĩa.
+:::
 
 ## Ví Dụ Cấu Hình
 

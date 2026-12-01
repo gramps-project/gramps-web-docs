@@ -1,18 +1,13 @@
 ---
-hide:
-  - toc
-  - navigation
+title: Ominaisuudet
 ---
-
-# Ominaisuudet
 
 Gramps Web on verkkosovellus yhteistyöhön sukututkimuksessa. Se on rakennettu [Gramps](https://gramps-project.org/) -avointa lähdekoodia olevan sukututkimusohjelman päälle ja toimii samoilla tiedoilla. Voit käyttää sitä omalla palvelimellasi tai käyttää hosting-palvelua.
 
-[Kokeile demoa](#demo){ .md-button .md-button--primary } [Aloita](../install_setup/setup.md){ .md-button }
+<a class="gw-button gw-button--primary" href="#demo">Kokeile demoa</a> <a class="gw-button" href="../install_setup/setup/">Aloita</a>
 
-## Tutki sukupuuta { .feature-group }
-
-![Fanikaavio, joka näyttää seitsemän sukupolvea esi-isiä](screenshots/fan.png){ align=right width="400"}
+## Tutki sukupuuta
+<img src="/features/screenshots/fan.png" alt="Fanikaavio, joka näyttää seitsemän sukupolvea esi-isiä" width="400" class="align-right" />
 
 ### Interaktiiviset sukupuu-kaaviot
 
@@ -24,19 +19,19 @@ Vie hiiri minkä tahansa henkilön päälle nähdäksesi esikatselukortin heidä
 
 ---
 
-![Aikajana perhetilanteista 1940- ja 1970-lukujen välillä](screenshots/timeline.png){ align=left width="400"}
+<img src="/features/screenshots/timeline.png" alt="Aikajana perhetilanteista 1940- ja 1970-lukujen välillä" width="400" class="align-left" />
 
 ### Aikajana
 
 Näe jokainen tapahtuma sukupuussasi esitettynä vaakasuoralla, zoomattavalla aikajanalla. Selaa ja zoomaa vuosisatojen läpi, sitten suodata yhteen henkilöön – tai kaikkiin heidän esi-isiinsä tai jälkeläisiinsä – tai kaikkeen, mitä tapahtui yhdessä paikassa.
 
-Katso [Aikajana](../user-guide/timeline.md).
+Katso [Aikajana](../user-guide/timeline/).
 
 <div style="clear:both;"></div>
 
 ---
 
-![Lontoon kartta valitulla paikalla, joka näyttää sen kuvan ja tapahtumat](screenshots/map.png){ align=right width="400"}
+<img src="/features/screenshots/map.png" alt="Lontoon kartta valitulla paikalla, joka näyttää sen kuvan ja tapahtumat" width="400" class="align-right" />
 
 ### Interaktiivinen kartta
 
@@ -46,7 +41,7 @@ Näytä kaikki paikat sukupuussasi interaktiivisella, haettavalla kartalla. Etsi
 
 ---
 
-![Lontoo OpenHistoricalMap-kerroksella, aikajänne säädettynä vuoteen 1707](screenshots/ohm.png){ align=left width="400"}
+<img src="/features/screenshots/ohm.png" alt="Lontoo OpenHistoricalMap-kerroksella, aikajänne säädettynä vuoteen 1707" width="400" class="align-left" />
 
 ### Historialliset kartat
 
@@ -58,33 +53,32 @@ Voit myös vaihtaa [OpenHistoricalMap](https://www.openhistoricalmap.org/) -proj
 
 ---
 
-![Hakutulokset "Albert" henkilöistä, tapahtumista ja medioista](screenshots/search.png){ align=right width="400"}
+<img src="/features/screenshots/search.png" alt="Hakutulokset "Albert" henkilöistä, tapahtumista ja medioista" width="400" class="align-right" />
 
 ### Löydä mitä tahansa
 
 Koko tekstihaku kattaa kaikki Gramps-objekti-tyypit, mukaan lukien tekstimuistiinpanojen sisällön, ja tukee jokerimerkkejä ja loogisia operaattoreita.
 
-Tarkkoja kyselyjä varten objektin luettelonäkymät tarjoavat edistyneen suodatinmoodin, joka perustuu [Gramps Object Query Language](../user-guide/goql.md) -kieleen, sekä nopeita suodattimia tekstin, tunnisteen ja yksityisyyden mukaan.
+Tarkkoja kyselyjä varten objektin luettelonäkymät tarjoavat edistyneen suodatinmoodin, joka perustuu [Gramps Object Query Language](../user-guide/goql/) -kieleen, sekä nopeita suodattimia tekstin, tunnisteen ja yksityisyyden mukaan.
 
-Minkä tahansa henkilön sivulta, [Ulkoinen haku](../user-guide/external-search.md) avaa esitäytetyn haun FamilySearchissä, Ancestryssä, CompGenissä ja muilla sivustoilla – ja voit lisätä omasi.
+Minkä tahansa henkilön sivulta, [Ulkoinen haku](../user-guide/external-search/) avaa esitäytetyn haun FamilySearchissä, Ancestryssä, CompGenissä ja muilla sivustoilla – ja voit lisätä omasi.
 
 <div style="clear:both;"></div>
 
-## Rakenna ja tutki { .feature-group }
-
-![Esi-isäpuu muokkaustilassa perheenjäsenen lisäämistä varten](screenshots/tree-edit.png){ align=left width="400"}
+## Rakenna ja tutki
+<img src="/features/screenshots/tree-edit.png" alt="Esi-isäpuu muokkaustilassa perheenjäsenen lisäämistä varten" width="400" class="align-left" />
 
 ### Rakenna sukupuusi suoraan kaaviossa
 
 Vaihda puunäkymä muokkaustilaan ja kasvata sukupuuta poistumatta kaaviosta. Jokaisessa henkilökortissa on **+** -painike isän, äidin, lapsen tai puolison lisäämiseksi – joko linkittämällä joku, joka on jo tietokannassasi tai luomalla täysin uusi henkilö paikan päällä. Jokainen muutos tallennetaan heti.
 
-Katso [Sukupuun muokkaaminen](../user-guide/tree-edit.md).
+Katso [Sukupuun muokkaaminen](../user-guide/tree-edit/).
 
 <div style="clear:both;"></div>
 
 ---
 
-![AI-avustaja lukemassa syntymätodistusta ja ehdottamassa uusia tietoja](screenshots/chat.png){ align=right width="400"}
+<img src="/features/screenshots/chat.png" alt="AI-avustaja lukemassa syntymätodistusta ja ehdottamassa uusia tietoja" width="400" class="align-right" />
 
 ### Integroitu AI-avustaja
 
@@ -92,25 +86,25 @@ Kysy kysymyksiä sukupuustasi omalla kielelläsi ja saat vastauksia perustuen ti
 
 Avustaja ei vain hae: se kysyy suoraan tietokannastasi työkalusarjalla, suodattamalla ihmisiä, tapahtumia, perheitä ja paikkoja, ja laskemalla suhteita yksilöiden välillä. Voit seurata, mitä työkaluja se käyttää rakentaessaan vastausta, ja pidemmät kysymykset toimivat taustatehtävinä, joten voit siirtyä muualle ja palata takaisin.
 
-Avustaja on valinnainen ja se on [asetettava palvelimen ylläpitäjän](../install_setup/chat.md) toimesta AI-mallin tarjoajan kanssa.
+Avustaja on valinnainen ja se on [asetettava palvelimen ylläpitäjän](../install_setup/chat/) toimesta AI-mallin tarjoajan kanssa.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Kromosomiselain, joka näyttää yhteiset DNA-segmentit yhdestätoista osumasta](screenshots/dna.png){ align=left width="400"}
+<img src="/features/screenshots/dna.png" alt="Kromosomiselain, joka näyttää yhteiset DNA-segmentit yhdestätoista osumasta" width="400" class="align-left" />
 
 ### DNA-osumat, kromosomiselain & Y-DNA
 
 Lataa DNA-osumatiedot DNA-testauksen tarjoajaltasi, tallenna ne sukupuusi rinnalle ja tarkastele osumiasi interaktiivisessa kromosomiselain.
 
-Raaka Y-kromosomi SNP -dataa voidaan käyttää henkilön todennäköisimmän [Y-DNA haplogrupi](../user-guide/y-dna.md) määrittämiseen ja näyttää heidän isälinjaiset esi-isänsä ihmisen Y-kromosomipuussa aikaraja-arvioilla. Analyysi suoritetaan kokonaan omalla palvelimellasi – mitään tietoja ei lähetetä kolmannelle osapuolelle.
+Raaka Y-kromosomi SNP -dataa voidaan käyttää henkilön todennäköisimmän [Y-DNA haplogrupi](../user-guide/y-dna/) määrittämiseen ja näyttää heidän isälinjaiset esi-isänsä ihmisen Y-kromosomipuussa aikaraja-arvioilla. Analyysi suoritetaan kokonaan omalla palvelimellasi – mitään tietoja ei lähetetä kolmannelle osapuolelle.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Maalaus, jossa kaksi henkilöä on merkitty ja muut tunnistetut kasvot on rajattu](screenshots/tag.png){ align=right width="400"}
+<img src="/features/screenshots/tag.png" alt="Maalaus, jossa kaksi henkilöä on merkitty ja muut tunnistetut kasvot on rajattu" width="400" class="align-right" />
 
 ### Merkitse ihmisiä valokuvissa automaattisella kasvojentunnistuksella
 
@@ -120,7 +114,7 @@ Tunnista esi-isät vanhoista perhekuvista yhdessä sukulaistesi kanssa. Kasvot t
 
 ---
 
-![Tutkimustehtävien luettelo tilan, prioriteetin ja tunnisteiden kanssa](screenshots/tasks.png){ align=left width="400"}
+<img src="/features/screenshots/tasks.png" alt="Tutkimustehtävien luettelo tilan, prioriteetin ja tunnisteiden kanssa" width="400" class="align-left" />
 
 ### Integroitu tehtävienhallintasovellus
 
@@ -132,7 +126,7 @@ Tehtävät tallennetaan lähteinä Gramps-tietokantaan, joten ne muodostavat osa
 
 ---
 
-![Blogikirjoitus perhekuvassa olevien henkilöiden tunnistamisesta](screenshots/blog.png){ align=right width="400"}
+<img src="/features/screenshots/blog.png" alt="Blogikirjoitus perhekuvassa olevien henkilöiden tunnistamisesta" width="400" class="align-right" />
 
 ### Sukututkimusblogi mukana
 
@@ -140,45 +134,43 @@ Tiivistä tutkimuksesi blogitarinoiden muodossa kuvien kanssa ja jaa ne sukulais
 
 <div style="clear:both;"></div>
 
-## Tee yhteistyötä { .feature-group }
-
-![Luettelo ihmisistä sukupuussa](screenshots/list.png){ align=left width="400"}
+## Tee yhteistyötä
+<img src="/features/screenshots/list.png" alt="Luettelo ihmisistä sukupuussa" width="400" class="align-left" />
 
 ### Yksityisyystasot & käyttäjäoikeudet
 
-Voit [merkitä tietueita yksityisiksi](../user-guide/privacy.md) – jopa yksittäiselle nimelle, tapahtumalinkille tai DNA-osumalle – ja hallita, mitkä käyttäjät saavat nähdä yksityiset tietueet. Yksityiset tietueet suodatetaan tietokantatasolla maksimaalisen turvallisuuden takaamiseksi. Lisäksi voit hallita, mitä käyttäjät voivat lisätä ja muokata.
+Voit [merkitä tietueita yksityisiksi](../user-guide/privacy/) – jopa yksittäiselle nimelle, tapahtumalinkille tai DNA-osumalle – ja hallita, mitkä käyttäjät saavat nähdä yksityiset tietueet. Yksityiset tietueet suodatetaan tietokantatasolla maksimaalisen turvallisuuden takaamiseksi. Lisäksi voit hallita, mitä käyttäjät voivat lisätä ja muokata.
 
-Käyttäjät voivat kirjautua sisään salasanalla tai ulkoisen identiteettipalveluntarjoajan kautta käyttäen [OpenID Connect](../install_setup/oidc.md) – Google ja Microsoft valmiina, plus mukautetut tarjoajat kuten Keycloak, Authentik ja Authelia.
+Käyttäjät voivat kirjautua sisään salasanalla tai ulkoisen identiteettipalveluntarjoajan kautta käyttäen [OpenID Connect](../install_setup/oidc/) – Google ja Microsoft valmiina, plus mukautetut tarjoajat kuten Keycloak, Authentik ja Authelia.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Muutos, joka näyttää kentät, joita on muutettu henkilötietueessa](screenshots/revisions.png){ align=right width="400"}
+<img src="/features/screenshots/revisions.png" alt="Muutos, joka näyttää kentät, joita on muutettu henkilötietueessa" width="400" class="align-right" />
 
 ### Täydellinen muutoshistoria – kumoa
 
 Jokainen muutos sukupuussasi tallennetaan. Selaa koko historiaa ryhmiteltynä tapahtumittain, syvenny mihin tahansa yksittäiseen muutokseen nähdäksesi tarkalleen, mitkä kentät on lisätty, poistettu tai muutettu, ja kumoa tapahtuma, jos se osoittautuu virheeksi. Jokaisen objektin sivulla on myös oma muutosvälilehti, joka näyttää, kuka sen muutti ja milloin.
 
-Katso [Muutoshistoria](../user-guide/revisions.md).
+Katso [Muutoshistoria](../user-guide/revisions/).
 
 <div style="clear:both;"></div>
 
 ---
 
-![Gramps Desktopin Työkalut-valikko Gramps Web Sync -merkinnällä](screenshots/sync.png){ align=left width="300"}
+<img src="/features/screenshots/sync.png" alt="Gramps Desktopin Työkalut-valikko Gramps Web Sync -merkinnällä" width="300" class="align-left" />
 
 ### Täydellinen integraatio Gramps Desktopin kanssa
 
 Gramps Web käyttää samaa tietomallia ja tietokantaa kuin [Gramps Desktop](https://gramps-project.org/). Voit selata ja muokata kaikkia samoja [tietuetyyppejä](https://gramps-project.org/wiki/index.php/Gramps_Data_Model): ihmiset, perheet, tapahtumat, paikat, arkistot, lähteet, viittaukset, mediaobjektit ja muistiinpanot.
 
-[Gramps Web Sync -lisäosan](../administration/sync.md) avulla Gramps Desktopissa voit synkronoida tietosi molempiin suuntiin, joten voit jatkaa työskentelyä Gramps Desktopissa ja Gramps Webissä rinnakkain.
+[Gramps Web Sync -lisäosan](../administration/sync/) avulla Gramps Desktopissa voit synkronoida tietosi molempiin suuntiin, joten voit jatkaa työskentelyä Gramps Desktopissa ja Gramps Webissä rinnakkain.
 
 <div style="clear:both;"></div>
 
-## Raportit ja tietojen vienti { .feature-group }
-
-![Esi-isäraportti, joka on luotu PDF-muodossa](screenshots/report.png){ align=right width="400"}
+## Raportit ja tietojen vienti
+<img src="/features/screenshots/report.png" alt="Esi-isäraportti, joka on luotu PDF-muodossa" width="400" class="align-right" />
 
 ### Tuota tulostettavia raportteja
 
@@ -188,7 +180,7 @@ Gramps Web on rakennettu saman ytimen päälle kuin Gramps Desktop, joten voit l
 
 ---
 
-![Vientisivu, jossa on saatavilla olevien tiedostomuotojen luettelo](screenshots/export.png){ align=left width="300"}
+<img src="/features/screenshots/export.png" alt="Vientisivu, jossa on saatavilla olevien tiedostomuotojen luettelo" width="300" class="align-left" />
 
 ### Ei lukitusta – tietojen tuonti ja vienti
 
@@ -198,21 +190,20 @@ Tuontia voidaan esikatsella kuivaharjoituksena ennen kuin mitään kirjoitetaan,
 
 <div style="clear:both;"></div>
 
-## Käytä sitä missä tahansa { .feature-group }
-
-![Sama henkilösivu tietokoneella ja puhelimella](screenshots/mobile.png){ align=right width="400"}
+## Käytä sitä missä tahansa
+<img src="/features/screenshots/mobile.png" alt="Sama henkilösivu tietokoneella ja puhelimella" width="400" class="align-right" />
 
 ### Toimii kaikilla laitteilla
 
 Käytä Gramps Webiä millä tahansa laitteella, jossa on verkkoselain: lataa valokuvia, luo tai muokkaa tietueita tai näytä sukupuusi sukulaisillesi seuraavassa perhekokouksessa.
 
-Gramps Web on progressiivinen verkkosovellus: asenna se aloitusnäyttöösi tai työpöydällesi ja se käyttäytyy kuin natiivisovellus. Työpöydällä [näppäinoikotiet](../user-guide/shortcuts.md) vievät sinut minne tahansa muutamalla näppäinpainalluksella – paina `?` nähdäksesi kaikki.
+Gramps Web on progressiivinen verkkosovellus: asenna se aloitusnäyttöösi tai työpöydällesi ja se käyttäytyy kuin natiivisovellus. Työpöydällä [näppäinoikotiet](../user-guide/shortcuts/) vievät sinut minne tahansa muutamalla näppäinpainalluksella – paina `?` nähdäksesi kaikki.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Kielivalintavalikko](screenshots/lang.png){ align=left width="300"}
+<img src="/features/screenshots/lang.png" alt="Kielivalintavalikko" width="300" class="align-left" />
 
 ### Täysin kansainvälistetty
 
@@ -242,7 +233,7 @@ Kirjautuaksesi demoon, käytä yhtä seuraavista käyttäjätunnus/salasana-pari
 
 Demo nollataan kahden tunnin välein, joten tekemäsi muutokset ovat väliaikaisia.
 
-[Mene demokirjautumiseen](https://demo.grampsweb.org/){ .md-button .md-button--primary target="_blank"}
+<a class="gw-button gw-button--primary" href="https://demo.grampsweb.org/">Mene demokirjautumiseen</a>
 
 ### Kiitos
 

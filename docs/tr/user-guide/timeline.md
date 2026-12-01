@@ -1,7 +1,10 @@
-# Zaman Çizelgesi
+---
+title: Zaman Çizelgesi
+---
 
-!!! info
-    Zaman Çizelgesi görünümü, yeterince güncel bir Gramps Web API sürümü gerektirir. Sunucunuz eskiyse, **Zaman Çizelgesi** öğesi yan menüden gizlenir.
+:::note
+Zaman Çizelgesi görünümü, yeterince güncel bir Gramps Web API sürümü gerektirir. Sunucunuz eskiyse, **Zaman Çizelgesi** öğesi yan menüden gizlenir.
+:::
 
 **Zaman Çizelgesi**, aile ağacınızdaki tüm olayları yatay, yakınlaştırılabilir bir zaman çizelgesinde kronolojik olarak gösteren bir yan menü öğesidir.
 

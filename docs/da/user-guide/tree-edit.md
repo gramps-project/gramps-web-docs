@@ -1,18 +1,22 @@
-# Redigering af Slægtsforskning
+---
+title: Redigering af Slægtsforskning
+---
 
 Visningen af forfædretræet tilbyder en hurtig måde at opbygge og udvide strukturen af dit slægtstræ direkte fra diagrammet, uden at forlade trævisningen.
 
-!!! note
-    Redigering af træet er tilgængeligt i fanerne Forfædretræ, Efterkommertræ, Timeglasgraf og Forholdsdiagram. Det er ikke tilgængeligt i Fan-diagrammet. Kun brugere med redaktørrolle eller højere kan bruge det.
+:::note
+Redigering af træet er tilgængeligt i fanerne Forfædretræ, Efterkommertræ, Timeglasgraf og Forholdsdiagram. Det er ikke tilgængeligt i Fan-diagrammet. Kun brugere med redaktørrolle eller højere kan bruge det.
+:::
 
 ## Indtastning og exit fra redigeringstilstand
 
-Brugere med redigeringsrettigheder ser en flydende blyantknap (nederst til højre) på understøttede diagram-sider. Klik på den for at indtaste redigeringstilstand – eller tryk på `e` [tastaturgenvej](shortcuts.md). App-baren vil vise en indikator for redigeringstilstand.
+Brugere med redigeringsrettigheder ser en flydende blyantknap (nederst til højre) på understøttede diagram-sider. Klik på den for at indtaste redigeringstilstand – eller tryk på `e` [tastaturgenvej](../shortcuts/). App-baren vil vise en indikator for redigeringstilstand.
 
 Hver ændring (tilføjelse eller sammenkædning af en person) gemmes straks i databasen, når den bekræftes i dialogboksen. For at forlade redigeringstilstand skal du klikke på luk-knappen i app-baren eller skifte til en anden diagramfane.
 
-!!! note
-    Skift af diagramfaner afslutter automatisk redigeringstilstand.
+:::note
+Skift af diagramfaner afslutter automatisk redigeringstilstand.
+:::
 
 ## Tilføjelse af et familiemedlem
 

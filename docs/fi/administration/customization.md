@@ -1,16 +1,20 @@
-# Mukauta puuta
+---
+title: Mukauta puuta
+---
 
-Puun omistajat ja ylläpitäjät voivat mukauttaa puun nimeä ja ulkoasua sekä sen etusivua kaikille käyttäjille. Nämä asetukset löytyvät **Puun asetukset** ja **Mukautus** -osioista [Hallinta-asetuksissa](settings.md).
+Puun omistajat ja ylläpitäjät voivat mukauttaa puun nimeä ja ulkoasua sekä sen etusivua kaikille käyttäjille. Nämä asetukset löytyvät **Puun asetukset** ja **Mukautus** -osioista [Hallinta-asetuksissa](../settings/).
 
 ## Sukupuu nimi
 
-!!! note
-    Puun nimeäminen uudelleen toimii vain [monipuun asetuksessa](../install_setup/multi-tree.md) tai kun `TREE_ID` on nimenomaan asetettu [palvelimen kokoonpanossa](../install_setup/configuration.md). Oletusarvoisessa yksittäisessä puuasennuksessa ilman asetettua `TREE_ID`:tä tämä aiheuttaa virheen.
+:::note
+Puun nimeäminen uudelleen toimii vain [monipuun asetuksessa](../../install_setup/multi-tree/) tai kun `TREE_ID` on nimenomaan asetettu [palvelimen kokoonpanossa](../../install_setup/configuration/). Oletusarvoisessa yksittäisessä puuasennuksessa ilman asetettua `TREE_ID`:tä tämä aiheuttaa virheen.
+:::
 
 Tämä mahdollistaa taustalla olevan Gramps-sukupuutu tietokannan nimen muuttamisen. Syötä uusi nimi ja napsauta **Nimeä uudelleen** ottaaksesi muutoksen käyttöön.
 
-!!! tip
-    Jos haluat vain muuttaa sovelluspalkissa näkyvää nimeä ilman tietokannan nimeämistä uudelleen, käytä sen sijaan [Sovelluksen otsikko](#app-title) -asetusta.
+:::tip
+Jos haluat vain muuttaa sovelluspalkissa näkyvää nimeä ilman tietokannan nimeämistä uudelleen, käytä sen sijaan [Sovelluksen otsikko](#app-title) -asetusta.
+:::
 
 ## Tutkijan tiedot
 

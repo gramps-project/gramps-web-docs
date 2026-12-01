@@ -1,4 +1,6 @@
-# Lister
+---
+title: Lister
+---
 
 Hver objekttype i Gramps Web har en listevisning: Personer, Familier, Begivenheder, Steder, Kilder, Citeringer, Arkiver, Noter og Medier. De fungerer alle på samme måde og deler de samme værktøjer til sortering, filtrering og redigering i bulk.
 
@@ -26,7 +28,7 @@ Klik på **filter**-knappen for at åbne filterpanelet. Det tilbyder tre måder 
 
 - **Færdiglavede filtre** i sammenklappelige sektioner, der afhænger af objekttypen. For personer kan du for eksempel filtrere efter navn, fødselsår, dødsår, forskellige personegenskaber, antallet af tilknytninger, tags og om et objekt er privat eller offentligt. Familier kan filtreres efter farens, morens eller et barns navn, kilder efter forfatter, og steder og arkiver efter deres type.
 - **Avanceret filter** – en betingelsesbygger for filtre, som de færdiglavede ikke kan udtrykke, beskrevet [nedenfor](#advanced-filter).
-- **GOQL** – et tekstfelt til et udtryk i [Gramps Object Query Language](goql.md), med syntaksfremhævning. Skriv udtrykket og tryk på Enter eller klik på **Anvend**. Hvis udtrykket er ugyldigt, markeres feltet som en fejl. Et udtryk gælder oven på de andre filtre.
+- **GOQL** – et tekstfelt til et udtryk i [Gramps Object Query Language](../goql/), med syntaksfremhævning. Skriv udtrykket og tryk på Enter eller klik på **Anvend**. Hvis udtrykket er ugyldigt, markeres feltet som en fejl. Et udtryk gælder oven på de andre filtre.
 
 Aktive filtre vises som chips i en række under værktøjslinjen. Fjern et enkelt filter ved at klikke på chipens ryd-knap, eller brug **Ryd alle filtre** for at fjerne dem alle på én gang.
 
@@ -44,8 +46,9 @@ Klik på **Anvend** for at filtrere listen.
 
 De færdiglavede filtre og det GOQL-udtryk, der er aktive, når du åbner byggeren, vises der som betingelser. Et GOQL-udtryk kan også tilføjes som en betingelse for sig selv, for eksempel for at kombinere flere udtryk med **Enhver betingelse**. Hvis det filter, du bygger, kan udtrykkes med de færdiglavede filtre, vises det sammen med dem efter anvendelse. Ellers vises det som en enkelt **Avanceret filter** chip, og filterpanelet tilbyder en **Rediger**-knap for at genåbne byggeren.
 
-!!! note
-    Regler, der henviser til brugerdefinerede filtre gemt i Gramps Desktop, er ikke tilgængelige i byggeren. Reglerne vises på dit sprog med Gramps Web API 3.24 eller nyere.
+:::note
+Regler, der henviser til brugerdefinerede filtre gemt i Gramps Desktop, er ikke tilgængelige i byggeren. Reglerne vises på dit sprog med Gramps Web API 3.24 eller nyere.
+:::
 
 #### Gemte filtre
 
@@ -67,10 +70,11 @@ Afkrydsningsfeltet i tabeloverskriften vælger alle objekter på den aktuelle si
 
 Vælg et eller flere objekter, vælg **Slet**, og klik på **Anvend**. En bekræftelsesdialog beder dig bekræfte, og advarer om, at handlingen ikke kan fortrydes.
 
-Sletning af mere end ti objekter kører som en baggrundsopgave. Dens fremskridt vises ved siden af **Anvend**-knappen og i [Notifikationer](notifications.md), og listen genindlæses, når det er færdigt.
+Sletning af mere end ti objekter kører som en baggrundsopgave. Dens fremskridt vises ved siden af **Anvend**-knappen og i [Notifikationer](../notifications/), og listen genindlæses, når det er færdigt.
 
-!!! tip
-    Sletninger registreres i [revisionshistorikken](revisions.md) ligesom enhver anden ændring, så en fejlagtig bulk-sletning kan fortrydes ved at fortryde den tilsvarende transaktion.
+:::tip
+Sletninger registreres i [revisionshistorikken](../revisions/) ligesom enhver anden ændring, så en fejlagtig bulk-sletning kan fortrydes ved at fortryde den tilsvarende transaktion.
+:::
 
 ### Tags og privatliv
 
@@ -78,9 +82,9 @@ Handlingerne **Tilføj tag**, **Fjern tag** og **Privatliv** ændrer alle valgte
 
 - **Tilføj tag** tilføjer et eksisterende tag eller et nyt, du opretter i dialogen.
 - **Fjern tag** fjerner et tag fra de valgte objekter, der har det.
-- **Privatliv** markerer de valgte objekter som private eller offentlige. Dette ændrer kun selve objekterne, ikke deres dele eller de optegnelser, de linker til – se [Private optegnelser](privacy.md).
+- **Privatliv** markerer de valgte objekter som private eller offentlige. Dette ændrer kun selve objekterne, ikke deres dele eller de optegnelser, de linker til – se [Private optegnelser](../privacy/).
 
-Som med sletning kører redigering af mere end ti objekter som en baggrundsopgave. Ændringerne registreres i [revisionshistorikken](revisions.md) som én transaktion, så de kan fortrydes sammen.
+Som med sletning kører redigering af mere end ti objekter som en baggrundsopgave. Ændringerne registreres i [revisionshistorikken](../revisions/) som én transaktion, så de kan fortrydes sammen.
 
 ### Sammenlægning
 

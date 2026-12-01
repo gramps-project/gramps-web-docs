@@ -1,6 +1,8 @@
-# Ricerca
+---
+title: Ricerca
+---
 
-La pagina di ricerca è accessibile cliccando sull'icona della lente di ingrandimento nella barra superiore dell'app, o premendo il tasto `s` [scorciatoia da tastiera](shortcuts.md).
+La pagina di ricerca è accessibile cliccando sull'icona della lente di ingrandimento nella barra superiore dell'app, o premendo il tasto `s` [scorciatoia da tastiera](../shortcuts/).
 
 ## Ricerca full-text
 
@@ -15,7 +17,7 @@ Ogni risultato mostra il tipo di oggetto, il suo nome e alcuni dettagli, ad esem
 - `or` si applica alle parole immediatamente adiacenti: `Meyer or Maier Berlin` significa "(Meyer or Maier) e Berlin". Le parentesi non sono supportate.
 - **Virgolette** corrispondono a una frase, cioè parole in quest'ordine: `"Johann Georg"`.
 - **Carattere jolly:** un `*` finale corrisponde a qualsiasi termine finale, ad esempio `Mey*` corrisponde a "Meyer", "Meyers", "Meyerhofer", ecc. Questo funziona anche per le frasi: `"Johann Georg"*`.
-- **L'ultima parola è completata.** Se la query termina con una lettera o un numero, viene cercata come se terminasse in `*`, quindi `Anna Smi` trova già "Anna Smith". Per cercare l'ultima parola esattamente, termina la query con uno spazio, o metti la parola tra virgolette. Lo stesso vale per le caselle di ricerca dei selettori di oggetti e per la [mappa](map.md#search).
+- **L'ultima parola è completata.** Se la query termina con una lettera o un numero, viene cercata come se terminasse in `*`, quindi `Anna Smi` trova già "Anna Smith". Per cercare l'ultima parola esattamente, termina la query con uno spazio, o metti la parola tra virgolette. Lo stesso vale per le caselle di ricerca dei selettori di oggetti e per la [mappa](../map/#search).
 - `or` e `and` sono riconosciuti in qualsiasi maiuscolo/minuscolo. Per cercare una di queste parole stesse, mettila tra virgolette.
 - Le parole non possono essere escluse; non esiste "not".
 

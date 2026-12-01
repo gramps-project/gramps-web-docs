@@ -1,4 +1,6 @@
-# Brug den indbyggede opgavestyring
+---
+title: Brug den indbyggede opgavestyring
+---
 
 Gramps Web indeholder et indbygget genealogisk opgavestyringsværktøj. Det er designet til at gøre det muligt for forskere at planlægge og prioritere, men også dokumentere deres opgaver. Derfor repræsenteres opgaver som kilder i Gramps-databasen. Efter afslutningen af en opgave kan det tilknyttede indhold fungere som en kilde, der dokumenterer forskningsprocessen.
 
@@ -25,7 +27,7 @@ Som standard er opgavelisten sorteret efter status – færdige opgaver sidst �
 
 Klik på en opgave for at åbne den. Brugere med redigeringsrettigheder kan også klikke på statusikonet for en opgave for at ændre dens status direkte i listen, for eksempel for at markere den som færdig.
 
-**Filter**-knappen over listen filtrerer opgaverne efter titel, status, prioritet eller tag, med et [GOQL](goql.md) udtryk, eller med det [avancerede filter](lists.md#advanced-filter). At afkrydse flere statuser eller prioriteter viser opgaver med nogen af dem, for eksempel alle åbne og blokerede opgaver.
+**Filter**-knappen over listen filtrerer opgaverne efter titel, status, prioritet eller tag, med et [GOQL](../goql/) udtryk, eller med det [avancerede filter](../lists/#advanced-filter). At afkrydse flere statuser eller prioriteter viser opgaver med nogen af dem, for eksempel alle åbne og blokerede opgaver.
 
 ## Rediger en opgave
 

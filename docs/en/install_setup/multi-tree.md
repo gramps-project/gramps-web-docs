@@ -1,5 +1,6 @@
-# Setup for hosting multiple trees
-
+---
+title: Setup for hosting multiple trees
+---
 
 By default, Gramps Web only allows accessing a single family tree database (&ldquo;tree&rdquo;), specified in the configuration file.
 
@@ -29,7 +30,7 @@ User names are required to be unique across *all* trees. E-mail addresses do not
 
 ## Create a new tree
 
-To create a new tree, it is recommended to POST to the `/trees/` endpoint rather than using the Gramps CLI. This will use a UUIDv4 as tree ID, which leads to additional security as the name cannot be guessed. Newly created trees use the database backend set in the `NEW_DB_BACKEND` config option: SQLite (the default) or SharedPostgreSQL. See [Using a PostgreSQL database](postgres.md) for details.
+To create a new tree, it is recommended to POST to the `/trees/` endpoint rather than using the Gramps CLI. This will use a UUIDv4 as tree ID, which leads to additional security as the name cannot be guessed. Newly created trees use the database backend set in the `NEW_DB_BACKEND` config option: SQLite (the default) or SharedPostgreSQL. See [Using a PostgreSQL database](../postgres/) for details.
 
 
 ## Authorize
@@ -61,4 +62,4 @@ python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 
 ## Customize the frontend
 
-The registration page accessible from the login page does not work in a multi-tree setup, since a tree needs to be specified for registration. It is thus advisable to set `hideRegisterLink` to `true` in the [frontend configuration](frontend-config.md).
+The registration page accessible from the login page does not work in a multi-tree setup, since a tree needs to be specified for registration. It is thus advisable to set `hideRegisterLink` to `true` in the [frontend configuration](../frontend-config/).

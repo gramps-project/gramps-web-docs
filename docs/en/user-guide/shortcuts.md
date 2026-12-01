@@ -1,4 +1,6 @@
-# Using Keyboard Shortcuts
+---
+title: Using Keyboard Shortcuts
+---
 
 Keyboard shortcuts allow you to navigate quickly through Gramps Web without using your mouse, saving you clicks and time. 
 

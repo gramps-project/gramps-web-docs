@@ -1,4 +1,6 @@
-# Wie Gramps Daten organisiert
+---
+title: Wie Gramps Daten organisiert
+---
 
 Gramps Web speichert einen Stammbaum nicht als Diagramm, sondern als separate Objekte – Personen, Familien, Ereignisse, Orte, Quellen und so weiter –, die miteinander verknüpft sind. Sobald du weißt, wie diese Objekte zusammenpassen, wird die Dateneingabe vorhersehbar: Alles, womit du eine Verknüpfung herstellen möchtest, muss zuerst vorhanden sein.
 
@@ -18,7 +20,7 @@ Gramps Web verwendet dasselbe Datenmodell wie Gramps Desktop, daher gilt alles a
 | Notiz | Freier Text | Eine Transkription, Forschungsnotizen |
 | Medienobjekt | Eine Datei | Ein Foto, eine gescannte Urkunde |
 
-Jeder Objekttyp hat seine eigene Liste in Gramps Web, siehe [Listen](lists.md).
+Jeder Objekttyp hat seine eigene Liste in Gramps Web, siehe [Listen](../lists/).
 
 ## Personen und Familien
 
@@ -30,7 +32,7 @@ Eltern und Kinder sind nicht direkt miteinander verknüpft, sondern über eine *
 
 Eine Person kann in einer Familie Kind und in mehreren Familien Partner sein. Jedes Kind hat zu jedem seiner Eltern eine Beziehung, etwa leiblich, adoptiert oder Stiefkind, und jede Familie hat einen Beziehungstyp, etwa verheiratet oder eingetragene Lebenspartnerschaft.
 
-Deshalb bedeutet „Eltern hinzufügen“ zu einer Person, die Person als Kind zu einer Familie hinzuzufügen – was das [Stammbaumdiagramm](tree-edit.md) in einem Schritt für dich erledigt.
+Deshalb bedeutet „Eltern hinzufügen“ zu einer Person, die Person als Kind zu einer Familie hinzuzufügen – was das [Stammbaumdiagramm](../tree-edit/) in einem Schritt für dich erledigt.
 
 ## Ereignisse
 
@@ -49,30 +51,31 @@ Orte, Quellen, Belege, Aufbewahrungsorte, Notizen und Medienobjekte existieren u
 - **Orte sind verschachtelt.** Ein Ort kann von einem größeren Ort umfasst sein – ein Dorf von einem Landkreis, der Landkreis von einem Land –, sodass du die gesamte Hierarchie nicht für jedes Dorf wiederholen musst.
 - **Quellen und Belege sind getrennt.** Eine Quelle ist das Kirchenbuch als Ganzes; ein Beleg ist der konkrete Eintrag, der eine Tatsache stützt, mit seiner Seite, seinem Datum und deiner Einschätzung seiner Zuverlässigkeit. Viele Belege können auf dieselbe Quelle verweisen.
 
-Wenn du versehentlich denselben Ort oder dieselbe Quelle zweimal erstellt hast, kannst du die [Duplikate zusammenführen](lists.md#merge).
+Wenn du versehentlich denselben Ort oder dieselbe Quelle zweimal erstellt hast, kannst du die [Duplikate zusammenführen](../lists/#merge).
 
 ## Die Seite eines Objekts bearbeiten
 
 Klicke auf der Seite einer Quelle, eines Aufbewahrungsorts oder eines Medienobjekts im Bearbeitungsmodus auf den Titel, um ihn zu ändern (bei einem Medienobjekt die Beschreibung). Drücke die Eingabetaste, klicke auf ✓ oder klicke an eine andere Stelle, um zu speichern; drücke die Esc-Taste oder klicke auf ✕, um abzubrechen.
 
-Die meisten Listen auf der Seite eines Objekts behalten die von dir festgelegte Reihenfolge bei, beispielsweise die Ereignisse, Namen, Attribute, Adressen, Belege oder die Kinder einer Familie. Wähle im Bearbeitungsmodus eine Zeile aus und verschiebe sie mit den Schaltflächen nach oben und unten oder ziehe sie an ihre neue Position: Mit der Maus drückst du auf die Zeile und verschiebst sie; auf einem Touchscreen drückst du auf die Zeile und hältst sie gedrückt, bis du sie aufgenommen hast. Drücke beim Ziehen die Esc-Taste, um abzubrechen. Medien in der Galerie können auf dieselbe Weise neu angeordnet werden, siehe [Profilbilder](media.md#profile-pictures).
+Die meisten Listen auf der Seite eines Objekts behalten die von dir festgelegte Reihenfolge bei, beispielsweise die Ereignisse, Namen, Attribute, Adressen, Belege oder die Kinder einer Familie. Wähle im Bearbeitungsmodus eine Zeile aus und verschiebe sie mit den Schaltflächen nach oben und unten oder ziehe sie an ihre neue Position: Mit der Maus drückst du auf die Zeile und verschiebst sie; auf einem Touchscreen drückst du auf die Zeile und hältst sie gedrückt, bis du sie aufgenommen hast. Drücke beim Ziehen die Esc-Taste, um abzubrechen. Medien in der Galerie können auf dieselbe Weise neu angeordnet werden, siehe [Profilbilder](../media/#profile-pictures).
 
 ## Die Hauptperson
 
-Die Hauptperson ist die Person, mit der die Stammbaumdiagramme beginnen und die als standardmäßiger Ausgangspunkt für Berichte dient. Siehe [Erste Anmeldung](first-login.md), um zu erfahren, wie du sie festlegst.
+Die Hauptperson ist die Person, mit der die Stammbaumdiagramme beginnen und die als standardmäßiger Ausgangspunkt für Berichte dient. Siehe [Erste Anmeldung](../first-login/), um zu erfahren, wie du sie festlegst.
 
-!!! note "Anders als in Gramps Desktop"
-    In Gramps Desktop wird die Hauptperson in der Stammbaumdatenbank gespeichert und ist daher für alle Personen gleich, die diese Datenbank öffnen. Gramps Web verwendet sie nicht. Stattdessen wird die Hauptperson in deinem Browser für jeden Stammbaum separat gespeichert: Sie wird nicht mit anderen Benutzern geteilt und nicht auf einen anderen Browser oder ein anderes Gerät übertragen. Nach dem Importieren eines Stammbaums aus Gramps Desktop oder wenn du Gramps Web auf einem anderen Gerät verwendest, musst du sie erneut festlegen.
+:::note[Anders als in Gramps Desktop]
+In Gramps Desktop wird die Hauptperson in der Stammbaumdatenbank gespeichert und ist daher für alle Personen gleich, die diese Datenbank öffnen. Gramps Web verwendet sie nicht. Stattdessen wird die Hauptperson in deinem Browser für jeden Stammbaum separat gespeichert: Sie wird nicht mit anderen Benutzern geteilt und nicht auf einen anderen Browser oder ein anderes Gerät übertragen. Nach dem Importieren eines Stammbaums aus Gramps Desktop oder wenn du Gramps Web auf einem anderen Gerät verwendest, musst du sie erneut festlegen.
+:::
 
 ## Eine empfohlene Reihenfolge
 
 Wenn du eine neue Familie von Hand eingibst, vermeidest du mit dieser Reihenfolge, ständig zwischen Formularen hin- und herzuwechseln:
 
 1. **Orte und Quellen.** Erstelle die benötigten Orte und, falls du Quellen dokumentierst, die Quelle, aus der du arbeitest.
-2. **Personen.** Füge die Personen mit ihren Geburts- und Sterbedaten sowie den entsprechenden Orten hinzu. Am schnellsten geht das im Bearbeitungsmodus des Stammbaumdiagramms, das die Familien für dich erstellt – siehe [Einen neuen Stammbaum beginnen](start-tree.md) und [Den Stammbaum bearbeiten](tree-edit.md).
+2. **Personen.** Füge die Personen mit ihren Geburts- und Sterbedaten sowie den entsprechenden Orten hinzu. Am schnellsten geht das im Bearbeitungsmodus des Stammbaumdiagramms, das die Familien für dich erstellt – siehe [Einen neuen Stammbaum beginnen](../start-tree/) und [Den Stammbaum bearbeiten](../tree-edit/).
 3. **Weitere Ereignisse.** Öffne eine Familie (beispielsweise über den Tab „Beziehungen“ einer Person), um die Heirat hinzuzufügen, und die Seite einer Person, um weitere Ereignisse hinzuzufügen.
 4. **Belege.** Füge im Tab „Quellenbelege“ der Person, des Ereignisses oder eines anderen Objekts, das eine Quelle stützt, einen neuen Beleg hinzu, wähle die Quelle aus und gib die Seite ein.
-5. **Notizen und Medien.** Füge Transkriptionen, Fotos und Scans hinzu – siehe [Mediendateien hinzufügen](media.md).
+5. **Notizen und Medien.** Füge Transkriptionen, Fotos und Scans hinzu – siehe [Mediendateien hinzufügen](../media/).
 
 ## Daten eingeben
 
@@ -91,9 +94,10 @@ Bei einer Zeitspanne kann eines der beiden Daten („Von“ und „Bis“) leer 
 
 Die Felder **Qualität** und **Kalender** befinden sich unter **Weitere Optionen**. Dieser Bereich wird automatisch geöffnet, wenn ein Datum eines der beiden Felder verwendet. Die Qualität dokumentiert, wie du zu einem Datum gelangt bist: „Geschätzt“ für eine begründete Vermutung, „Berechnet“ für ein aus anderen Informationen abgeleitetes Datum, beispielsweise ein aus dem Alter beim Tod berechnetes Geburtsjahr.
 
-!!! warning "Ungefähre und geschätzte Daten decken 50 Jahre in beide Richtungen ab"
-    Beim Vergleichen von Daten behandelt Gramps ein Datum des Typs „ungefähr“ – und jedes Datum mit der Qualität „Geschätzt“ – als einen Zeitraum, der sich 50 Jahre vor bis 50 Jahre nach dem angegebenen Datum erstreckt. Wenn du beispielsweise die Personenliste nach Personen filterst, die zwischen 1840 und 1860 geboren wurden, wird auch eine Person gefunden, die „ungefähr 1880“ geboren wurde, da dieses Datum den Zeitraum von 1830 bis 1930 abdeckt. Ebenso werden „vor“ und „nach“ so behandelt, als würden sie sich bis zu 50 Jahre vor beziehungsweise nach dem Datum erstrecken.
+:::caution[Ungefähre und geschätzte Daten decken 50 Jahre in beide Richtungen ab]
+Beim Vergleichen von Daten behandelt Gramps ein Datum des Typs „ungefähr“ – und jedes Datum mit der Qualität „Geschätzt“ – als einen Zeitraum, der sich 50 Jahre vor bis 50 Jahre nach dem angegebenen Datum erstreckt. Wenn du beispielsweise die Personenliste nach Personen filterst, die zwischen 1840 und 1860 geboren wurden, wird auch eine Person gefunden, die „ungefähr 1880“ geboren wurde, da dieses Datum den Zeitraum von 1830 bis 1930 abdeckt. Ebenso werden „vor“ und „nach“ so behandelt, als würden sie sich bis zu 50 Jahre vor beziehungsweise nach dem Datum erstrecken.
 
-    Dies kann zu überraschenden Ergebnissen führen. Verwende „ungefähr“ und „Geschätzt“ daher nur, wenn du das Datum nicht genauer eingrenzen kannst. Wenn du einen kürzeren Zeitraum kennst, ist ein Zeitraum wie „zwischen 1878 und 1882“ präziser.
+Dies kann zu überraschenden Ergebnissen führen. Verwende „ungefähr“ und „Geschätzt“ daher nur, wenn du das Datum nicht genauer eingrenzen kannst. Wenn du einen kürzeren Zeitraum kennst, ist ein Zeitraum wie „zwischen 1878 und 1882“ präziser.
+:::
 
 Mit dem Kalender kannst du ein Datum in dem Kalender eingeben, der im ursprünglichen Eintrag verwendet wurde, etwa im Julianischen Kalender, anstatt es selbst umzurechnen.

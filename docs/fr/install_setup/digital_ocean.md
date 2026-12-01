@@ -1,6 +1,8 @@
-# Application Gramps Web DigitalOcean en un clic
+---
+title: Application Gramps Web DigitalOcean en un clic
+---
 
-Au lieu de [configurer vous-même Gramps Web](deployment.md), vous pouvez également utiliser l’[application Gramps Web DigitalOcean en un clic](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy). Digital Ocean héberge la version de démonstration de Gramps Web.
+Au lieu de [configurer vous-même Gramps Web](../deployment/), vous pouvez également utiliser l’[application Gramps Web DigitalOcean en un clic](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy). Digital Ocean héberge la version de démonstration de Gramps Web.
 
 <a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="Badge de parrainage DigitalOcean" /></a>
 
@@ -8,8 +10,9 @@ Dans le cadre de la procédure de configuration, vous devrez créer un compte Di
 
 On peut raisonnablement considérer qu’il s’agit actuellement de la manière la plus simple de déployer votre propre instance Gramps Web auto-hébergée, sécurisée avec SSL, sans utiliser votre propre matériel.
 
-!!! info
-    Notez que vous paierez DigitalOcean pour les services d’hébergement. Le projet open source Gramps ne fournit pas d’assistance payante.
+:::note
+Notez que vous paierez DigitalOcean pour les services d’hébergement. Le projet open source Gramps ne fournit pas d’assistance payante.
+:::
 
 ## Étape 1 : Créer un compte DigitalOcean
 
@@ -40,7 +43,7 @@ Votre instance Gramps Web devrait maintenant être accessible à la racine de vo
 
 ## Modifier la configuration ultérieurement
 
-Le script de configuration enregistre l’URL de base et les paramètres d’e-mail dans le fichier `/root/letsencrypt.env` sous forme d’[options de configuration](configuration.md) préfixées par `GRAMPSWEB_`, par exemple :
+Le script de configuration enregistre l’URL de base et les paramètres d’e-mail dans le fichier `/root/letsencrypt.env` sous forme d’[options de configuration](../configuration/) préfixées par `GRAMPSWEB_`, par exemple :
 
 ```
 GRAMPSWEB_EMAIL_HOST=smtp.example.com

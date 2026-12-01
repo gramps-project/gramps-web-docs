@@ -1,7 +1,10 @@
-# Timeline
+---
+title: Timeline
+---
 
-!!! info
-    The Timeline view requires a sufficiently recent Gramps Web API version. If your server is older, the **Timeline** item is hidden from the sidebar.
+:::note
+The Timeline view requires a sufficiently recent Gramps Web API version. If your server is older, the **Timeline** item is hidden from the sidebar.
+:::
 
 **Timeline** is a sidebar item that shows all events in your family tree laid out chronologically on a horizontal, zoomable timeline.
 

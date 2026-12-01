@@ -1,0 +1,455 @@
+/*
+ * Gramps Web docs, design A: white, warm greys, brown accents, Geist.
+ * Starlight's own styles are in cascade layers, so these rules win.
+ */
+
+/* ---- Tokens ------------------------------------------------------------ */
+
+:root {
+  --sl-font: 'Geist Variable', system-ui, -apple-system, sans-serif;
+  --sl-font-mono: 'Geist Mono Variable', ui-monospace, monospace;
+  --gw-radius: 14px;
+  --gw-header-row: 3.5rem;
+  --sl-content-width: 52rem;
+  --sl-content-margin-inline: 0;
+  --gw-page-width: 90rem;
+  --gw-page-pad: 2rem;
+  --gw-sidebar-width: 15.5rem;
+  --gw-toc-width: 13.75rem;
+  --gw-gap: 3rem;
+  --sl-text-body: 1.0625rem;
+  --sl-text-code: 0.9rem;
+
+  /* dark (Starlight's default theme) */
+  --sl-color-white: #f5f2ef;
+  --sl-color-gray-1: #ece8e4;
+  --sl-color-gray-2: #cfc9c4;
+  --sl-color-gray-3: #b4ada7;
+  --sl-color-gray-4: #948c86;
+  --sl-color-gray-5: #38332f;
+  --sl-color-gray-6: #26221f;
+  --sl-color-gray-7: #1e1b19;
+  --sl-color-black: #151311;
+  --sl-color-accent-low: #33271f;
+  --sl-color-accent: #d9b09c;
+  --sl-color-accent-high: #f2dccf;
+  --sl-color-text-accent: #d9b09c;
+  --sl-color-bg-nav: #151311;
+  --sl-color-bg-sidebar: #151311;
+  --sl-color-hairline-light: #2a2623;
+  --sl-color-hairline: #2a2623;
+  --sl-color-hairline-shade: #2a2623;
+  --gw-brand-text: #e6c6b6;
+  --gw-caution-bg: #2a2214;
+  --gw-caution-text: #f0dfc0;
+  --gw-caution-icon: #e3a849;
+  --gw-tip-bg: #16251b;
+  --gw-tip-text: #cde8d5;
+  --gw-tip-icon: #72c290;
+  --gw-note-bg: #1e1b19;
+  --gw-danger-bg: #2d1715;
+  --gw-danger-text: #f3d2cd;
+  --gw-danger-icon: #ec8a7d;
+}
+
+:root[data-theme='light'] {
+  --sl-color-white: #1c1917;
+  --sl-color-gray-1: #292524;
+  --sl-color-gray-2: #44403c;
+  --sl-color-gray-3: #57534e;
+  --sl-color-gray-4: #78716c;
+  --sl-color-gray-5: #e2dfdc;
+  --sl-color-gray-6: #f0eeec;
+  --sl-color-gray-7: #f8f6f5;
+  --sl-color-black: #ffffff;
+  --sl-color-accent-low: #f4ece8;
+  --sl-color-accent: #6d4c41;
+  --sl-color-accent-high: #4e342e;
+  --sl-color-text-accent: #6d4c41;
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #ffffff;
+  --sl-color-hairline-light: #ece9e7;
+  --sl-color-hairline: #ece9e7;
+  --sl-color-hairline-shade: #ece9e7;
+  --gw-brand-text: #5d4037;
+  --gw-caution-bg: #fcf4e6;
+  --gw-caution-text: #57401b;
+  --gw-caution-icon: #b7791f;
+  --gw-tip-bg: #edf5ef;
+  --gw-tip-text: #1f4a2e;
+  --gw-tip-icon: #2f7a4b;
+  --gw-note-bg: #f6f4f2;
+  --gw-danger-bg: #fcefed;
+  --gw-danger-text: #6b231b;
+  --gw-danger-icon: #c2412f;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---- Header ------------------------------------------------------------ */
+
+.site-title {
+  color: var(--gw-brand-text);
+  font-size: 1.0625rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+.site-title img {
+  height: 1.75rem;
+  width: auto;
+}
+
+site-search button[data-open-modal] {
+  border: 0;
+  border-radius: 999px;
+  background: var(--sl-color-gray-7);
+  color: var(--sl-color-gray-4);
+}
+site-search button[data-open-modal]:hover {
+  background: var(--sl-color-gray-6);
+  color: var(--sl-color-gray-2);
+}
+
+@media (min-width: 50rem) {
+  :root {
+    --sl-nav-height: 6.25rem;
+  }
+  header.header {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  .gw-header-main > * {
+    height: 100%;
+  }
+  /* the sections are in the header, the sidebar only lists them on mobile */
+  .starlight-sidebar-topics {
+    display: none;
+  }
+}
+
+/* ---- Sidebar ----------------------------------------------------------- */
+
+.sidebar-content a {
+  border-radius: 8px;
+  color: var(--sl-color-gray-2);
+}
+.sidebar-content a:hover {
+  color: var(--sl-color-white);
+}
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:hover,
+.sidebar-content a[aria-current='page']:focus {
+  background: var(--sl-color-accent-low);
+  color: var(--sl-color-accent-high);
+  font-weight: 600;
+}
+.sidebar-content .group-label .large {
+  font-weight: 600;
+  color: var(--sl-color-white);
+}
+
+/* no rule between header area and sidebar, and none before the TOC */
+@media (min-width: 50rem) {
+  .sidebar-pane {
+    border-inline-end: 0;
+  }
+}
+.right-sidebar {
+  border-inline-start: 0;
+}
+
+/* ---- Page title and text ----------------------------------------------- */
+
+.content-panel + .content-panel {
+  border-top: 0;
+}
+h1#_top {
+  font-size: 2.5rem;
+  line-height: 1.12;
+  font-weight: 650;
+  letter-spacing: -0.03em;
+}
+
+.sl-markdown-content {
+  line-height: 1.7;
+}
+
+.sidebar-content a,
+.sidebar-content .group-label .large {
+  font-size: 0.9375rem;
+}
+.sl-markdown-content :is(h2, h3, h4) {
+  color: var(--sl-color-white);
+  overflow-wrap: normal;
+  hyphens: auto;
+}
+.sl-markdown-content h2 {
+  margin-top: 2.75rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.sl-markdown-content h3 {
+  margin-top: 2rem;
+  font-size: 1.175rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.sl-markdown-content a:not(.gw-button) {
+  color: var(--sl-color-text-accent);
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 3px;
+}
+.sl-markdown-content a:not(.gw-button):hover {
+  color: var(--sl-color-accent-high);
+  text-decoration-color: currentColor;
+}
+
+/* inline code */
+.sl-markdown-content :not(pre) > code {
+  padding: 0.125rem 0.375rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--sl-color-gray-7);
+  color: var(--sl-color-accent-high);
+  font-size: 0.875em;
+}
+
+/* ---- Asides: borderless, tinted ---------------------------------------- */
+
+.starlight-aside {
+  border: 0;
+  border-radius: var(--gw-radius);
+  padding: 0.875rem 1.125rem;
+}
+.starlight-aside--note {
+  background: var(--gw-note-bg);
+  --sl-color-asides-text-accent: var(--sl-color-accent);
+}
+.starlight-aside--tip {
+  background: var(--gw-tip-bg);
+  color: var(--gw-tip-text);
+  --sl-color-asides-text-accent: var(--gw-tip-icon);
+}
+.starlight-aside--caution {
+  background: var(--gw-caution-bg);
+  color: var(--gw-caution-text);
+  --sl-color-asides-text-accent: var(--gw-caution-icon);
+}
+.starlight-aside--danger {
+  background: var(--gw-danger-bg);
+  color: var(--gw-danger-text);
+  --sl-color-asides-text-accent: var(--gw-danger-icon);
+}
+.starlight-aside__title {
+  font-size: 0.8125rem;
+  letter-spacing: 0.02em;
+}
+
+/* ---- Previous / next ---------------------------------------------------- */
+
+.pagination-links a {
+  border: 0;
+  border-radius: var(--gw-radius);
+  background: var(--sl-color-gray-7);
+  box-shadow: none;
+}
+.pagination-links a:hover {
+  background: var(--sl-color-gray-6);
+}
+
+/* ---- Converted MkDocs features ------------------------------------------ */
+
+/* images that MkDocs floated with { align=right width="400" } */
+.sl-markdown-content img {
+  border-radius: 10px;
+}
+.sl-markdown-content img.align-right { float: right; margin: 0 0 1rem 1.5rem; }
+.sl-markdown-content img.align-left { float: left; margin: 0 1.5rem 1rem 0; }
+@media (max-width: 50rem) {
+  .sl-markdown-content img.align-right,
+  .sl-markdown-content img.align-left { float: none; margin: 1rem 0; }
+}
+
+/* links that MkDocs rendered as { .md-button } */
+.sl-markdown-content a.gw-button {
+  display: inline-flex;
+  align-items: center;
+  height: 2.625rem;
+  margin: 0 0.5rem 0.5rem 0;
+  padding: 0 1.25rem;
+  border-radius: 999px;
+  background: var(--sl-color-accent-low);
+  color: var(--sl-color-accent-high);
+  font-weight: 600;
+  text-decoration: none;
+}
+.sl-markdown-content a.gw-button--primary {
+  background: var(--sl-color-accent);
+  color: var(--sl-color-black);
+}
+
+
+/* heading anchor links: some space, and only visible on hover */
+.sl-markdown-content .sl-anchor-link {
+  margin-inline-start: 0.375rem;
+  opacity: 0;
+  transition: opacity 0.15s ease-in-out;
+}
+.sl-markdown-content .sl-heading-wrapper:hover .sl-anchor-link,
+.sl-markdown-content .sl-anchor-link:focus-visible {
+  opacity: 1;
+}
+
+/* less space between the page title and the text */
+.content-panel:first-child {
+  padding-bottom: 0;
+}
+
+/* ---- Page grid (see PageFrame.astro and TwoColumnContent.astro) ---------- */
+
+@media (min-width: 50rem) {
+  .gw-shell {
+    --sl-content-pad-x: 0rem;
+  }
+}
+.gw-toc .right-sidebar-panel {
+  padding: 2rem 0 3rem;
+}
+.gw-toc .right-sidebar-panel .sl-container {
+  width: auto;
+  max-width: none;
+}
+/* the start page uses the whole page width */
+html[data-has-hero][data-has-hero] {
+  --sl-content-width: 100%;
+}
+
+/* the mobile table of contents bar spans the whole width (our grid has no fixed sidebar) */
+html[data-has-sidebar][data-has-sidebar] {
+  --sl-content-inline-start: 0rem;
+}
+
+/* ---- Type scale (larger reading size) ----------------------------------- */
+
+:root {
+  --sl-text-body: 1.125rem;
+  --sl-text-code: 0.95rem;
+  --gw-header-row: 3.75rem;
+}
+@media (min-width: 50rem) {
+  :root {
+    --sl-nav-height: 6.75rem;
+  }
+}
+.site-title {
+  font-size: 1.1875rem;
+}
+h1#_top {
+  font-size: 2.875rem;
+}
+.sl-markdown-content h2 {
+  font-size: 1.75rem;
+}
+.sl-markdown-content h3 {
+  font-size: 1.3125rem;
+}
+.sidebar-content a,
+.sidebar-content .group-label .large {
+  font-size: 1rem;
+}
+.gw-toc .right-sidebar-panel h2 {
+  font-size: 1.0625rem;
+}
+.gw-toc .right-sidebar-panel a {
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+.starlight-aside__title {
+  font-size: 0.875rem;
+}
+site-search button[data-open-modal] {
+  font-size: 1rem;
+}
+.sl-markdown-content {
+  font-size: 1.125rem;
+}
+.sl-markdown-content .expressive-code {
+  font-size: 0.95rem;
+}
+
+/* top-level menu entries in normal weight (Starlight makes them bold);
+   group labels and the current page stay bold */
+.sidebar-content a.large {
+  font-weight: 450;
+}
+.sidebar-content a.large[aria-current='page'] {
+  font-weight: 600;
+}
+
+/* separators (---), e.g. between the features: clear space around them */
+.sl-markdown-content hr {
+  margin-block: 3.5rem;
+  border: 0;
+  border-top: 1px solid var(--sl-color-hairline);
+}
+.sl-markdown-content hr + * {
+  margin-top: 0;
+}
+
+/* ---- Heading font ------------------------------------------------------- */
+
+:root {
+  --gw-heading-font: 'Manrope Variable', var(--sl-font);
+}
+h1#_top,
+.sl-markdown-content :is(h2, h3, h4),
+.gw-hero h1,
+.gw-home h2,
+.gw-toc .right-sidebar-panel h2 {
+  font-family: var(--gw-heading-font);
+}
+
+/* ---- Images in the text --------------------------------------------------- */
+
+/* limited and centred, so that screenshots don't dominate the text; a click
+   opens them in full size (starlight-image-zoom wraps them in
+   starlight-image-zoom-zoomable) */
+.sl-markdown-content img:not(.align-left, .align-right) {
+  display: block;
+  max-width: min(100%, 44rem);
+  margin: 2rem auto;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 12px;
+}
+.sl-markdown-content starlight-image-zoom-zoomable:has(> img:not(.align-left, .align-right)) {
+  display: block;
+  margin-block: 2rem;
+}
+.sl-markdown-content starlight-image-zoom-zoomable > img:not(.align-left, .align-right) {
+  margin-block: 0;
+}
+/* floated images (MkDocs { align=right }): the zoom wrapper floats, not the image */
+.sl-markdown-content starlight-image-zoom-zoomable:has(> img.align-right) {
+  float: right;
+  width: auto;
+  margin: 0 0 1rem 1.5rem;
+}
+.sl-markdown-content starlight-image-zoom-zoomable:has(> img.align-left) {
+  float: left;
+  width: auto;
+  margin: 0 1.5rem 1rem 0;
+}
+.sl-markdown-content starlight-image-zoom-zoomable > img:is(.align-left, .align-right) {
+  float: none;
+  margin: 0;
+}
+@media (max-width: 50rem) {
+  .sl-markdown-content starlight-image-zoom-zoomable:has(> img:is(.align-left, .align-right)) {
+    float: none;
+    margin: 1rem 0;
+  }
+}

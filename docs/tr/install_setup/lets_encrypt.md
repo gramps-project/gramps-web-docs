@@ -1,4 +1,6 @@
-# Let's Encrypt ve Docker Compose ile HTTPS Kurulumu
+---
+title: Let's Encrypt ve Docker Compose ile HTTPS Kurulumu
+---
 
 Halka açık internete sunulduğunda, Gramps Web **mutlaka** HTTPS şifrelemesi kullanmalıdır.
 

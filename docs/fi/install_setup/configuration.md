@@ -1,4 +1,6 @@
-# Palvelimen määritys
+---
+title: Palvelimen määritys
+---
 
 Oletusarvoista Docker-vedosta käytettäessä kaikki tarvittavat määritykset voidaan tehdä selaimella. Käyttöönotosta riippuen palvelimen määrityksiä voi kuitenkin olla tarpeen mukauttaa.
 
@@ -9,7 +11,7 @@ Tällä sivulla luetellaan kaikki määritysten muuttamiseen käytettävissä ol
 
 Voit käyttää asetuksiin joko määritystiedostoa tai ympäristömuuttujia.
 
-Kun käytät [Docker Compose -pohjaista asetusta](deployment.md), voit sisällyttää määritystiedoston lisäämällä seuraavan luettelokohdan `volumes:`-avaimen alle `grampsweb:`-lohkoon:
+Kun käytät [Docker Compose -pohjaista asetusta](../deployment/), voit sisällyttää määritystiedoston lisäämällä seuraavan luettelokohdan `volumes:`-avaimen alle `grampsweb:`-lohkoon:
 
 ```yaml
       - /path/to/config.cfg:/app/config/config.cfg
@@ -23,15 +25,17 @@ Kun käytät ympäristömuuttujia,
 
 Huomaa, että ympäristön kautta asetetut määritysvaihtoehdot ovat etusijalla määritystiedoston asetuksiin nähden. Jos molemmat ovat olemassa, ympäristömuuttuja ”voittaa”.
 
-!!! warning "Etuliitteettömät ympäristömuuttujat ovat vanhentuneita"
-    Historiallisista syistä kourallinen asetuksia – `TREE`, `SECRET_KEY`, `USER_DB_URI`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `MEDIA_BASE_DIR`, `SEARCH_INDEX_DIR`, `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`, `DEFAULT_FROM_EMAIL`, `BASE_URL` ja `STATIC_PATH` – voidaan edelleen asettaa ympäristömuuttujalla *ilman* `GRAMPSWEB_`-etuliitettä. Tämä on vanhentunutta, aiheuttaa varoituksen käynnistyksen yhteydessä ja lakkaa toimimasta tulevassa julkaisussa. Käytä aina etuliitteellistä muotoa, esimerkiksi `GRAMPSWEB_TREE` muuttujan `TREE` sijaan.
+:::caution[Etuliitteettömät ympäristömuuttujat ovat vanhentuneita]
+Historiallisista syistä kourallinen asetuksia – `TREE`, `SECRET_KEY`, `USER_DB_URI`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `MEDIA_BASE_DIR`, `SEARCH_INDEX_DIR`, `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`, `DEFAULT_FROM_EMAIL`, `BASE_URL` ja `STATIC_PATH` – voidaan edelleen asettaa ympäristömuuttujalla *ilman* `GRAMPSWEB_`-etuliitettä. Tämä on vanhentunutta, aiheuttaa varoituksen käynnistyksen yhteydessä ja lakkaa toimimasta tulevassa julkaisussa. Käytä aina etuliitteellistä muotoa, esimerkiksi `GRAMPSWEB_TREE` muuttujan `TREE` sijaan.
 
-    Huomaa, että tämä koskee vain ympäristömuuttujia. Määritystiedostossa asetusten nimet ovat aina ilman etuliitettä.
+Huomaa, että tämä koskee vain ympäristömuuttujia. Määritystiedostossa asetusten nimet ovat aina ilman etuliitettä.
+:::
 
-!!! tip "Vanhentuneiden asetusten tarkistaminen"
-    Vanhentuneet määritysvaihtoehdot, joihin palvelimesi edelleen tukeutuu – kuten etuliitteettömät ympäristömuuttujat, `SEARCH_INDEX_DIR` tai `EMAIL_USE_TLS` – kirjataan varoituksina käynnistyksen yhteydessä. Gramps Web API 3.22:sta lähtien ne luetellaan myös korvaavan asetuksensa ja tuen poistavan version kanssa **Järjestelmätiedot**-sivun yläosassa (sivulle pääsee yläpalkin käyttäjäkuvakkeesta), kun olet kirjautuneena ylläpitäjänä.
+:::tip[Vanhentuneiden asetusten tarkistaminen]
+Vanhentuneet määritysvaihtoehdot, joihin palvelimesi edelleen tukeutuu – kuten etuliitteettömät ympäristömuuttujat, `SEARCH_INDEX_DIR` tai `EMAIL_USE_TLS` – kirjataan varoituksina käynnistyksen yhteydessä. Gramps Web API 3.22:sta lähtien ne luetellaan myös korvaavan asetuksensa ja tuen poistavan version kanssa **Järjestelmätiedot**-sivun yläosassa (sivulle pääsee yläpalkin käyttäjäkuvakkeesta), kun olet kirjautuneena ylläpitäjänä.
 
-    Myös vanhempien versioiden ensimmäisen käynnistyksen ohjatun toiminnon tietokantaan tallentamat sähköpostiasetukset ja perus-URL-osoite luetellaan siellä. Aseta ne määrityksiisi tallennettujen arvojen mukaisesti; varoitus katoaa, kun arvot täsmäävät.
+Myös vanhempien versioiden ensimmäisen käynnistyksen ohjatun toiminnon tietokantaan tallentamat sähköpostiasetukset ja perus-URL-osoite luetellaan siellä. Aseta ne määrityksiisi tallennettujen arvojen mukaisesti; varoitus katoaa, kun arvot täsmäävät.
+:::
 
 ## Olemassa olevat määritysasetukset
 Seuraavat määritysvaihtoehdot ovat käytettävissä.
@@ -44,18 +48,19 @@ Avain | Kuvaus
 `SECRET_KEY` | Flaskin salainen avain. Salaisuutta ei saa jakaa julkisesti. Sen muuttaminen mitätöi kaikki käyttöoikeustunnukset.
 `USER_DB_URI` | Käyttäjätietokannan tietokanta-URL-osoite. Kaikki SQLAlchemyn kanssa yhteensopivat URL-osoitteet ovat sallittuja.
 
-!!! info
-    Voit luoda turvallisen salaisen avaimen esimerkiksi komennolla
+:::note
+Voit luoda turvallisen salaisen avaimen esimerkiksi komennolla
 
-    ```
-    python3 -c "import secrets;print(secrets.token_urlsafe(32))"
-    ```
+```
+python3 -c "import secrets;print(secrets.token_urlsafe(32))"
+```
+:::
 
 ### Valinnaiset asetukset
 
 Avain | Kuvaus
 ----|-------------
-`MEDIA_BASE_DIR` | Mediatiedostojen perushakemistona käytettävä polku, joka ohittaa Grampsissa asetetun median perushakemiston. [S3:ää](s3.md) käytettäessä muodon on oltava `s3://<bucket_name>`
+`MEDIA_BASE_DIR` | Mediatiedostojen perushakemistona käytettävä polku, joka ohittaa Grampsissa asetetun median perushakemiston. [S3:ää](../s3/) käytettäessä muodon on oltava `s3://<bucket_name>`
 `TREE_ID` | Yhden puun tilassa (kun `TREE`-asetuksen arvona ei ole `*`) käytettävän sukupuutietokannan hakemiston nimi. Kun tämä on asetettu, palvelin tunnistaa puun hakemistonimen eikä näyttönimen perusteella, mikä kestää nimenmuutoksia paremmin. Vaaditaan, jos haluat nimetä puun uudelleen API:n kautta. Hakemistonimi löytyy kutsulla `GET /api/trees/-` (`id`-kenttä).
 `SEARCH_INDEX_DB_URI` | Hakuhakemiston tietokanta-URL-osoite. Taustajärjestelminä sallitaan vain `sqlite` tai `postgresql`. Oletusarvo on `sqlite:///indexdir/search_index.db`, jolloin SQLite-tiedosto luodaan `indexdir`-kansioon suhteessa komentosarjan suorituspolkuun
 `SEARCH_INDEX_DIR` | **Vanhentunut** (käytä sen sijaan asetusta `SEARCH_INDEX_DB_URI`). Hakuhakemiston sisältävä hakemisto. Jos tämä on asetettu mutta `SEARCH_INDEX_DB_URI` ei ole, hakuhakemiston URL johdetaan muodossa `sqlite:///<SEARCH_INDEX_DIR>/search_index.db`.
@@ -76,24 +81,24 @@ Avain | Kuvaus
 `CELERY_CONFIG` | Celery-taustatehtäväjonon asetukset. Katso mahdolliset asetukset [Celery](https://docs.celeryq.dev/en/stable/userguide/configuration.html)-dokumentaatiosta.
 `REPORT_DIR` | Tilapäinen hakemisto, johon suoritettujen Gramps-raporttien tuloste tallennetaan
 `EXPORT_DIR` | Tilapäinen hakemisto, johon Gramps-tietokannan viennin tuloste tallennetaan
-`BACKUP_DIR` | Hakemisto, johon [varmuuskopiot](../administration/backups.md) tallennetaan puukohtaiseen alihakemistoon (v3.24.0+). Jos asetusta ei ole määritetty (oletus), varmuuskopioita ei voi tallentaa palvelimelle, mutta ne voidaan edelleen palauttaa ladatusta tiedostosta. Käytä pysyvää sijaintia, esimerkiksi Docker-taltiota, ja mielellään sijaintia, joka itse varmuuskopioidaan tai synkronoidaan muualle.
+`BACKUP_DIR` | Hakemisto, johon [varmuuskopiot](../../administration/backups/) tallennetaan puukohtaiseen alihakemistoon (v3.24.0+). Jos asetusta ei ole määritetty (oletus), varmuuskopioita ei voi tallentaa palvelimelle, mutta ne voidaan edelleen palauttaa ladatusta tiedostosta. Käytä pysyvää sijaintia, esimerkiksi Docker-taltiota, ja mielellään sijaintia, joka itse varmuuskopioidaan tai synkronoidaan muualle.
 `BACKUP_KEEP` | Puukohtaisten säilytettävien varmuuskopioiden määrä; vanhemmat poistetaan uuden varmuuskopion luonnin yhteydessä (v3.24.0+). Oletusarvo on `5`
 `RATE_LIMIT_BACKUP` | Varmuuskopioiden luonnin nopeusrajoitus puuta kohden (v3.24.0+). Oletusarvo on `"10 per day"`
 `RATE_LIMIT_MEDIA_ARCHIVE` | Mediatiedostojen arkistojen luonnin nopeusrajoitus Vienti-sivulla. Oletusarvo on `"1 per hour"`
 `REGISTRATION_DISABLED` | Jos arvo on `True`, uusien käyttäjien rekisteröityminen estetään (oletusarvo `False`). Gramps Web API 3.26:sta lähtien kirjautumissivulla piilotetaan tällöin myös rekisteröitymislinkki.
 `PROXY_FIX_X_FOR` | Gramps Webin edessä olevien luotettujen käänteisten välityspalvelinten määrä (v3.26.0+). Aseta arvoksi `1`, jos yhden käänteisen välityspalvelimen takana, jotta nopeusrajoitukset koskevat asiakasta eivätkä kaikkia käyttäjiä yhdessä. Oletusarvo on `0`. Aseta tämä vain, jos palvelimeen pääsee yksinomaan näiden välityspalvelinten kautta.
-`DISABLE_TELEMETRY` | Jos arvo on `True`, tilastotelemetria poistetaan käytöstä (oletusarvo `False`). Lisätietoja on [telemetriaa](telemetry.md) käsittelevällä sivulla.
+`DISABLE_TELEMETRY` | Jos arvo on `True`, tilastotelemetria poistetaan käytöstä (oletusarvo `False`). Lisätietoja on [telemetriaa](../telemetry/) käsittelevällä sivulla.
 `PILLOW_MAX_IMAGE_PIXELS` | Asettaa parametrin PIL.Image.MAX_IMAGE_PIXELS, joka ilmaisee käsiteltävän kuvan sisältämien pikselien määrän. Lisätietoja on [dokumentaatiossa](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.MAX_IMAGE_PIXELS).
 `MAX_THUMBNAIL_FILE_BYTES` | Asettaa pikkukuvien tiedostokoolle ehdottoman enimmäisarvon. Oletusarvo on `50 * 1024 * 1024` (50 Mt). Arvon suurentaminen voi lisätä muistin käyttöä huomattavasti ja johtaa muistin loppumisesta johtuviin kaatumisiin tai tietojen menetykseen, jos suuria tiedostoja puretaan muistiin.
 
 
-!!! info
-    Kun käytät ympäristömuuttujia määrityksiin, totuusarvoisten asetusten, kuten `EMAIL_USE_SSL`, arvon on oltava merkkijono `true` tai `false` (kirjainkoko on merkitsevä!).
-
+:::note
+Kun käytät ympäristömuuttujia määrityksiin, totuusarvoisten asetusten, kuten `EMAIL_USE_SSL`, arvon on oltava merkkijono `true` tai `false` (kirjainkoko on merkitsevä!).
+:::
 
 ### PostgreSQL-tietokantojen asetukset
 
-Nämä asetukset vaaditaan, jos sukupuusi sijaitsevat [PostgreSQL-tietokannassa](postgres.md), jossa käytetään SharedPostgreSQL-lisäosaa.
+Nämä asetukset vaaditaan, jos sukupuusi sijaitsevat [PostgreSQL-tietokannassa](../postgres/), jossa käytetään SharedPostgreSQL-lisäosaa.
 
 Avain | Kuvaus
 ----|-------------
@@ -103,7 +108,7 @@ Avain | Kuvaus
 
 ### Useiden puiden isännöintiin liittyvät asetukset
 
-Seuraavat asetukset liittyvät tilanteeseen, jossa [isännöit useita puita](multi-tree.md).
+Seuraavat asetukset liittyvät tilanteeseen, jossa [isännöit useita puita](../multi-tree/).
 
 
 Avain | Kuvaus
@@ -116,7 +121,7 @@ Avain | Kuvaus
 
 ### OIDC-todennuksen asetukset
 
-Näitä asetuksia tarvitaan, jos haluat käyttää OpenID Connect (OIDC) -todennusta ulkoisten palveluntarjoajien kanssa. Katso yksityiskohtaiset asennusohjeet ja esimerkit sivulta [OIDC-todennus](oidc.md).
+Näitä asetuksia tarvitaan, jos haluat käyttää OpenID Connect (OIDC) -todennusta ulkoisten palveluntarjoajien kanssa. Katso yksityiskohtaiset asennusohjeet ja esimerkit sivulta [OIDC-todennus](../oidc/).
 
 Avain | Kuvaus
 ----|-------------
@@ -128,10 +133,10 @@ Avain | Kuvaus
 `OIDC_SCOPES` | OAuth-laajuudet. Oletusarvo on ”openid email profile”
 `OIDC_USERNAME_CLAIM` | Käyttäjänimeen käytettävä claim. Oletusarvo on ”preferred_username”
 `OIDC_OPENID_CONFIG_URL` | Valinnainen: OpenID Connect -määrityksen päätepisteen URL-osoite (jos vakiomuotoista `/.well-known/openid-configuration`-osoitetta ei käytetä)
-`OIDC_PKCE` | Totuusarvo, joka määrittää, käytetäänkö PKCE:tä. Jos arvoa ei ole asetettu, PKCE:tä käytetään, kun palveluntarjoajan discovery-asiakirja luettelee `S256`:n. Katso [PKCE](oidc.md#pkce)
+`OIDC_PKCE` | Totuusarvo, joka määrittää, käytetäänkö PKCE:tä. Jos arvoa ei ole asetettu, PKCE:tä käytetään, kun palveluntarjoajan discovery-asiakirja luettelee `S256`:n. Katso [PKCE](../oidc/#pkce)
 `OIDC_DISABLE_LOCAL_AUTH` | Totuusarvo, joka määrittää, poistetaanko paikallinen käyttäjänimi-/salasanatodennus käytöstä. Oletusarvo on `False`
 `OIDC_AUTO_REDIRECT` | Totuusarvo, joka määrittää, ohjataanko käyttäjä automaattisesti OIDC:hen, kun vain yksi palveluntarjoaja on määritetty. Oletusarvo on `False`
-`OIDC_ALLOWED_REDIRECT_URIS` | Luettelo `https`-URI-osoitteista, joissa natiivisovellukset voivat vastaanottaa kirjautumistuloksen (v3.26.0+); asetetaan ympäristömuuttujassa JSON-luettelona. Oletusarvoisesti tyhjä. Tarvitaan vain, jos natiivisovelluksen dokumentaatio pyytää sitä. Katso [natiivisovellukset](oidc.md#native-apps)
+`OIDC_ALLOWED_REDIRECT_URIS` | Luettelo `https`-URI-osoitteista, joissa natiivisovellukset voivat vastaanottaa kirjautumistuloksen (v3.26.0+); asetetaan ympäristömuuttujassa JSON-luettelona. Oletusarvoisesti tyhjä. Tarvitaan vain, jos natiivisovelluksen dokumentaatio pyytää sitä. Katso [natiivisovellukset](../oidc/#native-apps)
 
 #### Sisäänrakennetut OIDC-palveluntarjoajat
 
@@ -143,8 +148,8 @@ Avain | Kuvaus
 `OIDC_GOOGLE_CLIENT_SECRET` | Google OAuth -asiakassalaisuus
 `OIDC_MICROSOFT_CLIENT_ID` | Microsoft OAuth -asiakastunnus
 `OIDC_MICROSOFT_CLIENT_SECRET` | Microsoft OAuth -asiakassalaisuus
-`OIDC_GOOGLE_PKCE` | Googlen PKCE-asetus, katso [PKCE](oidc.md#pkce)
-`OIDC_MICROSOFT_PKCE` | Microsoftin PKCE-asetus, katso [PKCE](oidc.md#pkce)
+`OIDC_GOOGLE_PKCE` | Googlen PKCE-asetus, katso [PKCE](../oidc/#pkce)
+`OIDC_MICROSOFT_PKCE` | Microsoftin PKCE-asetus, katso [PKCE](../oidc/#pkce)
 
 #### OIDC-roolien yhdistäminen
 
@@ -162,10 +167,11 @@ Avain | Kuvaus
 
 ### Vain tekoälyominaisuuksiin liittyvät asetukset
 
-Näitä asetuksia tarvitaan, jos haluat käyttää tekoälykeskustelua. Lisätietoja on sivulla [Tekoälykeskustelun määrittäminen](chat.md).
+Näitä asetuksia tarvitaan, jos haluat käyttää tekoälykeskustelua. Lisätietoja on sivulla [Tekoälykeskustelun määrittäminen](../chat/).
 
-!!! note
-    Semanttisen haun asetukset `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` ja `VECTOR_EMBEDDING_API_KEY` ohitetaan Gramps Web API 3.25:stä lähtien, koska semanttinen haku poistettiin. Tekoälykeskustelu tarvitsee vain asetuksen `LLM_MODEL`.
+:::note
+Semanttisen haun asetukset `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` ja `VECTOR_EMBEDDING_API_KEY` ohitetaan Gramps Web API 3.25:stä lähtien, koska semanttinen haku poistettiin. Tekoälykeskustelu tarvitsee vain asetuksen `LLM_MODEL`.
+:::
 
 Avain | Kuvaus
 ----|-------------
@@ -174,8 +180,8 @@ Avain | Kuvaus
 `LLM_MAX_OUTPUT_TOKENS` | Suurin tokenien määrä, jonka malli voi tuottaa yhdessä vastauksessa. Oletusarvoisesti asetusta ei ole määritetty, jolloin rajoitus jää mallipalvelimen päätettäväksi. Hyödyllinen mallipalvelimille, joilla ei ole omaa rajoitusta ja joiden vastaus voisi muuten jatkua loputtomasti.
 `LLM_MAX_CONTEXT_LENGTH` | LLM:lle annettavan sukupuun kontekstin merkkiraja. Oletusarvo on 50000.
 `LLM_SYSTEM_PROMPT` | LLM-keskusteluavustajan mukautettu järjestelmäkehote (v3.6.0+). Jos arvoa ei ole asetettu, käytetään sukututkimukseen optimoitua oletuskehotetta.
-`LLM_VISION` | Totuusarvo, joka määrittää, voivatko käyttäjät liittää kuvia kysymyksiinsä (v3.26.0+). Ota tämä käyttöön vain, jos malli hyväksyy kuvia. Oletusarvo on `False`. Katso [Kuvat kysymyksissä](chat.md#images-in-questions)
-`LLM_ALLOW_WRITE_PROPOSALS` | Totuusarvo, joka määrittää, voiko avustaja ehdottaa puuhun muutoksia käyttäjien tarkistettaviksi ja sovellettaviksi (v3.26.0+). Oletusarvo on `False`. Katso [Avustajan salliminen ehdottaa muutoksia](chat.md#letting-the-assistant-propose-changes)
+`LLM_VISION` | Totuusarvo, joka määrittää, voivatko käyttäjät liittää kuvia kysymyksiinsä (v3.26.0+). Ota tämä käyttöön vain, jos malli hyväksyy kuvia. Oletusarvo on `False`. Katso [Kuvat kysymyksissä](../chat/#images-in-questions)
+`LLM_ALLOW_WRITE_PROPOSALS` | Totuusarvo, joka määrittää, voiko avustaja ehdottaa puuhun muutoksia käyttäjien tarkistettaviksi ja sovellettaviksi (v3.26.0+). Oletusarvo on `False`. Katso [Avustajan salliminen ehdottaa muutoksia](../chat/#letting-the-assistant-propose-changes)
 
 
 ## Esimerkkimääritystiedosto

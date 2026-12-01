@@ -1,9 +1,12 @@
-# Brugerindstillinger
+---
+title: Brugerindstillinger
+---
 
 Brugerindstillinger er tilgængelige via brugerikonet i den øverste app-bar, derefter **Brugerindstillinger**. Siden er organiseret i sammenklappelige sektioner. Ændringer træder i kraft med det samme, medmindre andet er angivet.
 
-!!! note
-    Ændringer i Brugerindstillinger påvirker kun din egen konto. Indstillinger, der påvirker alle brugere af træet, administreres i [Administrationsindstillinger](../administration/settings.md).
+:::note
+Ændringer i Brugerindstillinger påvirker kun din egen konto. Indstillinger, der påvirker alle brugere af træet, administreres i [Administrationsindstillinger](../../administration/settings/).
+:::
 
 ## Konto
 
@@ -21,11 +24,11 @@ Indtast en ny e-mailadresse og klik på **Send** for at opdatere den adresse, de
 
 Indtast din nuværende adgangskode og en ny adgangskode, og klik derefter på **Send**. Du forbliver logget ind på den aktuelle enhed, mens dine sessioner på andre enheder og browsere afsluttes inden for 15 minutter. Hvis du har glemt din nuværende adgangskode, skal du bruge linket **Glemt adgangskode** på login-siden i stedet.
 
-Denne sektion er skjult, hvis serveren kun tillader login gennem en ekstern udbyder (se [OIDC-godkendelse](../install_setup/oidc.md)).
+Denne sektion er skjult, hvis serveren kun tillader login gennem en ekstern udbyder (se [OIDC-godkendelse](../../install_setup/oidc/)).
 
 ### Koblede loginmetoder
 
-Hvis din server tilbyder single sign-on (se [OIDC-godkendelse](../install_setup/oidc.md)), kan du linke en konto fra en udbyder, såsom Google eller din organisations login, til din Gramps Web-konto. Du kan derefter logge ind med den udbyder og lande i din eksisterende konto, med din rolle og dine redigeringer. Denne sektion vises kun, når single sign-on er aktiveret, og serveren understøtter linking (Gramps Web API 3.24 og senere).
+Hvis din server tilbyder single sign-on (se [OIDC-godkendelse](../../install_setup/oidc/)), kan du linke en konto fra en udbyder, såsom Google eller din organisations login, til din Gramps Web-konto. Du kan derefter logge ind med den udbyder og lande i din eksisterende konto, med din rolle og dine redigeringer. Denne sektion vises kun, når single sign-on er aktiveret, og serveren understøtter linking (Gramps Web API 3.24 og senere).
 
 For at linke en konto skal du klikke på **Link med** og udbyderens navn, logge ind hos udbyderen, og du bliver taget tilbage til dine indstillinger. Hvis du ikke har logget ind for nylig, bliver du bedt om at logge ind igen først.
 
@@ -55,7 +58,7 @@ Temaindstillingen gemmes i browserens lokale lager.
 
 #### Standard visning af slægtstræ
 
-Indstiller, hvilken diagramtype der åbnes som standard, når du navigerer til siden [Slægtstræ](tree.md). Mulighederne er Forfædrediagram, Efterkommerdiagram, Timeglasdiagram, Forholddiagram og Fan-diagram.
+Indstiller, hvilken diagramtype der åbnes som standard, når du navigerer til siden [Slægtstræ](../tree/). Mulighederne er Forfædrediagram, Efterkommerdiagram, Timeglasdiagram, Forholddiagram og Fan-diagram.
 
 Denne præference gemmes i browserens lokale lager.
 
@@ -67,5 +70,6 @@ Kopierer dit nuværende sessionstoken til udklipsholderen. Tokenet kan bruges ti
 
 Klik på **Start Swagger** for at åbne Swagger UI i en ny fane med din session allerede tilgængelig.
 
-!!! note
-    Sessionstokenet er kortvarigt. Kopier det straks, før du bruger det i Swagger, da det kan udløbe.
+:::note
+Sessionstokenet er kortvarigt. Kopier det straks, før du bruger det i Swagger, da det kan udløbe.
+:::

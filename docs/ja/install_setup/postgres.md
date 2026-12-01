@@ -1,11 +1,14 @@
-# PostgreSQLデータベースの使用
+---
+title: PostgreSQLデータベースの使用
+---
 
-デフォルトでは、Gramps Webは各家系図を独自のSQLiteデータベースファイルに保存します。これには追加のサービスは必要なく、バックアップはファイルをコピーするだけで簡単に行え、ほとんどのインストールに適しています。複数の家系図を[ホスティングする](multi-tree.md)場合も含まれます。
+デフォルトでは、Gramps Webは各家系図を独自のSQLiteデータベースファイルに保存します。これには追加のサービスは必要なく、バックアップはファイルをコピーするだけで簡単に行え、ほとんどのインストールに適しています。複数の家系図を[ホスティングする](../multi-tree/)場合も含まれます。
 
 代わりに、家系図はSharedPostgreSQLアドオンを使用してPostgreSQLサーバー上にホストすることができ、すべての家系図を単一のデータベースに保持します。すでにPostgreSQLサーバーを運用していて、そこでバックアップと監視を管理したい場合や、多くのユーザーが同時に編集することを期待する場合には、これが理にかなります。PostgreSQLはまた、家系図が保存されている場所に関係なく、[ユーザーデータベース](#using-a-postgresql-database-for-the-user-database)や[検索インデックス](#using-a-postgresql-database-for-the-search-index)をホストすることもできます。
 
-!!! warning "PostgreSQLアドオンは非推奨"
-    単一の家系図をデータベースごとに保存する古いPostgreSQLアドオンは、Gramps Web API 3.24以降非推奨となり、Gramps Web API 4.0ではサポートされなくなります。これは、複数の家系図をホスティングすることに対応していないためであり、そのバージョンではデフォルトとなります。これを使用している場合は、[PostgreSQLアドオンからSharedPostgreSQLへの移行](#moving-a-tree-from-the-postgresql-addon-to-sharedpostgresql)を参照してください。
+:::caution[PostgreSQLアドオンは非推奨]
+単一の家系図をデータベースごとに保存する古いPostgreSQLアドオンは、Gramps Web API 3.24以降非推奨となり、Gramps Web API 4.0ではサポートされなくなります。これは、複数の家系図をホスティングすることに対応していないためであり、そのバージョンではデフォルトとなります。これを使用している場合は、[PostgreSQLアドオンからSharedPostgreSQLへの移行](#moving-a-tree-from-the-postgresql-addon-to-sharedpostgresql)を参照してください。
+:::
 
 ## PostgreSQLサーバーの設定
 
@@ -29,7 +32,7 @@ Grampsは、異なる言語でオブジェクトを正しくソートするた�
 
 ## Gramps Webの設定
 
-新しい家系図は、Gramps Webが[multi-tree mode](multi-tree.md)で実行され、`NEW_DB_BACKEND`設定オプションが`sharedpostgresql`に設定されているときに、SharedPostgreSQLデータベースに作成されます。上記のDocker Composeセットアップを使用して、`docker-compose.yml`の`grampsweb`サービスの`environment:`キーの下に以下を追加します：
+新しい家系図は、Gramps Webが[multi-tree mode](../multi-tree/)で実行され、`NEW_DB_BACKEND`設定オプションが`sharedpostgresql`に設定されているときに、SharedPostgreSQLデータベースに作成されます。上記のDocker Composeセットアップを使用して、`docker-compose.yml`の`grampsweb`サービスの`environment:`キーの下に以下を追加します：
 
 ```yaml
       # マルチツリー モードを有効にする
@@ -45,13 +48,13 @@ Grampsは、異なる言語でオブジェクトを正しくソートするた�
       GRAMPSWEB_POSTGRES_PASSWORD: postgres_password_gramps
 ```
 
-これらのオプションの説明については[Configuration](configuration.md)を参照してください。ホストとポートは、ツリーが作成されるときに各ツリーと共に保存されるため、後で変更しても新しいツリーにのみ影響します。
+これらのオプションの説明については[Configuration](../configuration/)を参照してください。ホストとポートは、ツリーが作成されるときに各ツリーと共に保存されるため、後で変更しても新しいツリーにのみ影響します。
 
 ## ツリーの作成とデータのインポート
 
-新しいツリーを作成するには、[Setup for hosting multiple trees](multi-tree.md#create-a-new-tree)で説明されているように、`/trees/`エンドポイントにPOSTします。レスポンスには新しいツリーのIDが含まれており、これは[ツリーオーナーアカウントの作成](../administration/owner.md#multi-tree-setup-create-tree-owner-account)に必要です。
+新しいツリーを作成するには、[Setup for hosting multiple trees](../multi-tree/#create-a-new-tree)で説明されているように、`/trees/`エンドポイントにPOSTします。レスポンスには新しいツリーのIDが含まれており、これは[ツリーオーナーアカウントの作成](../../administration/owner/#multi-tree-setup-create-tree-owner-account)に必要です。
 
-ツリーオーナーがログインすると、既存の家系図を[インポート](../administration/import.md)できます。たとえば、Gramps DesktopからエクスポートされたGramps XMLファイルをウェブインターフェース経由でインポートできます。
+ツリーオーナーがログインすると、既存の家系図を[インポート](../../administration/import/)できます。たとえば、Gramps DesktopからエクスポートされたGramps XMLファイルをウェブインターフェース経由でインポートできます。
 
 ## ユーザーデータベース用のPostgreSQLデータベースの使用
 
@@ -75,16 +78,16 @@ postgresql://gramps:postgres_password_gramps@postgres_gramps:5432/gramps
 
 同じインストール内でPostgreSQLアドオンからSharedPostgreSQLにツリーを移行するには、ユーザーアカウントとメディアファイルを保持します：
 
-1. プライベートレコードを表示できるアカウントを使用して、[家系図をエクスポート](../administration/export.md#export-the-family-tree-as-gramps-xml)し、Gramps XML（`.gramps`）ファイルとして保存します。
+1. プライベートレコードを表示できるアカウントを使用して、[家系図をエクスポート](../../administration/export/#export-the-family-tree-as-gramps-xml)し、Gramps XML（`.gramps`）ファイルとして保存します。
 2. [Gramps Webの設定](#configuring-gramps-web)で説明されているように、設定を変更します。既存の`gramps-postgres`コンテナを引き続き使用できます。
-3. [新しいツリーを作成](multi-tree.md#create-a-new-tree)し、そのツリーIDをメモします。
-4. 既存のユーザーアカウントを新しいツリーに割り当てます。これは[既存のユーザーデータベースを移行](multi-tree.md#migrate-existing-user-database)する方法で説明されています。
-5. メディアファイルを新しいツリーの期待される場所に移動します。これは[既存のメディアファイルを移行](multi-tree.md#migrate-existing-media-files)する方法で説明されています。
-6. ログインして、Gramps XMLファイルを新しいツリーに[インポート](../administration/import.md)します。
+3. [新しいツリーを作成](../multi-tree/#create-a-new-tree)し、そのツリーIDをメモします。
+4. 既存のユーザーアカウントを新しいツリーに割り当てます。これは[既存のユーザーデータベースを移行](../multi-tree/#migrate-existing-user-database)する方法で説明されています。
+5. メディアファイルを新しいツリーの期待される場所に移動します。これは[既存のメディアファイルを移行](../multi-tree/#migrate-existing-media-files)する方法で説明されています。
+6. ログインして、Gramps XMLファイルを新しいツリーに[インポート](../../administration/import/)します。
 
 新しいツリーが完全であることを確認するまで、Gramps XMLファイルを保持してください。
 
-別のGramps Webインストールに移行する場合は、[別のGramps Webインスタンスへの移動](../administration/export.md#move-to-a-different-gramps-web-instance)の手順に従ってください。
+別のGramps Webインストールに移行する場合は、[別のGramps Webインスタンスへの移動](../../administration/export/#move-to-a-different-gramps-web-instance)の手順に従ってください。
 
 ## 問題
 

@@ -1,14 +1,12 @@
 ---
-hide:
-  - toc
+title: Guida dell'utente
 ---
-
-# Guida dell'utente
 
 Questa sezione documenta le funzionalità disponibili per gli utenti di Gramps Web.
 
-!!! note "Non vedi tutte le funzionalità?"
-    Gramps Web utilizza un sistema di autorizzazioni basato sui ruoli. Alcune funzionalità – come la modifica dei dati, la gestione delle etichette o la visualizzazione di registri privati – sono disponibili solo per gli utenti con autorizzazioni sufficienti. Puoi controllare il tuo ruolo attuale in [Impostazioni utente](settings.md). Se hai bisogno di maggiori accessi, contatta il proprietario del tuo albero o l'amministratore. Vedi [Sistema utenti](../install_setup/users.md) per una descrizione di tutti i ruoli.
+:::note[Non vedi tutte le funzionalità?]
+Gramps Web utilizza un sistema di autorizzazioni basato sui ruoli. Alcune funzionalità – come la modifica dei dati, la gestione delle etichette o la visualizzazione di registri privati – sono disponibili solo per gli utenti con autorizzazioni sufficienti. Puoi controllare il tuo ruolo attuale in [Impostazioni utente](settings/). Se hai bisogno di maggiori accessi, contatta il proprietario del tuo albero o l'amministratore. Vedi [Sistema utenti](../install_setup/users/) per una descrizione di tutti i ruoli.
+:::
 
 ## Navigare nell'interfaccia
 
@@ -32,8 +30,9 @@ La barra laterale (o menu hamburger su mobile) è il modo principale per muovers
 - **Esporta** – esporta l'albero genealogico
 - **Revisioni** – cronologia completa delle transazioni (visibile ai membri e superiori)
 
-!!! note
-    Le etichette non sono più gestite dalla barra laterale – la gestione delle etichette è stata spostata in [Impostazioni di amministrazione](../administration/settings.md#tags) (solo Proprietario/Amministratore). Vedi [Etichette](tags.md) per come vengono utilizzate le etichette.
+:::note
+Le etichette non sono più gestite dalla barra laterale – la gestione delle etichette è stata spostata in [Impostazioni di amministrazione](../administration/settings/#tags) (solo Proprietario/Amministratore). Vedi [Etichette](tags/) per come vengono utilizzate le etichette.
+:::
 
 ### Barra superiore dell'app
 
@@ -41,7 +40,7 @@ La barra in cima a ogni pagina contiene:
 
 - **Aggiungi** (icona del più, visibile ai collaboratori e superiori) – apre un menu per creare un nuovo oggetto: Persona, Famiglia, Evento, Luogo, Fonte, Citazione, Repository, Nota, Oggetto multimediale o Attività
 - **Cerca** (lente d'ingrandimento) – apre la pagina di ricerca
-- **Campana** – apre le [notifiche](notifications.md), inclusi i cambiamenti da parte di altri utenti e i compiti in background completati
+- **Campana** – apre le [notifiche](notifications/), inclusi i cambiamenti da parte di altri utenti e i compiti in background completati
 - **Icona utente** – apre il menu delle impostazioni: Impostazioni utente, Amministrazione (solo per i proprietari), Gestisci utenti (solo per i proprietari), Informazioni di sistema
 
 ## La pagina principale (dashboard)
@@ -56,15 +55,16 @@ La dashboard viene mostrata quando accedi per la prima volta. Ha due colonne:
 
 **Colonna destra:**
 
-- **Post recenti del blog** – le ultime voci dal [blog](blog.md), se ce ne sono.
+- **Post recenti del blog** – le ultime voci dal [blog](blog/), se ce ne sono.
 - **Statistiche** – un riepilogo dei conteggi degli oggetti nell'albero (numero di persone, famiglie, eventi, ecc.).
 
 Mentre l'albero è ancora vuoto, la dashboard nasconde i pannelli che non avrebbero nulla da mostrare e invece visualizza una scheda **Inizia** per gli utenti con permessi di modifica: offre prima di creare una persona o importare un file di albero genealogico, e una volta che esistono persone, di collegarle creando una famiglia. La scheda scompare non appena l'albero contiene una famiglia.
 
-Se l'amministratore dell'albero ha configurato una **nota della pagina principale** e/o un **immagine della pagina principale**, queste vengono visualizzate in modo prominente sopra le colonne principali. L'immagine appare accanto al testo della nota quando entrambe sono impostate. Vedi [Impostazioni di amministrazione](../administration/customization.md) per come configurarle.
+Se l'amministratore dell'albero ha configurato una **nota della pagina principale** e/o un **immagine della pagina principale**, queste vengono visualizzate in modo prominente sopra le colonne principali. L'immagine appare accanto al testo della nota quando entrambe sono impostate. Vedi [Impostazioni di amministrazione](../administration/customization/) per come configurarle.
 
-!!! tip
-    Se l'albero è vuoto e hai permessi di modifica, la dashboard mostra un messaggio "Inizia" con pulsanti per aggiungere la tua prima persona o importare un file di albero genealogico.
+:::tip
+Se l'albero è vuoto e hai permessi di modifica, la dashboard mostra un messaggio "Inizia" con pulsanti per aggiungere la tua prima persona o importare un file di albero genealogico.
+:::
 
 ## Installare Gramps Web come app
 
@@ -79,5 +79,6 @@ Come la installi dipende dal tuo browser:
 
 Nulla cambia nel modo in cui funziona Gramps Web e nessun dato viene memorizzato in modo diverso – è la stessa applicazione, semplicemente presentata come un'app autonoma.
 
-!!! note
-    Gramps Web ha ancora bisogno di raggiungere il tuo server per mostrare i tuoi dati, quindi un'app installata non ti consente di navigare nel tuo albero genealogico offline.
+:::note
+Gramps Web ha ancora bisogno di raggiungere il tuo server per mostrare i tuoi dati, quindi un'app installata non ti consente di navigare nel tuo albero genealogico offline.
+:::

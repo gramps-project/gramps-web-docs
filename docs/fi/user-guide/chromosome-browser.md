@@ -1,4 +1,6 @@
-# Kromosomiselain
+---
+title: Kromosomiselain
+---
 
 Kromosomiselain on työkalu, jolla voi visualisoida henkilön DNA-yhteensopivuuksia. Se näyttää DNA-segmentit, jotka on jaettu muiden ihmisten kanssa puussa värillisinä palkkeina kromosomeilla.
 

@@ -1,4 +1,6 @@
-# Näppäinoikoteiden käyttäminen
+---
+title: Näppäinoikoteiden käyttäminen
+---
 
 Näppäinoikoteiden avulla voit navigoida nopeasti Gramps Webissä ilman hiiren käyttöä, mikä säästää klikkauksia ja aikaa.
 

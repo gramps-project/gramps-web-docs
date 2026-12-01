@@ -1,4 +1,6 @@
-# Configuration du développement backend
+---
+title: Configuration du développement backend
+---
 
 Cette page liste les étapes nécessaires pour commencer à développer [Gramps Web API](https://github.com/gramps-project/gramps-web-api/), le backend (composant serveur) de Gramps Web.
 
@@ -25,12 +27,13 @@ Vous pouvez utiliser Linux, macOS ou Windows comme système d'exploitation.
 
     `Successfully installed gramps-webapi-x.x.x.`
 
-    !!! info
-        Pour reconstruire le conteneur dans Visual Studio Code :
+    :::note
+    Pour reconstruire le conteneur dans Visual Studio Code :
 
-        - Si vous êtes dans le conteneur, utilisez la commande de palette "Rebuild in container".
+    - Si vous êtes dans le conteneur, utilisez la commande de palette "Rebuild in container".
 
-        - Si vous êtes dans la vue dossier (c'est-à-dire pas dans le conteneur), utilisez la commande de palette "Rebuild and Reopen in Container".
+    - Si vous êtes dans la vue dossier (c'est-à-dire pas dans le conteneur), utilisez la commande de palette "Rebuild and Reopen in Container".
+    :::
 
 ## Tâches
 
@@ -38,9 +41,9 @@ Si vous modifiez uniquement le code backend, vous n'avez pas nécessairement bes
 
 Cependant, exécuter un serveur est utile si vous
 
-- souhaitez essayer vos modifications avec de vraies requêtes HTTP (voir [requêtes manuelles](queries.md)), 
+- souhaitez essayer vos modifications avec de vraies requêtes HTTP (voir [requêtes manuelles](../queries/)), 
 - souhaitez prévisualiser l'impact des modifications sur l'application complète Gramps Web, ou
-- souhaitez également apporter des modifications simultanées au frontend (voir [configuration du développement frontend](../frontend/setup.md)).
+- souhaitez également apporter des modifications simultanées au frontend (voir [configuration du développement frontend](../../frontend/setup/)).
 
 L'exécution du serveur est simplifiée dans le dev container par des tâches prédéfinies. Vous pouvez exécuter ces tâches depuis la palette de commandes (Ctrl+Shift+P ou Cmd+Shift+P) en sélectionnant "Tasks: Run Task" puis en choisissant l'une des options suivantes :
 - "Serve Web API" - démarre le serveur de développement Flask sur le port 5555 avec les journaux de débogage activés

@@ -12,21 +12,29 @@ Please use those repositories for reporting issues or feature requests.
 
 ## Serving the documentation locally
 
-You can run the website locally and preview it in your browser while editing.
+The site is built with [Astro Starlight](https://starlight.astro.build/).
+You can run it locally and preview it in your browser while editing.
 
-To do that, first install the required Python dependencies (you may want to do this in a virtual environment):
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-Then, you can serve the documentation and open it in the browser with:
+To do that, first install [Node.js](https://nodejs.org/) (version 22 or newer) and the dependencies:
 
 ```bash
-mkdocs serve -a localhost:8211 -o --livereload
+npm install
 ```
 
-The `--livereload` flag is needed with Click 8.2.2 or newer, which otherwise turns off reloading when files change.
+Then start the preview server, which reloads the page when files change:
+
+```bash
+npm run dev
+```
+
+and open <http://localhost:4321/>.
+
+The search only works in a full build of the site, which you can serve locally with:
+
+```bash
+npm run build
+npm run preview
+```
 
 ## Contributing
 

@@ -1,4 +1,6 @@
-# Gramps Web aktualisieren
+---
+title: Gramps Web aktualisieren
+---
 
 Wenn du eine der auf Docker Compose basierenden Installationsmethoden verwendest, ist das Aktualisieren von Gramps Web auf die neueste Version einfach. Führe in dem Ordner, in dem sich deine `docker-compose.yml` befindet, die folgenden Befehle aus:
 

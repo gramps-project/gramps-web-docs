@@ -1,9 +1,12 @@
-# Configuración del Usuario
+---
+title: Configuración del Usuario
+---
 
 La Configuración del Usuario es accesible a través del ícono de usuario en la barra superior de la aplicación, luego **Configuración del Usuario**. La página está organizada en secciones colapsables. Los cambios tienen efecto inmediato a menos que se indique lo contrario.
 
-!!! note
-    Los cambios en la Configuración del Usuario solo afectan tu propia cuenta. Las configuraciones que afectan a todos los usuarios del árbol se gestionan en [Configuración de Administración](../administration/settings.md).
+:::note
+Los cambios en la Configuración del Usuario solo afectan tu propia cuenta. Las configuraciones que afectan a todos los usuarios del árbol se gestionan en [Configuración de Administración](../../administration/settings/).
+:::
 
 ## Cuenta
 
@@ -21,11 +24,11 @@ Ingresa una nueva dirección de correo electrónico y haz clic en **Enviar** par
 
 Ingresa tu contraseña actual y una nueva contraseña, luego haz clic en **Enviar**. Permanecerás conectado en el dispositivo actual, mientras que tus sesiones en otros dispositivos y navegadores finalizarán en 15 minutos. Si has olvidado tu contraseña actual, utiliza el enlace **Olvidé mi contraseña** en la página de inicio de sesión.
 
-Esta sección está oculta si el servidor solo permite iniciar sesión a través de un proveedor externo (ver [autenticación OIDC](../install_setup/oidc.md)).
+Esta sección está oculta si el servidor solo permite iniciar sesión a través de un proveedor externo (ver [autenticación OIDC](../../install_setup/oidc/)).
 
 ### Métodos de inicio de sesión vinculados
 
-Si tu servidor ofrece inicio de sesión único (ver [autenticación OIDC](../install_setup/oidc.md)), puedes vincular una cuenta de un proveedor, como Google o el inicio de sesión de tu organización, a tu cuenta de Gramps Web. Luego puedes iniciar sesión con ese proveedor y acceder a tu cuenta existente, con tu rol y tus ediciones. Esta sección solo aparece cuando el inicio de sesión único está habilitado y el servidor admite vinculación (API de Gramps Web 3.24 y posteriores).
+Si tu servidor ofrece inicio de sesión único (ver [autenticación OIDC](../../install_setup/oidc/)), puedes vincular una cuenta de un proveedor, como Google o el inicio de sesión de tu organización, a tu cuenta de Gramps Web. Luego puedes iniciar sesión con ese proveedor y acceder a tu cuenta existente, con tu rol y tus ediciones. Esta sección solo aparece cuando el inicio de sesión único está habilitado y el servidor admite vinculación (API de Gramps Web 3.24 y posteriores).
 
 Para vincular una cuenta, haz clic en **Vincular con** y el nombre del proveedor, inicia sesión en el proveedor y serás llevado de vuelta a tu configuración. Si no has iniciado sesión recientemente, se te pedirá que inicies sesión nuevamente primero.
 
@@ -55,7 +58,7 @@ La configuración del tema se almacena en el almacenamiento local del navegador.
 
 #### Vista predeterminada del árbol genealógico
 
-Establece qué tipo de gráfico se abre por defecto cuando navegas a la página de [Árbol Genealógico](tree.md). Las opciones son Árbol de Ancestros, Árbol de Descendientes, Gráfico de Reloj de Arena, Gráfico de Relaciones y Gráfico de Fan.
+Establece qué tipo de gráfico se abre por defecto cuando navegas a la página de [Árbol Genealógico](../tree/). Las opciones son Árbol de Ancestros, Árbol de Descendientes, Gráfico de Reloj de Arena, Gráfico de Relaciones y Gráfico de Fan.
 
 Esta preferencia se almacena en el almacenamiento local del navegador.
 
@@ -67,5 +70,6 @@ Copia tu token de sesión actual al portapapeles. El token se puede usar para au
 
 Haz clic en **Iniciar Swagger** para abrir la interfaz Swagger en una nueva pestaña con tu sesión ya disponible.
 
-!!! note
-    El token de sesión tiene una vida corta. Cópialo inmediatamente antes de usarlo en Swagger, ya que puede expirar.
+:::note
+El token de sesión tiene una vida corta. Cópialo inmediatamente antes de usarlo en Swagger, ya que puede expirar.
+:::

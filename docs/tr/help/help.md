@@ -1,13 +1,12 @@
 ---
-hide:
-  - navigation
+title: Yardım Al
 ---
 
 Gramps Web ile ilgili sorunlarla karşılaşırsanız veya yardıma ihtiyacınız olursa, aşağıdaki seçeneklerden birini seçin.
 
-[Forum :material-forum:](https://gramps.discourse.group/c/gramps-web/){ .md-button }
-[Arka uç sorunları :material-github:](https://github.com/gramps-project/gramps-web-api/issues){ .md-button }
-[Ön yüz sorunları :material-github:](https://github.com/gramps-project/gramps-web/issues){ .md-button }
+<a class="gw-button" href="https://gramps.discourse.group/c/gramps-web/">Forum</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Arka uç sorunları</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Ön yüz sorunları</a>
 
 İlk olarak nereye yönelmeniz gerektiği konusunda bazı yönergeler aşağıda verilmiştir.
 

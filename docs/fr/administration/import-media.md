@@ -1,6 +1,8 @@
-# Importer des fichiers multimédias
+---
+title: Importer des fichiers multimédias
+---
 
-Si vous avez [importé un arbre généalogique](import.md) et devez télécharger les fichiers multimédias correspondants, utilisez **Importer des fichiers multimédias** sur la [page d'importation](import.md), sous l'importation de l'arbre généalogique. Cela nécessite un fichier ZIP contenant les fichiers multimédias manquants. Le téléchargement n'est possible que lorsque l'arbre contient des objets multimédias, car les fichiers sont associés à des objets multimédias existants – un fichier d'arbre généalogique ne fait référence qu'à ses fichiers multimédias, donc importez-le d'abord.
+Si vous avez [importé un arbre généalogique](../import/) et devez télécharger les fichiers multimédias correspondants, utilisez **Importer des fichiers multimédias** sur la [page d'importation](../import/), sous l'importation de l'arbre généalogique. Cela nécessite un fichier ZIP contenant les fichiers multimédias manquants. Le téléchargement n'est possible que lorsque l'arbre contient des objets multimédias, car les fichiers sont associés à des objets multimédias existants – un fichier d'arbre généalogique ne fait référence qu'à ses fichiers multimédias, donc importez-le d'abord.
 
 Les fichiers sont associés aux objets multimédias dans votre arbre de l'une des deux manières suivantes :
 
@@ -9,11 +11,11 @@ Les fichiers sont associés aux objets multimédias dans votre arbre de l'une de
 
 Après le téléchargement, le résultat indique pour combien d'objets multimédias un fichier a été trouvé, et liste ceux pour lesquels le fichier ZIP n'avait pas de fichier, avec leur ID Gramps et le chemin stocké. Utilisez cette liste pour trouver les fichiers manquants, puis téléchargez un autre fichier ZIP avec uniquement ceux-ci – les fichiers déjà sur le serveur ne sont pas affectés.
 
-Si plusieurs objets multimédias ont le même nom de fichier dans différents dossiers, l'association par nom de fichier ne fonctionne pas pour eux. Soit recréez la structure de dossiers à partir des chemins stockés dans le fichier ZIP, soit importez tout d'abord dans Gramps Desktop, qui dispose de plus d'options pour associer des fichiers multimédias existants avec un arbre importé, puis passez à Gramps Web comme décrit dans [Provenant de Gramps Desktop](import.md#coming-from-gramps-desktop).
+Si plusieurs objets multimédias ont le même nom de fichier dans différents dossiers, l'association par nom de fichier ne fonctionne pas pour eux. Soit recréez la structure de dossiers à partir des chemins stockés dans le fichier ZIP, soit importez tout d'abord dans Gramps Desktop, qui dispose de plus d'options pour associer des fichiers multimédias existants avec un arbre importé, puis passez à Gramps Web comme décrit dans [Provenant de Gramps Desktop](../import/#coming-from-gramps-desktop).
 
 ## État des fichiers multimédias
 
-La section **Données** des [paramètres d'administration](settings.md) montre :
+La section **Données** des [paramètres d'administration](../settings/) montre :
 
 - Le nombre total d'objets multimédias dans l'arbre et si certains manquent d'une somme de contrôle
 - Le nombre d'objets multimédias dont le fichier associé est manquant sur le serveur

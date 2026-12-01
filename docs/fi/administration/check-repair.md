@@ -1,6 +1,8 @@
-# Tarkista ja vahvista tiedot
+---
+title: Tarkista ja vahvista tiedot
+---
 
-**Perhepuun käsittely** -osio [Hallintasettingeissä](settings.md) sisältää kaksi työkalua, jotka tarkistavat perhepuun: yhden teknisten ongelmien varalta tietokannassa ja toisen epäuskottavien tietojen varalta.
+**Perhepuun käsittely** -osio [Hallintasettingeissä](../settings/) sisältää kaksi työkalua, jotka tarkistavat perhepuun: yhden teknisten ongelmien varalta tietokannassa ja toisen epäuskottavien tietojen varalta.
 
 ## Tarkista ja korjaa tietokanta
 
@@ -21,5 +23,6 @@ Kun [Tarkista ja korjaa tietokanta](#check-and-repair-database) etsii *teknisiä
 
 Napsauta **Vahvista tiedot** aloittaaksesi. Tarkistus suoritetaan taustatehtävänä, ja löydökset luetellaan sitten **Tietojen vahvistustulokset** -kohdassa. Tämä työkalu ei muuta mitään: se raportoi vain, mitä se löytää.
 
-!!! note
-    Löydös ei ole todiste virheestä. Pitkät elinajat ja suuret ikäerot esiintyvät, joten käsittele tuloksia tarkistettavien asioiden luettelona sen sijaan, että pitäisit niitä korjattavien asioiden luettelona.
+:::note
+Löydös ei ole todiste virheestä. Pitkät elinajat ja suuret ikäerot esiintyvät, joten käsittele tuloksia tarkistettavien asioiden luettelona sen sijaan, että pitäisit niitä korjattavien asioiden luettelona.
+:::

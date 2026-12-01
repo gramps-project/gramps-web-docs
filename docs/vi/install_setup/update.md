@@ -1,4 +1,6 @@
-# Cập nhật Gramps Web
+---
+title: Cập nhật Gramps Web
+---
 
 Nếu bạn đang sử dụng một trong các phương pháp cài đặt dựa trên Docker Compose, việc cập nhật Gramps Web lên phiên bản mới nhất là rất đơn giản. Trong thư mục nơi tệp `docker-compose.yml` của bạn nằm, hãy chạy các lệnh sau
 

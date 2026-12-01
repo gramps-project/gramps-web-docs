@@ -1,6 +1,8 @@
-# Comprobar y verificar datos
+---
+title: Comprobar y verificar datos
+---
 
-La sección de **Procesamiento del Árbol Genealógico** en la [configuración de administración](settings.md) contiene dos herramientas que verifican el árbol genealógico: una para problemas técnicos en la base de datos y otra para datos implausibles.
+La sección de **Procesamiento del Árbol Genealógico** en la [configuración de administración](../settings/) contiene dos herramientas que verifican el árbol genealógico: una para problemas técnicos en la base de datos y otra para datos implausibles.
 
 ## Comprobar y Reparar Base de Datos
 
@@ -21,5 +23,6 @@ Bajo **Opciones** puedes ajustar los umbrales que utilizan las pruebas – edad 
 
 Haz clic en **Verificar los Datos** para comenzar. La verificación se ejecuta como una tarea en segundo plano, y los hallazgos se enumeran luego bajo **Resultados de Verificación de Datos**. Esta herramienta no cambia nada: solo informa lo que encuentra.
 
-!!! nota
-    Un hallazgo no es prueba de un error. Vidas largas y grandes diferencias de edad ocurren, así que trata los resultados como una lista de cosas a verificar en lugar de una lista de cosas a reparar.
+:::note
+Un hallazgo no es prueba de un error. Vidas largas y grandes diferencias de edad ocurren, así que trata los resultados como una lista de cosas a verificar en lugar de una lista de cosas a reparar.
+:::

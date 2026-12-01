@@ -1,9 +1,12 @@
-# Configuración de TrueNAS
+---
+title: Configuración de TrueNAS
+---
 
 Esta guía explica cómo configurar Gramps Web en TrueNAS Community Edition 25.04.
 
-!!! warning
-    Esta guía está destinada a TrueNAS Community Edition 25.04 o posterior, que introdujo un nuevo sistema de aplicaciones basado en Docker Compose. No se aplica a versiones anteriores de TrueNAS.
+:::caution
+Esta guía está destinada a TrueNAS Community Edition 25.04 o posterior, que introdujo un nuevo sistema de aplicaciones basado en Docker Compose. No se aplica a versiones anteriores de TrueNAS.
+:::
 
 ## Requisitos previos
 
@@ -40,9 +43,9 @@ Esto te llevará a la página de configuración de la aplicación.
 
 - **Zona horaria:** Establecer en tu zona horaria local (por ejemplo, `Europe/Berlin`)
 - **Contraseña de Redis:** Establecer una contraseña para Redis. Esto solo será utilizado internamente por la aplicación.
-- **Desactivar telemetría:** por favor, deja esta casilla sin marcar – consulta [aquí para más detalles](telemetry.md).
-- **Clave secreta:** es crucial que establezcas esto en un valor fuerte y único. Consulta [configuración del servidor](configuration.md#existing-configuration-settings) para instrucciones sobre cómo generar una clave aleatoria.
-- **Variables de entorno adicionales:** Necesitarás establecer todas las [opciones de configuración](configuration.md) adicionales como variables de entorno precedidas por `GRAMPSWEB_`. Por favor, revisa la [documentación de configuración](configuration.md) en detalle – por ejemplo, el hecho de que los valores booleanos deben establecerse como `true` o `false` (todo en minúsculas) en el caso de las variables de entorno, un error común.
+- **Desactivar telemetría:** por favor, deja esta casilla sin marcar – consulta [aquí para más detalles](../telemetry/).
+- **Clave secreta:** es crucial que establezcas esto en un valor fuerte y único. Consulta [configuración del servidor](../configuration/#existing-configuration-settings) para instrucciones sobre cómo generar una clave aleatoria.
+- **Variables de entorno adicionales:** Necesitarás establecer todas las [opciones de configuración](../configuration/) adicionales como variables de entorno precedidas por `GRAMPSWEB_`. Por favor, revisa la [documentación de configuración](../configuration/) en detalle – por ejemplo, el hecho de que los valores booleanos deben establecerse como `true` o `false` (todo en minúsculas) en el caso de las variables de entorno, un error común.
 
 Por favor, **al menos** establece el `GRAMPSWEB_BASE_URL` en la URL a la que tu instancia de Gramps Web será accesible – esto es necesario para un funcionamiento correcto.
 

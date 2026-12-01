@@ -1,4 +1,6 @@
-# Sistema de usuarios
+---
+title: Sistema de usuarios
+---
 
 Gramps Web no está destinado a ser expuesto a Internet para acceso público, sino solo por usuarios autenticados. Las cuentas de usuario pueden ser creadas por el propietario del sitio a través de la línea de comandos o la interfaz web, o mediante auto-registro y posterior aprobación por parte del propietario del sitio.
 
@@ -15,13 +17,13 @@ Editor | 3 | Contribuyente + editar y eliminar objetos
 Propietario | 4 | Editor + gestionar usuarios
 Administrador | 5 | Propietario + editar otros árboles en configuración de múltiples árboles
 
-Si un registro es privado se establece por registro, ver [Registros privados](../user-guide/privacy.md). Nada es privado por defecto, ni siquiera las personas vivas.
+Si un registro es privado se establece por registro, ver [Registros privados](../../user-guide/privacy/). Nada es privado por defecto, ni siquiera las personas vivas.
 
 \* Tenga en cuenta que el rol de "Contribuyente" actualmente solo está parcialmente soportado; por ejemplo, los objetos familiares no pueden ser añadidos ya que implican una modificación de los objetos de persona subyacentes de los miembros de la familia. Se recomienda utilizar los otros roles siempre que sea posible.
 
 ## Configurando quién puede usar el chat de IA
 
-Si ha [configurado el chat de IA](chat.md), verá una opción aquí para elegir qué grupos de usuarios pueden usar la función de chat.
+Si ha [configurado el chat de IA](../chat/), verá una opción aquí para elegir qué grupos de usuarios pueden usar la función de chat.
 
 ## Gestión de usuarios
 
@@ -34,7 +36,7 @@ La cuenta de propietario requerida para acceder primero a la aplicación web pue
 
 ### Gestión de usuarios en la línea de comandos
 
-Al usar [Docker Compose](deployment.md), el comando básico es
+Al usar [Docker Compose](../deployment/), el comando básico es
 
 ```bash
 docker compose run grampsweb python3 -m gramps_webapi user COMMAND [ARGS]

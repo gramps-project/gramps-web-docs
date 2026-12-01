@@ -1,18 +1,13 @@
 ---
-hide:
-  - toc
-  - navigation
+title: Tính năng
 ---
-
-# Tính năng
 
 Gramps Web là một ứng dụng web cho việc nghiên cứu gia phả cộng tác. Nó được xây dựng trên [Gramps](https://gramps-project.org/), chương trình gia phả mã nguồn mở, và hoạt động với cùng một dữ liệu. Bạn có thể chạy nó trên máy chủ của riêng bạn hoặc sử dụng nhà cung cấp dịch vụ lưu trữ.
 
-[Thử bản demo](#demo){ .md-button .md-button--primary } [Bắt đầu](../install_setup/setup.md){ .md-button }
+<a class="gw-button gw-button--primary" href="#demo">Thử bản demo</a> <a class="gw-button" href="../install_setup/setup/">Bắt đầu</a>
 
-## Khám phá cây gia đình của bạn { .feature-group }
-
-![Biểu đồ quạt hiển thị bảy thế hệ tổ tiên](screenshots/fan.png){ align=right width="400"}
+## Khám phá cây gia đình của bạn
+<img src="/features/screenshots/fan.png" alt="Biểu đồ quạt hiển thị bảy thế hệ tổ tiên" width="400" class="align-right" />
 
 ### Biểu đồ cây gia đình tương tác
 
@@ -24,19 +19,19 @@ Di chuột qua bất kỳ người nào để xem thẻ xem trước với các 
 
 ---
 
-![Dòng thời gian của các sự kiện gia đình giữa những năm 1940 và 1970](screenshots/timeline.png){ align=left width="400"}
+<img src="/features/screenshots/timeline.png" alt="Dòng thời gian của các sự kiện gia đình giữa những năm 1940 và 1970" width="400" class="align-left" />
 
 ### Dòng thời gian theo thứ tự
 
 Xem mọi sự kiện trong cây gia đình của bạn được trình bày trên một dòng thời gian ngang, có thể phóng to. Cuộn và phóng to qua các thế kỷ, sau đó lọc xuống một người duy nhất – hoặc đến tất cả tổ tiên hoặc con cháu của họ – hoặc đến mọi thứ đã xảy ra ở một nơi.
 
-Xem [Dòng thời gian](../user-guide/timeline.md).
+Xem [Dòng thời gian](../user-guide/timeline/).
 
 <div style="clear:both;"></div>
 
 ---
 
-![Bản đồ London với một địa điểm được chọn, hiển thị ảnh và sự kiện của nó](screenshots/map.png){ align=right width="400"}
+<img src="/features/screenshots/map.png" alt="Bản đồ London với một địa điểm được chọn, hiển thị ảnh và sự kiện của nó" width="400" class="align-right" />
 
 ### Bản đồ tương tác
 
@@ -46,7 +41,7 @@ Hiển thị tất cả các địa điểm trong cây của bạn trên một b
 
 ---
 
-![London trên lớp OpenHistoricalMap, với thanh trượt thời gian được đặt ở năm 1707](screenshots/ohm.png){ align=left width="400"}
+<img src="/features/screenshots/ohm.png" alt="London trên lớp OpenHistoricalMap, với thanh trượt thời gian được đặt ở năm 1707" width="400" class="align-left" />
 
 ### Bản đồ lịch sử
 
@@ -58,33 +53,32 @@ Bạn cũng có thể chuyển sang các bản đồ vector lịch sử của d�
 
 ---
 
-![Kết quả tìm kiếm cho "Albert" trên các người, sự kiện và phương tiện](screenshots/search.png){ align=right width="400"}
+<img src="/features/screenshots/search.png" alt="Kết quả tìm kiếm cho "Albert" trên các người, sự kiện và phương tiện" width="400" class="align-right" />
 
 ### Tìm bất kỳ thứ gì
 
 Công cụ tìm kiếm toàn văn bao gồm tất cả các loại đối tượng Gramps, bao gồm nội dung của các ghi chú văn bản, và hỗ trợ ký tự đại diện và các toán tử logic.
 
-Đối với các truy vấn chính xác, chế độ xem danh sách đối tượng cung cấp một chế độ lọc nâng cao dựa trên [Ngôn ngữ Truy vấn Đối tượng Gramps](../user-guide/goql.md), cùng với các bộ lọc nhanh theo văn bản, thẻ và quyền riêng tư.
+Đối với các truy vấn chính xác, chế độ xem danh sách đối tượng cung cấp một chế độ lọc nâng cao dựa trên [Ngôn ngữ Truy vấn Đối tượng Gramps](../user-guide/goql/), cùng với các bộ lọc nhanh theo văn bản, thẻ và quyền riêng tư.
 
-Từ trang của bất kỳ người nào, [Tìm kiếm Bên ngoài](../user-guide/external-search.md) mở một tìm kiếm đã được điền sẵn trên FamilySearch, Ancestry, CompGen và các trang khác – và bạn có thể thêm của riêng bạn.
+Từ trang của bất kỳ người nào, [Tìm kiếm Bên ngoài](../user-guide/external-search/) mở một tìm kiếm đã được điền sẵn trên FamilySearch, Ancestry, CompGen và các trang khác – và bạn có thể thêm của riêng bạn.
 
 <div style="clear:both;"></div>
 
-## Xây dựng và nghiên cứu { .feature-group }
-
-![Cây tổ tiên ở chế độ chỉnh sửa với hộp thoại để thêm một thành viên gia đình](screenshots/tree-edit.png){ align=left width="400"}
+## Xây dựng và nghiên cứu
+<img src="/features/screenshots/tree-edit.png" alt="Cây tổ tiên ở chế độ chỉnh sửa với hộp thoại để thêm một thành viên gia đình" width="400" class="align-left" />
 
 ### Xây dựng cây của bạn ngay trong biểu đồ
 
 Chuyển chế độ xem cây sang chế độ chỉnh sửa và phát triển cây gia đình của bạn mà không cần rời khỏi biểu đồ. Mỗi thẻ người đều có nút **+** để thêm cha, mẹ, con hoặc vợ/chồng – liên kết với một người đã có trong cơ sở dữ liệu của bạn hoặc tạo một người hoàn toàn mới ngay tại chỗ. Mỗi thay đổi được lưu ngay lập tức.
 
-Xem [Chỉnh sửa Cây Gia đình](../user-guide/tree-edit.md).
+Xem [Chỉnh sửa Cây Gia đình](../user-guide/tree-edit/).
 
 <div style="clear:both;"></div>
 
 ---
 
-![Trợ lý AI đọc giấy khai sinh và đề xuất các hồ sơ mới](screenshots/chat.png){ align=right width="400"}
+<img src="/features/screenshots/chat.png" alt="Trợ lý AI đọc giấy khai sinh và đề xuất các hồ sơ mới" width="400" class="align-right" />
 
 ### Trợ lý AI tích hợp
 
@@ -92,25 +86,25 @@ Xem [Chỉnh sửa Cây Gia đình](../user-guide/tree-edit.md).
 
 Trợ lý không chỉ tìm kiếm: nó truy vấn trực tiếp cơ sở dữ liệu của bạn với một bộ công cụ, lọc người, sự kiện, gia đình và địa điểm, và tính toán mối quan hệ giữa các cá nhân. Bạn có thể theo dõi các công cụ mà nó đang sử dụng khi xây dựng câu trả lời, và các câu hỏi dài hơn sẽ chạy như các tác vụ nền để bạn có thể điều hướng đi và quay lại.
 
-Trợ lý là tùy chọn và cần được [cài đặt bởi quản trị viên máy chủ](../install_setup/chat.md) với một nhà cung cấp mô hình AI.
+Trợ lý là tùy chọn và cần được [cài đặt bởi quản trị viên máy chủ](../install_setup/chat/) với một nhà cung cấp mô hình AI.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Trình duyệt nhiễm sắc thể hiển thị các đoạn DNA chung của mười một đối tượng](screenshots/dna.png){ align=left width="400"}
+<img src="/features/screenshots/dna.png" alt="Trình duyệt nhiễm sắc thể hiển thị các đoạn DNA chung của mười một đối tượng" width="400" class="align-left" />
 
 ### Các đối tượng DNA, trình duyệt nhiễm sắc thể & Y-DNA
 
 Tải lên dữ liệu đối tượng DNA từ nhà cung cấp xét nghiệm DNA của bạn, lưu trữ nó cùng với cây gia đình của bạn, và xem các đối tượng của bạn trong một trình duyệt nhiễm sắc thể tương tác.
 
-Dữ liệu SNP nhiễm sắc thể Y thô có thể được sử dụng để xác định [nhóm haplogroup Y-DNA](../user-guide/y-dna.md) có khả năng nhất của một người và hiển thị tổ tiên theo dòng cha của họ trong cây nhiễm sắc thể Y của con người, với ước lượng thời gian. Phân tích hoàn toàn chạy trên máy chủ của bạn – không có dữ liệu nào được gửi đến bên thứ ba.
+Dữ liệu SNP nhiễm sắc thể Y thô có thể được sử dụng để xác định [nhóm haplogroup Y-DNA](../user-guide/y-dna/) có khả năng nhất của một người và hiển thị tổ tiên theo dòng cha của họ trong cây nhiễm sắc thể Y của con người, với ước lượng thời gian. Phân tích hoàn toàn chạy trên máy chủ của bạn – không có dữ liệu nào được gửi đến bên thứ ba.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Bức tranh với hai người được gán thẻ và các khuôn mặt khác được phát hiện được phác thảo](screenshots/tag.png){ align=right width="400"}
+<img src="/features/screenshots/tag.png" alt="Bức tranh với hai người được gán thẻ và các khuôn mặt khác được phát hiện được phác thảo" width="400" class="align-right" />
 
 ### Gán thẻ cho người trong ảnh với phát hiện khuôn mặt tự động
 
@@ -120,7 +114,7 @@ Xác định tổ tiên trong các bức ảnh gia đình cũ cùng với ngư�
 
 ---
 
-![Danh sách các nhiệm vụ nghiên cứu với trạng thái, ưu tiên và thẻ](screenshots/tasks.png){ align=left width="400"}
+<img src="/features/screenshots/tasks.png" alt="Danh sách các nhiệm vụ nghiên cứu với trạng thái, ưu tiên và thẻ" width="400" class="align-left" />
 
 ### Ứng dụng quản lý nhiệm vụ tích hợp
 
@@ -132,7 +126,7 @@ Các nhiệm vụ được lưu trữ dưới dạng nguồn trong cơ sở dữ
 
 ---
 
-![Bài viết blog về việc xác định người trong một bức ảnh gia đình](screenshots/blog.png){ align=right width="400"}
+<img src="/features/screenshots/blog.png" alt="Bài viết blog về việc xác định người trong một bức ảnh gia đình" width="400" class="align-right" />
 
 ### Blog gia phả được bao gồm
 
@@ -140,45 +134,43 @@ Tóm tắt nghiên cứu của bạn dưới dạng các câu chuyện blog vớ
 
 <div style="clear:both;"></div>
 
-## Làm việc cùng nhau { .feature-group }
-
-![Danh sách người trong cây gia đình](screenshots/list.png){ align=left width="400"}
+## Làm việc cùng nhau
+<img src="/features/screenshots/list.png" alt="Danh sách người trong cây gia đình" width="400" class="align-left" />
 
 ### Mức độ quyền riêng tư & quyền truy cập người dùng
 
-Bạn có thể [đánh dấu hồ sơ là riêng tư](../user-guide/privacy.md) – xuống đến một tên đơn lẻ, liên kết sự kiện, hoặc đối tượng DNA – và kiểm soát những người dùng nào được phép xem các hồ sơ riêng tư. Các hồ sơ riêng tư được lọc ra ở lớp cơ sở dữ liệu để đảm bảo an toàn tối đa. Ngoài ra, bạn có thể kiểm soát những gì người dùng có thể thêm và chỉnh sửa.
+Bạn có thể [đánh dấu hồ sơ là riêng tư](../user-guide/privacy/) – xuống đến một tên đơn lẻ, liên kết sự kiện, hoặc đối tượng DNA – và kiểm soát những người dùng nào được phép xem các hồ sơ riêng tư. Các hồ sơ riêng tư được lọc ra ở lớp cơ sở dữ liệu để đảm bảo an toàn tối đa. Ngoài ra, bạn có thể kiểm soát những gì người dùng có thể thêm và chỉnh sửa.
 
-Người dùng có thể đăng nhập bằng mật khẩu, hoặc thông qua một nhà cung cấp danh tính bên ngoài sử dụng [OpenID Connect](../install_setup/oidc.md) – Google và Microsoft ngay lập tức, cùng với các nhà cung cấp tùy chỉnh như Keycloak, Authentik và Authelia.
+Người dùng có thể đăng nhập bằng mật khẩu, hoặc thông qua một nhà cung cấp danh tính bên ngoài sử dụng [OpenID Connect](../install_setup/oidc/) – Google và Microsoft ngay lập tức, cùng với các nhà cung cấp tùy chỉnh như Keycloak, Authentik và Authelia.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Một phiên bản sửa đổi hiển thị các trường đã thay đổi trong hồ sơ một người](screenshots/revisions.png){ align=right width="400"}
+<img src="/features/screenshots/revisions.png" alt="Một phiên bản sửa đổi hiển thị các trường đã thay đổi trong hồ sơ một người" width="400" class="align-right" />
 
 ### Lịch sử sửa đổi đầy đủ – với khả năng hoàn tác
 
 Mỗi chỉnh sửa trong cây gia đình của bạn đều được ghi lại. Duyệt qua toàn bộ lịch sử được nhóm theo giao dịch, đi sâu vào bất kỳ thay đổi cá nhân nào để xem chính xác các trường nào đã được thêm, xóa hoặc sửa đổi, và hoàn tác một giao dịch nếu đó là một sai lầm. Trang của mỗi đối tượng cũng có tab sửa đổi riêng cho biết ai đã thay đổi và khi nào.
 
-Xem [Lịch sử Sửa đổi](../user-guide/revisions.md).
+Xem [Lịch sử Sửa đổi](../user-guide/revisions/).
 
 <div style="clear:both;"></div>
 
 ---
 
-![Menu Công cụ của Gramps Desktop với mục Đồng bộ hóa Gramps Web](screenshots/sync.png){ align=left width="300"}
+<img src="/features/screenshots/sync.png" alt="Menu Công cụ của Gramps Desktop với mục Đồng bộ hóa Gramps Web" width="300" class="align-left" />
 
 ### Tích hợp hoàn toàn với Gramps Desktop
 
 Gramps Web sử dụng cùng một mô hình dữ liệu và cơ sở dữ liệu như [Gramps Desktop](https://gramps-project.org/). Bạn có thể duyệt và chỉnh sửa tất cả các [loại hồ sơ](https://gramps-project.org/wiki/index.php/Gramps_Data_Model) giống nhau: người, gia đình, sự kiện, địa điểm, kho lưu trữ, nguồn, trích dẫn, đối tượng phương tiện, và ghi chú.
 
-Với [tiện ích mở rộng Đồng bộ hóa Gramps Web](../administration/sync.md) cho Gramps Desktop, bạn có thể đồng bộ hóa dữ liệu của mình theo cả hai chiều, vì vậy bạn có thể tiếp tục làm việc trong Gramps Desktop và Gramps Web song song.
+Với [tiện ích mở rộng Đồng bộ hóa Gramps Web](../administration/sync/) cho Gramps Desktop, bạn có thể đồng bộ hóa dữ liệu của mình theo cả hai chiều, vì vậy bạn có thể tiếp tục làm việc trong Gramps Desktop và Gramps Web song song.
 
 <div style="clear:both;"></div>
 
-## Báo cáo và xuất dữ liệu { .feature-group }
-
-![Báo cáo tổ tiên được tạo dưới dạng PDF](screenshots/report.png){ align=right width="400"}
+## Báo cáo và xuất dữ liệu
+<img src="/features/screenshots/report.png" alt="Báo cáo tổ tiên được tạo dưới dạng PDF" width="400" class="align-right" />
 
 ### Tạo báo cáo có thể in
 
@@ -188,7 +180,7 @@ Gramps Web được xây dựng trên cùng một lõi như Gramps Desktop, vì 
 
 ---
 
-![Trang xuất với danh sách các định dạng tệp có sẵn](screenshots/export.png){ align=left width="300"}
+<img src="/features/screenshots/export.png" alt="Trang xuất với danh sách các định dạng tệp có sẵn" width="300" class="align-left" />
 
 ### Không bị khóa – nhập và xuất dữ liệu
 
@@ -198,21 +190,20 @@ Các nhập khẩu có thể được xem trước như một lần chạy thử
 
 <div style="clear:both;"></div>
 
-## Sử dụng ở bất kỳ đâu { .feature-group }
-
-![Trang của cùng một người trên máy tính để bàn và trên điện thoại](screenshots/mobile.png){ align=right width="400"}
+## Sử dụng ở bất kỳ đâu
+<img src="/features/screenshots/mobile.png" alt="Trang của cùng một người trên máy tính để bàn và trên điện thoại" width="400" class="align-right" />
 
 ### Hoạt động trên mọi thiết bị
 
 Sử dụng Gramps Web trên bất kỳ thiết bị nào có trình duyệt web: tải lên ảnh, tạo hoặc chỉnh sửa hồ sơ, hoặc hiển thị cây gia đình của bạn cho người thân tại buổi họp mặt gia đình tiếp theo.
 
-Gramps Web là một ứng dụng web tiến bộ: cài đặt nó vào màn hình chính hoặc máy tính để bàn của bạn và nó hoạt động như một ứng dụng gốc. Trên máy tính để bàn, [phím tắt](../user-guide/shortcuts.md) giúp bạn đến bất kỳ đâu chỉ trong vài phím bấm – nhấn `?` để xem tất cả.
+Gramps Web là một ứng dụng web tiến bộ: cài đặt nó vào màn hình chính hoặc máy tính để bàn của bạn và nó hoạt động như một ứng dụng gốc. Trên máy tính để bàn, [phím tắt](../user-guide/shortcuts/) giúp bạn đến bất kỳ đâu chỉ trong vài phím bấm – nhấn `?` để xem tất cả.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Menu chọn ngôn ngữ](screenshots/lang.png){ align=left width="300"}
+<img src="/features/screenshots/lang.png" alt="Menu chọn ngôn ngữ" width="300" class="align-left" />
 
 ### Hoàn toàn quốc tế hóa
 
@@ -242,7 +233,7 @@ Sử dụng giao diện bằng bất kỳ ngôn ngữ nào trong hơn 50 ngôn n
 
 Bản demo sẽ được đặt lại sau mỗi hai giờ, vì vậy mọi thay đổi bạn thực hiện đều tạm thời.
 
-[Đi đến Đăng nhập Demo](https://demo.grampsweb.org/){ .md-button .md-button--primary target="_blank"}
+<a class="gw-button gw-button--primary" href="https://demo.grampsweb.org/">Đi đến Đăng nhập Demo</a>
 
 ### Cảm ơn
 

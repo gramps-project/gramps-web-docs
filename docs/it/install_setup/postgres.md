@@ -1,11 +1,14 @@
-# Utilizzo di un database PostgreSQL
+---
+title: Utilizzo di un database PostgreSQL
+---
 
-Per impostazione predefinita, Gramps Web memorizza ogni albero genealogico nel proprio file di database SQLite. Questo non richiede alcun servizio aggiuntivo, i backup sono semplici come copiare file e funziona bene per la maggior parte delle installazioni, comprese quelle [che ospitano più alberi](multi-tree.md).
+Per impostazione predefinita, Gramps Web memorizza ogni albero genealogico nel proprio file di database SQLite. Questo non richiede alcun servizio aggiuntivo, i backup sono semplici come copiare file e funziona bene per la maggior parte delle installazioni, comprese quelle [che ospitano più alberi](../multi-tree/).
 
 In alternativa, gli alberi genealogici possono essere ospitati su un server PostgreSQL utilizzando l'addon SharedPostgreSQL, che mantiene tutti gli alberi in un unico database. Questo può avere senso se gestisci già un server PostgreSQL e desideri gestire i backup e il monitoraggio lì, o se ti aspetti molti utenti che modificano contemporaneamente. PostgreSQL può anche ospitare il [database utenti](#using-a-postgresql-database-for-the-user-database) e l'[indice di ricerca](#using-a-postgresql-database-for-the-search-index), indipendentemente da dove siano memorizzati gli alberi genealogici.
 
-!!! warning "Addon PostgreSQL deprecato"
-    L'addon PostgreSQL più vecchio, che memorizza un singolo albero genealogico per database, è deprecato dalla Gramps Web API 3.24 e non sarà più supportato nella Gramps Web API 4.0, poiché non è compatibile con l'hosting di più alberi, che diventa il valore predefinito in quella versione. Se lo stai utilizzando, consulta [Spostare un albero dall'addon PostgreSQL a SharedPostgreSQL](#moving-a-tree-from-the-postgresql-addon-to-sharedpostgresql).
+:::caution[Addon PostgreSQL deprecato]
+L'addon PostgreSQL più vecchio, che memorizza un singolo albero genealogico per database, è deprecato dalla Gramps Web API 3.24 e non sarà più supportato nella Gramps Web API 4.0, poiché non è compatibile con l'hosting di più alberi, che diventa il valore predefinito in quella versione. Se lo stai utilizzando, consulta [Spostare un albero dall'addon PostgreSQL a SharedPostgreSQL](#moving-a-tree-from-the-postgresql-addon-to-sharedpostgresql).
+:::
 
 ## Configurazione del server PostgreSQL
 
@@ -29,7 +32,7 @@ Se utilizzi il tuo server PostgreSQL, crea un database chiamato `gramps` in cui 
 
 ## Configurazione di Gramps Web
 
-Nuovi alberi genealogici vengono creati nel database SharedPostgreSQL quando Gramps Web è in esecuzione in [modalità multi-albero](multi-tree.md) e l'opzione di configurazione `NEW_DB_BACKEND` è impostata su `sharedpostgresql`. Con la configurazione Docker Compose sopra, aggiungi quanto segue sotto la chiave `environment:` del servizio `grampsweb` in `docker-compose.yml`:
+Nuovi alberi genealogici vengono creati nel database SharedPostgreSQL quando Gramps Web è in esecuzione in [modalità multi-albero](../multi-tree/) e l'opzione di configurazione `NEW_DB_BACKEND` è impostata su `sharedpostgresql`. Con la configurazione Docker Compose sopra, aggiungi quanto segue sotto la chiave `environment:` del servizio `grampsweb` in `docker-compose.yml`:
 
 ```yaml
       # abilita la modalità multi-albero
@@ -47,13 +50,13 @@ Nuovi alberi genealogici vengono creati nel database SharedPostgreSQL quando Gra
       GRAMPSWEB_POSTGRES_PASSWORD: postgres_password_gramps
 ```
 
-Consulta [Configurazione](configuration.md) per una descrizione di tutte queste opzioni. Nota che l'host e la porta vengono salvati con ogni albero quando viene creato, quindi cambiarli in seguito influisce solo sui nuovi alberi.
+Consulta [Configurazione](../configuration/) per una descrizione di tutte queste opzioni. Nota che l'host e la porta vengono salvati con ogni albero quando viene creato, quindi cambiarli in seguito influisce solo sui nuovi alberi.
 
 ## Creazione di un albero e importazione dei dati
 
-Per creare un nuovo albero, invia una richiesta POST all'endpoint `/trees/` come descritto in [Impostazione per l'hosting di più alberi](multi-tree.md#create-a-new-tree). La risposta contiene l'ID del nuovo albero, necessario per [creare l'account del proprietario dell'albero](../administration/owner.md#multi-tree-setup-create-tree-owner-account).
+Per creare un nuovo albero, invia una richiesta POST all'endpoint `/trees/` come descritto in [Impostazione per l'hosting di più alberi](../multi-tree/#create-a-new-tree). La risposta contiene l'ID del nuovo albero, necessario per [creare l'account del proprietario dell'albero](../../administration/owner/#multi-tree-setup-create-tree-owner-account).
 
-Una volta che il proprietario dell'albero ha effettuato l'accesso, può [importare](../administration/import.md) un albero genealogico esistente, ad esempio un file XML di Gramps esportato da Gramps Desktop, tramite l'interfaccia web.
+Una volta che il proprietario dell'albero ha effettuato l'accesso, può [importare](../../administration/import/) un albero genealogico esistente, ad esempio un file XML di Gramps esportato da Gramps Desktop, tramite l'interfaccia web.
 
 ## Utilizzo di un database PostgreSQL per il database utenti
 
@@ -77,16 +80,16 @@ Le installazioni più vecchie possono ospitare il loro albero genealogico con l'
 
 Per spostare un albero dall'addon PostgreSQL a SharedPostgreSQL all'interno della stessa installazione, mantenendo i tuoi account utente e file multimediali:
 
-1. [Esporta il tuo albero genealogico](../administration/export.md#export-the-family-tree-as-gramps-xml) come file XML di Gramps (`.gramps`), utilizzando un account che può visualizzare record privati.
+1. [Esporta il tuo albero genealogico](../../administration/export/#export-the-family-tree-as-gramps-xml) come file XML di Gramps (`.gramps`), utilizzando un account che può visualizzare record privati.
 2. Modifica la tua configurazione come descritto in [Configurazione di Gramps Web](#configuring-gramps-web). Puoi continuare a utilizzare il tuo contenitore `gramps-postgres` esistente.
-3. [Crea un nuovo albero](multi-tree.md#create-a-new-tree) e annota il suo ID albero.
-4. Assegna i tuoi account utente esistenti al nuovo albero, come descritto in [Migra il database utenti esistente](multi-tree.md#migrate-existing-user-database).
-5. Sposta i tuoi file multimediali nella posizione prevista per il nuovo albero, come descritto in [Migra i file multimediali esistenti](multi-tree.md#migrate-existing-media-files).
-6. Accedi e [importa](../administration/import.md) il file XML di Gramps nel nuovo albero.
+3. [Crea un nuovo albero](../multi-tree/#create-a-new-tree) e annota il suo ID albero.
+4. Assegna i tuoi account utente esistenti al nuovo albero, come descritto in [Migra il database utenti esistente](../multi-tree/#migrate-existing-user-database).
+5. Sposta i tuoi file multimediali nella posizione prevista per il nuovo albero, come descritto in [Migra i file multimediali esistenti](../multi-tree/#migrate-existing-media-files).
+6. Accedi e [importa](../../administration/import/) il file XML di Gramps nel nuovo albero.
 
 Tieni il file XML di Gramps finché non hai verificato che il nuovo albero sia completo.
 
-Se stai migrando a un'installazione separata di Gramps Web, segui i passaggi in [Sposta a un'altra istanza di Gramps Web](../administration/export.md#move-to-a-different-gramps-web-instance).
+Se stai migrando a un'installazione separata di Gramps Web, segui i passaggi in [Sposta a un'altra istanza di Gramps Web](../../administration/export/#move-to-a-different-gramps-web-instance).
 
 ## Problemi
 

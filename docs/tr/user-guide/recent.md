@@ -1,4 +1,6 @@
-# Son Görüntülenen Nesneler
+---
+title: Son Görüntülenen Nesneler
+---
 
 **Geçmiş** yan menüsünde, Gramps Web'de açtığınız son nesneleri listeleyen Son Görüntülenen Nesneler sayfasını açar; en son görüntülenenler en üstte yer alır. En fazla 20 nesne hatırlanır.
 

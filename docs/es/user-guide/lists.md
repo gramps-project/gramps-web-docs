@@ -1,4 +1,6 @@
-# Listas
+---
+title: Listas
+---
 
 Cada tipo de objeto en Gramps Web tiene una vista de lista: Personas, Familias, Eventos, Lugares, Fuentes, Citas, Repositorios, Notas y Medios. Todos funcionan de la misma manera y comparten las mismas herramientas para ordenar, filtrar y editar en masa.
 
@@ -26,7 +28,7 @@ Haz clic en el botón de **filtrar** para abrir el panel de filtro. Ofrece tres 
 
 - **Filtros predefinidos** en secciones colapsables que dependen del tipo de objeto. Para personas, por ejemplo, puedes filtrar por nombre, año de nacimiento, año de fallecimiento, varias propiedades de la persona, el número de asociaciones, etiquetas y si un objeto es privado o público. Las familias se pueden filtrar por el nombre del padre, madre o un hijo, las fuentes por autor, y los lugares y repositorios por su tipo.
 - **Filtro avanzado** – un constructor de condiciones para filtros que los predefinidos no pueden expresar, descrito [a continuación](#filtro-avanzado).
-- **GOQL** – un campo de texto para una expresión en el [Gramps Object Query Language](goql.md), con resaltado de sintaxis. Escribe la expresión y presiona Enter o haz clic en **Aplicar**. Si la expresión es inválida, el campo se marca como un error. Una expresión se aplica además de los otros filtros.
+- **GOQL** – un campo de texto para una expresión en el [Gramps Object Query Language](../goql/), con resaltado de sintaxis. Escribe la expresión y presiona Enter o haz clic en **Aplicar**. Si la expresión es inválida, el campo se marca como un error. Una expresión se aplica además de los otros filtros.
 
 Los filtros activos se muestran como chips en una fila debajo de la barra de herramientas. Elimina un solo filtro haciendo clic en el botón de borrar del chip, o usa **Eliminar todos los filtros** para eliminarlos todos de una vez.
 
@@ -44,8 +46,9 @@ Haz clic en **Aplicar** para filtrar la lista.
 
 Los filtros predefinidos y la expresión GOQL que están activos cuando abres el constructor aparecen allí como condiciones. Una expresión GOQL también se puede añadir como una condición propia, por ejemplo, para combinar varias expresiones con **Cualquier condición**. Si el filtro que construyes se puede expresar con los filtros predefinidos, se muestra con ellos después de aplicar. De lo contrario, se muestra como un solo chip de **Filtro avanzado**, y el panel de filtro ofrece un botón de **Editar** para reabrir el constructor.
 
-!!! nota
-    Las reglas que se refieren a filtros personalizados guardados en Gramps Desktop no están disponibles en el constructor. Las reglas se muestran en tu idioma con Gramps Web API 3.24 o posterior.
+:::note
+Las reglas que se refieren a filtros personalizados guardados en Gramps Desktop no están disponibles en el constructor. Las reglas se muestran en tu idioma con Gramps Web API 3.24 o posterior.
+:::
 
 #### Filtros guardados
 
@@ -67,10 +70,11 @@ La casilla de verificación en el encabezado de la tabla selecciona todos los ob
 
 Selecciona uno o más objetos, elige **Eliminar** y haz clic en **Aplicar**. Un cuadro de diálogo de confirmación te pide que confirmes, advirtiendo que la acción no se puede deshacer.
 
-Eliminar más de diez objetos se ejecuta como una tarea en segundo plano. Su progreso se muestra junto al botón de **Aplicar** y en [Notificaciones](notifications.md), y la lista se recarga cuando se completa.
+Eliminar más de diez objetos se ejecuta como una tarea en segundo plano. Su progreso se muestra junto al botón de **Aplicar** y en [Notificaciones](../notifications/), y la lista se recarga cuando se completa.
 
-!!! consejo
-    Las eliminaciones se registran en el [historial de revisiones](revisions.md) como cualquier otro cambio, por lo que una eliminación masiva errónea se puede revertir deshaciendo la transacción correspondiente.
+:::note
+Las eliminaciones se registran en el [historial de revisiones](../revisions/) como cualquier otro cambio, por lo que una eliminación masiva errónea se puede revertir deshaciendo la transacción correspondiente.
+:::
 
 ### Etiquetas y privacidad
 
@@ -78,9 +82,9 @@ Las acciones **Agregar etiqueta**, **Eliminar etiqueta** y **Privacidad** cambia
 
 - **Agregar etiqueta** añade una etiqueta existente o una nueva que creas en el diálogo.
 - **Eliminar etiqueta** elimina una etiqueta de los objetos seleccionados que la tienen.
-- **Privacidad** marca los objetos seleccionados como privados o públicos. Esto solo cambia los objetos en sí, no sus partes ni los registros a los que están vinculados – consulta [Registros privados](privacy.md).
+- **Privacidad** marca los objetos seleccionados como privados o públicos. Esto solo cambia los objetos en sí, no sus partes ni los registros a los que están vinculados – consulta [Registros privados](../privacy/).
 
-Al igual que con la eliminación, editar más de diez objetos se ejecuta como una tarea en segundo plano. Los cambios se registran en el [historial de revisiones](revisions.md) como una transacción, por lo que pueden deshacerse juntos.
+Al igual que con la eliminación, editar más de diez objetos se ejecuta como una tarea en segundo plano. Los cambios se registran en el [historial de revisiones](../revisions/) como una transacción, por lo que pueden deshacerse juntos.
 
 ### Fusionar
 

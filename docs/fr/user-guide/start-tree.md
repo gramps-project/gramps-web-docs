@@ -1,11 +1,14 @@
-# Démarrer un nouvel arbre
+---
+title: Démarrer un nouvel arbre
+---
 
 Cette page vous guide à travers les premières étapes d'un arbre généalogique vide : ajouter vous-même, ajouter vos parents et voir le résultat dans le graphique de l'arbre généalogique. Cela prend environ 15 minutes.
 
-Si vous avez déjà un arbre généalogique dans un autre programme de généalogie ou dans Gramps Desktop, vous n'avez pas besoin de le saisir à nouveau manuellement – consultez plutôt [Importer des données](../administration/import.md).
+Si vous avez déjà un arbre généalogique dans un autre programme de généalogie ou dans Gramps Desktop, vous n'avez pas besoin de le saisir à nouveau manuellement – consultez plutôt [Importer des données](../../administration/import/).
 
-!!! note
-    Ajouter des personnes nécessite le rôle d'Éditeur ou supérieur. Le propriétaire d'un arbre l'a toujours. Voir [Système utilisateur](../install_setup/users.md) pour tous les rôles.
+:::note
+Ajouter des personnes nécessite le rôle d'Éditeur ou supérieur. Le propriétaire d'un arbre l'a toujours. Voir [Système utilisateur](../../install_setup/users/) pour tous les rôles.
+:::
 
 ## 1. Créer un lieu
 
@@ -15,7 +18,7 @@ Pour créer le lieu où vous êtes né :
 
 1. Cliquez sur le bouton **+** (Ajouter) dans la barre d'application en haut et choisissez **Lieu**.
 2. Entrez le **Nom** du lieu, et éventuellement son **Type** (comme ville ou village).
-3. Optionnellement, cliquez sur **Choisir sur la carte** pour définir ses coordonnées, afin que le lieu apparaisse sur la [carte](map.md).
+3. Optionnellement, cliquez sur **Choisir sur la carte** pour définir ses coordonnées, afin que le lieu apparaisse sur la [carte](../map/).
 4. Cliquez sur **Ajouter**.
 
 Créez les lieux de naissance de vos parents de la même manière. Si vous ne connaissez pas encore un lieu, passez-le – vous pourrez l'ajouter plus tard.
@@ -51,11 +54,11 @@ De la même manière, cliquez sur le **+** sur n'importe quelle carte dans le gr
 
 ## 4. Voir le résultat
 
-Le graphique vous montre maintenant avec vos parents. Essayez les autres types de graphiques dans les onglets en haut de la page – par exemple le graphique en éventail – et cliquez sur la carte de n'importe quelle personne pour centrer le graphique sur elle. Voir [Arbre généalogique](tree.md) pour tous les graphiques et options.
+Le graphique vous montre maintenant avec vos parents. Essayez les autres types de graphiques dans les onglets en haut de la page – par exemple le graphique en éventail – et cliquez sur la carte de n'importe quelle personne pour centrer le graphique sur elle. Voir [Arbre généalogique](../tree/) pour tous les graphiques et options.
 
 ## Prochaines étapes
 
-- **Comprendre la structure.** Voir [Comment Gramps organise les données](data-model.md) pour comprendre comment les personnes, familles, événements, lieux et sources s'articulent.
-- **Ajouter plus de détails.** Ouvrez la page d'une personne – par exemple avec le bouton **Détails de la personne** dans la barre d'outils du graphique – pour ajouter d'autres événements, notes, sources, et plus encore. Voir [Édition dans la vue de l'arbre](tree-edit.md) pour ce qui peut être fait directement dans le graphique.
-- **Ajouter des photos et des documents.** Voir [Ajouter des fichiers multimédias](media.md).
-- **Inviter votre famille.** Les proches ont besoin de leur propre compte sur votre arbre ; voir [Gérer les utilisateurs](../administration/users.md) et [Inscription](registration.md).
+- **Comprendre la structure.** Voir [Comment Gramps organise les données](../data-model/) pour comprendre comment les personnes, familles, événements, lieux et sources s'articulent.
+- **Ajouter plus de détails.** Ouvrez la page d'une personne – par exemple avec le bouton **Détails de la personne** dans la barre d'outils du graphique – pour ajouter d'autres événements, notes, sources, et plus encore. Voir [Édition dans la vue de l'arbre](../tree-edit/) pour ce qui peut être fait directement dans le graphique.
+- **Ajouter des photos et des documents.** Voir [Ajouter des fichiers multimédias](../media/).
+- **Inviter votre famille.** Les proches ont besoin de leur propre compte sur votre arbre ; voir [Gérer les utilisateurs](../../administration/users/) et [Inscription](../registration/).

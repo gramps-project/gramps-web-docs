@@ -1,4 +1,6 @@
-# Frontend udviklingsopsætning
+---
+title: Frontend udviklingsopsætning
+---
 
 Denne side beskriver de trin, der er nødvendige for at komme i gang med frontend udvikling.
 
@@ -6,7 +8,7 @@ Denne side beskriver de trin, der er nødvendige for at komme i gang med fronten
 
 Den anbefalede udviklingsopsætning bruger Visual Studio Code med devcontainers. Denne tilgang vil oprette et forudkonfigureret udviklingsmiljø med alle de værktøjer, du har brug for.
 
-Se [Backend udviklingsopsætning](../backend/setup.md#prerequisites) for de nødvendige forudsætninger.
+Se [Backend udviklingsopsætning](../../backend/setup/#prerequisites) for de nødvendige forudsætninger.
 
 ## Kom godt i gang
 
@@ -19,7 +21,7 @@ Se [Backend udviklingsopsætning](../backend/setup.md#prerequisites) for de nød
 
 For at køre frontend udviklingsserveren og forhåndsvise virkningen af dine ændringer i browseren, kan du bruge de foruddefinerede opgaver i dev containeren.
 
-For at det kan fungere, skal du først starte en instans af [Gramps Web API backend](../backend/setup.md#tasks). Den nemmeste måde at gøre dette på er at bruge backend dev containeren og [køre "Serve Web API" opgaven](../backend/setup.md#tasks) i et separat VS Code vindue.
+For at det kan fungere, skal du først starte en instans af [Gramps Web API backend](../../backend/setup/#tasks). Den nemmeste måde at gøre dette på er at bruge backend dev containeren og [køre "Serve Web API" opgaven](../../backend/setup/#tasks) i et separat VS Code vindue.
 
 Når backend'en kører, kan du køre frontend udviklingsserveren ved at vælge "Tasks: Run Task" fra kommando paletten (Ctrl+Shift+P eller Cmd+Shift+P) og derefter vælge "Serve Gramps Web frontend".
 

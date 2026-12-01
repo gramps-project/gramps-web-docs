@@ -1,7 +1,10 @@
-# Gramps Web ile Y-DNA Analizi Yapma
+---
+title: Gramps Web ile Y-DNA Analizi Yapma
+---
 
-!!! note "Not"
-    Bu özellik, Gramps Web API sürüm 3.3.0 veya daha yenisi ve Gramps Web ön yüzü sürüm 25.9.0 veya daha yenisini gerektirir.
+:::note[Not]
+Bu özellik, Gramps Web API sürüm 3.3.0 veya daha yenisi ve Gramps Web ön yüzü sürüm 25.9.0 veya daha yenisini gerektirir.
+:::
 
 Gramps Web'deki Y-DNA görünümü, bir kişinin en olası Y-DNA haplogrubunu belirlemek ve türetilmiş ataları insan Y kromozomu ağacında zaman tahminleri ile birlikte görüntülemek için ham Y kromozomu tek nükleotid polimorfizmi (SNP) verilerini kullanabilir.
 
@@ -35,7 +38,7 @@ Her klad kutusundaki simge, o kladı YFull web sitesinde açar.
 
 ## Özel Y-DNA verileri
 
-Y-DNA verilerini ekleme ve düzenleme diyaloglarında bir **Özel** anahtarı vardır. Özel Y-DNA verileri, özel kayıtları görüntüleyemeyen kullanıcılardan gizlenir. [Özel kayıtlar](privacy.md) için bakın.
+Y-DNA verilerini ekleme ve düzenleme diyaloglarında bir **Özel** anahtarı vardır. Özel Y-DNA verileri, özel kayıtları görüntüleyemeyen kullanıcılardan gizlenir. [Özel kayıtlar](../privacy/) için bakın.
 
 ## Test hizmetlerinden SNP verilerini elde etme talimatları
 

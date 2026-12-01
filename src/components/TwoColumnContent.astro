@@ -1,0 +1,49 @@
+---
+// Content and table of contents as two grid columns inside the page grid
+// (see PageFrame.astro), instead of Starlight's table of contents fixed to
+// the right window edge. On smaller screens the table of contents is the
+// dropdown above the content, as in Starlight.
+const { toc } = Astro.locals.starlightRoute
+---
+
+<div class:list={['gw-two-columns', { 'gw-has-toc': toc }]}>
+  {toc && (
+    <aside class="gw-toc print:hidden">
+      <div class="gw-toc-inner"><slot name="right-sidebar" /></div>
+    </aside>
+  )}
+  <div class="main-pane"><slot /></div>
+</div>
+
+<style>
+  .main-pane {
+    isolation: isolate;
+    min-width: 0;
+  }
+  @media (min-width: 72rem) {
+    .gw-two-columns.gw-has-toc {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) var(--gw-toc-width);
+      grid-template-areas: 'main toc';
+      column-gap: var(--gw-gap);
+    }
+    .main-pane {
+      grid-area: main;
+    }
+    .gw-toc {
+      grid-area: toc;
+    }
+    /* pages without a menu: the content also takes the menu's column, the
+       table of contents stays where it is on all other pages */
+    :global(.gw-single) .gw-two-columns {
+      --sl-content-width: calc(52rem + var(--gw-sidebar-width) + var(--gw-gap));
+    }
+    .gw-toc-inner {
+      position: sticky;
+      top: var(--sl-nav-height);
+      max-height: calc(100vh - var(--sl-nav-height));
+      overflow-y: auto;
+      scrollbar-width: none;
+    }
+  }
+</style>

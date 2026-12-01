@@ -1,18 +1,13 @@
 ---
-hide:
-  - toc
-  - navigation
+title: Características
 ---
-
-# Características
 
 Gramps Web es una aplicación web para genealogía colaborativa. Está construida sobre [Gramps](https://gramps-project.org/), el programa de genealogía de código abierto, y trabaja con los mismos datos. Puedes ejecutarla en tu propio servidor o utilizar un proveedor de alojamiento.
 
-[Prueba la demostración](#demo){ .md-button .md-button--primary } [Comienza](../install_setup/setup.md){ .md-button }
+<a class="gw-button gw-button--primary" href="#demo">Prueba la demostración</a> <a class="gw-button" href="../install_setup/setup/">Comienza</a>
 
-## Explora tu árbol genealógico { .feature-group }
-
-![Gráfico de abanico que muestra siete generaciones de antepasados](screenshots/fan.png){ align=right width="400"}
+## Explora tu árbol genealógico
+<img src="/features/screenshots/fan.png" alt="Gráfico de abanico que muestra siete generaciones de antepasados" width="400" class="align-right" />
 
 ### Gráficos interactivos del árbol genealógico
 
@@ -24,19 +19,19 @@ Pasa el cursor sobre cualquier persona para ver una tarjeta de vista previa con 
 
 ---
 
-![Línea de tiempo de eventos familiares entre las décadas de 1940 y 1970](screenshots/timeline.png){ align=left width="400"}
+<img src="/features/screenshots/timeline.png" alt="Línea de tiempo de eventos familiares entre las décadas de 1940 y 1970" width="400" class="align-left" />
 
 ### Línea de tiempo cronológica
 
 Ve cada evento en tu árbol genealógico dispuesto en una línea de tiempo horizontal y ampliable. Desplázate y acércate a través de los siglos, luego filtra hasta una sola persona – o a todos sus antepasados o descendientes – o a todo lo que ocurrió en un lugar.
 
-Consulta [Línea de tiempo](../user-guide/timeline.md).
+Consulta [Línea de tiempo](../user-guide/timeline/).
 
 <div style="clear:both;"></div>
 
 ---
 
-![Mapa de Londres con un lugar seleccionado, mostrando su foto y eventos](screenshots/map.png){ align=right width="400"}
+<img src="/features/screenshots/map.png" alt="Mapa de Londres con un lugar seleccionado, mostrando su foto y eventos" width="400" class="align-right" />
 
 ### Mapa interactivo
 
@@ -46,7 +41,7 @@ Muestra todos los lugares en tu árbol en un mapa interactivo y buscable. Busca 
 
 ---
 
-![Londres en la capa de OpenHistoricalMap, con el control deslizante de tiempo ajustado a 1707](screenshots/ohm.png){ align=left width="400"}
+<img src="/features/screenshots/ohm.png" alt="Londres en la capa de OpenHistoricalMap, con el control deslizante de tiempo ajustado a 1707" width="400" class="align-left" />
 
 ### Mapas históricos
 
@@ -58,33 +53,32 @@ También puedes cambiar a los mapas vectoriales históricos del proyecto [OpenHi
 
 ---
 
-![Resultados de búsqueda para "Albert" en personas, eventos y medios](screenshots/search.png){ align=right width="400"}
+<img src="/features/screenshots/search.png" alt="Resultados de búsqueda para "Albert" en personas, eventos y medios" width="400" class="align-right" />
 
 ### Encuentra cualquier cosa
 
 El motor de búsqueda de texto completo cubre todos los tipos de objetos de Gramps, incluyendo el contenido de notas de texto, y admite comodines y operadores lógicos.
 
-Para consultas precisas, las vistas de lista de objetos ofrecen un modo de filtro avanzado basado en el [Gramps Object Query Language](../user-guide/goql.md), junto con filtros rápidos por texto, etiqueta y privacidad.
+Para consultas precisas, las vistas de lista de objetos ofrecen un modo de filtro avanzado basado en el [Gramps Object Query Language](../user-guide/goql/), junto con filtros rápidos por texto, etiqueta y privacidad.
 
-Desde la página de cualquier persona, [Búsqueda Externa](../user-guide/external-search.md) abre una búsqueda pre-rellenada en FamilySearch, Ancestry, CompGen y otros sitios – y puedes añadir los tuyos.
+Desde la página de cualquier persona, [Búsqueda Externa](../user-guide/external-search/) abre una búsqueda pre-rellenada en FamilySearch, Ancestry, CompGen y otros sitios – y puedes añadir los tuyos.
 
 <div style="clear:both;"></div>
 
-## Construir e investigar { .feature-group }
-
-![Árbol de antepasados en modo de edición con el diálogo para añadir un miembro de la familia](screenshots/tree-edit.png){ align=left width="400"}
+## Construir e investigar
+<img src="/features/screenshots/tree-edit.png" alt="Árbol de antepasados en modo de edición con el diálogo para añadir un miembro de la familia" width="400" class="align-left" />
 
 ### Construye tu árbol directamente en el gráfico
 
 Cambia la vista del árbol a modo de edición y haz crecer tu árbol genealógico sin salir del gráfico. Cada tarjeta de persona tiene un botón **+** para añadir un padre, madre, hijo o cónyuge – ya sea vinculando a alguien que ya está en tu base de datos o creando una persona completamente nueva en el momento. Cada cambio se guarda de inmediato.
 
-Consulta [Editando el Árbol Familiar](../user-guide/tree-edit.md).
+Consulta [Editando el Árbol Familiar](../user-guide/tree-edit/).
 
 <div style="clear:both;"></div>
 
 ---
 
-![El asistente de IA leyendo un certificado de nacimiento y proponiendo nuevos registros](screenshots/chat.png){ align=right width="400"}
+<img src="/features/screenshots/chat.png" alt="El asistente de IA leyendo un certificado de nacimiento y proponiendo nuevos registros" width="400" class="align-right" />
 
 ### Asistente de IA integrado
 
@@ -92,25 +86,25 @@ Haz preguntas sobre tu árbol genealógico en tu propio idioma y obtén respuest
 
 El asistente no solo busca: consulta directamente tu base de datos con un conjunto de herramientas, filtrando personas, eventos, familias y lugares, y calculando relaciones entre individuos. Puedes ver qué herramientas está utilizando mientras construye una respuesta, y las preguntas más largas se ejecutan como tareas en segundo plano para que puedas navegar y volver.
 
-El asistente es opcional y necesita ser [configurado por el administrador del servidor](../install_setup/chat.md) con un proveedor de modelo de IA.
+El asistente es opcional y necesita ser [configurado por el administrador del servidor](../install_setup/chat/) con un proveedor de modelo de IA.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Navegador de cromosomas mostrando los segmentos de ADN compartidos de once coincidencias](screenshots/dna.png){ align=left width="400"}
+<img src="/features/screenshots/dna.png" alt="Navegador de cromosomas mostrando los segmentos de ADN compartidos de once coincidencias" width="400" class="align-left" />
 
 ### Coincidencias de ADN, navegador de cromosomas y Y-DNA
 
 Sube datos de coincidencias de ADN de tu proveedor de pruebas de ADN, guárdalos junto a tu árbol genealógico y visualiza tus coincidencias en un navegador de cromosomas interactivo.
 
-Los datos crudos de SNP del cromosoma Y pueden usarse para determinar el [haplogrupo Y-DNA](../user-guide/y-dna.md) más probable de una persona y mostrar sus antepasados patrilineales en el árbol del cromosoma Y humano, con estimaciones de tiempo. El análisis se ejecuta completamente en tu propio servidor – no se envían datos a ningún tercero.
+Los datos crudos de SNP del cromosoma Y pueden usarse para determinar el [haplogrupo Y-DNA](../user-guide/y-dna/) más probable de una persona y mostrar sus antepasados patrilineales en el árbol del cromosoma Y humano, con estimaciones de tiempo. El análisis se ejecuta completamente en tu propio servidor – no se envían datos a ningún tercero.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Pintura con dos personas etiquetadas y los otros rostros detectados contorneados](screenshots/tag.png){ align=right width="400"}
+<img src="/features/screenshots/tag.png" alt="Pintura con dos personas etiquetadas y los otros rostros detectados contorneados" width="400" class="align-right" />
 
 ### Etiqueta personas en fotos con detección automática de rostros
 
@@ -120,7 +114,7 @@ Identifica a los antepasados en viejas fotos familiares junto con tus familiares
 
 ---
 
-![Lista de tareas de investigación con estado, prioridad y etiquetas](screenshots/tasks.png){ align=left width="400"}
+<img src="/features/screenshots/tasks.png" alt="Lista de tareas de investigación con estado, prioridad y etiquetas" width="400" class="align-left" />
 
 ### Aplicación de gestión de tareas integrada
 
@@ -132,7 +126,7 @@ Las tareas se almacenan como fuentes en la base de datos de Gramps, por lo que f
 
 ---
 
-![Publicación de blog sobre la identificación de las personas en una fotografía familiar](screenshots/blog.png){ align=right width="400"}
+<img src="/features/screenshots/blog.png" alt="Publicación de blog sobre la identificación de las personas en una fotografía familiar" width="400" class="align-right" />
 
 ### Blog de genealogía incluido
 
@@ -140,45 +134,43 @@ Resume tu investigación en forma de historias de blog con imágenes y compárte
 
 <div style="clear:both;"></div>
 
-## Trabaja en conjunto { .feature-group }
-
-![Lista de personas en el árbol genealógico](screenshots/list.png){ align=left width="400"}
+## Trabaja en conjunto
+<img src="/features/screenshots/list.png" alt="Lista de personas en el árbol genealógico" width="400" class="align-left" />
 
 ### Niveles de privacidad y acceso de usuarios
 
-Puedes [marcar registros como privados](../user-guide/privacy.md) – hasta un solo nombre, enlace de evento o coincidencia de ADN – y controlar qué usuarios pueden ver registros privados. Los registros privados se filtran en la capa de base de datos para máxima seguridad. Además, puedes controlar qué pueden añadir y editar los usuarios.
+Puedes [marcar registros como privados](../user-guide/privacy/) – hasta un solo nombre, enlace de evento o coincidencia de ADN – y controlar qué usuarios pueden ver registros privados. Los registros privados se filtran en la capa de base de datos para máxima seguridad. Además, puedes controlar qué pueden añadir y editar los usuarios.
 
-Los usuarios pueden iniciar sesión con una contraseña, o a través de un proveedor de identidad externo usando [OpenID Connect](../install_setup/oidc.md) – Google y Microsoft de forma predeterminada, además de proveedores personalizados como Keycloak, Authentik y Authelia.
+Los usuarios pueden iniciar sesión con una contraseña, o a través de un proveedor de identidad externo usando [OpenID Connect](../install_setup/oidc/) – Google y Microsoft de forma predeterminada, además de proveedores personalizados como Keycloak, Authentik y Authelia.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Una revisión mostrando los campos cambiados en un registro de persona](screenshots/revisions.png){ align=right width="400"}
+<img src="/features/screenshots/revisions.png" alt="Una revisión mostrando los campos cambiados en un registro de persona" width="400" class="align-right" />
 
 ### Historial de revisiones completo – con deshacer
 
 Cada edición de tu árbol genealógico se registra. Navega por el historial completo agrupado por transacción, profundiza en cualquier cambio individual para ver exactamente qué campos se añadieron, eliminaron o modificaron, y deshacer una transacción si resulta ser un error. La página de cada objeto también tiene su propia pestaña de revisión que muestra quién lo cambió y cuándo.
 
-Consulta [Historial de Revisiones](../user-guide/revisions.md).
+Consulta [Historial de Revisiones](../user-guide/revisions/).
 
 <div style="clear:both;"></div>
 
 ---
 
-![Menú Herramientas de Gramps Desktop con la entrada de Sincronización de Gramps Web](screenshots/sync.png){ align=left width="300"}
+<img src="/features/screenshots/sync.png" alt="Menú Herramientas de Gramps Desktop con la entrada de Sincronización de Gramps Web" width="300" class="align-left" />
 
 ### Integración completa con Gramps Desktop
 
 Gramps Web utiliza el mismo modelo de datos y base de datos que [Gramps Desktop](https://gramps-project.org/). Puedes navegar y editar todos los mismos [tipos de registros](https://gramps-project.org/wiki/index.php/Gramps_Data_Model): personas, familias, eventos, lugares, repositorios, fuentes, citas, objetos multimedia y notas.
 
-Con el [complemento de Sincronización de Gramps Web](../administration/sync.md) para Gramps Desktop, puedes sincronizar tus datos en ambas direcciones, para que puedas seguir trabajando en Gramps Desktop y en Gramps Web lado a lado.
+Con el [complemento de Sincronización de Gramps Web](../administration/sync/) para Gramps Desktop, puedes sincronizar tus datos en ambas direcciones, para que puedas seguir trabajando en Gramps Desktop y en Gramps Web lado a lado.
 
 <div style="clear:both;"></div>
 
-## Informes y exportación de datos { .feature-group }
-
-![Informe de antepasados generado como PDF](screenshots/report.png){ align=right width="400"}
+## Informes y exportación de datos
+<img src="/features/screenshots/report.png" alt="Informe de antepasados generado como PDF" width="400" class="align-right" />
 
 ### Generar informes imprimibles
 
@@ -188,7 +180,7 @@ Gramps Web está construido sobre el mismo núcleo que Gramps Desktop, por lo qu
 
 ---
 
-![Página de exportación con la lista de formatos de archivo disponibles](screenshots/export.png){ align=left width="300"}
+<img src="/features/screenshots/export.png" alt="Página de exportación con la lista de formatos de archivo disponibles" width="300" class="align-left" />
 
 ### Sin bloqueo – importación y exportación de datos
 
@@ -198,21 +190,20 @@ Las importaciones pueden preverse como una prueba en seco antes de que se escrib
 
 <div style="clear:both;"></div>
 
-## Úsalo en cualquier lugar { .feature-group }
-
-![La misma página de persona en un escritorio y en un teléfono](screenshots/mobile.png){ align=right width="400"}
+## Úsalo en cualquier lugar
+<img src="/features/screenshots/mobile.png" alt="La misma página de persona en un escritorio y en un teléfono" width="400" class="align-right" />
 
 ### Funciona en cualquier dispositivo
 
 Usa Gramps Web en cualquier dispositivo con un navegador web: sube fotos, crea o edita registros, o muestra tu árbol genealógico a tus familiares en la próxima reunión familiar.
 
-Gramps Web es una aplicación web progresiva: instálala en tu pantalla de inicio o escritorio y se comporta como una aplicación nativa. En el escritorio, los [atajos de teclado](../user-guide/shortcuts.md) te llevan a cualquier lugar en un par de pulsaciones – presiona `?` para verlos todos.
+Gramps Web es una aplicación web progresiva: instálala en tu pantalla de inicio o escritorio y se comporta como una aplicación nativa. En el escritorio, los [atajos de teclado](../user-guide/shortcuts/) te llevan a cualquier lugar en un par de pulsaciones – presiona `?` para verlos todos.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Menú de selección de idioma](screenshots/lang.png){ align=left width="300"}
+<img src="/features/screenshots/lang.png" alt="Menú de selección de idioma" width="300" class="align-left" />
 
 ### Totalmente internacionalizado
 
@@ -242,7 +233,7 @@ Para iniciar sesión en la demostración, utiliza uno de los siguientes pares de
 
 La demostración se restablece cada dos horas, por lo que cualquier cambio que realices es temporal.
 
-[Ir a la Demostración de Inicio de Sesión](https://demo.grampsweb.org/){ .md-button .md-button--primary target="_blank"}
+<a class="gw-button gw-button--primary" href="https://demo.grampsweb.org/">Ir a la Demostración de Inicio de Sesión</a>
 
 ### Gracias
 

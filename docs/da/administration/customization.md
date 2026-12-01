@@ -1,16 +1,20 @@
-# Tilpas træet
+---
+title: Tilpas træet
+---
 
-Træejere og administratorer kan tilpasse navnet og udseendet af træet samt dets startside for alle brugere. Disse indstillinger findes i sektionerne **Træindstillinger** og **Tilpasning** i [Administrationsindstillingerne](settings.md).
+Træejere og administratorer kan tilpasse navnet og udseendet af træet samt dets startside for alle brugere. Disse indstillinger findes i sektionerne **Træindstillinger** og **Tilpasning** i [Administrationsindstillingerne](../settings/).
 
 ## Slægtstræ navn
 
-!!! note
-    Omdøbning af træet fungerer kun i en [multi-træ opsætning](../install_setup/multi-tree.md) eller når `TREE_ID` er eksplicit indstillet i [serverkonfigurationen](../install_setup/configuration.md). I en standard installation med et enkelt træ uden `TREE_ID` indstillet, vil dette medføre en fejl.
+:::note
+Omdøbning af træet fungerer kun i en [multi-træ opsætning](../../install_setup/multi-tree/) eller når `TREE_ID` er eksplicit indstillet i [serverkonfigurationen](../../install_setup/configuration/). I en standard installation med et enkelt træ uden `TREE_ID` indstillet, vil dette medføre en fejl.
+:::
 
 Dette gør det muligt at ændre navnet på den underliggende Gramps slægtstrædatabase. Indtast et nyt navn og klik på **Omdøb** for at anvende.
 
-!!! tip
-    Hvis du kun ønsker at ændre navnet vist i app-baren uden at omdøbe databasen, skal du i stedet bruge indstillingen [App titel](#app-title).
+:::tip
+Hvis du kun ønsker at ændre navnet vist i app-baren uden at omdøbe databasen, skal du i stedet bruge indstillingen [App titel](#app-title).
+:::
 
 ## Forskerinformation
 

@@ -1,4 +1,6 @@
-# Klavye Kısayollarını Kullanma
+---
+title: Klavye Kısayollarını Kullanma
+---
 
 Klavye kısayolları, fare kullanmadan Gramps Web'de hızlı bir şekilde gezinmenizi sağlar, bu da tıklama ve zaman tasarrufu yapmanızı sağlar.
 

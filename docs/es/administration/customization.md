@@ -1,16 +1,20 @@
-# Personalizar el árbol
+---
+title: Personalizar el árbol
+---
 
-Los propietarios y administradores del árbol pueden adaptar el nombre y la apariencia del árbol, así como su página de inicio, para todos los usuarios. Estas configuraciones se encuentran en las secciones de **Configuración del árbol** y **Personalización** de los [ajustes de administración](settings.md).
+Los propietarios y administradores del árbol pueden adaptar el nombre y la apariencia del árbol, así como su página de inicio, para todos los usuarios. Estas configuraciones se encuentran en las secciones de **Configuración del árbol** y **Personalización** de los [ajustes de administración](../settings/).
 
 ## Nombre del árbol genealógico
 
-!!! note
-    Cambiar el nombre del árbol solo funciona en una [configuración de múltiples árboles](../install_setup/multi-tree.md) o cuando `TREE_ID` está explícitamente configurado en la [configuración del servidor](../install_setup/configuration.md). En una instalación predeterminada de un solo árbol sin `TREE_ID` configurado, esto generará un error.
+:::note
+Cambiar el nombre del árbol solo funciona en una [configuración de múltiples árboles](../../install_setup/multi-tree/) o cuando `TREE_ID` está explícitamente configurado en la [configuración del servidor](../../install_setup/configuration/). En una instalación predeterminada de un solo árbol sin `TREE_ID` configurado, esto generará un error.
+:::
 
 Esto permite cambiar el nombre de la base de datos subyacente del árbol genealógico de Gramps. Ingresa un nuevo nombre y haz clic en **Renombrar** para aplicar.
 
-!!! tip
-    Si solo deseas cambiar el nombre mostrado en la barra de la aplicación sin renombrar la base de datos, utiliza la configuración de [Título de la aplicación](#app-title) en su lugar.
+:::tip
+Si solo deseas cambiar el nombre mostrado en la barra de la aplicación sin renombrar la base de datos, utiliza la configuración de [Título de la aplicación](#app-title) en su lugar.
+:::
 
 ## Información del investigador
 

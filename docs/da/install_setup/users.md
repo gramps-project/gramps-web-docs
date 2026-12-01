@@ -1,4 +1,6 @@
-# Bruger system
+---
+title: Bruger system
+---
 
 Gramps Web er ikke beregnet til at blive eksponeret på internettet for offentlig adgang, men kun af autentificerede brugere. Bruger konti kan oprettes af webstedsejeren via kommandolinjen eller webgrænsefladen, eller ved selvregistrering og efterfølgende godkendelse af webstedsejeren.
 
@@ -15,13 +17,13 @@ Redaktør | 3 | Bidragyder + redigere og slette objekter
 Ejer | 4 | Redaktør + administrere brugere
 Admin | 5 | Ejer + redigere andre træer i multi-træ opsætning
 
-Om en post er privat, indstilles pr. post, se [Private poster](../user-guide/privacy.md). Intet er privat som standard, ikke engang levende mennesker.
+Om en post er privat, indstilles pr. post, se [Private poster](../../user-guide/privacy/). Intet er privat som standard, ikke engang levende mennesker.
 
 \* Bemærk, at "Bidragyder" rollen i øjeblikket kun er delvist understøttet; f.eks. kan familieobjekter ikke tilføjes, da de indebærer en ændring af de underliggende Gramps personobjekter for familiemedlemmer. Det anbefales at bruge de andre roller, når det er muligt.
 
 ## Konfigurere hvem der kan bruge AI chat
 
-Hvis du har [konfigureret AI chat](chat.md), vil du se en mulighed her for at vælge, hvilke brugergrupper der har lov til at bruge chatfunktionen.
+Hvis du har [konfigureret AI chat](../chat/), vil du se en mulighed her for at vælge, hvilke brugergrupper der har lov til at bruge chatfunktionen.
 
 ## Administrere brugere
 
@@ -34,7 +36,7 @@ Den ejerkonto, der kræves for først at få adgang til webappen, kan tilføjes 
 
 ### Administrere brugere på kommandolinjen
 
-Når du bruger [Docker Compose](deployment.md), er den grundlæggende kommando
+Når du bruger [Docker Compose](../deployment/), er den grundlæggende kommando
 
 ```bash
 docker compose run grampsweb python3 -m gramps_webapi user COMMAND [ARGS]

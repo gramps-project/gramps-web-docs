@@ -1,4 +1,6 @@
-# Slægtstræ
+---
+title: Slægtstræ
+---
 
 Slægtstræets side er tilgængelig fra sidepanelet og viser interaktive diagrammer centreret om en valgt person. Fem diagramtyper er tilgængelige via faner øverst på siden.
 
@@ -28,8 +30,9 @@ Viser forholdsvejen mellem to personer. Den valgte person er den ene ende; klik 
 
 Hver par er forbundet med en lille familiekode mellem de to partnere. Hold musen over den, eller klik eller tryk på den, for at se familiens detaljer – såsom vielsesdato og -sted samt børn – uden at forlade diagrammet. **Åbn**-knappen i forhåndsvisningen fører til familiens side. Koden for et par, der ikke er gift, har en stiplet omrids.
 
-!!! note
-    Den samme person kan optræde mere end én gang i grafen – for eksempel når nogen har været gift flere gange og optræder i flere familieenheder langs vejen. Dette er intentionelt, ikke en fejl.
+:::note
+Den samme person kan optræde mere end én gang i grafen – for eksempel når nogen har været gift flere gange og optræder i flere familieenheder langs vejen. Dette er intentionelt, ikke en fejl.
+:::
 
 ### Fan Diagram
 
@@ -70,8 +73,8 @@ Diagrampræferenceindstillinger gemmes i browserens lokale lager, så de forbliv
 
 ## Standard diagramtype
 
-Den diagramtype, der vises, når du først åbner Slægtstræets side, kan konfigureres i [Brugerindstillinger](settings.md). Din valgte standard gælder på alle dine enheder.
+Den diagramtype, der vises, når du først åbner Slægtstræets side, kan konfigureres i [Brugerindstillinger](../settings/). Din valgte standard gælder på alle dine enheder.
 
 ## Redigering af træet
 
-Brugere med Editor-rollen eller højere kan tilføje og linke personer direkte fra Forfædres Træ. Se [Redigering af slægtstræet](tree-edit.md) for detaljer.
+Brugere med Editor-rollen eller højere kan tilføje og linke personer direkte fra Forfædres Træ. Se [Redigering af slægtstræet](../tree-edit/) for detaljer.

@@ -1,4 +1,6 @@
-# Mapa
+---
+title: Mapa
+---
 
 La página del Mapa muestra todos los lugares en tu árbol genealógico como marcadores interactivos en un mapa geográfico. Es accesible desde la barra lateral.
 
@@ -6,8 +8,9 @@ La página del Mapa muestra todos los lugares en tu árbol genealógico como mar
 
 Solo se muestran en el mapa los lugares que tienen coordenadas GPS almacenadas en la base de datos de Gramps. Los lugares sin coordenadas se omiten silenciosamente. Las coordenadas GPS se pueden establecer en la página de detalles del lugar (edita el lugar y completa los campos de latitud y longitud).
 
-!!! tip
-    Si muchos de tus lugares faltan en el mapa, abre una página de detalles del lugar y verifica si se han establecido la latitud y la longitud. Puedes agregar o corregir coordenadas directamente desde la vista de edición del lugar.
+:::tip
+Si muchos de tus lugares faltan en el mapa, abre una página de detalles del lugar y verifica si se han establecido la latitud y la longitud. Puedes agregar o corregir coordenadas directamente desde la vista de edición del lugar.
+:::
 
 Cada lugar con coordenadas se muestra como un marcador. Hacer clic en un marcador abre una tarjeta de resumen que muestra el nombre del lugar y sus eventos y personas vinculados. Haz clic en el nombre del lugar en la tarjeta para abrir la página de detalles completa del lugar.
 
@@ -51,8 +54,9 @@ Cambia el mapa base a [OpenHistoricalMap](https://www.openhistoricalmap.org) (OH
 
 Cuando la capa del Mapa Histórico está activa, el control deslizante de tiempo también filtra los propios mosaicos del mapa: OHM renderiza el mapa tal como aparecía en el año seleccionado, por lo que se muestran fronteras históricas, nombres de lugares y características en lugar de las modernas. Esto hace posible ver tanto la ubicación de tu antepasado como el contexto geográfico y político contemporáneo en una sola vista.
 
-!!! note
-    La cobertura de OpenHistoricalMap varía según la región y el período. Las áreas o épocas con contribuciones escasas pueden mostrar detalles históricos limitados. Si notas datos históricos faltantes o inexactos, considera [contribuir a OpenHistoricalMap](https://www.openhistoricalmap.org) – es un proyecto comunitario abierto que cualquiera puede editar.
+:::note
+La cobertura de OpenHistoricalMap varía según la región y el período. Las áreas o épocas con contribuciones escasas pueden mostrar detalles históricos limitados. Si notas datos históricos faltantes o inexactos, considera [contribuir a OpenHistoricalMap](https://www.openhistoricalmap.org) – es un proyecto comunitario abierto que cualquiera puede editar.
+:::
 
 ## Superposiciones de mapa personalizadas
 
@@ -81,7 +85,7 @@ Los lugares pueden tener archivos de mapa adjuntos como objetos de medios – po
 
 Cuando seleccionas un lugar en el mapa, sus archivos de mapa se dibujan sobre el mapa, utilizando los colores almacenados en el archivo donde los tiene. Esto también funciona para lugares sin coordenadas: el mapa entonces hace zoom en el área cubierta por los archivos. Mientras el lugar está seleccionado, sus archivos se enumeran en el conmutador de capas bajo "Tus mapas", donde puedes desactivar cada uno de ellos.
 
-Para agregar un archivo de mapa a un lugar, agrégalo a la galería del lugar como cualquier otro [archivo de medios](media.md).
+Para agregar un archivo de mapa a un lugar, agrégalo a la galería del lugar como cualquier otro [archivo de medios](../media/).
 
 ## Edificios de Wikidata
 
@@ -95,5 +99,6 @@ Los usuarios que pueden agregar objetos ven un botón **Guardar como lugar** en 
 
 Si un lugar en tu árbol está en la misma ubicación que el edificio, el botón dice **Abrir lugar guardado** en su lugar y muestra ese lugar.
 
-!!! info
-    El administrador del servidor puede eliminar la capa de edificios de Wikidata con la opción `mapWikidata` de la [configuración del frontend](../install_setup/frontend-config.md).
+:::note
+El administrador del servidor puede eliminar la capa de edificios de Wikidata con la opción `mapWikidata` de la [configuración del frontend](../../install_setup/frontend-config/).
+:::

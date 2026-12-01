@@ -1,4 +1,6 @@
-# Telemetria
+---
+title: Telemetria
+---
 
 Aloittaen Gramps Web API version 3.2.0, Gramps Web lähettää oletusarvoisesti täysin anonymisoitua telemetriadataa 24 tunnin välein analytiikkapisteeseen, jota hallitsee Gramps Web -tiimi. Tämä sivu sisältää tietoa kerätystä telemetriadatasta, sen käytöstä ja siitä, kuinka se voidaan halutessa poistaa käytöstä.
 
@@ -45,4 +47,4 @@ Koska tilastotiedot ovat hyödyllisiä Gramps Web -tiimille ja olemme varmistane
 
 Kuitenkin Gramps Web antaa käyttäjille täyden hallinnan, joten voit tietenkin valita poistaa ominaisuuden käytöstä, jos haluat.
 
-Tätä varten aseta yksinkertaisesti `DISABLE_TELEMETRY` -konfiguraatioasetukseksi `True` (esim. asettamalla `GRAMPSWEB_DISABLE_TELEMETRY` -ympäristömuuttuja arvoksi `true` &ndash; katso [konfiguraatiosivut](configuration.md) lisätietoja varten).
+Tätä varten aseta yksinkertaisesti `DISABLE_TELEMETRY` -konfiguraatioasetukseksi `True` (esim. asettamalla `GRAMPSWEB_DISABLE_TELEMETRY` -ympäristömuuttuja arvoksi `true` &ndash; katso [konfiguraatiosivut](../configuration/) lisätietoja varten).

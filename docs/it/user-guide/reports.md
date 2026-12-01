@@ -1,4 +1,6 @@
-# Rapporti
+---
+title: Rapporti
+---
 
 Un rapporto è un documento formattato e scaricabile generato dai dati del tuo albero genealogico. I rapporti sono gli stessi plugin disponibili in Gramps Desktop – consulta la [pagina Wiki di Gramps sui Rapporti](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) per una panoramica completa. L'interfaccia web esegue lo stesso motore di rapporti sul server e consegna il file risultante al tuo browser.
 
@@ -26,5 +28,6 @@ Fai clic su un rapporto per aprire la sua pagina delle opzioni, che mostra:
 
 Regola le opzioni come necessario, quindi fai clic su **Genera**. Il rapporto viene generato sul server e il file risultante viene scaricato automaticamente nel tuo browser.
 
-!!! tip
-    La maggior parte dei rapporti predefiniti si basa sulla **persona principale del database** – la persona principale impostata nel database di Gramps, che potrebbe differire dalla tua impostazione personale della persona principale nel browser. Se il rapporto copre la persona sbagliata, modifica l'opzione della persona nelle impostazioni del rapporto.
+:::tip
+La maggior parte dei rapporti predefiniti si basa sulla **persona principale del database** – la persona principale impostata nel database di Gramps, che potrebbe differire dalla tua impostazione personale della persona principale nel browser. Se il rapporto copre la persona sbagliata, modifica l'opzione della persona nelle impostazioni del rapporto.
+:::

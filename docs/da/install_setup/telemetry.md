@@ -1,4 +1,6 @@
-# Telemetri
+---
+title: Telemetri
+---
 
 Fra og med Gramps Web API version 3.2.0 sender Gramps Web som standard fuldt anonymiserede telemetridata hver 24. time til et analyse-endpoint, der styres af Gramps Web-teamet. Denne side indeholder oplysninger om de indsamlede telemetridata, hvordan de bruges, og hvordan man deaktiverer det, hvis ønskes.
 
@@ -45,4 +47,4 @@ Da statistikdataene er nyttige for Gramps Web-teamet, og vi har sikret os, at de
 
 Ikke desto mindre giver Gramps Web brugerne fuld kontrol, så selvfølgelig kan du vælge at deaktivere funktionen, hvis du ønsker det.
 
-For at gøre dette skal du blot indstille konfigurationsmuligheden `DISABLE_TELEMETRY` til `True` (f.eks. ved at indstille miljøvariablen `GRAMPSWEB_DISABLE_TELEMETRY` til `true` &ndash; se [konfigurationsdokumentationen](configuration.md) for detaljer).
+For at gøre dette skal du blot indstille konfigurationsmuligheden `DISABLE_TELEMETRY` til `True` (f.eks. ved at indstille miljøvariablen `GRAMPSWEB_DISABLE_TELEMETRY` til `true` &ndash; se [konfigurationsdokumentationen](../configuration/) for detaljer).

@@ -1,6 +1,8 @@
-# Verificar e validar dados
+---
+title: Verificar e validar dados
+---
 
-A seção **Processamento da Árvore Genealógica** nas [configurações de administração](settings.md) contém duas ferramentas que verificam a árvore genealógica: uma para problemas técnicos no banco de dados e outra para dados implausíveis.
+A seção **Processamento da Árvore Genealógica** nas [configurações de administração](../settings/) contém duas ferramentas que verificam a árvore genealógica: uma para problemas técnicos no banco de dados e outra para dados implausíveis.
 
 ## Verificar e Reparar Banco de Dados
 
@@ -21,5 +23,6 @@ Sob **Opções**, você pode ajustar os limites que os testes utilizam – idade
 
 Clique em **Validar os Dados** para começar. A verificação é executada como uma tarefa em segundo plano, e os resultados são listados sob **Resultados da Verificação de Dados**. Nada é alterado por esta ferramenta: ela apenas relata o que encontra.
 
-!!! nota
-    Um achado não é prova de um erro. Vidas longas e grandes diferenças de idade realmente ocorrem, então trate os resultados como uma lista de coisas a serem verificadas, em vez de uma lista de coisas a serem corrigidas.
+:::note
+Um achado não é prova de um erro. Vidas longas e grandes diferenças de idade realmente ocorrem, então trate os resultados como uma lista de coisas a serem verificadas, em vez de uma lista de coisas a serem corrigidas.
+:::

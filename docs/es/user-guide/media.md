@@ -1,3 +1,7 @@
+---
+title: Agregar archivos multimedia
+---
+
 Hay dos formas de agregar un nuevo archivo multimedia (una imagen, un archivo de audio, un archivo de video o cualquier otro archivo), y los archivos multimedia existentes se pueden vincular a nuevos objetos a medida que se crean:
 
 ## Agregar un nuevo archivo multimedia independiente
@@ -35,11 +39,11 @@ Cuando creas una persona junto con sus eventos de nacimiento y muerte, los objet
 
 ## Navegación de medios
 
-La vista de medios muestra los objetos multimedia como una galería de miniaturas o como una lista; la elección se recuerda en tu navegador. Al igual que las otras [vistas de lista](lists.md), se puede ordenar (incluido por fecha), filtrar y usar para seleccionar y eliminar medios en bloque.
+La vista de medios muestra los objetos multimedia como una galería de miniaturas o como una lista; la elección se recuerda en tu navegador. Al igual que las otras [vistas de lista](../lists/), se puede ordenar (incluido por fecha), filtrar y usar para seleccionar y eliminar medios en bloque.
 
 Hacer clic en una loseta en la galería abre el medio en el lightbox. Usa las teclas de flecha, desliza o haz clic en los botones de flecha para avanzar a través de los resultados filtrados y ordenados, a través de páginas. El botón **Detalles** en el lightbox abre la página del objeto multimedia. Hacer clic en una fila en el diseño de lista abre directamente la página del objeto multimedia.
 
-Los videos se muestran con una miniatura y un botón de reproducción. Los archivos de audio y video se pueden reproducir en la página del objeto multimedia, en el lightbox, en [publicaciones de blog](blog.md) y cuando se incrustan en notas.
+Los videos se muestran con una miniatura y un botón de reproducción. Los archivos de audio y video se pueden reproducir en la página del objeto multimedia, en el lightbox, en [publicaciones de blog](../blog/) y cuando se incrustan en notas.
 
 ## Reconocimiento de texto (OCR)
 
@@ -49,5 +53,6 @@ Haz clic en "Reconocimiento de texto", elige el idioma del texto mostrado en la 
 
 Si tu usuario tiene permisos de edición, haz clic en "Guardar como Nota" para crear una nueva nota (de tipo "Transcripción") que contenga el texto reconocido y vincularla al objeto multimedia.
 
-!!! consejo
-    La precisión del OCR depende en gran medida de la calidad de la imagen y del idioma seleccionado. Si el resultado parece incorrecto, prueba con un idioma diferente; por ejemplo, los documentos históricos alemanes a menudo necesitan la variante Fraktur en lugar del alemán estándar.
+:::note
+La precisión del OCR depende en gran medida de la calidad de la imagen y del idioma seleccionado. Si el resultado parece incorrecto, prueba con un idioma diferente; por ejemplo, los documentos históricos alemanes a menudo necesitan la variante Fraktur en lugar del alemán estándar.
+:::

@@ -1,6 +1,8 @@
-# Vérifier et valider les données
+---
+title: Vérifier et valider les données
+---
 
-La section **Traitement de l'arbre généalogique** des [paramètres d'administration](settings.md) contient deux outils qui vérifient l'arbre généalogique : un pour les problèmes techniques dans la base de données et un pour les données implausibles.
+La section **Traitement de l'arbre généalogique** des [paramètres d'administration](../settings/) contient deux outils qui vérifient l'arbre généalogique : un pour les problèmes techniques dans la base de données et un pour les données implausibles.
 
 ## Vérifier et réparer la base de données
 
@@ -21,5 +23,6 @@ Sous **Options**, vous pouvez ajuster les seuils utilisés par les tests – âg
 
 Cliquez sur **Vérifier les données** pour commencer. La vérification s'exécute en tant que tâche en arrière-plan, et les résultats sont ensuite listés sous **Résultats de la vérification des données**. Rien n'est modifié par cet outil : il ne fait que rapporter ce qu'il trouve.
 
-!!! note
-    Un résultat n'est pas une preuve d'une erreur. De longues vies et de grands écarts d'âge se produisent, donc considérez les résultats comme une liste de choses à vérifier plutôt qu'une liste de choses à corriger.
+:::note
+Un résultat n'est pas une preuve d'une erreur. De longues vies et de grands écarts d'âge se produisent, donc considérez les résultats comme une liste de choses à vérifier plutôt qu'une liste de choses à corriger.
+:::

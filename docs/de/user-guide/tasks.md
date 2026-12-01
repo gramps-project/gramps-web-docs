@@ -1,4 +1,6 @@
-# Verwende die integrierte Aufgabenverwaltung
+---
+title: Verwende die integrierte Aufgabenverwaltung
+---
 
 Gramps Web enthält ein integriertes genealogisches Aufgabenverwaltungswerkzeug. Es soll Forschenden ermöglichen, ihre Aufgaben zu planen und zu priorisieren, aber auch zu dokumentieren. Deshalb werden Aufgaben in der Gramps-Datenbank als Quellen dargestellt. Nach Abschluss einer Aufgabe können die zugehörigen Inhalte als Quelle dienen, die den Forschungsprozess dokumentiert.
 
@@ -25,7 +27,7 @@ Standardmäßig ist die Aufgabenliste nach Status sortiert – erledigte Aufgabe
 
 Klicke auf eine Aufgabe, um sie zu öffnen. Benutzer mit Bearbeitungsberechtigungen können auch direkt in der Liste auf das Statussymbol einer Aufgabe klicken, um deren Status zu ändern, beispielsweise um sie als erledigt zu markieren.
 
-Die Schaltfläche **Filter** über der Liste filtert die Aufgaben nach Titel, Status, Priorität oder Etikett, mit einem [GOQL](goql.md)-Ausdruck oder mit dem [erweiterten Filter](lists.md#advanced-filter). Wenn mehrere Status oder Prioritäten ausgewählt werden, werden Aufgaben mit einem beliebigen dieser Werte angezeigt, beispielsweise alle offenen und blockierten Aufgaben.
+Die Schaltfläche **Filter** über der Liste filtert die Aufgaben nach Titel, Status, Priorität oder Etikett, mit einem [GOQL](../goql/)-Ausdruck oder mit dem [erweiterten Filter](../lists/#advanced-filter). Wenn mehrere Status oder Prioritäten ausgewählt werden, werden Aufgaben mit einem beliebigen dieser Werte angezeigt, beispielsweise alle offenen und blockierten Aufgaben.
 
 ## Eine Aufgabe bearbeiten
 

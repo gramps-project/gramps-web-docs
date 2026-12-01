@@ -1,4 +1,6 @@
-# Trình duyệt NST
+---
+title: Trình duyệt NST
+---
 
 Trình duyệt NST là một công cụ để trực quan hóa các khớp DNA của một người. Nó hiển thị các đoạn DNA được chia sẻ với những người khác trong cây gia đình dưới dạng các thanh màu trên các nhiễm sắc thể.
 

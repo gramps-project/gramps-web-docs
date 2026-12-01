@@ -1,4 +1,6 @@
-# Thiết lập HTTPS với Let's Encrypt và Docker Compose
+---
+title: Thiết lập HTTPS với Let's Encrypt và Docker Compose
+---
 
 Khi được phục vụ trên internet công cộng, Gramps Web **phải** sử dụng mã hóa HTTPS.
 

@@ -1,3 +1,7 @@
+---
+title: Manuelle forespørgsler
+---
+
 For backend- og frontend-udvikling kan det være nyttigt at sende manuelle forespørgsler til Gramps Web API. Ved at bruge HTTPie og jq kan dette gøres bekvemt, herunder JWT-godkendelse.
 
 ## Installation

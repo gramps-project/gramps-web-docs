@@ -1,4 +1,6 @@
-# Työskentely DNA-yhteensopivuuksien kanssa
+---
+title: Työskentely DNA-yhteensopivuuksien kanssa
+---
 
 DNA-yhteensopivuudet ovat DNA-segmenttejä, jotka ovat samat kahden henkilön välillä, ja ne tunnistetaan merkkien, niin kutsuttujen SNP:iden (yksittäisten nukleotidipolyformismien, ääntämys "snips") avulla.
 
@@ -6,7 +8,7 @@ Tämän tiedon saamiseksi tarvitset pääsyn DNA-testiin, joka on ladattu yhteen
 
 ## DNA-yhteensopivuustietojen syöttäminen
 
-Syöttääksesi DNA-yhteensopivuustietoja, tarvitset [muokkausoikeudet](../install_setup/users.md), sillä tiedot tallennetaan muistiin Gramps-tietokannassa. DNA-näkymä, johon pääsee päävalikosta, tarjoaa kätevän tavan syöttää nämä tiedot oikeassa muodossa.
+Syöttääksesi DNA-yhteensopivuustietoja, tarvitset [muokkausoikeudet](../../install_setup/users/), sillä tiedot tallennetaan muistiin Gramps-tietokannassa. DNA-näkymä, johon pääsee päävalikosta, tarjoaa kätevän tavan syöttää nämä tiedot oikeassa muodossa.
 
 Syöttääksesi uuden yhteensopivuuden, napsauta + -painiketta oikeassa alakulmassa. Avautuvassa valintaikkunassa valitse kaksi henkilöä. Huomaa, että "Ensimmäistä henkilöä" ja "Toista henkilöä" käsitellään eri tavalla: yhteensopivuus tallennetaan assosiaationa ensimmäisestä toiselle henkilölle. Vain ensimmäinen henkilö on valittavissa DNA-yhteensopivuusnäkymässä ja kromosomiselain. Tyypillisesti ensimmäinen henkilö on se, jonka DNA-testiin sinulla on pääsy, ja toinen henkilö on kaukaisempi sukulainen.
 
@@ -68,7 +70,7 @@ Muokataksesi yhteensopivuutta, avaa sen sivu ja napsauta muokkauspainiketta tai 
 
 ## Yksityiset yhteensopivuudet
 
-Yhteensopivuuden lisäämiseen ja muokkaamiseen tarkoitetuissa valintaikkunoissa on **Yksityinen** kytkin. Yksityinen yhteensopivuus, mukaan lukien sen segmentit, on piilotettu käyttäjiltä, jotka eivät voi nähdä yksityisiä tietoja. Yksityiset yhteensopivuudet on merkitty lukolla kaikille muille. Katso [Yksityiset tiedot](privacy.md) lisätietoja yksityisyydestä.
+Yhteensopivuuden lisäämiseen ja muokkaamiseen tarkoitetuissa valintaikkunoissa on **Yksityinen** kytkin. Yksityinen yhteensopivuus, mukaan lukien sen segmentit, on piilotettu käyttäjiltä, jotka eivät voi nähdä yksityisiä tietoja. Yksityiset yhteensopivuudet on merkitty lukolla kaikille muille. Katso [Yksityiset tiedot](../privacy/) lisätietoja yksityisyydestä.
 
 ## Työskentely yhteensopivuustietojen kanssa Gramps Desktopissa
 
@@ -76,5 +78,6 @@ DNA-yhteensopivuustiedot tallennetaan muistiin Gramps-tietokannassa. Muoto on yh
 [DNA Segment Map -lisäosan](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
 kanssa, joka on saatavilla Gramps Desktopille. Sen wiki-sivulla on lisätietoja siitä, miten tiedot hankitaan, miten niitä tulkitaan ja miten tiedot syötetään Grampsiin.
 
-!!! info
-    Gramps Web API v2.8.0 toi mukanaan muutoksia, jotka hyväksyvät laajemman valikoiman raakadataa DNA-yhteensopivuuksista, mikä ei ole vielä saatavilla Gramps Desktop -lisäosassa. Gramps Desktop -lisäosa päivitetään tulevaisuudessa tukemaan samoja muotoja.
+:::note
+Gramps Web API v2.8.0 toi mukanaan muutoksia, jotka hyväksyvät laajemman valikoiman raakadataa DNA-yhteensopivuuksista, mikä ei ole vielä saatavilla Gramps Desktop -lisäosassa. Gramps Desktop -lisäosa päivitetään tulevaisuudessa tukemaan samoja muotoja.
+:::

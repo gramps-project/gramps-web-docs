@@ -1,6 +1,8 @@
-# Search
+---
+title: Search
+---
 
-The search page is accessible by clicking the magnifying glass icon in the top app bar, or by pressing the `s` [keyboard shortcut](shortcuts.md).
+The search page is accessible by clicking the magnifying glass icon in the top app bar, or by pressing the `s` [keyboard shortcut](../shortcuts/).
 
 ## Full-text search
 
@@ -15,7 +17,7 @@ Each result shows the object type, its name, and some details, for example the b
 - `or` applies to the words directly next to it: `Meyer or Maier Berlin` means "(Meyer or Maier) and Berlin". Parentheses are not supported.
 - **Quotes** match a phrase, i.e. words in this order: `"Johann Georg"`.
 - **Wildcard:** a trailing `*` matches any ending, e.g. `Mey*` matches "Meyer", "Meyers", "Meyerhofer", etc. This also works for phrases: `"Johann Georg"*`.
-- **The last word is completed.** If the query ends in a letter or digit, it is searched as if it ended in `*`, so `Anna Smi` already finds "Anna Smith". To search for the last word exactly, end the query with a space, or put the word in quotes. The same applies to the search boxes of the object selectors and the [map](map.md#search).
+- **The last word is completed.** If the query ends in a letter or digit, it is searched as if it ended in `*`, so `Anna Smi` already finds "Anna Smith". To search for the last word exactly, end the query with a space, or put the word in quotes. The same applies to the search boxes of the object selectors and the [map](../map/#search).
 - `or` and `and` are recognized in any case. To search for one of these words itself, put it in quotes.
 - Words cannot be excluded; there is no "not".
 
@@ -30,4 +32,3 @@ Each result shows the object type, its name, and some details, for example the b
 ## Filtering by object type
 
 Below the search field, toggle buttons for each object type (People, Families, Events, Places, …) let you narrow results to one or more specific types. By default all types are searched. Activating one or more toggles restricts results to those types only.
-

@@ -1,4 +1,6 @@
-# Báo cáo
+---
+title: Báo cáo
+---
 
 Báo cáo là một tài liệu định dạng, có thể tải xuống được tạo ra từ dữ liệu cây gia đình của bạn. Các báo cáo giống như các plugin có sẵn trong Gramps Desktop – xem [trang Wiki Gramps về Báo cáo](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) để có cái nhìn tổng quan đầy đủ. Giao diện web chạy cùng một công cụ báo cáo trên máy chủ và cung cấp tệp kết quả đến trình duyệt của bạn.
 
@@ -26,5 +28,6 @@ Nhấp vào một báo cáo để mở trang tùy chọn của nó, trang này h
 
 Điều chỉnh các tùy chọn theo nhu cầu, sau đó nhấp vào **Tạo**. Báo cáo được tạo trên máy chủ và tệp kết quả sẽ tự động được tải xuống trình duyệt của bạn.
 
-!!! mẹo
-    Hầu hết các báo cáo mặc định là **người nhà trong cơ sở dữ liệu** – người nhà được thiết lập trong cơ sở dữ liệu Gramps, có thể khác với cài đặt người nhà cá nhân của bạn trong trình duyệt. Nếu báo cáo đề cập đến người không đúng, hãy thay đổi tùy chọn người trong cài đặt của báo cáo.
+:::note
+Hầu hết các báo cáo mặc định là **người nhà trong cơ sở dữ liệu** – người nhà được thiết lập trong cơ sở dữ liệu Gramps, có thể khác với cài đặt người nhà cá nhân của bạn trong trình duyệt. Nếu báo cáo đề cập đến người không đúng, hãy thay đổi tùy chọn người trong cài đặt của báo cáo.
+:::

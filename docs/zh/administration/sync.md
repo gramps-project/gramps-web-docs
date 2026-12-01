@@ -1,4 +1,6 @@
-# 同步 Gramps Web 和 Gramps Desktop
+---
+title: 同步 Gramps Web 和 Gramps Desktop
+---
 
 *Gramps Web Sync* 是 Gramps 的一个插件，用于将您桌面计算机上的 Gramps 数据库与 Gramps Web 同步，包括媒体文件。无论在哪一方进行的更改都会传递到另一方，因此您可以在本地和网络上处理同一个家谱。
 
@@ -8,7 +10,7 @@
 
 该插件需要运行在 Python 3.10 或更高版本上的 Gramps 6.0。它可以在 Gramps Desktop 中使用，并可以 [以常规方式安装](https://www.gramps-project.org/wiki/index.php/5.2_Addons#Installing_Addons_in_Gramps)。本文件描述了该插件的最新版本；如有需要，请使用 Gramps 插件管理器进行更新。
 
-您的桌面和服务器必须运行相同版本的 Gramps。版本的格式为 `MAJOR.MINOR.PATCH`，`MAJOR` 和 `MINOR` 必须匹配。有关如何查找您的服务器正在运行的 Gramps 版本，请参见 [获取帮助](../help/help.md)。
+您的桌面和服务器必须运行相同版本的 Gramps。版本的格式为 `MAJOR.MINOR.PATCH`，`MAJOR` 和 `MINOR` 必须匹配。有关如何查找您的服务器正在运行的 Gramps 版本，请参见 [获取帮助](../../help/help/)。
 
 ### 服务器要求
 

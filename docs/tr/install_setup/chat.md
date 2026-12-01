@@ -1,8 +1,10 @@
-# AI sohbetinin kurulumu
+---
+title: AI sohbetinin kurulumu
+---
 
-!!! bilgi
-    AI sohbeti, Gramps Web API sürüm 2.5.0 veya daha yüksek bir sürüm gerektirir. Sürüm 3.6.0, daha akıllı etkileşimler için araç çağırma yeteneklerini tanıttı.
-
+:::note
+AI sohbeti, Gramps Web API sürüm 2.5.0 veya daha yüksek bir sürüm gerektirir. Sürüm 3.6.0, daha akıllı etkileşimler için araç çağırma yeteneklerini tanıttı.
+:::
 
 Gramps Web API, büyük dil modelleri (LLM) ile araç çağırma kullanarak soybilim veritabanı hakkında soru sormayı destekler.
 
@@ -17,7 +19,7 @@ Gramps Web API'de sohbet uç noktasını etkinleştirmek için iki adım gerekli
 1. Gerekli bağımlılıkların kurulumu,
 2. Bir LLM sağlayıcısının ayarlanması.
 
-Bu iki adım aşağıda sırayla açıklanmıştır. Son olarak, bir sahip veya yönetici, [kullanıcıların sohbet özelliğine erişimini yapılandırmalıdır](users.md#configuring-who-can-use-ai-chat) Kullanıcıları Yönet ayarlarında.
+Bu iki adım aşağıda sırayla açıklanmıştır. Son olarak, bir sahip veya yönetici, [kullanıcıların sohbet özelliğine erişimini yapılandırmalıdır](../users/#configuring-who-can-use-ai-chat) Kullanıcıları Yönet ayarlarında.
 
 ## Gerekli bağımlılıkların kurulumu
 
@@ -35,7 +37,7 @@ LLM ile iletişim, OpenAI uyumlu API'leri destekleyen Pydantic AI çerçevesini 
 
 OpenAI uyumlu API'lerin yanı sıra, Pydantic AI için sağlayıcıya özgü model ön ekleri OpenAI, Anthropic, Google, Mistral, Groq, AWS Bedrock ve Ollama için kullanılabilir. Cohere, Hugging Face ve xAI gibi diğer sağlayıcılar yüklenmemiştir; ancak Hugging Face Çıkarım Sağlayıcıları, OpenAI uyumlu uç noktaları aracılığıyla kullanılabilir (`LLM_BASE_URL` `https://router.huggingface.co/v1` olarak ayarlanmalıdır).
 
-Model sunucunuz bir yanıtın uzunluğunu sınırlamıyorsa, `LLM_MAX_OUTPUT_TOKENS`'ı modelin her yanıt için üretebileceği maksimum token sayısına ayarlayın (bkz. [Yapılandırma](configuration.md)).
+Model sunucunuz bir yanıtın uzunluğunu sınırlamıyorsa, `LLM_MAX_OUTPUT_TOKENS`'ı modelin her yanıt için üretebileceği maksimum token sayısına ayarlayın (bkz. [Yapılandırma](../configuration/)).
 
 ### OpenAI API aracılığıyla barındırılan bir LLM kullanma
 
@@ -43,8 +45,9 @@ OpenAI API'sini kullanırken, `LLM_BASE_URL` ayarsız bırakılabilir, ancak `LL
 
 Ayrıca bir hesap oluşturmanız, bir API anahtarı almanız ve bunu `OPENAI_API_KEY` ortam değişkeninde saklamanız gerekecektir.
 
-!!! bilgi
-    `LLM_MODEL` bir yapılandırma parametresidir; bunu bir ortam değişkeni aracılığıyla ayarlamak istiyorsanız, `GRAMPSWEB_LLM_MODEL` kullanın (bkz. [Yapılandırma](configuration.md)). `OPENAI_API_KEY` bir yapılandırma parametresi değil, Pydantic AI kütüphanesi tarafından doğrudan kullanılan bir ortam değişkenidir, bu nedenle ön ek kullanılmamalıdır.
+:::note
+`LLM_MODEL` bir yapılandırma parametresidir; bunu bir ortam değişkeni aracılığıyla ayarlamak istiyorsanız, `GRAMPSWEB_LLM_MODEL` kullanın (bkz. [Yapılandırma](../configuration/)). `OPENAI_API_KEY` bir yapılandırma parametresi değil, Pydantic AI kütüphanesi tarafından doğrudan kullanılan bir ortam değişkenidir, bu nedenle ön ek kullanılmamalıdır.
+:::
 
 ### Mistral AI kullanma
 
@@ -106,8 +109,9 @@ Dikkat edilmesi gereken birkaç şey:
 
 Ollama ile ilgili sorunları gidermek için, Ollama hizmeti ortamında `OLLAMA_DEBUG=1` ortam değişkenini ayarlayarak hata ayıklama günlüklerini etkinleştirebilirsiniz.
 
-!!! bilgi
-    Gramps Web AI sohbeti için Ollama kullanıyorsanız, lütfen topluluğu desteklemek için bu belgeleri eksik ayrıntılarla tamamlayın.
+:::note
+Gramps Web AI sohbeti için Ollama kullanıyorsanız, lütfen topluluğu desteklemek için bu belgeleri eksik ayrıntılarla tamamlayın.
+:::
 
 ### Diğer sağlayıcıları kullanma
 
@@ -121,6 +125,6 @@ Modeliniz resimleri kabul ediyorsa, kullanıcıların sorularına resim eklemele
 
 ### Asistanın değişiklik önermesine izin verme
 
-`LLM_ALLOW_WRITE_PROPOSALS` `True` olarak ayarlandığında (Gramps Web API 3.26+), asistan [ağaçta değişiklikler önerebilir](../user-guide/chat.md#letting-the-assistant-change-your-tree), kullanıcılar bunları gözden geçirdikten sonra uygular. Asistan kendisi veritabanına asla yazmaz. Teklifler, nesneleri ekleme, düzenleme ve silme yetkisi olan, yani editörler ve üstü olan ve sohbeti kullanma izni olan kullanıcılara yalnızca sunulur.
+`LLM_ALLOW_WRITE_PROPOSALS` `True` olarak ayarlandığında (Gramps Web API 3.26+), asistan [ağaçta değişiklikler önerebilir](../../user-guide/chat/#letting-the-assistant-change-your-tree), kullanıcılar bunları gözden geçirdikten sonra uygular. Asistan kendisi veritabanına asla yazmaz. Teklifler, nesneleri ekleme, düzenleme ve silme yetkisi olan, yani editörler ve üstü olan ve sohbeti kullanma izni olan kullanıcılara yalnızca sunulur.
 
 Doğru teklifler yazmak, bir model için soruları yanıtlamaktan daha zordur, bu nedenle bunu kullanıcılarınıza etkinleştirmeden önce modelinizle test edin. Ek araçlar, modele yapılan her isteği biraz daha büyük hale getirir.

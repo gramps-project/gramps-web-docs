@@ -1,3 +1,7 @@
+---
+title: Lisää mediatiedostoja
+---
+
 There are two ways to add a new media file (an image, audio file, video file, or any other file), and existing media files can be linked to new objects as they are created:
 
 ## Lisää uusi itsenäinen mediafile
@@ -35,11 +39,11 @@ Kun luot henkilön yhdessä hänen syntymä- ja kuolematapahtumiensa kanssa, val
 
 ## Mediassa selaaminen
 
-Media-näkymä näyttää mediaobjektit galleriana pikkukuvista tai luettelona; valinta muistetaan selaimessasi. Kuten muissa [luettelonäkymissä](lists.md), sitä voidaan lajitella (mukaan lukien päivämäärän mukaan), suodattaa ja käyttää mediaa valitsemiseen ja poistamiseen massana.
+Media-näkymä näyttää mediaobjektit galleriana pikkukuvista tai luettelona; valinta muistetaan selaimessasi. Kuten muissa [luettelonäkymissä](../lists/), sitä voidaan lajitella (mukaan lukien päivämäärän mukaan), suodattaa ja käyttää mediaa valitsemiseen ja poistamiseen massana.
 
 Napsauttamalla laatikkoa galleriassa avaa median valokuvatila. Käytä nuolinäppäimiä, pyyhkäise tai napsauta nuolipainikkeita siirtyäksesi suodatettujen ja lajiteltujen tulosten läpi sivujen välillä. **Yksityiskohdat** -painike valokuvatilassa avaa mediaobjektin sivun. Napsauttamalla riviä luettelonäkymässä avaa mediaobjektin sivun suoraan.
 
-Videot näytetään pikkukuvalla ja toistopainikkeella. Ääni- ja videotiedostoja voidaan toistaa mediaobjektin sivulla, valokuvatilassa, [blogikirjoituksissa](blog.md) ja kun ne on upotettu muistiinpanoihin.
+Videot näytetään pikkukuvalla ja toistopainikkeella. Ääni- ja videotiedostoja voidaan toistaa mediaobjektin sivulla, valokuvatilassa, [blogikirjoituksissa](../blog/) ja kun ne on upotettu muistiinpanoihin.
 
 ## Tekstintunnistus (OCR)
 
@@ -49,5 +53,6 @@ Napsauta "Tekstintunnistus", valitse kuvassa näkyvän tekstin kieli ja napsauta
 
 Jos käyttäjälläsi on muokkausoikeudet, napsauta "Tallenna muistiinpanona" luodaksesi uuden muistiinpanon (tyyppi "Transkriptio"), joka sisältää tunnistetun tekstin ja linkittää sen mediaobjektiin.
 
-!!! vinkki
-    OCR:n tarkkuus riippuu voimakkaasti kuvan laadusta ja valitusta kielestä. Jos tulos näyttää väärältä, kokeile toista kieltä – esimerkiksi historialliset saksalaiset asiakirjat tarvitsevat usein Fraktur-variantin tavallisen saksan sijaan.
+:::note
+OCR:n tarkkuus riippuu voimakkaasti kuvan laadusta ja valitusta kielestä. Jos tulos näyttää väärältä, kokeile toista kieltä – esimerkiksi historialliset saksalaiset asiakirjat tarvitsevat usein Fraktur-variantin tavallisen saksan sijaan.
+:::

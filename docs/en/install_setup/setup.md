@@ -1,5 +1,6 @@
-
-# Gramps Web Install / Setup
+---
+title: Gramps Web Install / Setup
+---
 
 This section deals with the installation and setup of Gramps Web, as well as other options to get started.
 
@@ -15,21 +16,22 @@ If you want to use Gramps Web for your genealogical research data, you have to c
 
 While the first option gives you maximal flexibility and control, it can also be technically challenging.
 
-!!! tip
-    One of the main principles of Gramps Web is to put users in control of their own data at any time, so migrating data from one instance to another is simple. Don't worry about being locked in after having chosen one of the options!
+:::tip
+One of the main principles of Gramps Web is to put users in control of their own data at any time, so migrating data from one instance to another is simple. Don't worry about being locked in after having chosen one of the options!
+:::
 
 ## Self-host on your own hardware
 
 The most convenient way to self-host Gramps Web is via Docker Compose. We also provide Docker images for the ARM architecture, so you can run Gramps Web on a Raspberry Pi in your basement.
 
-See [Deploy with Docker](deployment.md) for setup instructions.
+See [Deploy with Docker](../deployment/) for setup instructions.
 
 
 ## Self-host in the cloud
 
-Installing Gramps Web can be more challenging than other, simple web applications and is not compatible with ordinary "shared hosting" providers. You can sign up for a virtual server and install Gramps Web [manually](deployment.md).
+Installing Gramps Web can be more challenging than other, simple web applications and is not compatible with ordinary "shared hosting" providers. You can sign up for a virtual server and install Gramps Web [manually](../deployment/).
 
-A simpler option is to use a pre-installed cloud image. One example is our [DigitalOcean 1-click app](digital_ocean.md).
+A simpler option is to use a pre-installed cloud image. One example is our [DigitalOcean 1-click app](../digital_ocean/).
 
 ## Sign up for a hosted instance
 
@@ -39,4 +41,4 @@ Here is a list of dedicated hosting providers for Gramps Web (the Gramps open so
 
 - Grampshub ([www.grampshub.com](https://www.grampshub.com)), offered by one of the Gramps Web main contributors
 
-If you use a hosted option for Gramps Web, you can skip the rest of this section and jump right to the [Administration](../administration/admin.md) section.
+If you use a hosted option for Gramps Web, you can skip the rest of this section and jump right to the [Administration](../../administration/admin/) section.

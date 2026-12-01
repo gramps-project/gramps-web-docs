@@ -1,8 +1,10 @@
-# Importar datos
+---
+title: Importar datos
+---
 
 Puedes llevar un árbol genealógico existente a Gramps Web subiendo un archivo exportado desde otro programa de genealogía, desde un servicio en línea o desde Gramps Desktop.
 
-La importación tiene su propia página, disponible para los propietarios del árbol y administradores. Ábrela con **Importar árbol genealógico** en la sección **Datos** de la [configuración de administración](settings.md) (icono de usuario en la barra superior de la aplicación ▸ Administración). Mientras el árbol aún esté vacío, el botón **Importar árbol genealógico** de la tarjeta "Comenzar" en la página de inicio, en el árbol genealógico y en las listas también te lleva allí.
+La importación tiene su propia página, disponible para los propietarios del árbol y administradores. Ábrela con **Importar árbol genealógico** en la sección **Datos** de la [configuración de administración](../settings/) (icono de usuario en la barra superior de la aplicación ▸ Administración). Mientras el árbol aún esté vacío, el botón **Importar árbol genealógico** de la tarjeta "Comenzar" en la página de inicio, en el árbol genealógico y en las listas también te lleva allí.
 
 ## Qué archivo usar
 
@@ -17,7 +19,7 @@ La importación tiene su propia página, disponible para los propietarios del á
 
 GEDCOM es el formato de intercambio común que casi todos los programas de genealogía y servicios en línea pueden exportar. Busca una opción de "Exportar" o "Descargar" en tu programa o en el sitio web, y elige GEDCOM si se te ofrecen varios formatos. La página del Wiki de Gramps [Importar desde otro programa de genealogía](https://www.gramps-project.org/wiki/index.php/Import_from_another_genealogy_program) tiene notas sobre programas específicos.
 
-Si usas Gramps Desktop, elige Gramps XML (`.gramps`) en lugar de GEDCOM. Este lleva todos los datos de Gramps sin pérdida, y tus árboles en línea y fuera de línea mantienen los mismos identificadores, por lo que pueden ser [sincronizados](sync.md). Consulta [Procedente de Gramps Desktop](#coming-from-gramps-desktop) a continuación.
+Si usas Gramps Desktop, elige Gramps XML (`.gramps`) en lugar de GEDCOM. Este lleva todos los datos de Gramps sin pérdida, y tus árboles en línea y fuera de línea mantienen los mismos identificadores, por lo que pueden ser [sincronizados](../sync/). Consulta [Procedente de Gramps Desktop](#coming-from-gramps-desktop) a continuación.
 
 ## Importar un archivo de árbol genealógico
 
@@ -27,22 +29,23 @@ Si usas Gramps Desktop, elige Gramps XML (`.gramps`) en lugar de GEDCOM. Este ll
 4. La importación se ejecuta en segundo plano y se muestra un indicador de progreso. Una vez que se importan los datos, se actualiza el índice de búsqueda, lo que puede tardar un tiempo para un árbol grande. Si la importación falla, se muestra la razón.
 5. Si el árbol aún no tiene una persona principal, se te ofrece elegir una.
 
-Cuando la importación haya terminado, verifica el resultado: compara el número de personas en el panel de **Estadísticas** en la página de inicio con el número en tu antiguo programa, y abre una familia que conozcas bien para ver que los padres, hijos, fechas y lugares se hayan transferido como se esperaba. Si el archivo hace referencia a fotos u otros archivos multimedia, añádelos a continuación, bajo [Importar archivos multimedia](import-media.md) en la misma página.
+Cuando la importación haya terminado, verifica el resultado: compara el número de personas en el panel de **Estadísticas** en la página de inicio con el número en tu antiguo programa, y abre una familia que conozcas bien para ver que los padres, hijos, fechas y lugares se hayan transferido como se esperaba. Si el archivo hace referencia a fotos u otros archivos multimedia, añádelos a continuación, bajo [Importar archivos multimedia](../import-media/) en la misma página.
 
-!!! warning
-    Una importación regular es puramente aditiva: siempre crea nuevos objetos y nunca actualiza o elimina los existentes, incluso para objetos que ya existen en tu árbol bajo el mismo ID o manejador de Gramps. Importar el mismo archivo dos veces – o importar un archivo que se superponga con datos ya en el árbol – duplicará cada objeto coincidente en lugar de fusionarlo o omitirlo.
+:::caution
+Una importación regular es puramente aditiva: siempre crea nuevos objetos y nunca actualiza o elimina los existentes, incluso para objetos que ya existen en tu árbol bajo el mismo ID o manejador de Gramps. Importar el mismo archivo dos veces – o importar un archivo que se superponga con datos ya en el árbol – duplicará cada objeto coincidente en lugar de fusionarlo o omitirlo.
 
-    Si necesitas traer cambios realizados en otro lugar a un árbol que ya fue importado, utiliza [Restaurar desde copia de seguridad](backups.md#restore-from-backup) en su lugar, que reemplaza el árbol para que coincida con el archivo subido en lugar de añadirle. Esto requiere un archivo Gramps XML o una copia de seguridad de Gramps Web.
+Si necesitas traer cambios realizados en otro lugar a un árbol que ya fue importado, utiliza [Restaurar desde copia de seguridad](../backups/#restore-from-backup) en su lugar, que reemplaza el árbol para que coincida con el archivo subido en lugar de añadirle. Esto requiere un archivo Gramps XML o una copia de seguridad de Gramps Web.
+:::
 
 ## El informe de importación
 
 Los importadores informan lo que no pudieron importar completamente, por ejemplo, líneas GEDCOM que no entendieron, referencias a registros que faltan en el archivo, o un formato de archivo obsoleto. El informe se muestra bajo **Informe**, tanto en el cuadro de diálogo de confirmación como después de la importación. Léelo antes de confirmar: a menudo explica problemas que de otro modo solo notarías más tarde en el árbol.
 
-No todos los mensajes son un problema: muchos archivos GEDCOM contienen datos específicos del programa que se informan pero se mantienen, consulta [Datos específicos del programa](#program-specific-data). Utiliza los botones junto al informe para copiarlo o descargarlo como un archivo de texto, por ejemplo, para pedir ayuda en el [foro](../help/help.md).
+No todos los mensajes son un problema: muchos archivos GEDCOM contienen datos específicos del programa que se informan pero se mantienen, consulta [Datos específicos del programa](#program-specific-data). Utiliza los botones junto al informe para copiarlo o descargarlo como un archivo de texto, por ejemplo, para pedir ayuda en el [foro](../../help/help/).
 
 ## Cuotas de uso
 
-El administrador del servidor puede establecer límites para tu árbol (ver [Configuración del servidor](../install_setup/configuration.md)). La parte superior de la sección **Datos** muestra el uso actual en relación con estos límites:
+El administrador del servidor puede establecer límites para tu árbol (ver [Configuración del servidor](../../install_setup/configuration/)). La parte superior de la sección **Datos** muestra el uso actual en relación con estos límites:
 
 - **Personas** – el número de objetos de persona en el árbol frente al máximo configurado (∞ si es ilimitado)
 - **Almacenamiento multimedia** – tamaño total de los archivos multimedia subidos frente a la cuota de almacenamiento configurada (∞ si es ilimitado)
@@ -65,7 +68,7 @@ Muchos programas añaden sus propias extensiones a GEDCOM que otros programas no
 
 ### Archivos multimedia
 
-Un archivo GEDCOM contiene referencias a archivos multimedia (como fotos o documentos escaneados), pero no los archivos en sí. Después de la importación, los objetos multimedia existen en tu árbol, pero sus archivos faltan, lo que se muestra bajo [Estado del archivo multimedia](import-media.md#media-file-status). Para añadir los archivos, consulta [Importar archivos multimedia](import-media.md).
+Un archivo GEDCOM contiene referencias a archivos multimedia (como fotos o documentos escaneados), pero no los archivos en sí. Después de la importación, los objetos multimedia existen en tu árbol, pero sus archivos faltan, lo que se muestra bajo [Estado del archivo multimedia](../import-media/#media-file-status). Para añadir los archivos, consulta [Importar archivos multimedia](../import-media/).
 
 ## Procedente de Gramps Desktop
 
@@ -77,7 +80,7 @@ Si estás utilizando Gramps Desktop, hay dos pasos para preparar tu base de dato
 2. Convertir rutas de medios a relativas
     - Utiliza el Gestor de Medios de Gramps para [convertir todas las rutas de medios de absolutas a relativas](https://gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Convert_paths_from_relative_to_absolute). Ten en cuenta que incluso con rutas relativas, cualquier archivo multimedia fuera de tu directorio de medios de Gramps no funcionará correctamente cuando se sincronice con Gramps Web.
 
-Luego exporta tu árbol a Gramps XML (`.gramps`), impórtalo como se describió anteriormente y [sube tus archivos multimedia](import-media.md). Para seguir trabajando en el mismo árbol en tu computadora y en la web, utiliza el [complemento de sincronización de Gramps Web](sync.md).
+Luego exporta tu árbol a Gramps XML (`.gramps`), impórtalo como se describió anteriormente y [sube tus archivos multimedia](../import-media/). Para seguir trabajando en el mismo árbol en tu computadora y en la web, utiliza el [complemento de sincronización de Gramps Web](../sync/).
 
 ### ¿Por qué no hay soporte para el paquete Gramps XML?
 
@@ -91,7 +94,7 @@ Si bien Gramps XML (`.gramps`) es el formato preferido para importar datos, el p
 
 **Caracteres especiales distorsionados.** Consulta [Codificación de caracteres](#character-encoding).
 
-**Faltan fotos.** Consulta [Importar archivos multimedia](import-media.md).
+**Faltan fotos.** Consulta [Importar archivos multimedia](../import-media/).
 
 ### Comenzar de nuevo
 
@@ -99,15 +102,17 @@ Si una importación salió mal, o deseas corregir algo en tu antiguo programa e 
 
 ### Eliminar todos los objetos
 
-!!! danger
-    Eliminar objetos es **irreversible**. Haz una [copia de seguridad](backups.md) antes de continuar.
+:::danger
+Eliminar objetos es **irreversible**. Haz una [copia de seguridad](../backups/) antes de continuar.
+:::
 
-**Eliminar todos los objetos** se encuentra en la sección **Zona de peligro** de la [configuración de administración](settings.md). Hacer clic en **Eliminar** abre un cuadro de diálogo donde puedes elegir eliminar:
+**Eliminar todos los objetos** se encuentra en la sección **Zona de peligro** de la [configuración de administración](../settings/). Hacer clic en **Eliminar** abre un cuadro de diálogo donde puedes elegir eliminar:
 
 - **Todos los objetos** – limpia completamente el árbol
 - **Tipos de objetos específicos** – por ejemplo, solo eventos o solo objetos multimedia
 
 Se te pedirá que te autentiques nuevamente (inicies sesión de nuevo) para confirmar la acción. La eliminación se ejecuta como una tarea en segundo plano y se muestra un indicador de progreso.
 
-!!! warning
-    Eliminar solo un subconjunto de tipos de objetos (en lugar de todos los objetos a la vez) puede tardar mucho tiempo para árboles grandes, ya que el servidor debe verificar y actualizar todas las relaciones entre objetos.
+:::caution
+Eliminar solo un subconjunto de tipos de objetos (en lugar de todos los objetos a la vez) puede tardar mucho tiempo para árboles grandes, ya que el servidor debe verificar y actualizar todas las relaciones entre objetos.
+:::

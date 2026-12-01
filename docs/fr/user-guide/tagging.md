@@ -1,3 +1,7 @@
+---
+title: Identifier des personnes sur les photos
+---
+
 Gramps Web permet de taguer des personnes sur des photographies, de manière similaire à Gramps Desktop, en liant la personne et l'objet média. Cela est simplifié par la détection automatique des visages.
 
 Une région d'une image peut être liée non seulement à une personne, mais aussi à une famille, un événement, un lieu, une source ou une citation – par exemple, un bâtiment sur une photo, ou une citation sur une page numérisée. Un objet peut avoir plusieurs régions dans la même image, par exemple sur une page d'album avec plus d'une photo de la même personne.

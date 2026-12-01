@@ -1,4 +1,6 @@
-# Carte
+---
+title: Carte
+---
 
 La page Carte affiche tous les lieux de votre arbre généalogique sous forme de marqueurs interactifs sur une carte géographique. Elle est accessible depuis la barre latérale.
 
@@ -6,8 +8,9 @@ La page Carte affiche tous les lieux de votre arbre généalogique sous forme de
 
 Seuls les lieux ayant des coordonnées GPS stockées dans la base de données Gramps sont affichés sur la carte. Les lieux sans coordonnées sont silencieusement omis. Les coordonnées GPS peuvent être définies sur la page de détail du lieu (modifiez le lieu et remplissez les champs de latitude et de longitude).
 
-!!! astuce
-    Si de nombreux lieux manquent sur la carte, ouvrez une page de détail d'un lieu et vérifiez si la latitude et la longitude sont définies. Vous pouvez ajouter ou corriger les coordonnées directement depuis la vue d'édition du lieu.
+:::note
+Si de nombreux lieux manquent sur la carte, ouvrez une page de détail d'un lieu et vérifiez si la latitude et la longitude sont définies. Vous pouvez ajouter ou corriger les coordonnées directement depuis la vue d'édition du lieu.
+:::
 
 Chaque lieu avec des coordonnées est affiché comme un marqueur. Cliquer sur un marqueur ouvre une carte de résumé affichant le nom du lieu et ses événements et personnes liés. Cliquez sur le nom du lieu dans la carte pour ouvrir la page de détail complète du lieu.
 
@@ -51,8 +54,9 @@ Change la carte de base pour [OpenHistoricalMap](https://www.openhistoricalmap.o
 
 Lorsque la couche de carte historique est active, le curseur temporel filtre également les tuiles de carte elles-mêmes : OHM rend la carte telle qu'elle apparaissait à l'année sélectionnée, de sorte que les frontières historiques, les noms de lieux et les caractéristiques sont affichés au lieu des modernes. Cela permet de voir à la fois l'emplacement de votre ancêtre et le contexte géographique et politique contemporain en une seule vue.
 
-!!! note
-    La couverture d'OpenHistoricalMap varie selon les régions et les périodes. Les zones ou époques avec peu de contributions peuvent montrer des détails historiques limités. Si vous remarquez des données historiques manquantes ou inexactes, envisagez de [contribuer à OpenHistoricalMap](https://www.openhistoricalmap.org) – c'est un projet communautaire ouvert que tout le monde peut éditer.
+:::note
+La couverture d'OpenHistoricalMap varie selon les régions et les périodes. Les zones ou époques avec peu de contributions peuvent montrer des détails historiques limités. Si vous remarquez des données historiques manquantes ou inexactes, envisagez de [contribuer à OpenHistoricalMap](https://www.openhistoricalmap.org) – c'est un projet communautaire ouvert que tout le monde peut éditer.
+:::
 
 ## Superpositions de carte personnalisées
 
@@ -81,7 +85,7 @@ Les lieux peuvent avoir des fichiers de carte attachés en tant qu'objets média
 
 Lorsque vous sélectionnez un lieu sur la carte, ses fichiers de carte sont dessinés sur la carte, utilisant les couleurs stockées dans le fichier lorsqu'elles sont présentes. Cela fonctionne également pour les lieux sans coordonnées : la carte zoome alors sur la zone couverte par les fichiers. Tant que le lieu est sélectionné, ses fichiers sont listés dans le changeur de couche sous "Vos cartes", où vous pouvez les désactiver.
 
-Pour ajouter un fichier de carte à un lieu, ajoutez-le à la galerie du lieu comme n'importe quel autre [fichier média](media.md).
+Pour ajouter un fichier de carte à un lieu, ajoutez-le à la galerie du lieu comme n'importe quel autre [fichier média](../media/).
 
 ## Bâtiments Wikidata
 
@@ -95,5 +99,6 @@ Les utilisateurs qui peuvent ajouter des objets voient un bouton **Enregistrer e
 
 Si un lieu dans votre arbre est au même emplacement que le bâtiment, le bouton indique **Ouvrir le lieu enregistré** à la place et affiche ce lieu.
 
-!!! info
-    L'administrateur du serveur peut supprimer la couche des bâtiments Wikidata avec l'option `mapWikidata` de la [configuration du frontend](../install_setup/frontend-config.md).
+:::note
+L'administrateur du serveur peut supprimer la couche des bâtiments Wikidata avec l'option `mapWikidata` de la [configuration du frontend](../../install_setup/frontend-config/).
+:::

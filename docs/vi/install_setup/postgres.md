@@ -1,11 +1,14 @@
-# Sử dụng cơ sở dữ liệu PostgreSQL
+---
+title: Sử dụng cơ sở dữ liệu PostgreSQL
+---
 
-Theo mặc định, Gramps Web lưu trữ mỗi cây gia đình trong một tệp cơ sở dữ liệu SQLite riêng. Điều này không cần dịch vụ bổ sung, sao lưu đơn giản như việc sao chép tệp, và nó hoạt động tốt cho hầu hết các cài đặt, bao gồm cả những cài đặt [hosting nhiều cây](multi-tree.md).
+Theo mặc định, Gramps Web lưu trữ mỗi cây gia đình trong một tệp cơ sở dữ liệu SQLite riêng. Điều này không cần dịch vụ bổ sung, sao lưu đơn giản như việc sao chép tệp, và nó hoạt động tốt cho hầu hết các cài đặt, bao gồm cả những cài đặt [hosting nhiều cây](../multi-tree/).
 
 Ngoài ra, các cây gia đình có thể được lưu trữ trên một máy chủ PostgreSQL bằng cách sử dụng addon SharedPostgreSQL, giữ tất cả các cây trong một cơ sở dữ liệu duy nhất. Điều này có thể hợp lý nếu bạn đã chạy một máy chủ PostgreSQL và muốn quản lý sao lưu và giám sát ở đó, hoặc nếu bạn mong đợi nhiều người dùng chỉnh sửa cùng một lúc. PostgreSQL cũng có thể lưu trữ [cơ sở dữ liệu người dùng](#using-a-postgresql-database-for-the-user-database) và [chỉ mục tìm kiếm](#using-a-postgresql-database-for-the-search-index), độc lập với nơi lưu trữ các cây gia đình.
 
-!!! warning "Addon PostgreSQL đã lỗi thời"
-    Addon PostgreSQL cũ hơn, lưu trữ một cây gia đình duy nhất trên mỗi cơ sở dữ liệu, đã bị lỗi thời kể từ API Gramps Web 3.24 và sẽ không còn được hỗ trợ trong API Gramps Web 4.0, vì nó không tương thích với việc lưu trữ nhiều cây, điều này trở thành mặc định trong phiên bản đó. Nếu bạn đang sử dụng nó, hãy xem [Chuyển một cây từ addon PostgreSQL sang SharedPostgreSQL](#moving-a-tree-from-the-postgresql-addon-to-sharedpostgresql).
+:::caution[Addon PostgreSQL đã lỗi thời]
+Addon PostgreSQL cũ hơn, lưu trữ một cây gia đình duy nhất trên mỗi cơ sở dữ liệu, đã bị lỗi thời kể từ API Gramps Web 3.24 và sẽ không còn được hỗ trợ trong API Gramps Web 4.0, vì nó không tương thích với việc lưu trữ nhiều cây, điều này trở thành mặc định trong phiên bản đó. Nếu bạn đang sử dụng nó, hãy xem [Chuyển một cây từ addon PostgreSQL sang SharedPostgreSQL](#moving-a-tree-from-the-postgresql-addon-to-sharedpostgresql).
+:::
 
 ## Thiết lập máy chủ PostgreSQL
 
@@ -29,7 +32,7 @@ Nếu bạn sử dụng máy chủ PostgreSQL của riêng mình, hãy tạo m�
 
 ## Cấu hình Gramps Web
 
-Các cây gia đình mới được tạo trong cơ sở dữ liệu SharedPostgreSQL khi Gramps Web chạy ở chế độ [multi-tree](multi-tree.md) và tùy chọn cấu hình `NEW_DB_BACKEND` được đặt thành `sharedpostgresql`. Với thiết lập Docker Compose ở trên, hãy thêm phần sau dưới khóa `environment:` của dịch vụ `grampsweb` trong `docker-compose.yml`:
+Các cây gia đình mới được tạo trong cơ sở dữ liệu SharedPostgreSQL khi Gramps Web chạy ở chế độ [multi-tree](../multi-tree/) và tùy chọn cấu hình `NEW_DB_BACKEND` được đặt thành `sharedpostgresql`. Với thiết lập Docker Compose ở trên, hãy thêm phần sau dưới khóa `environment:` của dịch vụ `grampsweb` trong `docker-compose.yml`:
 
 ```yaml
       # kích hoạt chế độ multi-tree
@@ -47,13 +50,13 @@ Các cây gia đình mới được tạo trong cơ sở dữ liệu SharedPostg
       GRAMPSWEB_POSTGRES_PASSWORD: postgres_password_gramps
 ```
 
-Xem [Cấu hình](configuration.md) để biết mô tả về tất cả các tùy chọn này. Lưu ý rằng máy chủ và cổng được lưu với mỗi cây khi nó được tạo, vì vậy việc thay đổi chúng sau đó chỉ ảnh hưởng đến các cây mới.
+Xem [Cấu hình](../configuration/) để biết mô tả về tất cả các tùy chọn này. Lưu ý rằng máy chủ và cổng được lưu với mỗi cây khi nó được tạo, vì vậy việc thay đổi chúng sau đó chỉ ảnh hưởng đến các cây mới.
 
 ## Tạo một cây và nhập dữ liệu
 
-Để tạo một cây mới, hãy POST đến điểm cuối `/trees/` như đã mô tả trong [Thiết lập để lưu trữ nhiều cây](multi-tree.md#create-a-new-tree). Phản hồi chứa ID của cây mới, mà bạn cần để [tạo tài khoản chủ cây](../administration/owner.md#multi-tree-setup-create-tree-owner-account).
+Để tạo một cây mới, hãy POST đến điểm cuối `/trees/` như đã mô tả trong [Thiết lập để lưu trữ nhiều cây](../multi-tree/#create-a-new-tree). Phản hồi chứa ID của cây mới, mà bạn cần để [tạo tài khoản chủ cây](../../administration/owner/#multi-tree-setup-create-tree-owner-account).
 
-Khi chủ cây đã đăng nhập, họ có thể [nhập](../administration/import.md) một cây gia đình hiện có, ví dụ: một tệp XML Gramps được xuất từ Gramps Desktop, thông qua giao diện web.
+Khi chủ cây đã đăng nhập, họ có thể [nhập](../../administration/import/) một cây gia đình hiện có, ví dụ: một tệp XML Gramps được xuất từ Gramps Desktop, thông qua giao diện web.
 
 ## Sử dụng cơ sở dữ liệu PostgreSQL cho cơ sở dữ liệu người dùng
 
@@ -77,16 +80,16 @@ Các cài đặt cũ hơn có thể lưu trữ cây gia đình của họ với 
 
 Để chuyển một cây từ addon PostgreSQL sang SharedPostgreSQL trong cùng một cài đặt, giữ lại tài khoản người dùng và tệp phương tiện của bạn:
 
-1. [Xuất cây gia đình của bạn](../administration/export.md#export-the-family-tree-as-gramps-xml) dưới dạng tệp XML Gramps (`.gramps`), sử dụng một tài khoản có thể xem các bản ghi riêng tư.
+1. [Xuất cây gia đình của bạn](../../administration/export/#export-the-family-tree-as-gramps-xml) dưới dạng tệp XML Gramps (`.gramps`), sử dụng một tài khoản có thể xem các bản ghi riêng tư.
 2. Thay đổi cấu hình của bạn như đã mô tả trong [Cấu hình Gramps Web](#configuring-gramps-web). Bạn có thể tiếp tục sử dụng container `gramps-postgres` hiện tại của mình.
-3. [Tạo một cây mới](multi-tree.md#create-a-new-tree) và ghi nhớ ID cây của nó.
-4. Gán các tài khoản người dùng hiện có của bạn cho cây mới, như đã mô tả trong [Di chuyển cơ sở dữ liệu người dùng hiện có](multi-tree.md#migrate-existing-user-database).
-5. Di chuyển các tệp phương tiện của bạn đến vị trí mà cây mới mong đợi, như đã mô tả trong [Di chuyển các tệp phương tiện hiện có](multi-tree.md#migrate-existing-media-files).
-6. Đăng nhập và [nhập](../administration/import.md) tệp XML Gramps vào cây mới.
+3. [Tạo một cây mới](../multi-tree/#create-a-new-tree) và ghi nhớ ID cây của nó.
+4. Gán các tài khoản người dùng hiện có của bạn cho cây mới, như đã mô tả trong [Di chuyển cơ sở dữ liệu người dùng hiện có](../multi-tree/#migrate-existing-user-database).
+5. Di chuyển các tệp phương tiện của bạn đến vị trí mà cây mới mong đợi, như đã mô tả trong [Di chuyển các tệp phương tiện hiện có](../multi-tree/#migrate-existing-media-files).
+6. Đăng nhập và [nhập](../../administration/import/) tệp XML Gramps vào cây mới.
 
 Giữ tệp XML Gramps cho đến khi bạn đã kiểm tra rằng cây mới đã hoàn tất.
 
-Nếu bạn đang chuyển đến một cài đặt Gramps Web riêng biệt, hãy làm theo các bước trong [Chuyển đến một phiên bản Gramps Web khác](../administration/export.md#move-to-a-different-gramps-web-instance).
+Nếu bạn đang chuyển đến một cài đặt Gramps Web riêng biệt, hãy làm theo các bước trong [Chuyển đến một phiên bản Gramps Web khác](../../administration/export/#move-to-a-different-gramps-web-instance).
 
 ## Vấn đề
 

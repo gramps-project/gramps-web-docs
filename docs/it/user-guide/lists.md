@@ -1,4 +1,6 @@
-# Elenchi
+---
+title: Elenchi
+---
 
 Ogni tipo di oggetto in Gramps Web ha una vista elenco: Persone, Famiglie, Eventi, Luoghi, Fonti, Citazioni, Archivi, Note e Media. Funzionano tutti allo stesso modo e condividono gli stessi strumenti per ordinare, filtrare e modificare in blocco.
 
@@ -26,7 +28,7 @@ Clicca sul pulsante **filtra** per aprire il pannello di filtro. Offre tre modi 
 
 - **Filtri predefiniti** in sezioni espandibili che dipendono dal tipo di oggetto. Per le persone, ad esempio, puoi filtrare per nome, anno di nascita, anno di morte, varie proprietà della persona, numero di associazioni, tag e se un oggetto è privato o pubblico. Le famiglie possono essere filtrate per il nome del padre, della madre o di un figlio, le fonti per autore e i luoghi e archivi per il loro tipo.
 - **Filtro avanzato** – un costruttore di condizioni per filtri che i filtri predefiniti non possono esprimere, descritto [di seguito](#advanced-filter).
-- **GOQL** – un campo di testo per un'espressione nel [Gramps Object Query Language](goql.md), con evidenziazione della sintassi. Digita l'espressione e premi Invio o clicca su **Applica**. Se l'espressione non è valida, il campo viene contrassegnato come errore. Un'espressione si applica sopra gli altri filtri.
+- **GOQL** – un campo di testo per un'espressione nel [Gramps Object Query Language](../goql/), con evidenziazione della sintassi. Digita l'espressione e premi Invio o clicca su **Applica**. Se l'espressione non è valida, il campo viene contrassegnato come errore. Un'espressione si applica sopra gli altri filtri.
 
 I filtri attivi vengono mostrati come chip in una riga sotto la barra degli strumenti. Rimuovi un singolo filtro cliccando sul pulsante di cancellazione del chip, oppure usa **Cancella tutti i filtri** per rimuoverli tutti in una volta.
 
@@ -44,8 +46,9 @@ Clicca su **Applica** per filtrare l'elenco.
 
 I filtri predefiniti e l'espressione GOQL che sono attivi quando apri il costruttore appaiono lì come condizioni. Un'espressione GOQL può anche essere aggiunta come condizione a sé stante, ad esempio per combinare diverse espressioni con **Qualsiasi condizione**. Se il filtro che costruisci può essere espresso con i filtri predefiniti, viene mostrato con essi dopo l'applicazione. Altrimenti, viene mostrato come un singolo chip **Filtro avanzato**, e il pannello di filtro offre un pulsante **Modifica** per riaprire il costruttore.
 
-!!! nota
-    Le regole che si riferiscono a filtri personalizzati salvati in Gramps Desktop non sono disponibili nel costruttore. Le regole sono mostrate nella tua lingua con Gramps Web API 3.24 o versioni successive.
+:::note
+Le regole che si riferiscono a filtri personalizzati salvati in Gramps Desktop non sono disponibili nel costruttore. Le regole sono mostrate nella tua lingua con Gramps Web API 3.24 o versioni successive.
+:::
 
 #### Filtri salvati
 
@@ -67,10 +70,11 @@ La casella di controllo nell'intestazione della tabella seleziona tutti gli ogge
 
 Seleziona uno o più oggetti, scegli **Elimina** e clicca su **Applica**. Una finestra di conferma ti chiede di confermare, avvisando che l'azione non può essere annullata.
 
-Eliminare più di dieci oggetti viene eseguito come un'attività in background. Il suo progresso viene mostrato accanto al pulsante **Applica** e nelle [Notifiche](notifications.md), e l'elenco si ricarica quando è completato.
+Eliminare più di dieci oggetti viene eseguito come un'attività in background. Il suo progresso viene mostrato accanto al pulsante **Applica** e nelle [Notifiche](../notifications/), e l'elenco si ricarica quando è completato.
 
-!!! consiglio
-    Le eliminazioni sono registrate nella [cronologia delle revisioni](revisions.md) come qualsiasi altra modifica, quindi un'eliminazione errata in blocco può essere annullata ripristinando la transazione corrispondente.
+:::note
+Le eliminazioni sono registrate nella [cronologia delle revisioni](../revisions/) come qualsiasi altra modifica, quindi un'eliminazione errata in blocco può essere annullata ripristinando la transazione corrispondente.
+:::
 
 ### Tag e privacy
 
@@ -78,9 +82,9 @@ Le azioni **Aggiungi Tag**, **Rimuovi Tag** e **Privacy** modificano tutti gli o
 
 - **Aggiungi Tag** aggiunge un tag esistente o uno nuovo che crei nella finestra di dialogo.
 - **Rimuovi Tag** rimuove un tag dagli oggetti selezionati che lo hanno.
-- **Privacy** contrassegna gli oggetti selezionati come privati o pubblici. Questo cambia solo gli oggetti stessi, non le loro parti o i record a cui sono collegati – vedi [Record privati](privacy.md).
+- **Privacy** contrassegna gli oggetti selezionati come privati o pubblici. Questo cambia solo gli oggetti stessi, non le loro parti o i record a cui sono collegati – vedi [Record privati](../privacy/).
 
-Come per l'eliminazione, modificare più di dieci oggetti viene eseguito come un'attività in background. Le modifiche sono registrate nella [cronologia delle revisioni](revisions.md) come un'unica transazione, quindi possono essere annullate insieme.
+Come per l'eliminazione, modificare più di dieci oggetti viene eseguito come un'attività in background. Le modifiche sono registrate nella [cronologia delle revisioni](../revisions/) come un'unica transazione, quindi possono essere annullate insieme.
 
 ### Unisci
 

@@ -1,7 +1,10 @@
-# Zeitleiste
+---
+title: Zeitleiste
+---
 
-!!! info
-    Die Zeitleistenansicht erfordert eine ausreichend aktuelle Version der Gramps-Web-API. Wenn dein Server älter ist, wird der Eintrag **Zeitleiste** in der Seitenleiste ausgeblendet.
+:::note
+Die Zeitleistenansicht erfordert eine ausreichend aktuelle Version der Gramps-Web-API. Wenn dein Server älter ist, wird der Eintrag **Zeitleiste** in der Seitenleiste ausgeblendet.
+:::
 
 **Zeitleiste** ist ein Eintrag in der Seitenleiste, der alle Ereignisse in deinem Stammbaum chronologisch auf einer horizontalen, zoombaren Zeitleiste anzeigt.
 

@@ -1,9 +1,12 @@
-# OIDC-Authentifizierung
+---
+title: OIDC-Authentifizierung
+---
 
 Gramps Web unterstützt die OpenID-Connect-(OIDC-)Authentifizierung und ermöglicht es Benutzern, sich über externe Identitätsanbieter anzumelden. Dazu gehören die integrierten Anbieter Google und Microsoft sowie benutzerdefinierte OIDC-Anbieter wie Keycloak, Authentik und Authelia.
 
-!!! warning "GitHub wird nicht mehr als OIDC-Anbieter unterstützt"
-    Falls du aus einer früheren Version noch `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` gesetzt hast, entferne diese Einstellungen – sie werden jetzt ignoriert, und Benutzer, die sich zuvor über GitHub angemeldet haben, können sich auf diesem Weg nicht mehr anmelden. GitHub ist ein OAuth-2.0-Anbieter, kein OpenID-Connect-Anbieter, und hat den Claim, auf den Gramps Web zur Identifizierung angewiesen ist, nie zurückgegeben. Daher war diese Integration nie vollständig zuverlässig.
+:::caution[GitHub wird nicht mehr als OIDC-Anbieter unterstützt]
+Falls du aus einer früheren Version noch `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` gesetzt hast, entferne diese Einstellungen – sie werden jetzt ignoriert, und Benutzer, die sich zuvor über GitHub angemeldet haben, können sich auf diesem Weg nicht mehr anmelden. GitHub ist ein OAuth-2.0-Anbieter, kein OpenID-Connect-Anbieter, und hat den Claim, auf den Gramps Web zur Identifizierung angewiesen ist, nie zurückgegeben. Daher war diese Integration nie vollständig zuverlässig.
+:::
 
 ## Übersicht
 
@@ -17,10 +20,11 @@ Die OIDC-Authentifizierung ermöglicht dir:
 
 ## Konfiguration
 
-Um die OIDC-Authentifizierung zu aktivieren, musst du die entsprechenden Einstellungen in deiner Gramps-Web-Konfigurationsdatei oder als Umgebungsvariablen konfigurieren. Eine vollständige Liste der verfügbaren OIDC-Einstellungen findest du auf der Seite [Serverkonfiguration](configuration.md#settings-for-oidc-authentication).
+Um die OIDC-Authentifizierung zu aktivieren, musst du die entsprechenden Einstellungen in deiner Gramps-Web-Konfigurationsdatei oder als Umgebungsvariablen konfigurieren. Eine vollständige Liste der verfügbaren OIDC-Einstellungen findest du auf der Seite [Serverkonfiguration](../configuration/#settings-for-oidc-authentication).
 
-!!! info
-    Bei der Verwendung von Umgebungsvariablen musst du jedem Einstellungsnamen das Präfix `GRAMPSWEB_` voranstellen (z. B. `GRAMPSWEB_OIDC_ENABLED`). Einzelheiten findest du unter [Konfigurationsdatei im Vergleich zu Umgebungsvariablen](configuration.md#configuration-file-vs-environment-variables).
+:::note
+Bei der Verwendung von Umgebungsvariablen musst du jedem Einstellungsnamen das Präfix `GRAMPSWEB_` voranstellen (z. B. `GRAMPSWEB_OIDC_ENABLED`). Einzelheiten findest du unter [Konfigurationsdatei im Vergleich zu Umgebungsvariablen](../configuration/#configuration-file-vs-environment-variables).
+:::
 
 ### Integrierte Anbieter
 
@@ -31,8 +35,9 @@ Gramps Web bietet integrierte Unterstützung für beliebte Identitätsanbieter. 
 
 Du kannst mehrere Anbieter gleichzeitig konfigurieren. Das System erkennt automatisch anhand der Konfigurationswerte, welche Anbieter verfügbar sind.
 
-!!! tip "Microsoft: Bereitstellungen mit einem Mandanten"
-    Der integrierte Microsoft-Anbieter verwendet den mandantenübergreifenden Endpunkt `/common` und akzeptiert absichtlich Anmeldungen von jedem Microsoft-Konto. Wenn du nur Benutzer aus deinem eigenen Mandanten zulassen möchtest, verwende stattdessen den [benutzerdefinierten OIDC-Anbieter](#custom-oidc-providers) mit der mandantenspezifischen Issuer-URL. Dadurch bleibt die Issuer-Validierung aktiv und Anmeldungen werden auf diesen Mandanten beschränkt.
+:::tip[Microsoft: Bereitstellungen mit einem Mandanten]
+Der integrierte Microsoft-Anbieter verwendet den mandantenübergreifenden Endpunkt `/common` und akzeptiert absichtlich Anmeldungen von jedem Microsoft-Konto. Wenn du nur Benutzer aus deinem eigenen Mandanten zulassen möchtest, verwende stattdessen den [benutzerdefinierten OIDC-Anbieter](#custom-oidc-providers) mit der mandantenspezifischen Issuer-URL. Dadurch bleibt die Issuer-Validierung aktiv und Anmeldungen werden auf diesen Mandanten beschränkt.
+:::
 
 ### Benutzerdefinierte OIDC-Anbieter
 
@@ -59,7 +64,7 @@ Ob PKCE verwendet wird, wird bei der Anmeldung folgendermaßen entschieden:
 - Wenn `OIDC_PKCE` auf `False` gesetzt ist, wird PKCE nicht verwendet, selbst wenn der Anbieter dies unterstützt.
 - Wenn `OIDC_PKCE` nicht gesetzt oder leer gesetzt ist, wird PKCE verwendet, wenn das Discovery-Dokument des Anbieters (`/.well-known/openid-configuration`) `S256` in `code_challenge_methods_supported` aufführt, andernfalls nicht.
 
-Für die meisten Konfigurationen musst du nichts festlegen. Setze `OIDC_PKCE` auf `True`, wenn dein Anbieter PKCE verlangt, aber `S256` in seinem Discovery-Dokument nicht ankündigt, und auf `False`, wenn dein Anbieter `S256` ankündigt, es aber fehlerhaft verarbeitet. Als Umgebungsvariablen müssen boolesche Werte kleingeschrieben werden (`GRAMPSWEB_OIDC_PKCE=true`); siehe [Konfiguration](configuration.md).
+Für die meisten Konfigurationen musst du nichts festlegen. Setze `OIDC_PKCE` auf `True`, wenn dein Anbieter PKCE verlangt, aber `S256` in seinem Discovery-Dokument nicht ankündigt, und auf `False`, wenn dein Anbieter `S256` ankündigt, es aber fehlerhaft verarbeitet. Als Umgebungsvariablen müssen boolesche Werte kleingeschrieben werden (`GRAMPSWEB_OIDC_PKCE=true`); siehe [Konfiguration](../configuration/).
 
 Für die integrierten Anbieter lauten die entsprechenden Optionen `OIDC_GOOGLE_PKCE` und `OIDC_MICROSOFT_PKCE`.
 
@@ -69,7 +74,7 @@ Der PKCE-Codeprüfer wird während der Weiterleitung zum Anbieter und dem Callba
 
 Auf einem Server mit mehreren Stammverzeichnissen wird ein Benutzer, der sich mit einer Identität anmeldet, die bereits mit einem Gramps-Web-Konto verknüpft ist, beim Stammverzeichnis dieses Kontos angemeldet. Für diesen Benutzer funktioniert daher die einfache Anmeldeseite.
 
-Um ein *neues* Konto mit einer OIDC-Identität zu erstellen, muss Gramps Web wissen, zu welchem Stammverzeichnis es gehören soll. Neue Benutzer müssen daher über den Registrierungslink des Stammverzeichnisses (`/register/<tree_id>`, siehe [Registrierungslink](../administration/users.md#registration-link-multi-tree-setup-only)) oder über die Anmeldeseite des Stammverzeichnisses (`/login/<tree_id>`) beginnen. Beide bieten die konfigurierten Anbieter an. Die Anmeldung mit einer unbekannten Identität über die einfache Anmeldeseite wird mit einer Meldung abgelehnt, die auf den Registrierungslink verweist. Dies erfordert Gramps Web API 3.25.3 und Gramps Web 26.11.2 oder neuer.
+Um ein *neues* Konto mit einer OIDC-Identität zu erstellen, muss Gramps Web wissen, zu welchem Stammverzeichnis es gehören soll. Neue Benutzer müssen daher über den Registrierungslink des Stammverzeichnisses (`/register/<tree_id>`, siehe [Registrierungslink](../../administration/users/#registration-link-multi-tree-setup-only)) oder über die Anmeldeseite des Stammverzeichnisses (`/login/<tree_id>`) beginnen. Beide bieten die konfigurierten Anbieter an. Die Anmeldung mit einer unbekannten Identität über die einfache Anmeldeseite wird mit einer Meldung abgelehnt, die auf den Registrierungslink verweist. Dies erfordert Gramps Web API 3.25.3 und Gramps Web 26.11.2 oder neuer.
 
 Im Hintergrund beginnt die Anmeldung mit:
 
@@ -81,8 +86,9 @@ Dabei ist `tree` optional, außer wenn ein neues Konto erstellt wird. Die Überg
 
 Eine OIDC-Identität ist genau an ein Gramps-Web-Konto gebunden, das wiederum genau zu einem Stammverzeichnis gehört. Eine Anmeldung bei einem anderen Stammverzeichnis schlägt daher fehl, anstatt das Konto zu verschieben. Es gibt keine Möglichkeit, eine einzelne Identität beim Anbieter mit Konten in mehreren Stammverzeichnissen zu verknüpfen. Benutzer, die Zugriff auf mehrere Stammverzeichnisse benötigen, brauchen beim Anbieter separate Identitäten (z. B. unterschiedliche Benutzernamen oder Konten).
 
-!!! warning
-    Ein Administratorkonto der Website ohne zugeordnetes Stammverzeichnis (siehe [Administratorkonto erstellen](../administration/owner.md)) kann nicht über OIDC erstellt werden, da ein durch eine OIDC-Anmeldung erstelltes Konto immer zu einem Stammverzeichnis gehört. Erstelle solche Konten mit einem lokalen Benutzernamen und Passwort.
+:::caution
+Ein Administratorkonto der Website ohne zugeordnetes Stammverzeichnis (siehe [Administratorkonto erstellen](../../administration/owner/)) kann nicht über OIDC erstellt werden, da ein durch eine OIDC-Anmeldung erstelltes Konto immer zu einem Stammverzeichnis gehört. Erstelle solche Konten mit einem lokalen Benutzernamen und Passwort.
+:::
 
 ### Native Apps
 
@@ -138,8 +144,9 @@ Sobald die Rollenzuordnung konfiguriert ist, geschieht bei jeder Anmeldung Folge
 - Wenn der Rollen-Claim vorhanden ist, der Benutzer aber keiner zugeordneten Gruppe angehört, wird seine Rolle auf deaktiviert gesetzt. Dies ist ein ausfallsicherer Standardwert und kein Fehler – Gramps Web kann für eine unbekannte Gruppe keine Rolle ableiten.
 - Wenn der Rollen-Claim vollständig im Token fehlt, bleibt die bestehende Rolle unverändert; ein neues Konto wird weiterhin standardmäßig deaktiviert.
 
-!!! warning "Google sendet keinen groups-Claim"
-    Die Tokens von Google enthalten niemals einen `groups`-Claim. Bei aktivierter Rollenzuordnung fallen Google-Anmeldungen daher unter „Claim fehlt“: Bestehende Benutzer behalten ihre Rolle, neue Google-Benutzer werden jedoch deaktiviert erstellt und benötigen eine manuelle Genehmigung. Beachte dies, bevor du die Rollenzuordnung nur für einen anderen Anbieter aktivierst – dadurch werden bestehende Google-Benutzer nicht automatisch deaktiviert.
+:::caution[Google sendet keinen groups-Claim]
+Die Tokens von Google enthalten niemals einen `groups`-Claim. Bei aktivierter Rollenzuordnung fallen Google-Anmeldungen daher unter „Claim fehlt“: Bestehende Benutzer behalten ihre Rolle, neue Google-Benutzer werden jedoch deaktiviert erstellt und benötigen eine manuelle Genehmigung. Beachte dies, bevor du die Rollenzuordnung nur für einen anderen Anbieter aktivierst – dadurch werden bestehende Google-Benutzer nicht automatisch deaktiviert.
+:::
 
 Microsoft Entra gibt App-Rollen und Gruppenmitgliedschaften nur im ID-Token und nicht über den Userinfo-Endpunkt zurück. Gramps Web führt die Claims des ID-Tokens mit der Userinfo-Antwort zusammen, sodass `OIDC_ROLE_CLAIM` wie bei anderen Anbietern funktioniert. Wenn beide einen Claim enthalten, hat der Userinfo-Wert Vorrang.
 
@@ -147,8 +154,9 @@ Microsoft Entra gibt App-Rollen und Gruppenmitgliedschaften nur im ID-Token und 
 
 Neue über OIDC erstellte Konten sind zunächst deaktiviert, sofern ihnen die Rollenzuordnung keine Rolle zuweist (siehe oben). Auf einer vollständig neuen Instanz kann niemand ein deaktiviertes Konto genehmigen. Wenn außerdem `OIDC_DISABLE_LOCAL_AUTH` aktiviert ist, gibt es auch keine Anmeldung per Passwort als Ausweichmöglichkeit.
 
-!!! warning "Vor der ersten Anmeldung eine Besitzer-/Administratorgruppe konfigurieren"
-    Bevor sich jemand zum ersten Mal über OIDC anmeldet, setze `OIDC_GROUP_OWNER` (oder `OIDC_GROUP_ADMIN`) und stelle sicher, dass der erste Benutzer beim Anbieter zu dieser Gruppe gehört. Andernfalls kann die Instanz über OIDC überhaupt nicht erstmalig eingerichtet werden.
+:::caution[Vor der ersten Anmeldung eine Besitzer-/Administratorgruppe konfigurieren]
+Bevor sich jemand zum ersten Mal über OIDC anmeldet, setze `OIDC_GROUP_OWNER` (oder `OIDC_GROUP_ADMIN`) und stelle sicher, dass der erste Benutzer beim Anbieter zu dieser Gruppe gehört. Andernfalls kann die Instanz über OIDC überhaupt nicht erstmalig eingerichtet werden.
+:::
 
 ## Konten und Benutzernamen
 
@@ -161,7 +169,7 @@ Bei einer Kollision wird ein numerisches Suffix angehängt. Es gibt keine Mögli
 
 Eine OIDC-Anmeldung verknüpft sich niemals mit einem bestehenden lokalen Konto, das zufällig dieselbe E-Mail-Adresse verwendet. Dies ist beabsichtigt, da die Verknüpfung von Konten per E-Mail-Adresse einen Angriffsvektor zur Kontoübernahme darstellt. Ein Benutzer mit einem bereits vorhandenen lokalen Konto erhält bei der ersten OIDC-Anmeldung ein zweites, separates Konto, sofern er den Anbieter nicht zuvor mit seinem Konto verknüpft.
 
-Seit Gramps Web API 3.24 können Benutzer OIDC-Identitäten unter [Benutzereinstellungen > Verknüpfte Anmeldemethoden](../user-guide/settings.md#linked-sign-in-methods) mit ihrem bestehenden Konto verknüpfen sowie diese auflisten und die Verknüpfung aufheben. Die Verknüpfung erfordert eine aktuelle Anmeldung und wird mit dem eigenen Token des Benutzers bestätigt. Daher funktioniert sie auch, wenn sich das Frontend auf einer anderen Origin als die API befindet. Eine Identität kann nur zu einem Konto gehören. Um eine Identität zu verknüpfen, die bereits ein eigenes Konto besitzt, muss ein Administrator dieses Konto zuerst löschen (seine Bearbeitungen bleiben erhalten, aber in der Versionshistorie wird sein Name nicht mehr angezeigt). Die letzte verknüpfte Identität kann nur mit dem aktuellen Passwort des Kontos entfernt werden und überhaupt nicht, wenn `OIDC_DISABLE_LOCAL_AUTH` gesetzt ist.
+Seit Gramps Web API 3.24 können Benutzer OIDC-Identitäten unter [Benutzereinstellungen > Verknüpfte Anmeldemethoden](../../user-guide/settings/#linked-sign-in-methods) mit ihrem bestehenden Konto verknüpfen sowie diese auflisten und die Verknüpfung aufheben. Die Verknüpfung erfordert eine aktuelle Anmeldung und wird mit dem eigenen Token des Benutzers bestätigt. Daher funktioniert sie auch, wenn sich das Frontend auf einer anderen Origin als die API befindet. Eine Identität kann nur zu einem Konto gehören. Um eine Identität zu verknüpfen, die bereits ein eigenes Konto besitzt, muss ein Administrator dieses Konto zuerst löschen (seine Bearbeitungen bleiben erhalten, aber in der Versionshistorie wird sein Name nicht mehr angezeigt). Die letzte verknüpfte Identität kann nur mit dem aktuellen Passwort des Kontos entfernt werden und überhaupt nicht, wenn `OIDC_DISABLE_LOCAL_AUTH` gesetzt ist.
 
 E-Mail-Adressen des Anbieters werden nur gespeichert, wenn der Anbieter sie als bestätigt kennzeichnet (oder den Claim `email_verified` vollständig weglässt). Andernfalls wird die Anmeldung ohne Speicherung einer E-Mail-Adresse fortgesetzt. Da E-Mail-Adressen seit Gramps Web API 3.22 nicht eindeutig sein müssen, wird eine Adresse auch dann gespeichert, wenn ein anderes Konto sie bereits verwendet.
 
@@ -169,8 +177,9 @@ E-Mail-Adressen des Anbieters werden nur gespeichert, wenn der Anbieter sie als 
 
 Gramps Web unterstützt Single Sign-Out (SSO-Abmeldung) für OIDC-Anbieter. `GET /api/oidc/logout/` sucht den `end_session_endpoint` des Anbieters und gibt ihn als `logout_url` in der Antwort zurück. Das Gramps-Web-Frontend navigiert den Browser dorthin, um die Sitzung beim Identitätsanbieter tatsächlich zu beenden. `logout_url` ist `null`, wenn der Anbieter keinen `end_session_endpoint` besitzt.
 
-!!! warning "Tokens werden bei der Abmeldung nicht widerrufen"
-    Die Abmeldung beendet nur die Browsersitzung. Derzeit gibt es keine Möglichkeit, ein bereits ausgegebenes Gramps-Web-Token zu widerrufen. Tokens bleiben bis zu ihrem Ablauf gültig (`JWT_ACCESS_TOKEN_EXPIRES`, standardmäßig 15 Minuten für Zugriffstokens), unabhängig davon, ob sich der Benutzer inzwischen bei Gramps Web oder beim Identitätsanbieter abgemeldet hat.
+:::caution[Tokens werden bei der Abmeldung nicht widerrufen]
+Die Abmeldung beendet nur die Browsersitzung. Derzeit gibt es keine Möglichkeit, ein bereits ausgegebenes Gramps-Web-Token zu widerrufen. Tokens bleiben bis zu ihrem Ablauf gültig (`JWT_ACCESS_TOKEN_EXPIRES`, standardmäßig 15 Minuten für Zugriffstokens), unabhängig davon, ob sich der Benutzer inzwischen bei Gramps Web oder beim Identitätsanbieter abgemeldet hat.
+:::
 
 ## Fehlerbehebung
 
@@ -214,8 +223,9 @@ Gramps Web entscheidet beim Start einer Anmeldung, ob PKCE verwendet wird (siehe
     - Vorhanden, die Anmeldung schlägt beim Callback aber weiterhin fehl: Der Anbieter hat den Codeprüfer abgelehnt. Das Sitzungscookie könnte zwischen Weiterleitung und Callback verloren gegangen sein (siehe Zweig 3 oben), oder der Anbieter unterstützt `S256` nicht. Setze in diesem Fall `OIDC_PKCE` auf `False`, sofern der Anbieter PKCE nicht verlangt.
     - Nicht vorhanden: Die obigen Einstellungen wurden nicht übernommen. Prüfe, ob die Umgebungsvariable das richtige Präfix und einen kleingeschriebenen Wert besitzt (z. B. `GRAMPSWEB_OIDC_PKCE=true` in Docker; `True` wird nicht als boolescher Wert eingelesen), starte den Server neu und prüfe die Konfiguration erneut.
 
-!!! note
-    Wenn PKCE beim Anbieter *optional* aktiviert oder überhaupt nicht aktiviert ist, funktionieren Anmeldungen unabhängig davon, ob Gramps Web eine Challenge sendet. Nur Anbieter (oder Clients), die PKCE als *erforderlich* konfigurieren, machen diese Einstellung relevant.
+:::note
+Wenn PKCE beim Anbieter *optional* aktiviert oder überhaupt nicht aktiviert ist, funktionieren Anmeldungen unabhängig davon, ob Gramps Web eine Challenge sendet. Nur Anbieter (oder Clients), die PKCE als *erforderlich* konfigurieren, machen diese Einstellung relevant.
+:::
 
 ## Beispielkonfigurationen
 

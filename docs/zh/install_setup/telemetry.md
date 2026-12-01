@@ -1,4 +1,6 @@
-# 遥测
+---
+title: 遥测
+---
 
 从 Gramps Web API 版本 3.2.0 开始，Gramps Web 默认每 24 小时向 Gramps Web 团队控制的分析端点发送完全匿名的遥测数据。此页面包含有关收集的遥测数据、其使用方式以及如何在需要时禁用它的信息。
 
@@ -45,4 +47,4 @@
 
 然而，Gramps Web 让用户完全控制，因此您当然可以选择禁用此功能。
 
-为此，只需将 `DISABLE_TELEMETRY` 配置选项设置为 `True`（例如，通过将 `GRAMPSWEB_DISABLE_TELEMETRY` 环境变量设置为 `true` &ndash; 有关详细信息，请参见 [配置文档](configuration.md)）。
+为此，只需将 `DISABLE_TELEMETRY` 配置选项设置为 `True`（例如，通过将 `GRAMPSWEB_DISABLE_TELEMETRY` 环境变量设置为 `true` &ndash; 有关详细信息，请参见 [配置文档](../configuration/)）。

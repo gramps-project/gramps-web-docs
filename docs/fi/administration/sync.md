@@ -1,4 +1,6 @@
-# Synkronoi Gramps Web ja Gramps Desktop
+---
+title: Synkronoi Gramps Web ja Gramps Desktop
+---
 
 *Gramps Web Sync* on Grampsin lisäosa, joka synkronoi Gramps-tietokannan työpöytätietokoneellasi Gramps Webin kanssa, mukaan lukien mediafilet. Muutokset, joita tehdään kummallakin puolella, siirtyvät toiselle puolelle, joten voit työskennellä paikallisesti ja verkossa samalla perhepuulla.
 
@@ -8,7 +10,7 @@ Kuten kaikissa synkronointityökaluissa, tämä ei ole varmuuskopio: jos poistat
 
 Lisäosa vaatii Gramps 6.0:n, joka toimii Python 3.10:llä tai uudempana. Se on saatavilla Gramps Desktopissa ja se voidaan asentaa [tavallisella tavalla](https://www.gramps-project.org/wiki/index.php/5.2_Addons#Installing_Addons_in_Gramps). Tämä dokumentaatio kuvaa lisäosan uusinta versiota; käytä Grampsin lisäosahallintaa päivittääksesi sen tarvittaessa.
 
-Työpöytäsi ja palvelimesi on oltava samassa Gramps-versiossa. Versio on muotoa `MAJOR.MINOR.PATCH`, ja `MAJOR` ja `MINOR` on oltava samat. Katso [Hanki apua](../help/help.md) saadaksesi selville, mikä Gramps-versio palvelimellasi on.
+Työpöytäsi ja palvelimesi on oltava samassa Gramps-versiossa. Versio on muotoa `MAJOR.MINOR.PATCH`, ja `MAJOR` ja `MINOR` on oltava samat. Katso [Hanki apua](../../help/help/) saadaksesi selville, mikä Gramps-versio palvelimellasi on.
 
 ### Palvelimen vaatimukset
 

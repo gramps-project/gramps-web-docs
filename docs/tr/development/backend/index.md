@@ -1,9 +1,6 @@
 ---
-hide:
-  - toc
+title: Gramps Web arka uç geliştirme
 ---
-
-# Gramps Web arka uç geliştirme
 
 Gramps Web'in arka ucu [Gramps Web API](https://github.com/gramps-project/gramps-web-api/) olarak adlandırılmaktadır. Aslında bu, sadece bir uygulama arka ucu olmaktan daha fazlasıdır: Gramps veritabanını okumak ve değiştirmek için bir RESTful API sağlar.
 

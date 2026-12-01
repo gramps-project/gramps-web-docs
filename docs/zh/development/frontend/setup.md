@@ -1,4 +1,6 @@
-# 前端开发设置
+---
+title: 前端开发设置
+---
 
 本页描述了开始前端开发所需的步骤。
 
@@ -6,7 +8,7 @@
 
 推荐的开发设置使用带有开发容器的 Visual Studio Code。此方法将创建一个预配置的开发环境，包含您所需的所有工具。
 
-有关所需先决条件，请参见 [后端开发设置](../backend/setup.md#prerequisites)。
+有关所需先决条件，请参见 [后端开发设置](../../backend/setup/#prerequisites)。
 
 ## 开始使用
 
@@ -19,7 +21,7 @@
 
 要运行前端开发服务器并在浏览器中预览更改的影响，您可以使用开发容器中的预定义任务。
 
-为此，您首先需要启动一个 [Gramps Web API 后端](../backend/setup.md#tasks) 的实例。最简单的方法是使用后端开发容器并在单独的 VS Code 窗口中 [运行“服务 Web API”任务](../backend/setup.md#tasks)。
+为此，您首先需要启动一个 [Gramps Web API 后端](../../backend/setup/#tasks) 的实例。最简单的方法是使用后端开发容器并在单独的 VS Code 窗口中 [运行“服务 Web API”任务](../../backend/setup/#tasks)。
 
 一旦后端正在运行，您可以通过从命令面板 (Ctrl+Shift+P 或 Cmd+Shift+P) 中选择“任务：运行任务”，然后选择“服务 Gramps Web 前端”来运行前端开发服务器。
 

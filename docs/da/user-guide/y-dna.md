@@ -1,7 +1,10 @@
-# Brug af Gramps Web til Y-DNA-analyse
+---
+title: Brug af Gramps Web til Y-DNA-analyse
+---
 
-!!! note "Bemærk"
-    Denne funktion kræver Gramps Web API version 3.3.0 eller senere og Gramps Web frontend version 25.9.0 eller senere.
+:::note[Bemærk]
+Denne funktion kræver Gramps Web API version 3.3.0 eller senere og Gramps Web frontend version 25.9.0 eller senere.
+:::
 
 Y-DNA-visningen i Gramps Web kan bruge rå Y-kromosom enkelt-nukleotid polymorfisme (SNP) data til at bestemme en persons mest sandsynlige Y-DNA haplogruppe og vise de afledte forfædre i det menneskelige Y-kromosomtræ sammen med tidsestimater.
 
@@ -35,7 +38,7 @@ Ikonet på hver kladeboks åbner den klade på YFull-webstedet.
 
 ## Private Y-DNA-data
 
-Dialogerne til at tilføje og redigere Y-DNA-data har en **Privat** switch. Private Y-DNA-data er skjult for brugere, der ikke kan se private optegnelser. Se [Private optegnelser](privacy.md).
+Dialogerne til at tilføje og redigere Y-DNA-data har en **Privat** switch. Private Y-DNA-data er skjult for brugere, der ikke kan se private optegnelser. Se [Private optegnelser](../privacy/).
 
 ## Instruktioner til at få SNP-data fra testtjenester
 

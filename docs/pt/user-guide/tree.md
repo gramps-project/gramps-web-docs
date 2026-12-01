@@ -1,4 +1,6 @@
-# Árvore Genealógica
+---
+title: Árvore Genealógica
+---
 
 A página da Árvore Genealógica é acessível pela barra lateral e exibe gráficos interativos centrados em uma pessoa selecionada. Cinco tipos de gráficos estão disponíveis através de abas na parte superior da página.
 
@@ -28,8 +30,9 @@ Mostra o caminho de relação entre duas pessoas. A pessoa selecionada é uma ex
 
 Cada casal é unido por um pequeno nó familiar entre os dois parceiros. Passe o mouse sobre ele, ou clique ou toque, para ver os detalhes da família – como a data e o local do casamento e os filhos – sem sair do gráfico. O botão **Abrir** na pré-visualização leva à página da família. O nó de um casal que não é casado tem um contorno tracejado.
 
-!!! note
-    A mesma pessoa pode aparecer mais de uma vez no gráfico – por exemplo, quando alguém foi casado várias vezes e aparece em várias unidades familiares ao longo do caminho. Isso é intencional, não um erro.
+:::note
+A mesma pessoa pode aparecer mais de uma vez no gráfico – por exemplo, quando alguém foi casado várias vezes e aparece em várias unidades familiares ao longo do caminho. Isso é intencional, não um erro.
+:::
 
 ### Gráfico em Leque
 
@@ -70,8 +73,8 @@ As configurações de preferências do gráfico são armazenadas no armazenament
 
 ## Tipo de gráfico padrão
 
-O tipo de gráfico exibido quando você abre pela primeira vez a página da Árvore Genealógica pode ser configurado em [Configurações do Usuário](settings.md). O padrão escolhido se aplica em todos os seus dispositivos.
+O tipo de gráfico exibido quando você abre pela primeira vez a página da Árvore Genealógica pode ser configurado em [Configurações do Usuário](../settings/). O padrão escolhido se aplica em todos os seus dispositivos.
 
 ## Editando a árvore
 
-Usuários com a função de Editor ou superior podem adicionar e vincular pessoas diretamente da Árvore de Antepassados. Veja [Editando a árvore genealógica](tree-edit.md) para mais detalhes.
+Usuários com a função de Editor ou superior podem adicionar e vincular pessoas diretamente da Árvore de Antepassados. Veja [Editando a árvore genealógica](../tree-edit/) para mais detalhes.

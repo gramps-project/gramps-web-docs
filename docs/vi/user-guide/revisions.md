@@ -1,4 +1,6 @@
-# Lịch sử sửa đổi
+---
+title: Lịch sử sửa đổi
+---
 
 Chế độ xem lịch sử sửa đổi hiển thị tất cả các chỉnh sửa đã được thực hiện đối với cây gia đình.
 
@@ -14,8 +16,9 @@ Chọn một thay đổi riêng lẻ sẽ mở chế độ xem của đại di�
 
 Nhấp vào **Hiện thêm** để tải các mục cũ hơn; đối với các đối tượng có lịch sử rất dài, chỉ có các sửa đổi gần đây nhất được hiển thị. Đối với các đối tượng đã được thay đổi lần cuối trước khi lịch sử sửa đổi được ghi lại, tab chỉ hiển thị thời gian của lần thay đổi cuối cùng.
 
-!!! note
-    Tab Sửa đổi chỉ hiển thị cho các thành viên và cao hơn và yêu cầu phiên bản Gramps Web API 3.22 hoặc mới hơn.
+:::note
+Tab Sửa đổi chỉ hiển thị cho các thành viên và cao hơn và yêu cầu phiên bản Gramps Web API 3.22 hoặc mới hơn.
+:::
 
 ## Hoàn tác một sửa đổi
 

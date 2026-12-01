@@ -1,4 +1,6 @@
-# 使用 Gramps Web 进行 DNA 家谱
+---
+title: 使用 Gramps Web 进行 DNA 家谱
+---
 
 DNA 家谱有三种分支，取决于使用的 DNA 类型：
 
@@ -6,4 +8,4 @@ DNA 家谱有三种分支，取决于使用的 DNA 类型：
 - Y 染色体仅从父亲传递给儿子，因此可以用来追溯父系血统。
 - 线粒体 DNA 是从母亲传递给女儿的，因此可以用来追溯母系血统。
 
-目前，Gramps Web 提供了处理 [常染色体 DNA 测试匹配](dna-matches.md) 的工具。要获取这些数据，您需要访问一个已上传到匹配数据库的 DNA 测试，该数据库允许查看 DNA 片段匹配数据（例如 MyHeritage、Gedmatch、FamilytreeDNA）。Gramps Web 不进行匹配，因为它仅访问您上传的数据。
+目前，Gramps Web 提供了处理 [常染色体 DNA 测试匹配](../dna-matches/) 的工具。要获取这些数据，您需要访问一个已上传到匹配数据库的 DNA 测试，该数据库允许查看 DNA 片段匹配数据（例如 MyHeritage、Gedmatch、FamilytreeDNA）。Gramps Web 不进行匹配，因为它仅访问您上传的数据。

@@ -1,4 +1,6 @@
-# Uso de Atajos de Teclado
+---
+title: Uso de Atajos de Teclado
+---
 
 Los atajos de teclado te permiten navegar rápidamente a través de Gramps Web sin usar el ratón, ahorrándote clics y tiempo.
 

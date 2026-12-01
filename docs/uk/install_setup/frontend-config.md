@@ -1,4 +1,6 @@
-# Налаштування фронтенду
+---
+title: Налаштування фронтенду
+---
 
 Фронтенд Gramps Web є додатком на Javascript, який розгортається як набір статичних файлів HTML, CSS та Javascript. Зазвичай, спеціальна конфігурація для фронтенду не потрібна. Однак деяку поведінку можна змінити, встановивши відповідні параметри у файлі `config.js` в кореневій директорії дистрибуції.
 
@@ -20,4 +22,4 @@ window.grampsjsConfig = {
 `mapBaseStyleLight` | string | URL стилю MapLibre для базової карти в світлій темі (за замовчуванням: `https://tiles.openfreemap.org/styles/liberty`)
 `mapBaseStyleDark` | string | URL стилю MapLibre для базової карти в темній темі (за замовчуванням: `https://tiles.openfreemap.org/styles/dark`)
 `mapOhmStyle` | string | URL стилю MapLibre для накладення OpenHistoricalMap (за замовчуванням: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
-`mapWikidata` | boolean | Якщо false, видалити шар [Wikidata buildings](../user-guide/map.md#wikidata-buildings) з карти (за замовчуванням: true)
+`mapWikidata` | boolean | Якщо false, видалити шар [Wikidata buildings](../../user-guide/map/#wikidata-buildings) з карти (за замовчуванням: true)

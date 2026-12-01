@@ -1,16 +1,20 @@
-# Den Stammbaum anpassen
+---
+title: Den Stammbaum anpassen
+---
 
-Stammbaumbesitzer und Administratoren können den Namen und das Erscheinungsbild des Stammbaums sowie dessen Startseite für alle Benutzer anpassen. Diese Einstellungen befinden sich in den Abschnitten **Stammbau-Einstellungen** und **Anpassung** der [Administrationseinstellungen](settings.md).
+Stammbaumbesitzer und Administratoren können den Namen und das Erscheinungsbild des Stammbaums sowie dessen Startseite für alle Benutzer anpassen. Diese Einstellungen befinden sich in den Abschnitten **Stammbau-Einstellungen** und **Anpassung** der [Administrationseinstellungen](../settings/).
 
 ## Name des Familienstammbaums
 
-!!! note
-    Das Umbenennen des Stammbaums funktioniert nur in einer [Konfiguration mit mehreren Stammbäumen](../install_setup/multi-tree.md) oder wenn `TREE_ID` in der [Serverkonfiguration](../install_setup/configuration.md) ausdrücklich festgelegt ist. Bei einer standardmäßigen Installation mit nur einem Stammbaum, bei der `TREE_ID` nicht festgelegt ist, führt dies zu einem Fehler.
+:::note
+Das Umbenennen des Stammbaums funktioniert nur in einer [Konfiguration mit mehreren Stammbäumen](../../install_setup/multi-tree/) oder wenn `TREE_ID` in der [Serverkonfiguration](../../install_setup/configuration/) ausdrücklich festgelegt ist. Bei einer standardmäßigen Installation mit nur einem Stammbaum, bei der `TREE_ID` nicht festgelegt ist, führt dies zu einem Fehler.
+:::
 
 Damit kannst du den Namen der zugrunde liegenden Gramps-Familienstammbaumdatenbank ändern. Gib einen neuen Namen ein und klicke auf **Umbenennen**, um die Änderung anzuwenden.
 
-!!! tip
-    Wenn du nur den in der App-Leiste angezeigten Namen ändern möchtest, ohne die Datenbank umzubenennen, verwende stattdessen die Einstellung [App-Titel](#app-title).
+:::tip
+Wenn du nur den in der App-Leiste angezeigten Namen ändern möchtest, ohne die Datenbank umzubenennen, verwende stattdessen die Einstellung [App-Titel](#app-title).
+:::
 
 ## Informationen zum Forscher
 

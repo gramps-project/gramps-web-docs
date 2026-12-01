@@ -1,4 +1,6 @@
-# Sunucu Yapılandırması
+---
+title: Sunucu Yapılandırması
+---
 
 Varsayılan Docker görüntüsünü kullanarak gerekli tüm yapılandırmalar tarayıcı üzerinden yapılabilir. Ancak dağıtıma bağlı olarak sunucu yapılandırmasını özelleştirmeniz gerekebilir.
 
@@ -9,7 +11,7 @@ Bu sayfada yapılandırmayı değiştirmek için kullanılabilecek tüm yönteml
 
 Ayarlar için bir yapılandırma dosyası veya ortam değişkenleri kullanabilirsiniz.
 
-[Docker Compose tabanlı kurulumu](deployment.md) kullandığınızda, `grampsweb:` bloğundaki `volumes:` anahtarının altına aşağıdaki liste öğesini ekleyerek bir yapılandırma dosyası ekleyebilirsiniz:
+[Docker Compose tabanlı kurulumu](../deployment/) kullandığınızda, `grampsweb:` bloğundaki `volumes:` anahtarının altına aşağıdaki liste öğesini ekleyerek bir yapılandırma dosyası ekleyebilirsiniz:
 
 ```yaml
       - /path/to/config.cfg:/app/config/config.cfg
@@ -23,15 +25,17 @@ Ortam değişkenlerini kullanırken:
 
 Ortam üzerinden ayarlanan yapılandırma seçeneklerinin, yapılandırma dosyasındakilere göre öncelikli olduğunu unutmayın. Her ikisi de mevcutsa ortam değişkeni “kazanır”.
 
-!!! warning "Öneksiz ortam değişkenleri kullanımdan kaldırılmıştır"
-    Geçmiş nedenlerden dolayı bazı ayarlar – `TREE`, `SECRET_KEY`, `USER_DB_URI`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `MEDIA_BASE_DIR`, `SEARCH_INDEX_DIR`, `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`, `DEFAULT_FROM_EMAIL`, `BASE_URL` ve `STATIC_PATH` – hâlâ `GRAMPSWEB_` öneki olmadan bir ortam değişkeni üzerinden ayarlanabilir. Bu kullanım artık önerilmemektedir, başlangıçta bir uyarı günlüğe kaydedilir ve gelecekteki bir sürümde çalışmayı durduracaktır. Her zaman önekli biçimi kullanın; örneğin `TREE` yerine `GRAMPSWEB_TREE`.
+:::caution[Öneksiz ortam değişkenleri kullanımdan kaldırılmıştır]
+Geçmiş nedenlerden dolayı bazı ayarlar – `TREE`, `SECRET_KEY`, `USER_DB_URI`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `MEDIA_BASE_DIR`, `SEARCH_INDEX_DIR`, `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`, `DEFAULT_FROM_EMAIL`, `BASE_URL` ve `STATIC_PATH` – hâlâ `GRAMPSWEB_` öneki olmadan bir ortam değişkeni üzerinden ayarlanabilir. Bu kullanım artık önerilmemektedir, başlangıçta bir uyarı günlüğe kaydedilir ve gelecekteki bir sürümde çalışmayı durduracaktır. Her zaman önekli biçimi kullanın; örneğin `TREE` yerine `GRAMPSWEB_TREE`.
 
-    Bunun yalnızca ortam değişkenleriyle ilgili olduğunu unutmayın. Yapılandırma dosyasında ayar adları her zaman öneksiz olarak kullanılır.
+Bunun yalnızca ortam değişkenleriyle ilgili olduğunu unutmayın. Yapılandırma dosyasında ayar adları her zaman öneksiz olarak kullanılır.
+:::
 
-!!! tip "Kullanımdan kaldırılmış seçenekleri denetleme"
-    Sunucunuzun hâlâ dayandığı, öneksiz ortam değişkenleri, `SEARCH_INDEX_DIR` veya `EMAIL_USE_TLS` gibi kullanımdan kaldırılmış yapılandırma seçenekleri başlangıçta uyarı olarak günlüğe kaydedilir. Gramps Web API 3.22 sürümünden itibaren, yönetici olarak oturum açtığınızda bunlar, yerine geçen seçenek ve desteğin kaldırılacağı sürümle birlikte **Sistem Bilgileri** sayfasının üst kısmında da listelenir (üst uygulama çubuğundaki kullanıcı simgesi üzerinden erişilebilir).
+:::tip[Kullanımdan kaldırılmış seçenekleri denetleme]
+Sunucunuzun hâlâ dayandığı, öneksiz ortam değişkenleri, `SEARCH_INDEX_DIR` veya `EMAIL_USE_TLS` gibi kullanımdan kaldırılmış yapılandırma seçenekleri başlangıçta uyarı olarak günlüğe kaydedilir. Gramps Web API 3.22 sürümünden itibaren, yönetici olarak oturum açtığınızda bunlar, yerine geçen seçenek ve desteğin kaldırılacağı sürümle birlikte **Sistem Bilgileri** sayfasının üst kısmında da listelenir (üst uygulama çubuğundaki kullanıcı simgesi üzerinden erişilebilir).
 
-    Eski sürümlerin ilk çalıştırma sihirbazının veritabanında depoladığı e-posta ayarları ve temel URL de burada listelenir. Bunları depolanan değerlerle eşleşecek şekilde yapılandırmanızda ayarlayın; eşleştiklerinde uyarı kaybolur.
+Eski sürümlerin ilk çalıştırma sihirbazının veritabanında depoladığı e-posta ayarları ve temel URL de burada listelenir. Bunları depolanan değerlerle eşleşecek şekilde yapılandırmanızda ayarlayın; eşleştiklerinde uyarı kaybolur.
+:::
 
 ## Mevcut yapılandırma ayarları
 Aşağıdaki yapılandırma seçenekleri mevcuttur.
@@ -44,18 +48,19 @@ Anahtar | Açıklama
 `SECRET_KEY` | Flask için gizli anahtar. Gizli anahtar herkese açık olarak paylaşılmamalıdır. Bu anahtarın değiştirilmesi tüm erişim belirteçlerini geçersiz kılar.
 `USER_DB_URI` | Kullanıcı veritabanının veritabanı URL'si. SQLAlchemy ile uyumlu tüm URL'lere izin verilir.
 
-!!! info
-    Örneğin aşağıdaki komutla güvenli bir gizli anahtar oluşturabilirsiniz:
+:::note
+Örneğin aşağıdaki komutla güvenli bir gizli anahtar oluşturabilirsiniz:
 
-    ```
-    python3 -c "import secrets;print(secrets.token_urlsafe(32))"
-    ```
+```
+python3 -c "import secrets;print(secrets.token_urlsafe(32))"
+```
+:::
 
 ### İsteğe bağlı ayarlar
 
 Anahtar | Açıklama
 ----|-------------
-`MEDIA_BASE_DIR` | Gramps'te ayarlanan medya temel dizinini geçersiz kılarak medya dosyaları için temel dizin olarak kullanılacak yol. [S3](s3.md) kullanılırken `s3://<bucket_name>` biçiminde olmalıdır.
+`MEDIA_BASE_DIR` | Gramps'te ayarlanan medya temel dizinini geçersiz kılarak medya dosyaları için temel dizin olarak kullanılacak yol. [S3](../s3/) kullanılırken `s3://<bucket_name>` biçiminde olmalıdır.
 `TREE_ID` | Tek ağaç modunda (`TREE` değeri `*` olarak ayarlanmadığında) kullanılacak aile ağacı veritabanının dizin adı. Ayarlandığında sunucu, ağacı görünen adı yerine dizin adıyla tanımlar; bu, yeniden adlandırmalara karşı daha dayanıklıdır. Ağacı API üzerinden yeniden adlandırmak istiyorsanız gereklidir. Dizin adı `GET /api/trees/-` üzerinden (`id` alanı) bulunabilir.
 `SEARCH_INDEX_DB_URI` | Arama dizininin veritabanı URL'si. Arka uç olarak yalnızca `sqlite` veya `postgresql` kullanılabilir. Varsayılan değer `sqlite:///indexdir/search_index.db`'dir; bu değer, betiğin çalıştırıldığı yola göre `indexdir` klasöründe bir SQLite dosyası oluşturur.
 `SEARCH_INDEX_DIR` | **Kullanımdan kaldırılmıştır** (bunun yerine `SEARCH_INDEX_DB_URI` kullanın). Arama dizinini içeren dizin. `SEARCH_INDEX_DB_URI` ayarlanmamışken ayarlanırsa arama dizini URL'si `sqlite:///<SEARCH_INDEX_DIR>/search_index.db` olarak türetilir.
@@ -76,24 +81,24 @@ Anahtar | Açıklama
 `CELERY_CONFIG` | Celery arka plan görev kuyruğunun ayarları. Olası ayarlar için [Celery](https://docs.celeryq.dev/en/stable/userguide/configuration.html) sayfasına bakın.
 `REPORT_DIR` | Çalıştırılan Gramps raporlarının çıktısının depolanacağı geçici dizin
 `EXPORT_DIR` | Gramps veritabanının dışa aktarılmasının çıktısının depolanacağı geçici dizin
-`BACKUP_DIR` | [Yedeklerin](../administration/backups.md) ağaç başına bir alt dizinde depolandığı dizin (v3.24.0+). Ayarlanmadığında (varsayılan), yedekler sunucuda depolanamaz; ancak yüklenen bir dosyadan geri yüklenebilir. Kalıcı bir konum, örneğin bir Docker birimi kullanın ve tercihen bu konumun kendisinin de yedeklenmesini veya başka bir konumla eşzamanlanmasını sağlayın.
+`BACKUP_DIR` | [Yedeklerin](../../administration/backups/) ağaç başına bir alt dizinde depolandığı dizin (v3.24.0+). Ayarlanmadığında (varsayılan), yedekler sunucuda depolanamaz; ancak yüklenen bir dosyadan geri yüklenebilir. Kalıcı bir konum, örneğin bir Docker birimi kullanın ve tercihen bu konumun kendisinin de yedeklenmesini veya başka bir konumla eşzamanlanmasını sağlayın.
 `BACKUP_KEEP` | Ağaç başına saklanacak yedek sayısı; yeni bir yedek oluşturulduğunda daha eski yedekler silinir (v3.24.0+). Varsayılan değer `5`'tir.
 `RATE_LIMIT_BACKUP` | Ağaç başına yedek oluşturma hız sınırı (v3.24.0+). Varsayılan değer `"10 per day"`'dir.
 `RATE_LIMIT_MEDIA_ARCHIVE` | Dışa Aktarma sayfasında medya arşivleri oluşturma hız sınırı. Varsayılan değer `"1 per hour"`'dır.
 `REGISTRATION_DISABLED` | `True` ise yeni kullanıcı kaydına izin verilmez (varsayılan `False`). Gramps Web API 3.26 sürümünden itibaren oturum açma sayfası kayıt bağlantısını da gizler.
 `PROXY_FIX_X_FOR` | Gramps Web'in önündeki güvenilen ters proxy sayısı (v3.26.0+). Tek bir ters proxy arkasında, hız sınırlarının tüm kullanıcılara birlikte değil istemci başına uygulanması için `1` olarak ayarlayın. Varsayılan değer `0`'dır. Yalnızca sunucuya sadece bu proxy'ler üzerinden erişilebiliyorsa ayarlayın.
-`DISABLE_TELEMETRY` | `True` ise istatistik telemetrisi devre dışı bırakılır (varsayılan `False`). Ayrıntılar için [telemetri](telemetry.md) sayfasına bakın.
+`DISABLE_TELEMETRY` | `True` ise istatistik telemetrisi devre dışı bırakılır (varsayılan `False`). Ayrıntılar için [telemetri](../telemetry/) sayfasına bakın.
 `PILLOW_MAX_IMAGE_PIXELS` | İşlenen görüntünün içerebileceği piksel sayısını belirten `PIL.Image.MAX_IMAGE_PIXELS` parametresini ayarlar. Ayrıntılar için [belgelere](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.MAX_IMAGE_PIXELS) bakın.
 `MAX_THUMBNAIL_FILE_BYTES` | Küçük resimler için kesin bir maksimum dosya boyutu belirler. Varsayılan değer `50 * 1024 * 1024` (50 MB)'tır. Bu değeri artırmak bellek kullanımını büyük ölçüde artırabilir ve büyük dosyaların bellekte sıkıştırmasının açılması durumunda bellek yetersizliği çökmelerine veya veri kaybına yol açabilir.
 
 
-!!! info
-    Yapılandırma için ortam değişkenlerini kullanırken `EMAIL_USE_SSL` gibi Boolean seçenekler, `true` veya `false` dizesi olmalıdır (büyük/küçük harfe duyarlıdır!).
-
+:::note
+Yapılandırma için ortam değişkenlerini kullanırken `EMAIL_USE_SSL` gibi Boolean seçenekler, `true` veya `false` dizesi olmalıdır (büyük/küçük harfe duyarlıdır!).
+:::
 
 ### PostgreSQL veritabanları için ayarlar
 
-Aile ağaçlarınız [SharedPostgreSQL eklentisi](postgres.md) kullanılarak bir [PostgreSQL veritabanında](postgres.md) barındırılıyorsa bu ayarlar gereklidir.
+Aile ağaçlarınız [SharedPostgreSQL eklentisi](../postgres/) kullanılarak bir [PostgreSQL veritabanında](../postgres/) barındırılıyorsa bu ayarlar gereklidir.
 
 Anahtar | Açıklama
 ----|-------------
@@ -103,7 +108,7 @@ Anahtar | Açıklama
 
 ### Birden fazla ağacı barındırmayla ilgili ayarlar
 
-Aşağıdaki ayarlar [birden fazla ağaç barındırdığınızda](multi-tree.md) geçerlidir.
+Aşağıdaki ayarlar [birden fazla ağaç barındırdığınızda](../multi-tree/) geçerlidir.
 
 
 Anahtar | Açıklama
@@ -116,7 +121,7 @@ Anahtar | Açıklama
 
 ### OIDC kimlik doğrulaması için ayarlar
 
-Harici sağlayıcılarla OpenID Connect (OIDC) kimlik doğrulamasını kullanmak istiyorsanız bu ayarlar gereklidir. Ayrıntılı kurulum yönergeleri ve örnekler için [OIDC Kimlik Doğrulaması](oidc.md) sayfasına bakın.
+Harici sağlayıcılarla OpenID Connect (OIDC) kimlik doğrulamasını kullanmak istiyorsanız bu ayarlar gereklidir. Ayrıntılı kurulum yönergeleri ve örnekler için [OIDC Kimlik Doğrulaması](../oidc/) sayfasına bakın.
 
 Anahtar | Açıklama
 ----|-------------
@@ -128,10 +133,10 @@ Anahtar | Açıklama
 `OIDC_SCOPES` | OAuth kapsamları. Varsayılan değer `"openid email profile"`'dır.
 `OIDC_USERNAME_CLAIM` | Kullanıcı adı için kullanılacak talep. Varsayılan değer `"preferred_username"`'dir.
 `OIDC_OPENID_CONFIG_URL` | İsteğe bağlı: OpenID Connect yapılandırma uç noktasının URL'si (standart `/.well-known/openid-configuration` kullanılmıyorsa)
-`OIDC_PKCE` | PKCE kullanılıp kullanılmayacağını belirten Boolean değer. Ayarlanmazsa sağlayıcının keşif belgesinde `S256` listeleniyorsa PKCE kullanılır. Bkz. [PKCE](oidc.md#pkce)
+`OIDC_PKCE` | PKCE kullanılıp kullanılmayacağını belirten Boolean değer. Ayarlanmazsa sağlayıcının keşif belgesinde `S256` listeleniyorsa PKCE kullanılır. Bkz. [PKCE](../oidc/#pkce)
 `OIDC_DISABLE_LOCAL_AUTH` | Yerel kullanıcı adı/parola kimlik doğrulamasının devre dışı bırakılıp bırakılmayacağını belirten Boolean değer. Varsayılan değer `False`'tur.
 `OIDC_AUTO_REDIRECT` | Yalnızca bir sağlayıcı yapılandırılmışsa OIDC'ye otomatik olarak yönlendirme yapılıp yapılmayacağını belirten Boolean değer. Varsayılan değer `False`'tur.
-`OIDC_ALLOWED_REDIRECT_URIS` | Yerel uygulamaların oturum açma sonucunu alabileceği `https` URI'lerinin listesi (v3.26.0+); ortam değişkeninde JSON listesi olarak ayarlanır. Varsayılan olarak boştur. Yalnızca yerel bir uygulamanın belgelerinde isteniyorsa gereklidir. Bkz. [Yerel uygulamalar](oidc.md#native-apps)
+`OIDC_ALLOWED_REDIRECT_URIS` | Yerel uygulamaların oturum açma sonucunu alabileceği `https` URI'lerinin listesi (v3.26.0+); ortam değişkeninde JSON listesi olarak ayarlanır. Varsayılan olarak boştur. Yalnızca yerel bir uygulamanın belgelerinde isteniyorsa gereklidir. Bkz. [Yerel uygulamalar](../oidc/#native-apps)
 
 #### Yerleşik OIDC sağlayıcıları
 
@@ -143,8 +148,8 @@ Anahtar | Açıklama
 `OIDC_GOOGLE_CLIENT_SECRET` | Google OAuth istemci gizli anahtarı
 `OIDC_MICROSOFT_CLIENT_ID` | Microsoft OAuth istemci kimliği
 `OIDC_MICROSOFT_CLIENT_SECRET` | Microsoft OAuth istemci gizli anahtarı
-`OIDC_GOOGLE_PKCE` | Google için Boolean PKCE ayarı; bkz. [PKCE](oidc.md#pkce)
-`OIDC_MICROSOFT_PKCE` | Microsoft için Boolean PKCE ayarı; bkz. [PKCE](oidc.md#pkce)
+`OIDC_GOOGLE_PKCE` | Google için Boolean PKCE ayarı; bkz. [PKCE](../oidc/#pkce)
+`OIDC_MICROSOFT_PKCE` | Microsoft için Boolean PKCE ayarı; bkz. [PKCE](../oidc/#pkce)
 
 #### OIDC Rol Eşleme
 
@@ -162,10 +167,11 @@ Anahtar | Açıklama
 
 ### Yalnızca yapay zekâ özellikleri için ayarlar
 
-Yapay zekâ sohbetini kullanmak istiyorsanız bu ayarlar gereklidir. Ayrıntılar için [Yapay zekâ sohbetini ayarlama](chat.md) sayfasına bakın.
+Yapay zekâ sohbetini kullanmak istiyorsanız bu ayarlar gereklidir. Ayrıntılar için [Yapay zekâ sohbetini ayarlama](../chat/) sayfasına bakın.
 
-!!! note
-    Anlamsal arama için kullanılan `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` ve `VECTOR_EMBEDDING_API_KEY` ayarları, anlamsal aramayı kaldıran Gramps Web API 3.25 sürümünden beri yok sayılmaktadır. Yapay zekâ sohbeti için yalnızca `LLM_MODEL` gereklidir.
+:::note
+Anlamsal arama için kullanılan `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` ve `VECTOR_EMBEDDING_API_KEY` ayarları, anlamsal aramayı kaldıran Gramps Web API 3.25 sürümünden beri yok sayılmaktadır. Yapay zekâ sohbeti için yalnızca `LLM_MODEL` gereklidir.
+:::
 
 Anahtar | Açıklama
 ----|-------------
@@ -174,8 +180,8 @@ Anahtar | Açıklama
 `LLM_MAX_OUTPUT_TOKENS` | Modelin tek bir yanıtta oluşturabileceği maksimum belirteç sayısı. Varsayılan olarak ayarlanmaz; sınır model sunucusuna bırakılır. Kendi sınırı olmayan model sunucuları için kullanışlıdır; aksi hâlde bir yanıt süresiz olarak devam edebilir.
 `LLM_MAX_CONTEXT_LENGTH` | LLM'ye sağlanan aile ağacı bağlamı için karakter sınırı. Varsayılan değer 50000'dir.
 `LLM_SYSTEM_PROMPT` | LLM sohbet asistanı için özel sistem istemi (v3.6.0+). Ayarlanmazsa varsayılan, soybilim için optimize edilmiş istem kullanılır.
-`LLM_VISION` | Kullanıcıların sorularına görüntü ekleyip ekleyemeyeceğini belirten Boolean değer (v3.26.0+). Yalnızca model görüntüleri kabul ediyorsa etkinleştirin. Varsayılan değer `False`'tur. Bkz. [Sorulardaki görüntüler](chat.md#images-in-questions)
-`LLM_ALLOW_WRITE_PROPOSALS` | Asistanın, kullanıcıların inceleyip uygulayabilmesi için ağaçta değişiklik önerip öneremeyeceğini belirten Boolean değer (v3.26.0+). Varsayılan değer `False`'tur. Bkz. [Asistanın değişiklik önermesine izin verme](chat.md#letting-the-assistant-propose-changes)
+`LLM_VISION` | Kullanıcıların sorularına görüntü ekleyip ekleyemeyeceğini belirten Boolean değer (v3.26.0+). Yalnızca model görüntüleri kabul ediyorsa etkinleştirin. Varsayılan değer `False`'tur. Bkz. [Sorulardaki görüntüler](../chat/#images-in-questions)
+`LLM_ALLOW_WRITE_PROPOSALS` | Asistanın, kullanıcıların inceleyip uygulayabilmesi için ağaçta değişiklik önerip öneremeyeceğini belirten Boolean değer (v3.26.0+). Varsayılan değer `False`'tur. Bkz. [Asistanın değişiklik önermesine izin verme](../chat/#letting-the-assistant-propose-changes)
 
 
 ## Örnek yapılandırma dosyası

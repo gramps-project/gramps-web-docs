@@ -1,4 +1,6 @@
-# For nylig gennemse objekter
+---
+title: For nylig gennemse objekter
+---
 
 **Historik** i sidepanelet åbner siden For nylig gennemse objekter, som viser de seneste objekter, du har åbnet i Gramps Web, med de senest viste øverst. Op til 20 objekter huskes.
 

@@ -1,3 +1,7 @@
+---
+title: Adicionar arquivos de mídia
+---
+
 Existem duas maneiras de adicionar um novo arquivo de mídia (uma imagem, arquivo de áudio, arquivo de vídeo ou qualquer outro arquivo), e arquivos de mídia existentes podem ser vinculados a novos objetos à medida que são criados:
 
 ## Adicionar um novo arquivo de mídia independente
@@ -35,11 +39,11 @@ Quando você cria uma pessoa junto com seus eventos de nascimento e morte, os ob
 
 ## Navegando pela mídia
 
-A visualização de mídia mostra os objetos de mídia como uma galeria de miniaturas ou como uma lista; a escolha é lembrada em seu navegador. Como as outras [visualizações de lista](lists.md), ela pode ser classificada (incluindo por data), filtrada e usada para selecionar e excluir mídias em massa.
+A visualização de mídia mostra os objetos de mídia como uma galeria de miniaturas ou como uma lista; a escolha é lembrada em seu navegador. Como as outras [visualizações de lista](../lists/), ela pode ser classificada (incluindo por data), filtrada e usada para selecionar e excluir mídias em massa.
 
 Clicar em um tile na galeria abre a mídia na lightbox. Use as teclas de seta, deslize ou clique nos botões de seta para navegar pelos resultados filtrados e classificados, através das páginas. O botão **Detalhes** na lightbox abre a página do objeto de mídia. Clicar em uma linha no layout de lista abre a página do objeto de mídia diretamente.
 
-Os vídeos são mostrados com uma miniatura e um botão de play. Arquivos de áudio e vídeo podem ser reproduzidos na página do objeto de mídia, na lightbox, em [postagens de blog](blog.md) e quando incorporados em notas.
+Os vídeos são mostrados com uma miniatura e um botão de play. Arquivos de áudio e vídeo podem ser reproduzidos na página do objeto de mídia, na lightbox, em [postagens de blog](../blog/) e quando incorporados em notas.
 
 ## Reconhecimento de texto (OCR)
 
@@ -49,5 +53,6 @@ Clique em "Reconhecimento de Texto", escolha o idioma do texto mostrado na image
 
 Se seu usuário tiver permissões de edição, clique em "Salvar como Nota" para criar uma nova nota (do tipo "Transcrição") contendo o texto reconhecido e vinculá-la ao objeto de mídia.
 
-!!! dica  
-    A precisão do OCR depende fortemente da qualidade da imagem e do idioma selecionado. Se o resultado parecer errado, tente um idioma diferente – por exemplo, documentos históricos alemães muitas vezes precisam da variante Fraktur em vez do alemão simples.
+:::note
+A precisão do OCR depende fortemente da qualidade da imagem e do idioma selecionado. Se o resultado parecer errado, tente um idioma diferente – por exemplo, documentos históricos alemães muitas vezes precisam da variante Fraktur em vez do alemão simples.
+:::

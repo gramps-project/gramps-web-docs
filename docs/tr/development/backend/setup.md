@@ -1,4 +1,6 @@
-# Backend geliştirme kurulumu
+---
+title: Backend geliştirme kurulumu
+---
 
 Bu sayfa, [Gramps Web API](https://github.com/gramps-project/gramps-web-api/) geliştirmeye başlamak için gereken adımları listelemektedir; Gramps Web'in arka uç (sunucu bileşeni) kısmıdır.
 
@@ -23,12 +25,13 @@ Bu sayfa, [Gramps Web API](https://github.com/gramps-project/gramps-web-api/) ge
 
     `Başarıyla gramps-webapi-x.x.x yüklendi.`
 
-    !!! bilgi
-        Visual Studio Code'da Container'ı Yeniden Oluşturmak için:
+    :::note
+    Visual Studio Code'da Container'ı Yeniden Oluşturmak için:
 
-        - Eğer container'daysanız, "Container'da Yeniden Oluştur" palet komutunu kullanın.
+    - Eğer container'daysanız, "Container'da Yeniden Oluştur" palet komutunu kullanın.
 
-        - Eğer klasör görünümündeyseniz (yani container'da değilseniz) "Yeniden Oluştur ve Container'da Yeniden Aç" palet komutunu kullanın.
+    - Eğer klasör görünümündeyseniz (yani container'da değilseniz) "Yeniden Oluştur ve Container'da Yeniden Aç" palet komutunu kullanın.
+    :::
 
 ## Görevler
 
@@ -36,9 +39,9 @@ Eğer sadece arka uç kodunu değiştiriyorsanız, bir web sunucusu başlatmanı
 
 Ancak, bir sunucu çalıştırmak faydalıdır eğer
 
-- değişikliklerinizi gerçek HTTP istekleri ile denemek istiyorsanız (bkz. [manuel sorgular](queries.md)),
+- değişikliklerinizi gerçek HTTP istekleri ile denemek istiyorsanız (bkz. [manuel sorgular](../queries/)),
 - değişikliklerin tam Gramps Web uygulaması üzerindeki etkisini önizlemek istiyorsanız veya
-- ayrıca ön uçta eş zamanlı değişiklikler yapmak istiyorsanız (bkz. [ön uç geliştirme kurulumu](../frontend/setup.md)).
+- ayrıca ön uçta eş zamanlı değişiklikler yapmak istiyorsanız (bkz. [ön uç geliştirme kurulumu](../../frontend/setup/)).
 
 Sunucuyu çalıştırmak, dev container'da önceden tanımlanmış görevlerle basitleştirilmiştir. Bu görevleri komut paletinden (Ctrl+Shift+P veya Cmd+Shift+P) "Görevler: Görev Çalıştır" seçeneğini seçerek ve ardından aşağıdakilerden birini seçerek çalıştırabilirsiniz:
 - "Web API'yi Sun" - Flask geliştirme sunucusunu 5555 numaralı portta hata ayıklama günlüğü etkin olarak başlatır.

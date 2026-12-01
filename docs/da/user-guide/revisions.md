@@ -1,4 +1,6 @@
-# Revisionshistorik
+---
+title: Revisionshistorik
+---
 
 Visningen af revisionshistorikken viser alle redigeringer, der er blevet foretaget i slægtsforskningen.
 
@@ -14,8 +16,9 @@ For at se historikken for en bestemt person, familie, begivenhed eller andet obj
 
 Klik på **Vis mere** for at indlæse ældre poster; for objekter med en meget lang historie vises kun de nyeste revisioner. For objekter, der sidst blev ændret før revisionshistorikken blev registreret, viser fanen kun tidspunktet for den sidste ændring.
 
-!!! note
-    Fanen Revisioner er synlig for medlemmer og derover og kræver Gramps Web API version 3.22 eller senere.
+:::note
+Fanen Revisioner er synlig for medlemmer og derover og kræver Gramps Web API version 3.22 eller senere.
+:::
 
 ## Fortryde en revision
 

@@ -1,6 +1,8 @@
-# Private Datensätze
+---
+title: Private Datensätze
+---
 
-Jeder Datensatz im Stammbaum kann als privat markiert werden. Zusammen mit den [Benutzerrollen](../install_setup/users.md#user-roles) wird dadurch festgelegt, wer was sehen kann.
+Jeder Datensatz im Stammbaum kann als privat markiert werden. Zusammen mit den [Benutzerrollen](../../install_setup/users/#user-roles) wird dadurch festgelegt, wer was sehen kann.
 
 ## Wer kann was sehen?
 
@@ -15,7 +17,7 @@ Gramps Web ist niemals öffentlich zugänglich: Nur Benutzer mit einem Konto kö
 
 Für Gäste existieren private Datensätze nicht: Sie werden aus Seiten, Listen, Suchergebnissen, Diagrammen, Berichten, Exporten und Antworten des KI-Assistenten ausgeschlossen. Dies wird beim Lesen der Datenbank durch den Server erzwungen und nicht dadurch, dass Dinge in der App ausgeblendet werden. Ein Gast kann daher auch auf keinem anderen Weg an private Daten gelangen.
 
-Konten, die noch nicht genehmigt wurden (nach der [Selbstregistrierung](registration.md)), können sich überhaupt nicht anmelden.
+Konten, die noch nicht genehmigt wurden (nach der [Selbstregistrierung](../registration/)), können sich überhaupt nicht anmelden.
 
 Wenn Verwandte oder andere Personen mit einem Gastkonto bestimmte Informationen nicht sehen sollen, markiere sie als privat. Wenn alle Benutzer eines Stammbaums alles sehen dürfen, gib ihnen die Rolle „Mitglied“ (oder eine höhere Rolle); dann müssen keine Datensätze als privat markiert werden.
 
@@ -25,13 +27,13 @@ Nichts wird automatisch privat gemacht – auch nicht Personen, die noch leben. 
 
 So machst du die wahrscheinlich noch lebenden Personen in Gramps Web privat:
 
-1. Öffne in der Personenliste den [erweiterten Filter](lists.md#advanced-filter) und füge die Bedingung „Wahrscheinlich lebende Personen“ hinzu (lasse das Datum für den heutigen Tag leer). Wende den Filter an.
+1. Öffne in der Personenliste den [erweiterten Filter](../lists/#advanced-filter) und füge die Bedingung „Wahrscheinlich lebende Personen“ hinzu (lasse das Datum für den heutigen Tag leer). Wende den Filter an.
 2. Klicke auf **Auswählen**, aktiviere das Kontrollkästchen in der Kopfzeile und wähle **Alle auswählen**.
 3. Wähle die Aktion **Privatsphäre** und markiere die Datensätze als privat.
 
 „Wahrscheinlich lebend“ wird anhand der Daten der Person und ihrer Verwandten geschätzt. Personen ohne verwertbare Datumsangaben werden als lebend betrachtet. Überprüfe das Ergebnis und beachte, dass sich die Schätzung ändern kann, wenn du weitere Daten hinzufügst.
 
-Wenn du eine Person als privat markierst, wird die Person ausgeblendet, nicht jedoch ihre Ereignisse, Notizen, Medien oder Familien – siehe unten. Gramps Desktop bietet weitere Werkzeuge, um die Privatsphäre vieler zugehöriger Datensätze gleichzeitig festzulegen. Du kannst diese mit dem [Sync-Addon](../administration/sync.md) verwenden.
+Wenn du eine Person als privat markierst, wird die Person ausgeblendet, nicht jedoch ihre Ereignisse, Notizen, Medien oder Familien – siehe unten. Gramps Desktop bietet weitere Werkzeuge, um die Privatsphäre vieler zugehöriger Datensätze gleichzeitig festzulegen. Du kannst diese mit dem [Sync-Addon](../../administration/sync/) verwenden.
 
 Personen, die später sterben, werden ebenfalls nicht automatisch öffentlich. Ob du das möchtest, bleibt dir überlassen – viele Forscher ziehen es vor, gesammelte Informationen eine Zeit lang privat zu halten.
 
@@ -55,7 +57,7 @@ Um die Privatsphäre zu ändern, benötigst du Bearbeitungsrechte.
 - **Ein Ereignis auf der Seite einer Person oder Familie**: Im Bearbeitungsdialog des Ereignisses gibt es einen Schalter für die Privatsphäre des Ereignisses selbst. Wenn das Ereignis mit anderen Personen geteilt wird, kann es erst nach **Für alle bearbeiten** bearbeitet werden, da es für alle diese Personen privat ist.
 - **Der Link einer Person zu einem Ereignis**: Öffne auf der Ereignisseite die Zeile des Teilnehmers im Bearbeitungsmodus. Der dortige Schalter für die Privatsphäre gilt nur für den Link dieses Teilnehmers, sodass das Ereignis für die anderen Teilnehmer sichtbar bleibt.
 - **Ein Medienobjekt in einer Galerie**: Klicke im Bearbeitungsmodus auf das Schloss in der Ecke der Kachel.
-- **Viele Datensätze auf einmal**: Wähle sie in einer Liste aus und verwende die Aktion **Privatsphäre**; siehe [Listen](lists.md#tags-and-privacy).
+- **Viele Datensätze auf einmal**: Wähle sie in einer Liste aus und verwende die Aktion **Privatsphäre**; siehe [Listen](../lists/#tags-and-privacy).
 
 Um zu prüfen, welche Datensätze in einer Liste privat sind, aktiviere die Spalte **Privatsphäre** in der Spaltenauswahl der Liste.
 
@@ -63,6 +65,6 @@ Um zu prüfen, welche Datensätze in einer Liste privat sind, aktiviere die Spal
 
 - Wenn du einen Datensatz privat machst, werden die Datensätze, auf die er verweist, nicht ebenfalls privat. Wenn eine Person privat ist, bleiben ihre Ereignisse, die Familien, denen sie angehört, und die an sie angehängten Notizen sichtbar, sofern sie nicht selbst privat sind. Verwende den erweiterten Filter oder die Spalte **Privatsphäre**, um zugehörige Datensätze zu überprüfen.
 - Wenn du eine Familie oder ein Ereignis privat machst, wird es ausgeblendet, nicht jedoch die darin enthaltenen Personen.
-- [DNA-Matches und Y-DNA-Daten](dna-matches.md#private-matches) verfügen in ihren Dialogen über einen eigenen Schalter **Privat**.
+- [DNA-Matches und Y-DNA-Daten](../dna-matches/#private-matches) verfügen in ihren Dialogen über einen eigenen Schalter **Privat**.
 - Von einem Benutzer erstellte Exporte und Medienarchive, der private Daten nicht anzeigen darf, enthalten keine privaten Datensätze oder Dateien.
 - Privatsphäre ist eine Gramps-Funktion. Daher sind in Gramps Desktop als privat markierte Datensätze auch in Gramps Web privat und umgekehrt.

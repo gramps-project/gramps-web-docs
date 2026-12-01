@@ -1,4 +1,6 @@
-# Luo tili puun omistajalle
+---
+title: Luo tili puun omistajalle
+---
 
 Ennen kuin voit alkaa käyttää Gramps Webiä, sinun on luotava tili puun omistajalle. Jos tietylle puulle ei ole olemassa käyttäjätiliä, näytetään lomake tilin luomiseksi. Lomake riippuu siitä, onko palvelin asetettu yhdelle puulle tai useammalle puulle.
 

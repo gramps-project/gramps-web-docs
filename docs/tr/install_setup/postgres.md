@@ -1,11 +1,14 @@
-# PostgreSQL Veritabanı Kullanımı
+---
+title: PostgreSQL Veritabanı Kullanımı
+---
 
-Varsayılan olarak, Gramps Web her aile ağacını kendi SQLite veritabanı dosyasında saklar. Bu, ek bir hizmet gerektirmez, yedeklemeler dosyaları kopyalamaktan ibarettir ve çoğu kurulum için, birden fazla ağacı [barındıranlar](multi-tree.md) dahil olmak üzere, iyi çalışır.
+Varsayılan olarak, Gramps Web her aile ağacını kendi SQLite veritabanı dosyasında saklar. Bu, ek bir hizmet gerektirmez, yedeklemeler dosyaları kopyalamaktan ibarettir ve çoğu kurulum için, birden fazla ağacı [barındıranlar](../multi-tree/) dahil olmak üzere, iyi çalışır.
 
 Alternatif olarak, aile ağaçları SharedPostgreSQL eklentisi kullanılarak bir PostgreSQL sunucusunda barındırılabilir; bu, tüm ağaçları tek bir veritabanında tutar. Eğer zaten bir PostgreSQL sunucusu çalıştırıyorsanız ve yedeklemeleri ve izlemeyi orada yönetmek istiyorsanız veya aynı anda birçok kullanıcının düzenleme yapmasını bekliyorsanız bu mantıklı olabilir. PostgreSQL ayrıca aile ağaçlarının nerede saklandığından bağımsız olarak [kullanıcı veritabanını](#using-a-postgresql-database-for-the-user-database) ve [arama dizinini](#using-a-postgresql-database-for-the-search-index) barındırabilir.
 
-!!! warning "PostgreSQL eklentisi kullanım dışı"
-    Tek bir aile ağacını veritabanında saklayan eski PostgreSQL eklentisi, Gramps Web API 3.24'ten beri kullanım dışıdır ve Gramps Web API 4.0'da artık desteklenmeyecektir; çünkü bu sürümde varsayılan olarak birden fazla ağacı barındırmakla uyumlu değildir. Eğer bunu kullanıyorsanız, [PostgreSQL eklentisinden SharedPostgreSQL'e bir ağacı taşıma](#moving-a-tree-from-the-postgresql-addon-to-sharedpostgresql) bölümüne bakın.
+:::caution[PostgreSQL eklentisi kullanım dışı]
+Tek bir aile ağacını veritabanında saklayan eski PostgreSQL eklentisi, Gramps Web API 3.24'ten beri kullanım dışıdır ve Gramps Web API 4.0'da artık desteklenmeyecektir; çünkü bu sürümde varsayılan olarak birden fazla ağacı barındırmakla uyumlu değildir. Eğer bunu kullanıyorsanız, [PostgreSQL eklentisinden SharedPostgreSQL'e bir ağacı taşıma](#moving-a-tree-from-the-postgresql-addon-to-sharedpostgresql) bölümüne bakın.
+:::
 
 ## PostgreSQL Sunucusunu Kurma
 
@@ -29,7 +32,7 @@ Eğer kendi PostgreSQL sunucunuzu kullanıyorsanız, yapılandırılan kullanıc
 
 ## Gramps Web'i Yapılandırma
 
-Yeni aile ağaçları, Gramps Web [çoklu ağaç modunda](multi-tree.md) çalıştığında ve `NEW_DB_BACKEND` yapılandırma seçeneği `sharedpostgresql` olarak ayarlandığında SharedPostgreSQL veritabanında oluşturulur. Yukarıdaki Docker Compose kurulumu ile, `docker-compose.yml` dosyasındaki `grampsweb` hizmetinin `environment:` anahtarının altına aşağıdakileri ekleyin:
+Yeni aile ağaçları, Gramps Web [çoklu ağaç modunda](../multi-tree/) çalıştığında ve `NEW_DB_BACKEND` yapılandırma seçeneği `sharedpostgresql` olarak ayarlandığında SharedPostgreSQL veritabanında oluşturulur. Yukarıdaki Docker Compose kurulumu ile, `docker-compose.yml` dosyasındaki `grampsweb` hizmetinin `environment:` anahtarının altına aşağıdakileri ekleyin:
 
 ```yaml
       # çoklu ağaç modunu etkinleştir
@@ -47,13 +50,13 @@ Yeni aile ağaçları, Gramps Web [çoklu ağaç modunda](multi-tree.md) çalı�
       GRAMPSWEB_POSTGRES_PASSWORD: postgres_password_gramps
 ```
 
-Tüm bu seçeneklerin açıklaması için [Yapılandırma](configuration.md) bölümüne bakın. Ana bilgisayar ve port, her ağaç oluşturulduğunda kaydedilir, bu nedenle daha sonra bunları değiştirmek yalnızca yeni ağaçları etkiler.
+Tüm bu seçeneklerin açıklaması için [Yapılandırma](../configuration/) bölümüne bakın. Ana bilgisayar ve port, her ağaç oluşturulduğunda kaydedilir, bu nedenle daha sonra bunları değiştirmek yalnızca yeni ağaçları etkiler.
 
 ## Bir Ağaç Oluşturma ve Veri İçe Aktarma
 
-Yeni bir ağaç oluşturmak için, [Birden Fazla Ağaç Barındırma İçin Kurulum](multi-tree.md#create-a-new-tree) bölümünde açıklandığı gibi `/trees/` uç noktasına POST yapın. Yanıt, yeni ağacın kimliğini içerir; bu kimlik, [ağaç sahibi hesabını oluşturmak](../administration/owner.md#multi-tree-setup-create-tree-owner-account) için gereklidir.
+Yeni bir ağaç oluşturmak için, [Birden Fazla Ağaç Barındırma İçin Kurulum](../multi-tree/#create-a-new-tree) bölümünde açıklandığı gibi `/trees/` uç noktasına POST yapın. Yanıt, yeni ağacın kimliğini içerir; bu kimlik, [ağaç sahibi hesabını oluşturmak](../../administration/owner/#multi-tree-setup-create-tree-owner-account) için gereklidir.
 
-Ağaç sahibi giriş yaptıktan sonra, mevcut bir aile ağacını [içe aktarabilir](../administration/import.md); örneğin, Gramps Desktop'tan dışa aktarılan bir Gramps XML dosyasını web arayüzü üzerinden.
+Ağaç sahibi giriş yaptıktan sonra, mevcut bir aile ağacını [içe aktarabilir](../../administration/import/); örneğin, Gramps Desktop'tan dışa aktarılan bir Gramps XML dosyasını web arayüzü üzerinden.
 
 ## Kullanıcı Veritabanı İçin PostgreSQL Veritabanı Kullanımı
 
@@ -77,16 +80,16 @@ Eski kurulumlar, her veritabanında tek bir ağaç saklayan ve kullanım dışı
 
 Kullanıcı hesaplarınızı ve medya dosyalarınızı koruyarak bir ağaç taşımak için, PostgreSQL eklentisinden SharedPostgreSQL'e aynı kurulum içinde:
 
-1. [Aile ağacınızı dışa aktarın](../administration/export.md#export-the-family-tree-as-gramps-xml) ve özel kayıtları görüntüleyebilen bir hesap kullanın.
+1. [Aile ağacınızı dışa aktarın](../../administration/export/#export-the-family-tree-as-gramps-xml) ve özel kayıtları görüntüleyebilen bir hesap kullanın.
 2. [Gramps Web'i Yapılandırma](#configuring-gramps-web) bölümünde açıklandığı gibi yapılandırmanızı değiştirin. Mevcut `gramps-postgres` konteynerinizi kullanmaya devam edebilirsiniz.
-3. [Yeni bir ağaç oluşturun](multi-tree.md#create-a-new-tree) ve ağaç kimliğini not edin.
-4. Mevcut kullanıcı hesaplarınızı yeni ağaca atayın; bu, [Mevcut Kullanıcı Veritabanını Taşıma](multi-tree.md#migrate-existing-user-database) bölümünde açıklanmıştır.
-5. Medya dosyalarınızı yeni ağaç için beklenen konuma taşıyın; bu, [Mevcut Medya Dosyalarını Taşıma](multi-tree.md#migrate-existing-media-files) bölümünde açıklanmıştır.
-6. Giriş yapın ve Gramps XML dosyasını yeni ağaca [içe aktarın](../administration/import.md).
+3. [Yeni bir ağaç oluşturun](../multi-tree/#create-a-new-tree) ve ağaç kimliğini not edin.
+4. Mevcut kullanıcı hesaplarınızı yeni ağaca atayın; bu, [Mevcut Kullanıcı Veritabanını Taşıma](../multi-tree/#migrate-existing-user-database) bölümünde açıklanmıştır.
+5. Medya dosyalarınızı yeni ağaç için beklenen konuma taşıyın; bu, [Mevcut Medya Dosyalarını Taşıma](../multi-tree/#migrate-existing-media-files) bölümünde açıklanmıştır.
+6. Giriş yapın ve Gramps XML dosyasını yeni ağaca [içe aktarın](../../administration/import/).
 
 Yeni ağacın tamamlandığını kontrol edene kadar Gramps XML dosyasını saklayın.
 
-Eğer ayrı bir Gramps Web kurulumuna geçiyorsanız, [Farklı Bir Gramps Web Örneğine Taşınma](../administration/export.md#move-to-a-different-gramps-web-instance) bölümündeki adımları izleyin.
+Eğer ayrı bir Gramps Web kurulumuna geçiyorsanız, [Farklı Bir Gramps Web Örneğine Taşınma](../../administration/export/#move-to-a-different-gramps-web-instance) bölümündeki adımları izleyin.
 
 ## Sorunlar
 

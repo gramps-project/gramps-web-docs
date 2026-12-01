@@ -1,4 +1,6 @@
-# Ulkoinen Haku
+---
+title: Ulkoinen Haku
+---
 
 Gramps Web mahdollistaa henkilöiden etsimisen ulkoisilta sukututkimussivustoilta suoraan henkilön tietosivulta.
 

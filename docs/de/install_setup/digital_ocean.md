@@ -1,6 +1,8 @@
-# Gramps Web DigitalOcean 1-Klick-App
+---
+title: Gramps Web DigitalOcean 1-Klick-App
+---
 
-Anstatt [Gramps Web selbst einzurichten](deployment.md), kannst du auch die [Gramps Web DigitalOcean 1-Klick-App](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy) verwenden. DigitalOcean hostet die Demo-Version von Gramps Web.
+Anstatt [Gramps Web selbst einzurichten](../deployment/), kannst du auch die [Gramps Web DigitalOcean 1-Klick-App](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy) verwenden. DigitalOcean hostet die Demo-Version von Gramps Web.
 
 <a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="DigitalOcean Referral Badge" /></a>
 
@@ -8,8 +10,9 @@ Im Rahmen des Einrichtungsvorgangs musst du ein Konto bei DigitalOcean erstellen
 
 Dies ist derzeit wohl die einfachste Möglichkeit, deine eigene, selbst gehostete Gramps-Web-Instanz bereitzustellen, die mit SSL abgesichert ist, ohne deine eigene Hardware zu verwenden.
 
-!!! info
-    Beachte, dass du DigitalOcean für die Hosting-Dienste bezahlen musst. Das Open-Source-Projekt Gramps bietet keinen kostenpflichtigen Support an.
+:::note
+Beachte, dass du DigitalOcean für die Hosting-Dienste bezahlen musst. Das Open-Source-Projekt Gramps bietet keinen kostenpflichtigen Support an.
+:::
 
 ## Schritt 1: DigitalOcean-Konto erstellen
 
@@ -40,7 +43,7 @@ Deine Gramps-Web-Instanz sollte jetzt am Stammverzeichnis deiner Domain mit eine
 
 ## Konfiguration später ändern
 
-Das Einrichtungsskript speichert die Basis-URL und die E-Mail-Einstellungen in der Datei `/root/letsencrypt.env` als [Konfigurationsoptionen](configuration.md) mit dem Präfix `GRAMPSWEB_`, z. B.
+Das Einrichtungsskript speichert die Basis-URL und die E-Mail-Einstellungen in der Datei `/root/letsencrypt.env` als [Konfigurationsoptionen](../configuration/) mit dem Präfix `GRAMPSWEB_`, z. B.
 
 ```
 GRAMPSWEB_EMAIL_HOST=smtp.example.com

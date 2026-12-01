@@ -1,4 +1,6 @@
-# Système d'utilisateur
+---
+title: Système d'utilisateur
+---
 
 Gramps Web n'est pas destiné à être exposé à Internet pour un accès public, mais uniquement par des utilisateurs authentifiés. Les comptes utilisateurs peuvent être créés par le propriétaire du site via la ligne de commande ou l'interface web, ou par auto-inscription et approbation ultérieure par le propriétaire du site.
 
@@ -15,13 +17,13 @@ Contributeur* | 2 | Membre + ajouter des objets
 Propriétaire | 4 | Éditeur + gérer les utilisateurs
 Administrateur | 5 | Propriétaire + modifier d'autres arbres dans une configuration multi-arbres
 
-La confidentialité d'un enregistrement est définie par enregistrement, voir [Enregistrements privés](../user-guide/privacy.md). Rien n'est privé par défaut, pas même les personnes vivantes.
+La confidentialité d'un enregistrement est définie par enregistrement, voir [Enregistrements privés](../../user-guide/privacy/). Rien n'est privé par défaut, pas même les personnes vivantes.
 
 \* Notez que le rôle de "Contributeur" est actuellement seulement partiellement pris en charge ; par exemple, les objets familiaux ne peuvent pas être ajoutés car ils impliquent une modification des objets de personne Gramps sous-jacents des membres de la famille. Il est recommandé d'utiliser les autres rôles chaque fois que possible.
 
 ## Configuration de qui peut utiliser le chat AI
 
-Si vous avez [configuré le chat AI](chat.md), vous verrez une option ici pour choisir quels groupes d'utilisateurs sont autorisés à utiliser la fonctionnalité de chat.
+Si vous avez [configuré le chat AI](../chat/), vous verrez une option ici pour choisir quels groupes d'utilisateurs sont autorisés à utiliser la fonctionnalité de chat.
 
 ## Gestion des utilisateurs
 
@@ -34,7 +36,7 @@ Le compte propriétaire requis pour accéder d'abord à l'application web peut �
 
 ### Gestion des utilisateurs sur la ligne de commande
 
-Lors de l'utilisation de [Docker Compose](deployment.md), la commande de base est
+Lors de l'utilisation de [Docker Compose](../deployment/), la commande de base est
 
 ```bash
 docker compose run grampsweb python3 -m gramps_webapi user COMMAND [ARGS]

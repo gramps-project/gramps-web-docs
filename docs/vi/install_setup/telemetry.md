@@ -1,4 +1,6 @@
-# Telemetry
+---
+title: Telemetry
+---
 
 Bắt đầu từ phiên bản 3.2.0 của Gramps Web API, Gramps Web mặc định gửi dữ liệu telemetry hoàn toàn ẩn danh mỗi 24 giờ đến một điểm cuối phân tích do nhóm Gramps Web kiểm soát. Trang này chứa thông tin về dữ liệu telemetry được thu thập, cách nó được sử dụng và cách tắt nó nếu bạn muốn.
 
@@ -45,4 +47,4 @@ Vì dữ liệu thống kê là hữu ích cho nhóm Gramps Web và chúng tôi 
 
 Tuy nhiên, Gramps Web cho phép người dùng hoàn toàn kiểm soát, vì vậy bạn có thể chọn tắt tính năng này nếu bạn muốn.
 
-Để làm điều đó, chỉ cần đặt tùy chọn cấu hình `DISABLE_TELEMETRY` thành `True` (ví dụ: bằng cách đặt biến môi trường `GRAMPSWEB_DISABLE_TELEMETRY` thành `true` &ndash; xem [tài liệu cấu hình](configuration.md) để biết chi tiết).
+Để làm điều đó, chỉ cần đặt tùy chọn cấu hình `DISABLE_TELEMETRY` thành `True` (ví dụ: bằng cách đặt biến môi trường `GRAMPSWEB_DISABLE_TELEMETRY` thành `true` &ndash; xem [tài liệu cấu hình](../configuration/) để biết chi tiết).

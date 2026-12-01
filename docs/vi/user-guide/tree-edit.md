@@ -1,18 +1,22 @@
-# Chỉnh sửa Cây Gia Đình
+---
+title: Chỉnh sửa Cây Gia Đình
+---
 
 Chế độ xem Cây Tổ tiên cung cấp một cách nhanh chóng để xây dựng và mở rộng cấu trúc của cây gia đình của bạn trực tiếp từ biểu đồ, mà không cần rời khỏi chế độ xem cây.
 
-!!! note
-    Chỉnh sửa cây có sẵn trong các tab Cây Tổ tiên, Cây Hậu duệ, Đồ thị Đồng hồ cát và Đồ thị Mối quan hệ. Nó không có sẵn trong Biểu đồ Quạt. Chỉ những người dùng có vai trò Biên tập viên trở lên mới có thể sử dụng nó.
+:::note
+Chỉnh sửa cây có sẵn trong các tab Cây Tổ tiên, Cây Hậu duệ, Đồ thị Đồng hồ cát và Đồ thị Mối quan hệ. Nó không có sẵn trong Biểu đồ Quạt. Chỉ những người dùng có vai trò Biên tập viên trở lên mới có thể sử dụng nó.
+:::
 
 ## Vào và thoát chế độ chỉnh sửa
 
-Người dùng có quyền chỉnh sửa sẽ thấy một nút bút chì nổi (góc dưới bên phải) trên các trang biểu đồ hỗ trợ. Nhấp vào nó để vào chế độ chỉnh sửa – hoặc nhấn `e` [phím tắt](shortcuts.md). Thanh ứng dụng sẽ hiển thị chỉ báo chế độ chỉnh sửa.
+Người dùng có quyền chỉnh sửa sẽ thấy một nút bút chì nổi (góc dưới bên phải) trên các trang biểu đồ hỗ trợ. Nhấp vào nó để vào chế độ chỉnh sửa – hoặc nhấn `e` [phím tắt](../shortcuts/). Thanh ứng dụng sẽ hiển thị chỉ báo chế độ chỉnh sửa.
 
 Mỗi thay đổi (thêm hoặc liên kết một người) sẽ được lưu vào cơ sở dữ liệu ngay lập tức khi được xác nhận trong hộp thoại. Để thoát chế độ chỉnh sửa, nhấp vào nút đóng trong thanh ứng dụng, hoặc chuyển sang tab biểu đồ khác.
 
-!!! note
-    Việc chuyển đổi giữa các tab biểu đồ sẽ tự động thoát chế độ chỉnh sửa.
+:::note
+Việc chuyển đổi giữa các tab biểu đồ sẽ tự động thoát chế độ chỉnh sửa.
+:::
 
 ## Thêm một thành viên gia đình
 

@@ -1,16 +1,12 @@
 ---
-hide:
-  - navigation
+title: Gramps Web'e nasıl katkıda bulunabilirsiniz
 ---
-
-
-# Gramps Web'e nasıl katkıda bulunabilirsiniz
 
 Gramps Web'e katkıda bulunmayı düşündüğünüz için teşekkürler! Becerilerinize ve ilgi alanlarınıza bağlı olarak, yardımcı olabileceğiniz birçok yol var.
 
 ## Gramps Web'i kendi dilinize çevirmeye yardımcı olun
 
-Gramps ve Gramps Web, birkaç düzine farklı dili desteklemektedir. Uygulamayı çevirmek için herhangi bir programlama becerisi gerekmemektedir. Çeviriler için güçlü Weblate çevrimiçi aracını kullanıyoruz. Başlamak için talimatlar için lütfen [buraya](../development/frontend/translation.md) bakın.
+Gramps ve Gramps Web, birkaç düzine farklı dili desteklemektedir. Uygulamayı çevirmek için herhangi bir programlama becerisi gerekmemektedir. Çeviriler için güçlü Weblate çevrimiçi aracını kullanıyoruz. Başlamak için talimatlar için lütfen [buraya](../../development/frontend/translation/) bakın.
 
 
 ## Diğer kullanıcıların sorularını yanıtlamaya yardımcı olun
@@ -23,12 +19,12 @@ Göz attığınız belge sitesi [Github'ta](https://github.com/gramps-project/gr
 
 ## Arka uç geliştirmeye katkıda bulunun (Python)
 
-Eğer bir Python programcısıysanız, Gramps Web'i destekleyen [Gramps Web API](https://github.com/gramps-project/gramps-web-api/) geliştirmesine katkıda bulunun. Başlamak için talimatlar için [Arka uç geliştirme](../development/backend/index.md) sayfasına bakın.
+Eğer bir Python programcısıysanız, Gramps Web'i destekleyen [Gramps Web API](https://github.com/gramps-project/gramps-web-api/) geliştirmesine katkıda bulunun. Başlamak için talimatlar için [Arka uç geliştirme](../../development/backend/) sayfasına bakın.
 
 
 ## Ön uç geliştirmeye katkıda bulunun (Javascript)
 
-Eğer bir web programcısıysanız, [Gramps Web'in duyarlı ön yüzü](https://github.com/gramps-project/gramps-web/) geliştirmesine katkıda bulunun. Başlamak için talimatlar için [Ön uç geliştirme](../development/frontend/index.md) sayfasına bakın.
+Eğer bir web programcısıysanız, [Gramps Web'in duyarlı ön yüzü](https://github.com/gramps-project/gramps-web/) geliştirmesine katkıda bulunun. Başlamak için talimatlar için [Ön uç geliştirme](../../development/frontend/) sayfasına bakın.
 
 ## Sync eklentisine katkıda bulunun (Python)
 

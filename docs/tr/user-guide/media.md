@@ -1,3 +1,7 @@
+---
+title: Medya dosyaları ekle
+---
+
 Yeni bir medya dosyası (bir resim, ses dosyası, video dosyası veya başka bir dosya) eklemenin iki yolu vardır ve mevcut medya dosyaları, oluşturuldukları sırada yeni nesnelere bağlanabilir:
 
 ## Yeni bir bağımsız medya dosyası ekleyin
@@ -35,11 +39,11 @@ Bir kişiyi doğum ve ölüm olayları ile birlikte oluşturduğunuzda, seçilen
 
 ## Medyayı gözden geçirme
 
-Medya görünümü, medya nesnelerini küçük resim galerisi veya liste olarak gösterir; seçim tarayıcınızda hatırlanır. Diğer [liste görünümleri](lists.md) gibi, sıralanabilir (tarih dahil), filtrelenebilir ve toplu olarak medya seçmek ve silmek için kullanılabilir.
+Medya görünümü, medya nesnelerini küçük resim galerisi veya liste olarak gösterir; seçim tarayıcınızda hatırlanır. Diğer [liste görünümleri](../lists/) gibi, sıralanabilir (tarih dahil), filtrelenebilir ve toplu olarak medya seçmek ve silmek için kullanılabilir.
 
 Galeri içindeki bir karoya tıkladığınızda, medya ışık kutusunda açılır. Filtrelenmiş ve sıralanmış sonuçlar arasında sayfalar arasında geçiş yapmak için ok tuşlarını, kaydırmayı veya ok butonlarına tıklayın. Işık kutusundaki **Ayrıntılar** butonu, medya nesnesinin sayfasını açar. Liste düzeninde bir satıra tıkladığınızda, medya nesnesinin sayfası doğrudan açılır.
 
-Videolar, bir küçük resim ve bir oynatma düğmesi ile gösterilir. Ses ve video dosyaları, medya nesnesinin sayfasında, ışık kutusunda, [blog gönderilerinde](blog.md) ve notlara gömüldüğünde oynatılabilir.
+Videolar, bir küçük resim ve bir oynatma düğmesi ile gösterilir. Ses ve video dosyaları, medya nesnesinin sayfasında, ışık kutusunda, [blog gönderilerinde](../blog/) ve notlara gömüldüğünde oynatılabilir.
 
 ## Metin tanıma (OCR)
 
@@ -49,5 +53,6 @@ Sunucu yöneticisi OCR desteğini etkinleştirmişse, bir medya nesnesinin detay
 
 Kullanıcınızın düzenleme izinleri varsa, tanınan metni içeren yeni bir not (Tür "Transkript") oluşturmak ve bunu medya nesnesine bağlamak için "Not olarak Kaydet"e tıklayın.
 
-!!! ipucu
-    OCR doğruluğu, görüntü kalitesine ve seçilen dile büyük ölçüde bağlıdır. Sonuç yanlış görünüyorsa, farklı bir dil deneyin - örneğin, tarihi Almanca belgeler genellikle düz Almanca yerine Fraktur varyantını gerektirir.
+:::note
+OCR doğruluğu, görüntü kalitesine ve seçilen dile büyük ölçüde bağlıdır. Sonuç yanlış görünüyorsa, farklı bir dil deneyin - örneğin, tarihi Almanca belgeler genellikle düz Almanca yerine Fraktur varyantını gerektirir.
+:::

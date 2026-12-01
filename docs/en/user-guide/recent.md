@@ -1,4 +1,6 @@
-# Recently Browsed Objects
+---
+title: Recently Browsed Objects
+---
 
 **History** in the sidebar opens the Recently Browsed Objects page, which lists the last objects you opened in Gramps Web, with the most recently viewed at the top. Up to 20 objects are remembered.
 

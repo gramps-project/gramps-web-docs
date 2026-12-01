@@ -1,6 +1,5 @@
 ---
-hide:
-  - toc
+title: Dịch thuật
 ---
 
 Gramps Web tận dụng các bản dịch của Gramps Desktop do cộng đồng cung cấp cho hơn 40 ngôn ngữ. Các chuỗi bổ sung chỉ cần cho ứng dụng Web được dịch qua Weblate.

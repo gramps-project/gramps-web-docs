@@ -1,4 +1,6 @@
-# Luettelot
+---
+title: Luettelot
+---
 
 Jokaisella objektityypillä Gramps Webissä on luettelo: Ihmiset, Perheet, Tapahtumat, Paikat, Lähteet, Viittaukset, Arkistot, Muistiinpanot ja Media. Ne kaikki toimivat samalla tavalla ja jakavat samat työkalut lajitteluun, suodattamiseen ja muokkaamiseen massana.
 
@@ -26,7 +28,7 @@ Napsauta **suodatin**-painiketta avataksesi suodatinpaneelin. Se tarjoaa kolme t
 
 - **Valmiit suodattimet** taitettavissa osioissa, jotka riippuvat objektityypistä. Esimerkiksi ihmisille voit suodattaa nimen, syntymävuoden, kuolinvuoden, erilaiset henkilön ominaisuudet, yhdistysten määrän, tunnisteet ja sen, onko objekti yksityinen vai julkinen. Perheitä voidaan suodattaa isän, äidin tai lapsen nimen mukaan, lähteitä kirjoittajan mukaan, ja paikkoja ja arkistoja niiden tyypin mukaan.
 - **Edistynyt suodatin** – ehtorakentaja suodattimille, joita valmiit suodattimet eivät voi ilmaista, kuvattu [alla](#edistynyt-suodatin).
-- **GOQL** – tekstikenttä lausekkeelle [Gramps Object Query Language](goql.md) -kielellä, syntaksin korostuksella. Kirjoita lauseke ja paina Enter tai napsauta **Käytä**. Jos lauseke on virheellinen, kenttä merkitään virheeksi. Lauseke soveltuu muiden suodattimien päälle.
+- **GOQL** – tekstikenttä lausekkeelle [Gramps Object Query Language](../goql/) -kielellä, syntaksin korostuksella. Kirjoita lauseke ja paina Enter tai napsauta **Käytä**. Jos lauseke on virheellinen, kenttä merkitään virheeksi. Lauseke soveltuu muiden suodattimien päälle.
 
 Aktiiviset suodattimet näkyvät siruina rivinä työkalupalkin alapuolella. Poista yksittäinen suodatin napsauttamalla sirun tyhjennyspainiketta tai käytä **Tyhjennä kaikki suodattimet** poistaaksesi ne kaikki kerralla.
 
@@ -44,8 +46,9 @@ Napsauta **Käytä** suodattaaksesi luetteloa.
 
 Valmiit suodattimet ja GOQL-lauseke, jotka ovat aktiivisia, kun avaat rakentajan, näkyvät siellä ehtona. GOQL-lauseke voidaan myös lisätä omaksi ehdokseen, esimerkiksi yhdistämään useita lausekkeita **Mikään ehto**. Jos rakentamasi suodatin voidaan ilmaista valmiilla suodattimilla, se näytetään niiden kanssa soveltamisen jälkeen. Muussa tapauksessa se näytetään yksittäisenä **Edistyneenä suodattimena** siruna, ja suodatinpaneeli tarjoaa **Muokkaa**-painikkeen rakentajan uudelleen avaamiseksi.
 
-!!! huomautus
-    Säännöt, jotka viittaavat mukautettuihin suodattimiin, jotka on tallennettu Gramps Desktopiin, eivät ole käytettävissä rakentajassa. Säännöt näytetään kielelläsi Gramps Web API 3.24 tai uudemmalla.
+:::note
+Säännöt, jotka viittaavat mukautettuihin suodattimiin, jotka on tallennettu Gramps Desktopiin, eivät ole käytettävissä rakentajassa. Säännöt näytetään kielelläsi Gramps Web API 3.24 tai uudemmalla.
+:::
 
 #### Tallennetut suodattimet
 
@@ -67,10 +70,11 @@ Valintaruutu taulukon otsikossa valitsee kaikki objektit nykyisellä sivulla. Jo
 
 Valitse yksi tai useampi objekti, valitse **Poista** ja napsauta **Käytä**. Vahvistusdialogi kysyy sinulta vahvistusta, varoittaen, että toimintoa ei voida peruuttaa.
 
-Yli kymmenen objektin poistaminen tapahtuu taustatehtävänä. Sen edistymistä näytetään **Käytä**-painikkeen vieressä ja [Ilmoituksissa](notifications.md), ja luettelo latautuu uudelleen, kun se on valmis.
+Yli kymmenen objektin poistaminen tapahtuu taustatehtävänä. Sen edistymistä näytetään **Käytä**-painikkeen vieressä ja [Ilmoituksissa](../notifications/), ja luettelo latautuu uudelleen, kun se on valmis.
 
-!!! vinkki
-    Poistot tallennetaan [muutoshistoriaan](revisions.md) kuten mikä tahansa muu muutos, joten virheellinen massapoisto voidaan kumota peruuttamalla vastaava tapahtuma.
+:::note
+Poistot tallennetaan [muutoshistoriaan](../revisions/) kuten mikä tahansa muu muutos, joten virheellinen massapoisto voidaan kumota peruuttamalla vastaava tapahtuma.
+:::
 
 ### Tunnisteet ja yksityisyys
 
@@ -78,9 +82,9 @@ Toiminnot **Lisää tunniste**, **Poista tunniste** ja **Yksityisyys** muuttavat
 
 - **Lisää tunniste** lisää olemassa olevan tunnisteen tai uuden, jonka luot valintaikkunassa.
 - **Poista tunniste** poistaa tunnisteen valituista objekteista, joilla se on.
-- **Yksityisyys** merkitsee valitut objektit yksityisiksi tai julkisiksi. Tämä muuttaa vain itse objekteja, ei niiden osia tai niihin liittyviä tietoja – katso [Yksityiset tiedot](privacy.md).
+- **Yksityisyys** merkitsee valitut objektit yksityisiksi tai julkisiksi. Tämä muuttaa vain itse objekteja, ei niiden osia tai niihin liittyviä tietoja – katso [Yksityiset tiedot](../privacy/).
 
-Kuten poistamisessa, yli kymmenen objektin muokkaaminen tapahtuu taustatehtävänä. Muutokset tallennetaan [muutoshistoriaan](revisions.md) yhtenä tapahtumana, joten ne voidaan peruuttaa yhdessä.
+Kuten poistamisessa, yli kymmenen objektin muokkaaminen tapahtuu taustatehtävänä. Muutokset tallennetaan [muutoshistoriaan](../revisions/) yhtenä tapahtumana, joten ne voidaan peruuttaa yhdessä.
 
 ### Yhdistä
 

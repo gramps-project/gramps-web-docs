@@ -1,18 +1,22 @@
-# Modifica dell'Albero Genealogico
+---
+title: Modifica dell'Albero Genealogico
+---
 
 La vista Albero degli Antenati offre un modo rapido per costruire ed estendere la struttura del tuo albero genealogico direttamente dal grafico, senza lasciare la vista ad albero.
 
-!!! nota
-    La modifica dell'albero è disponibile nelle schede Albero degli Antenati, Albero dei Discendenti, Grafico a Clessidra e Grafico delle Relazioni. Non è disponibile nel Grafico a Ventaglio. Solo gli utenti con il ruolo di Editor o superiore possono utilizzarlo.
+:::note
+La modifica dell'albero è disponibile nelle schede Albero degli Antenati, Albero dei Discendenti, Grafico a Clessidra e Grafico delle Relazioni. Non è disponibile nel Grafico a Ventaglio. Solo gli utenti con il ruolo di Editor o superiore possono utilizzarlo.
+:::
 
 ## Entrare e uscire dalla modalità di modifica
 
-Gli utenti con permessi di modifica vedono un pulsante a forma di matita flottante (in basso a destra) nelle pagine dei grafici supportati. Cliccaci sopra per entrare in modalità di modifica – oppure premi il tasto `e` [scorciatoia da tastiera](shortcuts.md). La barra dell'app mostrerà un indicatore di modalità di modifica.
+Gli utenti con permessi di modifica vedono un pulsante a forma di matita flottante (in basso a destra) nelle pagine dei grafici supportati. Cliccaci sopra per entrare in modalità di modifica – oppure premi il tasto `e` [scorciatoia da tastiera](../shortcuts/). La barra dell'app mostrerà un indicatore di modalità di modifica.
 
 Ogni modifica (aggiunta o collegamento di una persona) viene salvata nel database immediatamente quando confermata nella finestra di dialogo. Per uscire dalla modalità di modifica, clicca sul pulsante di chiusura nella barra dell'app, oppure passa a una scheda grafico diversa.
 
-!!! nota
-    Passare tra le schede del grafico esce automaticamente dalla modalità di modifica.
+:::note
+Passare tra le schede del grafico esce automaticamente dalla modalità di modifica.
+:::
 
 ## Aggiungere un familiare
 

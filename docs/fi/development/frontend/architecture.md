@@ -1,4 +1,6 @@
-# Arkkitehtuuri
+---
+title: Arkkitehtuuri
+---
 
 ## Komponentit
 

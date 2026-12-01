@@ -1,8 +1,10 @@
-# Importar dados
+---
+title: Importar dados
+---
 
 Você pode trazer uma árvore genealógica existente para o Gramps Web fazendo o upload de um arquivo exportado de outro programa de genealogia, de um serviço online ou do Gramps Desktop.
 
-A importação possui sua própria página, disponível para proprietários de árvores e administradores. Abra-a com **Importar Árvore Genealógica** na seção **Dados** das [configurações de administração](settings.md) (ícone do usuário na barra superior do aplicativo ▸ Administração). Enquanto a árvore ainda estiver vazia, o botão **Importar Árvore Genealógica** do cartão "Começar" na página inicial, na árvore genealógica e nas listas também leva a essa página.
+A importação possui sua própria página, disponível para proprietários de árvores e administradores. Abra-a com **Importar Árvore Genealógica** na seção **Dados** das [configurações de administração](../settings/) (ícone do usuário na barra superior do aplicativo ▸ Administração). Enquanto a árvore ainda estiver vazia, o botão **Importar Árvore Genealógica** do cartão "Começar" na página inicial, na árvore genealógica e nas listas também leva a essa página.
 
 ## Qual arquivo usar
 
@@ -17,7 +19,7 @@ A importação possui sua própria página, disponível para proprietários de �
 
 GEDCOM é o formato de troca comum que quase todos os programas de genealogia e serviços online podem exportar. Procure uma opção "Exportar" ou "Baixar" em seu programa ou no site e escolha GEDCOM se você tiver várias opções de formato. A página da Wiki do Gramps [Importar de outro programa de genealogia](https://www.gramps-project.org/wiki/index.php/Import_from_another_genealogy_program) tem notas sobre programas específicos.
 
-Se você usar o Gramps Desktop, escolha Gramps XML (`.gramps`) em vez de GEDCOM. Ele carrega todos os dados do Gramps sem perda, e suas árvores online e offline mantêm os mesmos identificadores, para que possam ser [sincronizadas](sync.md). Veja [Vindo do Gramps Desktop](#coming-from-gramps-desktop) abaixo.
+Se você usar o Gramps Desktop, escolha Gramps XML (`.gramps`) em vez de GEDCOM. Ele carrega todos os dados do Gramps sem perda, e suas árvores online e offline mantêm os mesmos identificadores, para que possam ser [sincronizadas](../sync/). Veja [Vindo do Gramps Desktop](#coming-from-gramps-desktop) abaixo.
 
 ## Importar um arquivo de árvore genealógica
 
@@ -27,22 +29,23 @@ Se você usar o Gramps Desktop, escolha Gramps XML (`.gramps`) em vez de GEDCOM.
 4. A importação é executada em segundo plano e um indicador de progresso é exibido. Assim que os dados forem importados, o índice de busca é atualizado, o que pode levar algum tempo para uma árvore grande. Se a importação falhar, o motivo é exibido.
 5. Se a árvore ainda não tiver uma pessoa principal, você será convidado a escolher uma.
 
-Quando a importação terminar, verifique o resultado: compare o número de pessoas no painel **Estatísticas** na página inicial com o número em seu programa antigo e abra uma família que você conhece bem para ver se pais, filhos, datas e lugares foram transferidos conforme esperado. Se o arquivo se referir a fotos ou outros arquivos de mídia, adicione-os em seguida, na seção [Importar Arquivos de Mídia](import-media.md) na mesma página.
+Quando a importação terminar, verifique o resultado: compare o número de pessoas no painel **Estatísticas** na página inicial com o número em seu programa antigo e abra uma família que você conhece bem para ver se pais, filhos, datas e lugares foram transferidos conforme esperado. Se o arquivo se referir a fotos ou outros arquivos de mídia, adicione-os em seguida, na seção [Importar Arquivos de Mídia](../import-media/) na mesma página.
 
-!!! warning
-    Uma importação regular é puramente aditiva: ela sempre cria novos objetos e nunca atualiza ou exclui os existentes, mesmo para objetos que já existem em sua árvore sob o mesmo ID ou identificador do Gramps. Importar o mesmo arquivo duas vezes – ou importar um arquivo que se sobreponha a dados já existentes na árvore – duplicará cada objeto correspondente em vez de mesclar ou ignorá-lo.
+:::caution
+Uma importação regular é puramente aditiva: ela sempre cria novos objetos e nunca atualiza ou exclui os existentes, mesmo para objetos que já existem em sua árvore sob o mesmo ID ou identificador do Gramps. Importar o mesmo arquivo duas vezes – ou importar um arquivo que se sobreponha a dados já existentes na árvore – duplicará cada objeto correspondente em vez de mesclar ou ignorá-lo.
 
-    Se você precisar trazer alterações feitas em outro lugar para uma árvore que já foi importada, use [Restaurar de Backup](backups.md#restore-from-backup) em vez disso, que substitui a árvore para corresponder ao arquivo carregado em vez de adicionar a ele. Isso requer um arquivo Gramps XML ou um backup do Gramps Web.
+Se você precisar trazer alterações feitas em outro lugar para uma árvore que já foi importada, use [Restaurar de Backup](../backups/#restore-from-backup) em vez disso, que substitui a árvore para corresponder ao arquivo carregado em vez de adicionar a ele. Isso requer um arquivo Gramps XML ou um backup do Gramps Web.
+:::
 
 ## O relatório de importação
 
 Os importadores relatam o que não puderam importar completamente, por exemplo, linhas GEDCOM que não entenderam, referências a registros ausentes do arquivo ou um formato de arquivo desatualizado. O relatório é exibido em **Relatório**, tanto na caixa de diálogo de confirmação quanto após a importação. Leia-o antes de confirmar: ele frequentemente explica problemas que você notaria apenas mais tarde na árvore.
 
-Nem toda mensagem é um problema – muitos arquivos GEDCOM contêm dados específicos de programas que são relatados, mas mantidos, veja [Dados específicos de programas](#program-specific-data). Use os botões ao lado do relatório para copiá-lo ou baixá-lo como um arquivo de texto, por exemplo, para pedir ajuda no [fórum](../help/help.md).
+Nem toda mensagem é um problema – muitos arquivos GEDCOM contêm dados específicos de programas que são relatados, mas mantidos, veja [Dados específicos de programas](#program-specific-data). Use os botões ao lado do relatório para copiá-lo ou baixá-lo como um arquivo de texto, por exemplo, para pedir ajuda no [fórum](../../help/help/).
 
 ## Quotas de uso
 
-O administrador do servidor pode definir limites para sua árvore (veja [Configuração do servidor](../install_setup/configuration.md)). O topo da seção **Dados** mostra o uso atual em relação a esses limites:
+O administrador do servidor pode definir limites para sua árvore (veja [Configuração do servidor](../../install_setup/configuration/)). O topo da seção **Dados** mostra o uso atual em relação a esses limites:
 
 - **Pessoas** – o número de objetos de pessoa na árvore em comparação com o máximo configurado (∞ se ilimitado)
 - **Armazenamento de mídia** – tamanho total dos arquivos de mídia carregados em comparação com a cota de armazenamento configurada (∞ se ilimitado)
@@ -65,7 +68,7 @@ Muitos programas adicionam suas próprias extensões ao GEDCOM que outros progra
 
 ### Arquivos de mídia
 
-Um arquivo GEDCOM contém referências a arquivos de mídia (como fotos ou documentos digitalizados), mas não os próprios arquivos. Após a importação, os objetos de mídia existem em sua árvore, mas seus arquivos estão ausentes, o que é mostrado na seção [Status do arquivo de mídia](import-media.md#media-file-status). Para adicionar os arquivos, veja [Importar arquivos de mídia](import-media.md).
+Um arquivo GEDCOM contém referências a arquivos de mídia (como fotos ou documentos digitalizados), mas não os próprios arquivos. Após a importação, os objetos de mídia existem em sua árvore, mas seus arquivos estão ausentes, o que é mostrado na seção [Status do arquivo de mídia](../import-media/#media-file-status). Para adicionar os arquivos, veja [Importar arquivos de mídia](../import-media/).
 
 ## Vindo do Gramps Desktop
 
@@ -77,7 +80,7 @@ Se você estiver usando o Gramps Desktop, há duas etapas para preparar seu banc
 2. Converta caminhos de mídia para relativos
     - Use o Gerenciador de Mídia do Gramps para [converter todos os caminhos de mídia de absolutos para relativos](https://gramps-project.org/wiki/index.php/Gramps_5.2_Wiki_Manual_-_Tools#Convert_paths_from_relative_to_absolute). Observe que mesmo com caminhos relativos, quaisquer arquivos de mídia fora do diretório de mídia do Gramps não funcionarão corretamente quando sincronizados com o Gramps Web.
 
-Em seguida, exporte sua árvore para Gramps XML (`.gramps`), importe-a conforme descrito acima e [carregue seus arquivos de mídia](import-media.md). Para continuar trabalhando na mesma árvore em seu computador e na web, use o [complemento de Sincronização do Gramps Web](sync.md).
+Em seguida, exporte sua árvore para Gramps XML (`.gramps`), importe-a conforme descrito acima e [carregue seus arquivos de mídia](../import-media/). Para continuar trabalhando na mesma árvore em seu computador e na web, use o [complemento de Sincronização do Gramps Web](../sync/).
 
 ### Por que não há suporte para pacote Gramps XML?
 
@@ -91,7 +94,7 @@ Embora Gramps XML (`.gramps`) seja o formato preferido para importar dados, o pa
 
 **Caracteres especiais embaralhados.** Veja [Codificação de caracteres](#character-encoding).
 
-**Fotos estão faltando.** Veja [Importar arquivos de mídia](import-media.md).
+**Fotos estão faltando.** Veja [Importar arquivos de mídia](../import-media/).
 
 ### Começando de novo
 
@@ -99,15 +102,17 @@ Se uma importação deu errado ou você deseja corrigir algo em seu programa ant
 
 ### Excluir todos os objetos
 
-!!! danger
-    Excluir objetos é **irreversível**. Faça um [backup](backups.md) antes de prosseguir.
+:::danger
+Excluir objetos é **irreversível**. Faça um [backup](../backups/) antes de prosseguir.
+:::
 
-**Excluir todos os objetos** é encontrado na seção **Zona de Perigo** das [configurações de administração](settings.md). Clicar em **Excluir** abre um diálogo onde você pode escolher excluir:
+**Excluir todos os objetos** é encontrado na seção **Zona de Perigo** das [configurações de administração](../settings/). Clicar em **Excluir** abre um diálogo onde você pode escolher excluir:
 
 - **Todos os objetos** – limpa completamente a árvore
 - **Tipos de objetos específicos** – por exemplo, apenas eventos ou apenas objetos de mídia
 
 Você será solicitado a re-autenticar (fazer login novamente) para confirmar a ação. A exclusão é executada como uma tarefa em segundo plano e um indicador de progresso é exibido.
 
-!!! warning
-    Excluir apenas um subconjunto de tipos de objetos (em vez de todos os objetos de uma vez) pode levar muito tempo para árvores grandes, pois o servidor deve verificar e atualizar todos os relacionamentos entre os objetos.
+:::caution
+Excluir apenas um subconjunto de tipos de objetos (em vez de todos os objetos de uma vez) pode levar muito tempo para árvores grandes, pois o servidor deve verificar e atualizar todos os relacionamentos entre os objetos.
+:::

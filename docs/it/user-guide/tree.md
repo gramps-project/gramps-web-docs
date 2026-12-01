@@ -1,4 +1,6 @@
-# Albero Genealogico
+---
+title: Albero Genealogico
+---
 
 La pagina dell'Albero Genealogico è accessibile dalla barra laterale e visualizza grafici interattivi centrati su una persona selezionata. Cinque tipi di grafico sono disponibili tramite schede nella parte superiore della pagina.
 
@@ -28,8 +30,9 @@ Mostra il percorso di relazione tra due persone. La persona selezionata è un'es
 
 Ogni coppia è unita da un piccolo nodo familiare tra i due partner. Passa il mouse su di esso, o cliccaci sopra o toccalo, per vedere i dettagli della famiglia – come la data e il luogo di matrimonio e i figli – senza lasciare il grafico. Il pulsante **Apri** nell'anteprima porta alla pagina della famiglia. Il nodo di una coppia non sposata ha un contorno tratteggiato.
 
-!!! nota
-    La stessa persona può apparire più di una volta nel grafico – ad esempio quando qualcuno è stato sposato più volte e appare in diverse unità familiari lungo il percorso. Questo è intenzionale, non un bug.
+:::note
+La stessa persona può apparire più di una volta nel grafico – ad esempio quando qualcuno è stato sposato più volte e appare in diverse unità familiari lungo il percorso. Questo è intenzionale, non un bug.
+:::
 
 ### Grafico a Ventaglio
 
@@ -70,8 +73,8 @@ Le impostazioni delle preferenze del grafico sono memorizzate nella memoria loca
 
 ## Tipo di grafico predefinito
 
-Il tipo di grafico mostrato quando apri per la prima volta la pagina dell'Albero Genealogico può essere configurato in [Impostazioni Utente](settings.md). La tua scelta predefinita si applica a tutti i tuoi dispositivi.
+Il tipo di grafico mostrato quando apri per la prima volta la pagina dell'Albero Genealogico può essere configurato in [Impostazioni Utente](../settings/). La tua scelta predefinita si applica a tutti i tuoi dispositivi.
 
 ## Modifica dell'albero
 
-Gli utenti con il ruolo di Editor o superiore possono aggiungere e collegare persone direttamente dall'Albero degli Antenati. Vedi [Modifica dell'albero genealogico](tree-edit.md) per dettagli.
+Gli utenti con il ruolo di Editor o superiore possono aggiungere e collegare persone direttamente dall'Albero degli Antenati. Vedi [Modifica dell'albero genealogico](../tree-edit/) per dettagli.

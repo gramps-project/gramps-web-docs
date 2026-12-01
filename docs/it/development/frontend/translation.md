@@ -1,6 +1,5 @@
 ---
-hide:
-  - toc
+title: Traduzione
 ---
 
 Gramps Web sfrutta le traduzioni di Gramps Desktop fornite dalla comunità per oltre 40 lingue. Le stringhe aggiuntive necessarie solo per l'app Web vengono tradotte tramite Weblate.

@@ -1,6 +1,8 @@
-# Mediendateien importieren
+---
+title: Mediendateien importieren
+---
 
-Wenn du [einen Stammbaum importiert hast](import.md) und die zugehörigen Mediendateien hochladen musst, verwende **Mediendateien importieren** auf der [Importseite](import.md) unterhalb des Stammbaumimports. Es wird eine ZIP-Datei erwartet, die die fehlenden Mediendateien enthält. Der Upload ist erst möglich, wenn der Stammbaum Medienobjekte enthält, da die Dateien vorhandenen Medienobjekten zugeordnet werden – eine Stammbaumdatei verweist lediglich auf ihre Mediendateien, daher musst du sie zuerst importieren.
+Wenn du [einen Stammbaum importiert hast](../import/) und die zugehörigen Mediendateien hochladen musst, verwende **Mediendateien importieren** auf der [Importseite](../import/) unterhalb des Stammbaumimports. Es wird eine ZIP-Datei erwartet, die die fehlenden Mediendateien enthält. Der Upload ist erst möglich, wenn der Stammbaum Medienobjekte enthält, da die Dateien vorhandenen Medienobjekten zugeordnet werden – eine Stammbaumdatei verweist lediglich auf ihre Mediendateien, daher musst du sie zuerst importieren.
 
 Dateien werden auf eine von zwei Arten Medienobjekten in deinem Stammbaum zugeordnet:
 
@@ -9,11 +11,11 @@ Dateien werden auf eine von zwei Arten Medienobjekten in deinem Stammbaum zugeor
 
 Nach dem Upload wird angezeigt, für wie viele Medienobjekte eine Datei gefunden wurde. Außerdem werden diejenigen aufgelistet, für die die ZIP-Datei keine Datei enthielt, einschließlich ihrer Gramps-ID und des gespeicherten Pfads. Verwende diese Liste, um die fehlenden Dateien zu finden, und lade anschließend eine weitere ZIP-Datei hoch, die nur diese Dateien enthält – Dateien, die sich bereits auf dem Server befinden, sind davon nicht betroffen.
 
-Wenn mehrere Medienobjekte in verschiedenen Ordnern denselben Dateinamen haben, funktioniert die Zuordnung anhand des Dateinamens für sie nicht. Stelle entweder die Ordnerstruktur anhand der gespeicherten Pfade in der ZIP-Datei wieder her oder importiere zunächst alles in Gramps Desktop. Dort gibt es mehr Möglichkeiten, vorhandene Mediendateien einem importierten Stammbaum zuzuordnen. Wechsle anschließend wie unter [Aus Gramps Desktop kommend](import.md#coming-from-gramps-desktop) beschrieben zu Gramps Web.
+Wenn mehrere Medienobjekte in verschiedenen Ordnern denselben Dateinamen haben, funktioniert die Zuordnung anhand des Dateinamens für sie nicht. Stelle entweder die Ordnerstruktur anhand der gespeicherten Pfade in der ZIP-Datei wieder her oder importiere zunächst alles in Gramps Desktop. Dort gibt es mehr Möglichkeiten, vorhandene Mediendateien einem importierten Stammbaum zuzuordnen. Wechsle anschließend wie unter [Aus Gramps Desktop kommend](../import/#coming-from-gramps-desktop) beschrieben zu Gramps Web.
 
 ## Status der Mediendateien
 
-Der Abschnitt **Daten** der [Administrationseinstellungen](settings.md) zeigt:
+Der Abschnitt **Daten** der [Administrationseinstellungen](../settings/) zeigt:
 
 - Die Gesamtzahl der Medienobjekte im Stammbaum und ob bei einem davon die Prüfsumme fehlt
 - Die Anzahl der Medienobjekte, deren zugehörige Datei auf dem Server fehlt

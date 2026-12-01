@@ -1,9 +1,6 @@
 ---
-hide:
-  - toc
+title: Gramps Web 后端开发
 ---
-
-# Gramps Web 后端开发
 
 Gramps Web 的后端称为 [Gramps Web API](https://github.com/gramps-project/gramps-web-api/)。实际上，它不仅仅是一个应用后端：它提供了一个 RESTful API 来读取和修改 Gramps 数据库。
 

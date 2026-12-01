@@ -1,4 +1,6 @@
-# Uso de la gestión de tareas integrada
+---
+title: Uso de la gestión de tareas integrada
+---
 
 Gramps Web contiene una herramienta de gestión de tareas genealógicas integrada. Está destinada a permitir a los investigadores planificar y priorizar, pero también documentar sus tareas. Por esta razón, las tareas se representan como fuentes en la base de datos de Gramps. Después de completar una tarea, el contenido asociado puede servir como una fuente que documenta el proceso de investigación.
 
@@ -25,7 +27,7 @@ Por defecto, la lista de tareas está ordenada por estado – las tareas complet
 
 Haga clic en una tarea para abrirla. Los usuarios con permisos de edición también pueden hacer clic en el ícono de estado de una tarea para cambiar su estado directamente en la lista, por ejemplo, para marcarla como hecha.
 
-El botón **filtro** encima de la lista filtra las tareas por título, estado, prioridad o etiqueta, con una expresión [GOQL](goql.md), o con el [filtro avanzado](lists.md#advanced-filter). Marcar varios estados o prioridades muestra tareas con cualquiera de ellos, por ejemplo, todas las tareas abiertas y bloqueadas.
+El botón **filtro** encima de la lista filtra las tareas por título, estado, prioridad o etiqueta, con una expresión [GOQL](../goql/), o con el [filtro avanzado](../lists/#advanced-filter). Marcar varios estados o prioridades muestra tareas con cualquiera de ellos, por ejemplo, todas las tareas abiertas y bloqueadas.
 
 ## Editar una tarea
 

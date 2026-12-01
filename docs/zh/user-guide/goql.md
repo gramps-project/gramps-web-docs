@@ -1,13 +1,16 @@
-# 使用 Gramps 对象查询语言进行过滤
+---
+title: 使用 Gramps 对象查询语言进行过滤
+---
 
-[对象列表视图](lists.md)（人员、家庭、事件等）和[任务列表](tasks.md)都有一个用于表达式的过滤字段，使用[Gramps 对象查询语言](https://github.com/DavidMStraub/gramps-object-query-language)（GOQL）。
+[对象列表视图](../lists/)（人员、家庭、事件等）和[任务列表](../tasks/)都有一个用于表达式的过滤字段，使用[Gramps 对象查询语言](https://github.com/DavidMStraub/gramps-object-query-language)（GOQL）。
 
 要使用它，请打开过滤面板，在 **GOQL** 字段中输入表达式并按 Enter（或单击 **应用**）。列表将根据该表达式进行过滤，叠加在任何其他活动过滤器之上。如果表达式无效，该字段将标记为错误。
 
 该表达式始终适用于您所在列表的对象：在人员列表中，`surname == 'Smith'` 查找姓氏为 Smith 的人员。
 
-!!! note
-    GOQL 字段需要 Gramps Web API 3.24 或更高版本。
+:::note
+GOQL 字段需要 Gramps Web API 3.24 或更高版本。
+:::
 
 ## 语法
 

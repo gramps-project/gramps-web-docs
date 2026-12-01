@@ -1,16 +1,12 @@
 ---
-hide:
-  - navigation
+title: Kuinka osallistua Gramps Webiin
 ---
-
-
-# Kuinka osallistua Gramps Webiin
 
 Kiitos, että harkitset osallistumista Gramps Webiin! Taidoistasi ja kiinnostuksistasi riippuen on monia tapoja, joilla voit auttaa.
 
 ## Auta kääntämään Gramps Web omaan kieleesi
 
-Gramps ja Gramps Web tukevat useita kymmeniä eri kieliä. Sovelluksen kääntäminen ei vaadi ohjelmointitaitoja. Käytämme voimakasta Weblate-verkkotyökalua käännöksiin. Katso ohjeet [täältä](../development/frontend/translation.md) aloittaaksesi.
+Gramps ja Gramps Web tukevat useita kymmeniä eri kieliä. Sovelluksen kääntäminen ei vaadi ohjelmointitaitoja. Käytämme voimakasta Weblate-verkkotyökalua käännöksiin. Katso ohjeet [täältä](../../development/frontend/translation/) aloittaaksesi.
 
 ## Auta vastaamaan muiden käyttäjien kysymyksiin
 
@@ -22,11 +18,11 @@ Dokumentaatiosivusto, jota tarkastelet, on isännöity [Githubissa](https://gith
 
 ## Osallistu taustakehitykseen (Python)
 
-Jos olet Python-ohjelmoija, osallistu [Gramps Web API:n](https://github.com/gramps-project/gramps-web-api/) kehittämiseen, joka on Gramps Webin taustajärjestelmä. Katso [Taustakehitys](../development/backend/index.md) ohjeita varten aloittamiseen.
+Jos olet Python-ohjelmoija, osallistu [Gramps Web API:n](https://github.com/gramps-project/gramps-web-api/) kehittämiseen, joka on Gramps Webin taustajärjestelmä. Katso [Taustakehitys](../../development/backend/) ohjeita varten aloittamiseen.
 
 ## Osallistu käyttöliittymäkehitykseen (Javascript)
 
-Jos olet verkkosovellusohjelmoija, osallistu [Gramps Webin responsiivisen käyttöliittymän](https://github.com/gramps-project/gramps-web/) kehittämiseen. Katso [Käyttöliittymäkehitys](../development/frontend/index.md) ohjeita varten aloittamiseen.
+Jos olet verkkosovellusohjelmoija, osallistu [Gramps Webin responsiivisen käyttöliittymän](https://github.com/gramps-project/gramps-web/) kehittämiseen. Katso [Käyttöliittymäkehitys](../../development/frontend/) ohjeita varten aloittamiseen.
 
 ## Osallistu Sync-lisäosan kehittämiseen (Python)
 

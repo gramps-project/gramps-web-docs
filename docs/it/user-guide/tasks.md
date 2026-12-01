@@ -1,4 +1,6 @@
-# Usa la gestione delle attività integrata
+---
+title: Usa la gestione delle attività integrata
+---
 
 Gramps Web contiene uno strumento di gestione delle attività genealogiche integrato. È progettato per consentire ai ricercatori di pianificare e dare priorità, ma anche di documentare le loro attività. Questo è il motivo per cui le attività sono rappresentate come fonti nel database di Gramps. Dopo aver completato un'attività, il contenuto associato può servire come fonte che documenta il processo di ricerca.
 
@@ -25,7 +27,7 @@ Per impostazione predefinita, l'elenco delle attività è ordinato per stato –
 
 Fai clic su un'attività per aprirla. Gli utenti con permessi di modifica possono anche fare clic sull'icona di stato di un'attività per cambiarne lo stato direttamente nell'elenco, ad esempio per segnarla come completata.
 
-Il pulsante **filtra** sopra l'elenco filtra le attività per titolo, stato, priorità o tag, con un'espressione [GOQL](goql.md), o con il [filtro avanzato](lists.md#advanced-filter). Selezionando più stati o priorità vengono mostrate le attività con uno di essi, ad esempio tutte le attività aperte e bloccate.
+Il pulsante **filtra** sopra l'elenco filtra le attività per titolo, stato, priorità o tag, con un'espressione [GOQL](../goql/), o con il [filtro avanzato](../lists/#advanced-filter). Selezionando più stati o priorità vengono mostrate le attività con uno di essi, ad esempio tutte le attività aperte e bloccate.
 
 ## Modifica un'attività
 

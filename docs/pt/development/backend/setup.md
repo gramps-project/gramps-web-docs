@@ -1,4 +1,6 @@
-# Configuração de desenvolvimento do backend
+---
+title: Configuração de desenvolvimento do backend
+---
 
 Esta página lista os passos necessários para começar a desenvolver a [Gramps Web API](https://github.com/gramps-project/gramps-web-api/), o backend (componente do servidor) do Gramps Web.
 
@@ -25,12 +27,13 @@ Você pode usar Linux, macOS ou Windows como seu sistema operacional.
 
     `Successfully installed gramps-webapi-x.x.x.`
 
-    !!! info
-        Para Rebuild Container no Visual Studio Code:
+    :::note
+    Para Rebuild Container no Visual Studio Code:
 
-        - Se estiver no container, use o comando da paleta "Rebuild in container".
+    - Se estiver no container, use o comando da paleta "Rebuild in container".
 
-        - Se estiver na visualização da pasta (ou seja, não no container), use o comando da paleta "Rebuild and Reopen in Container".
+    - Se estiver na visualização da pasta (ou seja, não no container), use o comando da paleta "Rebuild and Reopen in Container".
+    :::
 
 ## Tarefas
 
@@ -38,9 +41,9 @@ Se você estiver apenas modificando o código do backend, não é necessariament
 
 No entanto, executar um servidor é útil se você
 
-- quiser experimentar suas alterações com solicitações HTTP reais (veja [consultas manuais](queries.md)), 
+- quiser experimentar suas alterações com solicitações HTTP reais (veja [consultas manuais](../queries/)), 
 - quiser visualizar o impacto das alterações na aplicação completa do Gramps Web, ou
-- também quiser fazer alterações simultâneas no frontend (veja [configuração de desenvolvimento do frontend](../frontend/setup.md)).
+- também quiser fazer alterações simultâneas no frontend (veja [configuração de desenvolvimento do frontend](../../frontend/setup/)).
 
 Executar o servidor é simplificado no dev container por meio de tarefas predefinidas. Você pode executar essas tarefas a partir da paleta de comandos (Ctrl+Shift+P ou Cmd+Shift+P) selecionando "Tasks: Run Task" e, em seguida, escolhendo uma das seguintes opções:
 - "Serve Web API" - inicia o servidor de desenvolvimento Flask na porta 5555 com registro de depuração habilitado

@@ -1,16 +1,20 @@
-# Customize the tree
+---
+title: Customize the tree
+---
 
-Tree owners and administrators can adapt the name and look of the tree, as well as its home page, for all users. These settings are found in the **Tree settings** and **Customization** sections of the [Administration settings](settings.md).
+Tree owners and administrators can adapt the name and look of the tree, as well as its home page, for all users. These settings are found in the **Tree settings** and **Customization** sections of the [Administration settings](../settings/).
 
 ## Family Tree name
 
-!!! note
-    Renaming the tree only works in a [multi-tree setup](../install_setup/multi-tree.md) or when `TREE_ID` is explicitly set in the [server configuration](../install_setup/configuration.md). On a default single-tree installation without `TREE_ID` set, this will raise an error.
+:::note
+Renaming the tree only works in a [multi-tree setup](../../install_setup/multi-tree/) or when `TREE_ID` is explicitly set in the [server configuration](../../install_setup/configuration/). On a default single-tree installation without `TREE_ID` set, this will raise an error.
+:::
 
 This allows changing the name of the underlying Gramps family tree database. Enter a new name and click **Rename** to apply.
 
-!!! tip
-    If you only want to change the name shown in the app bar without renaming the database, use the [App title](#app-title) setting instead.
+:::tip
+If you only want to change the name shown in the app bar without renaming the database, use the [App title](#app-title) setting instead.
+:::
 
 ## Researcher Information
 

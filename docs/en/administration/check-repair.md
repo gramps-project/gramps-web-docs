@@ -1,6 +1,8 @@
-# Check and verify data
+---
+title: Check and verify data
+---
 
-The **Family Tree Processing** section of the [Administration settings](settings.md) contains two tools that check the family tree: one for technical problems in the database and one for implausible data.
+The **Family Tree Processing** section of the [Administration settings](../settings/) contains two tools that check the family tree: one for technical problems in the database and one for implausible data.
 
 ## Check and Repair Database
 
@@ -21,5 +23,6 @@ Under **Options** you can adjust the thresholds the tests use – maximum age, m
 
 Click **Verify the Data** to start. The check runs as a background task, and the findings are then listed under **Data Verification Results**. Nothing is changed by this tool: it only reports what it finds.
 
-!!! note
-    A finding is not proof of an error. Long lives and large age gaps do occur, so treat the results as a list of things to check rather than a list of things to fix.
+:::note
+A finding is not proof of an error. Long lives and large age gaps do occur, so treat the results as a list of things to check rather than a list of things to fix.
+:::

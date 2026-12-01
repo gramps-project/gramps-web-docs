@@ -1,9 +1,12 @@
-# Thiết lập TrueNAS
+---
+title: Thiết lập TrueNAS
+---
 
 Hướng dẫn này giải thích cách thiết lập Gramps Web trên TrueNAS Community Edition 25.04.
 
-!!! warning
-    Hướng dẫn này dành cho TrueNAS Community Edition 25.04 hoặc phiên bản mới hơn, đã giới thiệu một hệ thống ứng dụng dựa trên Docker Compose mới. Nó không áp dụng cho các phiên bản trước của TrueNAS.
+:::caution
+Hướng dẫn này dành cho TrueNAS Community Edition 25.04 hoặc phiên bản mới hơn, đã giới thiệu một hệ thống ứng dụng dựa trên Docker Compose mới. Nó không áp dụng cho các phiên bản trước của TrueNAS.
+:::
 
 ## Các yêu cầu trước
 
@@ -40,9 +43,9 @@ Tạo các thư mục con cho các thành phần khác nhau:
 
 - **Múi giờ:** Đặt thành múi giờ địa phương của bạn (ví dụ, `Europe/Berlin`)
 - **Mật khẩu Redis:** Đặt một mật khẩu cho Redis. Mật khẩu này chỉ được sử dụng nội bộ bởi ứng dụng.
-- **Tắt telemetry:** vui lòng để ô này không được chọn – xem [tại đây để biết chi tiết](telemetry.md).
-- **Khóa bí mật:** rất quan trọng để bạn đặt giá trị này thành một giá trị mạnh và duy nhất. Xem [cấu hình máy chủ](configuration.md#existing-configuration-settings) để biết hướng dẫn cách tạo một khóa ngẫu nhiên.
-- **Biến Môi trường Bổ sung:** Bạn sẽ cần đặt tất cả các [tùy chọn cấu hình](configuration.md) bổ sung dưới dạng biến môi trường có tiền tố `GRAMPSWEB_`. Vui lòng kiểm tra tài liệu [cấu hình](configuration.md) một cách chi tiết – ví dụ như thực tế rằng các giá trị boolean cần được đặt là `true` hoặc `false` (tất cả chữ thường) trong trường hợp các biến môi trường, một cạm bẫy phổ biến.
+- **Tắt telemetry:** vui lòng để ô này không được chọn – xem [tại đây để biết chi tiết](../telemetry/).
+- **Khóa bí mật:** rất quan trọng để bạn đặt giá trị này thành một giá trị mạnh và duy nhất. Xem [cấu hình máy chủ](../configuration/#existing-configuration-settings) để biết hướng dẫn cách tạo một khóa ngẫu nhiên.
+- **Biến Môi trường Bổ sung:** Bạn sẽ cần đặt tất cả các [tùy chọn cấu hình](../configuration/) bổ sung dưới dạng biến môi trường có tiền tố `GRAMPSWEB_`. Vui lòng kiểm tra tài liệu [cấu hình](../configuration/) một cách chi tiết – ví dụ như thực tế rằng các giá trị boolean cần được đặt là `true` hoặc `false` (tất cả chữ thường) trong trường hợp các biến môi trường, một cạm bẫy phổ biến.
 
 Vui lòng **ít nhất** đặt `GRAMPSWEB_BASE_URL` thành URL mà phiên bản Gramps Web của bạn sẽ có thể truy cập – điều này là cần thiết cho hoạt động đúng.
 

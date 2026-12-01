@@ -1,4 +1,6 @@
-# Segnalibri
+---
+title: Segnalibri
+---
 
 I segnalibri ti permettono di salvare collegamenti a oggetti visitati frequentemente (persone, famiglie, luoghi, fonti, ecc.) per un accesso rapido.
 
@@ -18,5 +20,6 @@ Un caso d'uso tipico è quello di aggiungere ai segnalibri la persona o la famig
 
 I segnalibri sono memorizzati nella memoria locale del browser, limitati all'albero corrente. Sono specifici per il dispositivo e il browser che stai utilizzando e non sono sincronizzati tra dispositivi né condivisi con altri utenti.
 
-!!! nota
-    I segnalibri di Gramps Web sono indipendenti dai segnalibri in Gramps Desktop. Non sono memorizzati nel database di Gramps e non appariranno in Gramps Desktop, e viceversa.
+:::note
+I segnalibri di Gramps Web sono indipendenti dai segnalibri in Gramps Desktop. Non sono memorizzati nel database di Gramps e non appariranno in Gramps Desktop, e viceversa.
+:::

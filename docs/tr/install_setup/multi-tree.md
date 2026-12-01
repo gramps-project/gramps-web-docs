@@ -1,4 +1,6 @@
-# Birden Fazla Ağaç Barındırma Kurulumu
+---
+title: Birden Fazla Ağaç Barındırma Kurulumu
+---
 
 Varsayılan olarak, Gramps Web yalnızca yapılandırma dosyasında belirtilen tek bir aile ağacı veritabanına (&ldquo;ağaç&rdquo;) erişime izin verir.
 
@@ -28,7 +30,7 @@ Kullanıcı adlarının *tüm* ağaçlar arasında benzersiz olması gerekmekted
 
 ## Yeni bir ağaç oluşturun
 
-Yeni bir ağaç oluşturmak için, Gramps CLI kullanmak yerine `/trees/` uç noktasına POST yapmanız önerilir. Bu, ağaç kimliği olarak bir UUIDv4 kullanacaktır, bu da ismin tahmin edilemeyeceği için ek güvenlik sağlar. Yeni oluşturulan ağaçlar, `NEW_DB_BACKEND` yapılandırma seçeneğinde ayarlanan veritabanı arka ucunu kullanır: SQLite (varsayılan) veya SharedPostgreSQL. Ayrıntılar için [PostgreSQL veritabanı kullanımı](postgres.md) sayfasına bakın.
+Yeni bir ağaç oluşturmak için, Gramps CLI kullanmak yerine `/trees/` uç noktasına POST yapmanız önerilir. Bu, ağaç kimliği olarak bir UUIDv4 kullanacaktır, bu da ismin tahmin edilemeyeceği için ek güvenlik sağlar. Yeni oluşturulan ağaçlar, `NEW_DB_BACKEND` yapılandırma seçeneğinde ayarlanan veritabanı arka ucunu kullanır: SQLite (varsayılan) veya SharedPostgreSQL. Ayrıntılar için [PostgreSQL veritabanı kullanımı](../postgres/) sayfasına bakın.
 
 ## Yetkilendirme
 
@@ -56,4 +58,4 @@ python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 
 ## Ön yüzü özelleştirin
 
-Giriş sayfasından erişilebilen kayıt sayfası, çoklu ağaç kurulumunda çalışmaz, çünkü kayıt için bir ağaç belirtilmesi gerekir. Bu nedenle, [ön yüz yapılandırmasında](frontend-config.md) `hideRegisterLink` değerini `true` olarak ayarlamak tavsiye edilir.
+Giriş sayfasından erişilebilen kayıt sayfası, çoklu ağaç kurulumunda çalışmaz, çünkü kayıt için bir ağaç belirtilmesi gerekir. Bu nedenle, [ön yüz yapılandırmasında](../frontend-config/) `hideRegisterLink` değerini `true` olarak ayarlamak tavsiye edilir.

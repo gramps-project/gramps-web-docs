@@ -1,14 +1,12 @@
 ---
-hide:
-  - toc
+title: Benutzerhandbuch
 ---
-
-# Benutzerhandbuch
 
 Dieser Abschnitt dokumentiert die für Benutzer von Gramps Web verfügbaren Funktionen.
 
-!!! note "Werden nicht alle Funktionen angezeigt?"
-    Gramps Web verwendet ein rollenbasiertes Berechtigungssystem. Einige Funktionen – wie das Bearbeiten von Daten, Verwalten von Etiketten oder Anzeigen privater Datensätze – sind nur für Benutzer mit ausreichenden Berechtigungen verfügbar. Du kannst deine aktuelle Rolle in den [Benutzereinstellungen](settings.md) überprüfen. Wenn du mehr Zugriff benötigst, wende dich an den Eigentümer deines Stammbaums oder an den Administrator. Eine Beschreibung aller Rollen findest du unter [Benutzersystem](../install_setup/users.md).
+:::note[Werden nicht alle Funktionen angezeigt?]
+Gramps Web verwendet ein rollenbasiertes Berechtigungssystem. Einige Funktionen – wie das Bearbeiten von Daten, Verwalten von Etiketten oder Anzeigen privater Datensätze – sind nur für Benutzer mit ausreichenden Berechtigungen verfügbar. Du kannst deine aktuelle Rolle in den [Benutzereinstellungen](settings/) überprüfen. Wenn du mehr Zugriff benötigst, wende dich an den Eigentümer deines Stammbaums oder an den Administrator. Eine Beschreibung aller Rollen findest du unter [Benutzersystem](../install_setup/users/).
+:::
 
 ## Navigieren in der Benutzeroberfläche
 
@@ -32,8 +30,9 @@ Die Seitenleiste (oder das Hamburger-Menü auf Mobilgeräten) ist die wichtigste
 - **Export** – den Stammbaum exportieren
 - **Revisionen** – vollständiger Transaktionsverlauf (für Mitglieder und höhere Rollen sichtbar)
 
-!!! note
-    Etiketten werden nicht mehr über die Seitenleiste verwaltet – die Verwaltung von Etiketten wurde in die [Administrationseinstellungen](../administration/settings.md#tags) verschoben (nur für Eigentümer/Administratoren). Unter [Etiketten](tags.md) erfährst du, wie Etiketten verwendet werden.
+:::note
+Etiketten werden nicht mehr über die Seitenleiste verwaltet – die Verwaltung von Etiketten wurde in die [Administrationseinstellungen](../administration/settings/#tags) verschoben (nur für Eigentümer/Administratoren). Unter [Etiketten](tags/) erfährst du, wie Etiketten verwendet werden.
+:::
 
 ### Obere App-Leiste
 
@@ -41,7 +40,7 @@ Die Leiste am oberen Rand jeder Seite enthält:
 
 - **Hinzufügen** (Plus-Symbol, für Mitwirkende und höhere Rollen sichtbar) – öffnet ein Menü zum Erstellen eines neuen Objekts: Person, Familie, Ereignis, Ort, Quelle, Zitat, Archiv, Notiz, Medienobjekt oder Aufgabe
 - **Suchen** (Lupensymbol) – öffnet die Suchseite
-- **Glocke** – öffnet die [Benachrichtigungen](notifications.md), einschließlich Änderungen durch andere Benutzer und abgeschlossener Hintergrundaufgaben
+- **Glocke** – öffnet die [Benachrichtigungen](notifications/), einschließlich Änderungen durch andere Benutzer und abgeschlossener Hintergrundaufgaben
 - **Benutzersymbol** – öffnet das Einstellungsmenü: Benutzereinstellungen, Administration (nur für Eigentümer), Benutzer verwalten (nur für Eigentümer), Systeminformationen
 
 ## Die Startseite (Dashboard)
@@ -56,15 +55,16 @@ Das Dashboard wird angezeigt, wenn du dich zum ersten Mal anmeldest. Es besteht 
 
 **Rechte Spalte:**
 
-- **Neueste Blogbeiträge** – die neuesten Einträge aus dem [Blog](blog.md), sofern vorhanden.
+- **Neueste Blogbeiträge** – die neuesten Einträge aus dem [Blog](blog/), sofern vorhanden.
 - **Statistiken** – eine Zusammenfassung der Objektanzahlen im Stammbaum (Anzahl der Personen, Familien, Ereignisse usw.).
 
 Solange der Stammbaum noch leer ist, blendet das Dashboard die Bereiche aus, die keine Inhalte anzeigen könnten, und zeigt stattdessen eine Karte **Erste Schritte** für Benutzer mit Bearbeitungsberechtigungen an: Zunächst wird angeboten, eine Person zu erstellen oder eine Stammbaumdatei zu importieren. Sobald Personen vorhanden sind, wird angeboten, sie durch das Erstellen einer Familie zu verbinden. Die Karte verschwindet, sobald der Stammbaum eine Familie enthält.
 
-Wenn der Stammbaumadministrator eine **Notiz für die Startseite** und/oder ein **Bild für die Startseite** konfiguriert hat, werden diese prominent oberhalb der Hauptspalten angezeigt. Wenn beide festgelegt sind, erscheint das Bild neben dem Text der Notiz. Unter [Administrationseinstellungen](../administration/customization.md) erfährst du, wie du diese konfigurierst.
+Wenn der Stammbaumadministrator eine **Notiz für die Startseite** und/oder ein **Bild für die Startseite** konfiguriert hat, werden diese prominent oberhalb der Hauptspalten angezeigt. Wenn beide festgelegt sind, erscheint das Bild neben dem Text der Notiz. Unter [Administrationseinstellungen](../administration/customization/) erfährst du, wie du diese konfigurierst.
 
-!!! tip
-    Wenn der Stammbaum leer ist und du über Bearbeitungsberechtigungen verfügst, zeigt das Dashboard eine Aufforderung "Erste Schritte" mit Schaltflächen an, über die du deine erste Person hinzufügen oder eine Stammbaumdatei importieren kannst.
+:::tip
+Wenn der Stammbaum leer ist und du über Bearbeitungsberechtigungen verfügst, zeigt das Dashboard eine Aufforderung "Erste Schritte" mit Schaltflächen an, über die du deine erste Person hinzufügen oder eine Stammbaumdatei importieren kannst.
+:::
 
 ## Gramps Web als App installieren
 
@@ -79,5 +79,6 @@ Wie du sie installierst, hängt von deinem Browser ab:
 
 Die Funktionsweise von Gramps Web ändert sich nicht und es werden keine Daten anders gespeichert – es handelt sich um dieselbe Anwendung, die lediglich als eigenständige App dargestellt wird.
 
-!!! note
-    Gramps Web muss weiterhin deinen Server erreichen, um deine Daten anzuzeigen. Eine installierte App ermöglicht es dir daher nicht, deinen Stammbaum offline zu durchsuchen.
+:::note
+Gramps Web muss weiterhin deinen Server erreichen, um deine Daten anzuzeigen. Eine installierte App ermöglicht es dir daher nicht, deinen Stammbaum offline zu durchsuchen.
+:::

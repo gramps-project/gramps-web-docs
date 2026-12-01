@@ -1,4 +1,6 @@
-# 服务器配置
+---
+title: 服务器配置
+---
 
 使用默认 Docker 镜像时，所有必要的配置都可以通过浏览器完成。但是，根据部署方式的不同，可能需要自定义服务器配置。
 
@@ -9,7 +11,7 @@
 
 对于这些设置，您可以使用配置文件或环境变量。
 
-使用基于 [Docker Compose 的设置](deployment.md) 时，您可以通过在 `grampsweb:` 块的 `volumes:` 键下添加以下列表项来包含配置文件：
+使用基于 [Docker Compose 的设置](../deployment/) 时，您可以通过在 `grampsweb:` 块的 `volumes:` 键下添加以下列表项来包含配置文件：
 
 ```yaml
       - /path/to/config.cfg:/app/config/config.cfg
@@ -23,15 +25,17 @@
 
 请注意，通过环境设置的配置选项优先于配置文件中的配置选项。如果两者同时存在，则以环境变量为准。
 
-!!! warning "未加前缀的环境变量已弃用"
-    出于历史原因，少数设置——`TREE`、`SECRET_KEY`、`USER_DB_URI`、`POSTGRES_USER`、`POSTGRES_PASSWORD`、`MEDIA_BASE_DIR`、`SEARCH_INDEX_DIR`、`EMAIL_HOST`、`EMAIL_PORT`、`EMAIL_HOST_USER`、`EMAIL_HOST_PASSWORD`、`DEFAULT_FROM_EMAIL`、`BASE_URL` 和 `STATIC_PATH`——仍然可以通过不带 `GRAMPSWEB_` 前缀的环境变量进行设置。此方式已弃用，启动时会记录警告，并将在未来版本中停止工作。请始终使用带前缀的形式，例如使用 `GRAMPSWEB_TREE`，而不是 `TREE`。
+:::caution[未加前缀的环境变量已弃用]
+出于历史原因，少数设置——`TREE`、`SECRET_KEY`、`USER_DB_URI`、`POSTGRES_USER`、`POSTGRES_PASSWORD`、`MEDIA_BASE_DIR`、`SEARCH_INDEX_DIR`、`EMAIL_HOST`、`EMAIL_PORT`、`EMAIL_HOST_USER`、`EMAIL_HOST_PASSWORD`、`DEFAULT_FROM_EMAIL`、`BASE_URL` 和 `STATIC_PATH`——仍然可以通过不带 `GRAMPSWEB_` 前缀的环境变量进行设置。此方式已弃用，启动时会记录警告，并将在未来版本中停止工作。请始终使用带前缀的形式，例如使用 `GRAMPSWEB_TREE`，而不是 `TREE`。
 
-    请注意，这仅涉及环境变量。在配置文件中，设置名称始终不带前缀。
+请注意，这仅涉及环境变量。在配置文件中，设置名称始终不带前缀。
+:::
 
-!!! tip "检查已弃用的选项"
-    如果您的服务器仍依赖已弃用的配置选项（例如未加前缀的环境变量、`SEARCH_INDEX_DIR` 或 `EMAIL_USE_TLS`），启动时会将其记录为警告。自 Gramps Web API 3.22 起，当您以管理员身份登录时，这些选项还会显示在**系统信息**页面顶部（可通过顶部应用栏中的用户图标访问），并列出相应的替代选项以及支持将被移除的版本。
+:::tip[检查已弃用的选项]
+如果您的服务器仍依赖已弃用的配置选项（例如未加前缀的环境变量、`SEARCH_INDEX_DIR` 或 `EMAIL_USE_TLS`），启动时会将其记录为警告。自 Gramps Web API 3.22 起，当您以管理员身份登录时，这些选项还会显示在**系统信息**页面顶部（可通过顶部应用栏中的用户图标访问），并列出相应的替代选项以及支持将被移除的版本。
 
-    旧版本首次运行向导存储在数据库中的电子邮件设置和基本 URL 也会列在那里。请在配置中将它们设置为存储的值；匹配后警告将消失。
+旧版本首次运行向导存储在数据库中的电子邮件设置和基本 URL 也会列在那里。请在配置中将它们设置为存储的值；匹配后警告将消失。
+:::
 
 ## 现有配置设置
 以下配置选项可用。
@@ -44,18 +48,19 @@
 `SECRET_KEY` | Flask 的密钥。该密钥不得公开共享。更改它将使所有访问令牌失效。
 `USER_DB_URI` | 用户数据库的数据库 URL。允许使用任何与 SQLAlchemy 兼容的 URL。
 
-!!! info
-    您可以使用以下命令生成安全的密钥，例如：
+:::note
+您可以使用以下命令生成安全的密钥，例如：
 
-    ```
-    python3 -c "import secrets;print(secrets.token_urlsafe(32))"
-    ```
+```
+python3 -c "import secrets;print(secrets.token_urlsafe(32))"
+```
+:::
 
 ### 可选设置
 
 键 | 描述
 ----|-------------
-`MEDIA_BASE_DIR` | 用作媒体文件基目录的路径，可覆盖 Gramps 中设置的媒体基目录。使用 [S3](s3.md) 时，必须采用 `s3://<bucket_name>` 的形式
+`MEDIA_BASE_DIR` | 用作媒体文件基目录的路径，可覆盖 Gramps 中设置的媒体基目录。使用 [S3](../s3/) 时，必须采用 `s3://<bucket_name>` 的形式
 `TREE_ID` | 单家谱模式下要使用的家谱数据库目录名称（当 `TREE` 未设置为 `*` 时）。设置后，服务器会通过目录名称而不是显示名称识别家谱，这样对重命名更加稳健。如果您希望通过 API 重命名家谱，则必须设置此项。可通过 `GET /api/trees/-` 找到目录名称（`id` 字段）。
 `SEARCH_INDEX_DB_URI` | 搜索索引的数据库 URL。仅允许使用 `sqlite` 或 `postgresql` 作为后端。默认为 `sqlite:///indexdir/search_index.db`，会在脚本运行路径下的 `indexdir` 文件夹中创建 SQLite 文件
 `SEARCH_INDEX_DIR` | **已弃用**（请改用 `SEARCH_INDEX_DB_URI`）。包含搜索索引的目录。如果设置了此项而未设置 `SEARCH_INDEX_DB_URI`，则搜索索引 URL 将派生为 `sqlite:///<SEARCH_INDEX_DIR>/search_index.db`。
@@ -76,24 +81,24 @@
 `CELERY_CONFIG` | Celery 后台任务队列的设置。有关可用设置，请参阅 [Celery](https://docs.celeryq.dev/en/stable/userguide/configuration.html)。
 `REPORT_DIR` | 存储运行 Gramps 报告输出的临时目录
 `EXPORT_DIR` | 存储导出 Gramps 数据库输出的临时目录
-`BACKUP_DIR` | 存储[备份](../administration/backups.md)的目录，每个家谱使用一个子目录（v3.24.0+）。如果未设置（默认情况），则无法在服务器上存储备份，但仍可从上传的文件中恢复备份。请使用持久化位置，例如 Docker 卷，并最好确保该位置本身也已备份或同步到其他位置。
+`BACKUP_DIR` | 存储[备份](../../administration/backups/)的目录，每个家谱使用一个子目录（v3.24.0+）。如果未设置（默认情况），则无法在服务器上存储备份，但仍可从上传的文件中恢复备份。请使用持久化位置，例如 Docker 卷，并最好确保该位置本身也已备份或同步到其他位置。
 `BACKUP_KEEP` | 每个家谱保留的备份数量；创建新备份时会删除较早的备份（v3.24.0+）。默认为 `5`
 `RATE_LIMIT_BACKUP` | 创建备份的速率限制，按家谱计算（v3.24.0+）。默认为 `"10 per day"`
 `RATE_LIMIT_MEDIA_ARCHIVE` | 在导出页面创建媒体存档的速率限制。默认为 `"1 per hour"`
 `REGISTRATION_DISABLED` | 如果为 `True`，则禁止新用户注册（默认为 `False`）。自 Gramps Web API 3.26 起，登录页面还会隐藏注册链接。
 `PROXY_FIX_X_FOR` | Gramps Web 前方受信任的反向代理数量（v3.26.0+）。在单个反向代理后方设置为 `1`，这样速率限制将按客户端应用，而不是对所有用户统一应用。默认为 `0`。只有在服务器只能通过这些代理访问时才设置此项。
-`DISABLE_TELEMETRY` | 如果为 `True`，则禁用统计遥测（默认为 `False`）。详情请参阅[遥测](telemetry.md)。
+`DISABLE_TELEMETRY` | 如果为 `True`，则禁用统计遥测（默认为 `False`）。详情请参阅[遥测](../telemetry/)。
 `PILLOW_MAX_IMAGE_PIXELS` | 设置 `PIL.Image.MAX_IMAGE_PIXELS` 参数，该参数表示所处理图像可以包含的像素数量。详情请参阅 [文档](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.MAX_IMAGE_PIXELS)。
 `MAX_THUMBNAIL_FILE_BYTES` | 为缩略图设置硬性最大文件大小。默认为 `50 * 1024 * 1024`（50 MB）。提高此值可能会大幅增加内存使用量；如果大文件在内存中解压，可能导致内存不足崩溃或数据丢失。
 
 
-!!! info
-    使用环境变量进行配置时，诸如 `EMAIL_USE_SSL` 之类的布尔选项必须是字符串 `true` 或 `false`（区分大小写）！
-
+:::note
+使用环境变量进行配置时，诸如 `EMAIL_USE_SSL` 之类的布尔选项必须是字符串 `true` 或 `false`（区分大小写）！
+:::
 
 ### PostgreSQL 数据库的设置
 
-如果您的家谱托管在使用 SharedPostgreSQL 插件的 [PostgreSQL 数据库](postgres.md)中，则必须设置以下选项。
+如果您的家谱托管在使用 SharedPostgreSQL 插件的 [PostgreSQL 数据库](../postgres/)中，则必须设置以下选项。
 
 键 | 描述
 ----|-------------
@@ -103,7 +108,7 @@
 
 ### 与托管多个家谱相关的设置
 
-使用[托管多个家谱](multi-tree.md)时，以下设置与此相关。
+使用[托管多个家谱](../multi-tree/)时，以下设置与此相关。
 
 
 键 | 描述
@@ -116,7 +121,7 @@
 
 ### OIDC 身份验证的设置
 
-如果您希望使用外部提供商进行 OpenID Connect（OIDC）身份验证，则需要这些设置。有关详细的设置说明和示例，请参阅 [OIDC 身份验证](oidc.md)。
+如果您希望使用外部提供商进行 OpenID Connect（OIDC）身份验证，则需要这些设置。有关详细的设置说明和示例，请参阅 [OIDC 身份验证](../oidc/)。
 
 键 | 描述
 ----|-------------
@@ -128,10 +133,10 @@
 `OIDC_SCOPES` | OAuth 作用域。默认为 "openid email profile"
 `OIDC_USERNAME_CLAIM` | 用于用户名的声明。默认为 "preferred_username"
 `OIDC_OPENID_CONFIG_URL` | 可选：OpenID Connect 配置端点的 URL（如果不使用标准 `/.well-known/openid-configuration`）
-`OIDC_PKCE` | 布尔值，表示是否使用 PKCE。如果未设置，则当提供商的发现文档列出 `S256` 时使用 PKCE。请参阅 [PKCE](oidc.md#pkce)
+`OIDC_PKCE` | 布尔值，表示是否使用 PKCE。如果未设置，则当提供商的发现文档列出 `S256` 时使用 PKCE。请参阅 [PKCE](../oidc/#pkce)
 `OIDC_DISABLE_LOCAL_AUTH` | 布尔值，表示是否禁用本地用户名/密码身份验证。默认为 `False`
 `OIDC_AUTO_REDIRECT` | 布尔值，表示配置的提供商只有一个时是否自动重定向到 OIDC。默认为 `False`
-`OIDC_ALLOWED_REDIRECT_URIS` | 原生应用可接收登录结果的 `https` URI 列表（v3.26.0+），在环境变量中设置为 JSON 列表。默认为空。只有当原生应用的文档要求时才需要。请参阅[原生应用](oidc.md#native-apps)
+`OIDC_ALLOWED_REDIRECT_URIS` | 原生应用可接收登录结果的 `https` URI 列表（v3.26.0+），在环境变量中设置为 JSON 列表。默认为空。只有当原生应用的文档要求时才需要。请参阅[原生应用](../oidc/#native-apps)
 
 #### 内置 OIDC 提供商
 
@@ -143,8 +148,8 @@
 `OIDC_GOOGLE_CLIENT_SECRET` | Google OAuth 的客户端密钥
 `OIDC_MICROSOFT_CLIENT_ID` | Microsoft OAuth 的客户端 ID
 `OIDC_MICROSOFT_CLIENT_SECRET` | Microsoft OAuth 的客户端密钥
-`OIDC_GOOGLE_PKCE` | 布尔值，Google 的 PKCE 设置，请参阅 [PKCE](oidc.md#pkce)
-`OIDC_MICROSOFT_PKCE` | 布尔值，Microsoft 的 PKCE 设置，请参阅 [PKCE](oidc.md#pkce)
+`OIDC_GOOGLE_PKCE` | 布尔值，Google 的 PKCE 设置，请参阅 [PKCE](../oidc/#pkce)
+`OIDC_MICROSOFT_PKCE` | 布尔值，Microsoft 的 PKCE 设置，请参阅 [PKCE](../oidc/#pkce)
 
 #### OIDC 角色映射
 
@@ -162,10 +167,11 @@
 
 ### 仅适用于 AI 功能的设置
 
-如果您希望使用 AI 聊天，则需要这些设置。详情请参阅 [设置 AI 聊天](chat.md)。
+如果您希望使用 AI 聊天，则需要这些设置。详情请参阅 [设置 AI 聊天](../chat/)。
 
-!!! note
-    自 Gramps Web API 3.25 起，用于语义搜索的 `VECTOR_EMBEDDING_MODEL`、`VECTOR_EMBEDDING_BASE_URL` 和 `VECTOR_EMBEDDING_API_KEY` 设置会被忽略，因为该版本移除了语义搜索。AI 聊天只需要 `LLM_MODEL`。
+:::note
+自 Gramps Web API 3.25 起，用于语义搜索的 `VECTOR_EMBEDDING_MODEL`、`VECTOR_EMBEDDING_BASE_URL` 和 `VECTOR_EMBEDDING_API_KEY` 设置会被忽略，因为该版本移除了语义搜索。AI 聊天只需要 `LLM_MODEL`。
+:::
 
 键 | 描述
 ----|-------------
@@ -174,8 +180,8 @@
 `LLM_MAX_OUTPUT_TOKENS` | 模型在单次响应中可以生成的最大令牌数。默认未设置，此时限制由模型服务器决定。适用于自身没有限制的模型服务器，否则响应可能无限持续。
 `LLM_MAX_CONTEXT_LENGTH` | 提供给 LLM 的家谱上下文字符数限制。默认为 50000。
 `LLM_SYSTEM_PROMPT` | LLM 聊天助手的自定义系统提示词（v3.6.0+）。如果未设置，则使用针对家谱优化的默认提示词。
-`LLM_VISION` | 布尔值，表示用户是否可以在问题中附加图像（v3.26.0+）。仅当模型接受图像时才启用。默认为 `False`。请参阅[问题中的图像](chat.md#images-in-questions)
-`LLM_ALLOW_WRITE_PROPOSALS` | 布尔值，表示助手是否可以向用户提议对家谱进行更改，以供用户审核和应用（v3.26.0+）。默认为 `False`。请参阅[允许助手提议更改](chat.md#letting-the-assistant-propose-changes)
+`LLM_VISION` | 布尔值，表示用户是否可以在问题中附加图像（v3.26.0+）。仅当模型接受图像时才启用。默认为 `False`。请参阅[问题中的图像](../chat/#images-in-questions)
+`LLM_ALLOW_WRITE_PROPOSALS` | 布尔值，表示助手是否可以向用户提议对家谱进行更改，以供用户审核和应用（v3.26.0+）。默认为 `False`。请参阅[允许助手提议更改](../chat/#letting-the-assistant-propose-changes)
 
 
 ## 配置文件示例

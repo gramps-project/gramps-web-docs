@@ -1,4 +1,6 @@
-# Usa el blog integrado
+---
+title: Usa el blog integrado
+---
 
 El blog está destinado a presentar historias sobre tu investigación de historia familiar.
 
@@ -20,7 +22,7 @@ Guardar el formulario crea la fuente subyacente, la nota y la etiqueta `Blog` pa
 
 ### Agregar una publicación manualmente
 
-También puedes crear una publicación construyendo los objetos subyacentes tú mismo. Esta es la única forma de hacerlo en Gramps Desktop ([sincronizado](../administration/sync.md) con Gramps Web), y los pasos son los mismos en ambas aplicaciones:
+También puedes crear una publicación construyendo los objetos subyacentes tú mismo. Esta es la única forma de hacerlo en Gramps Desktop ([sincronizado](../../administration/sync/) con Gramps Web), y los pasos son los mismos en ambas aplicaciones:
 
 - Agrega una nueva fuente. El título de la fuente será el título de tu publicación de blog, el autor de la fuente será el autor de la publicación.
 - Opcionalmente, asocia la fuente con un repositorio correspondiente a tu blog de Gramps Web.

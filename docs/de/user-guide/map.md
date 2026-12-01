@@ -1,4 +1,6 @@
-# Karte
+---
+title: Karte
+---
 
 Die Seite „Karte“ zeigt alle Orte in deinem Stammbaum als interaktive Markierungen auf einer geografischen Karte an. Sie ist über die Seitenleiste erreichbar.
 
@@ -6,8 +8,9 @@ Die Seite „Karte“ zeigt alle Orte in deinem Stammbaum als interaktive Markie
 
 Nur Orte, für die GPS-Koordinaten in der Gramps-Datenbank gespeichert sind, werden auf der Karte angezeigt. Orte ohne Koordinaten werden stillschweigend ausgelassen. GPS-Koordinaten können auf der Ortsdetailseite festgelegt werden (bearbeite den Ort und fülle die Felder für Breitengrad und Längengrad aus).
 
-!!! tip
-    Wenn viele deiner Orte auf der Karte fehlen, öffne eine Ortsdetailseite und prüfe, ob Breitengrad und Längengrad festgelegt sind. Du kannst Koordinaten direkt in der Bearbeitungsansicht des Ortes hinzufügen oder korrigieren.
+:::tip
+Wenn viele deiner Orte auf der Karte fehlen, öffne eine Ortsdetailseite und prüfe, ob Breitengrad und Längengrad festgelegt sind. Du kannst Koordinaten direkt in der Bearbeitungsansicht des Ortes hinzufügen oder korrigieren.
+:::
 
 Jeder Ort mit Koordinaten wird als Markierung angezeigt. Wenn du auf eine Markierung klickst, wird eine Zusammenfassungskarte mit dem Ortsnamen und den zugehörigen Ereignissen und Personen geöffnet. Klicke auf den Ortsnamen in der Karte, um die vollständige Ortsdetailseite zu öffnen.
 
@@ -51,8 +54,9 @@ Wechselt die Basiskarte zu [OpenHistoricalMap](https://www.openhistoricalmap.org
 
 Wenn die Ebene „Historische Karte“ aktiv ist, filtert der Zeitschieberegler auch die Kartenkacheln selbst: OHM stellt die Karte so dar, wie sie im ausgewählten Jahr aussah. Dadurch werden historische Grenzen, Ortsnamen und Merkmale anstelle der modernen angezeigt. So kannst du sowohl den Aufenthaltsort deiner Vorfahren als auch den zeitgenössischen geografischen und politischen Kontext in einer einzigen Ansicht sehen.
 
-!!! note
-    Die Abdeckung von OpenHistoricalMap variiert je nach Region und Zeitraum. In Gebieten oder Epochen mit wenigen Beiträgen werden möglicherweise nur wenige historische Details angezeigt. Wenn dir fehlende oder ungenaue historische Daten auffallen, erwäge, zu [OpenHistoricalMap beizutragen](https://www.openhistoricalmap.org) – es handelt sich um ein offenes Gemeinschaftsprojekt, das von allen bearbeitet werden kann.
+:::note
+Die Abdeckung von OpenHistoricalMap variiert je nach Region und Zeitraum. In Gebieten oder Epochen mit wenigen Beiträgen werden möglicherweise nur wenige historische Details angezeigt. Wenn dir fehlende oder ungenaue historische Daten auffallen, erwäge, zu [OpenHistoricalMap beizutragen](https://www.openhistoricalmap.org) – es handelt sich um ein offenes Gemeinschaftsprojekt, das von allen bearbeitet werden kann.
+:::
 
 ## Benutzerdefinierte Kartenüberlagerungen
 
@@ -81,7 +85,7 @@ An Orte können Kartendateien als Medienobjekte angehängt werden – zum Beispi
 
 Wenn du einen Ort auf der Karte auswählst, werden seine Kartendateien über der Karte angezeigt, wobei die in der Datei gespeicherten Farben verwendet werden, sofern vorhanden. Dies funktioniert auch für Orte ohne Koordinaten: Die Karte zoomt dann auf das von den Dateien abgedeckte Gebiet. Solange der Ort ausgewählt ist, werden seine Dateien im Ebenenwechsler unter „Deine Karten“ aufgelistet, wo du jede einzelne ausblenden kannst.
 
-Um eine Kartendatei zu einem Ort hinzuzufügen, füge sie wie jede andere [Mediendatei](media.md) zur Galerie des Ortes hinzu.
+Um eine Kartendatei zu einem Ort hinzuzufügen, füge sie wie jede andere [Mediendatei](../media/) zur Galerie des Ortes hinzu.
 
 ## Wikidata-Gebäude
 
@@ -95,5 +99,6 @@ Benutzer, die Objekte hinzufügen können, sehen in den Gebäudedetails eine Sch
 
 Wenn sich ein Ort in deinem Stammbaum am selben Standort wie das Gebäude befindet, lautet die Schaltfläche stattdessen **Gespeicherten Ort öffnen** und zeigt diesen Ort an.
 
-!!! info
-    Der Serveradministrator kann die Ebene „Wikidata-Gebäude“ mit der Option `mapWikidata` der [Frontend-Konfiguration](../install_setup/frontend-config.md) entfernen.
+:::note
+Der Serveradministrator kann die Ebene „Wikidata-Gebäude“ mit der Option `mapWikidata` der [Frontend-Konfiguration](../../install_setup/frontend-config/) entfernen.
+:::

@@ -1,6 +1,8 @@
-# Pesquisa
+---
+title: Pesquisa
+---
 
-A página de pesquisa é acessível clicando no ícone da lupa na barra superior do aplicativo ou pressionando o atalho de teclado `s` [atalho de teclado](shortcuts.md).
+A página de pesquisa é acessível clicando no ícone da lupa na barra superior do aplicativo ou pressionando o atalho de teclado `s` [atalho de teclado](../shortcuts/).
 
 ## Pesquisa de texto completo
 
@@ -15,7 +17,7 @@ Cada resultado mostra o tipo de objeto, seu nome e alguns detalhes, por exemplo,
 - `or` se aplica às palavras diretamente ao seu lado: `Meyer or Maier Berlin` significa "(Meyer or Maier) and Berlin". Parênteses não são suportados.
 - **Aspas** correspondem a uma frase, ou seja, palavras nesta ordem: `"Johann Georg"`.
 - **Coringa:** um `*` final corresponde a qualquer final, por exemplo, `Mey*` corresponde a "Meyer", "Meyers", "Meyerhofer", etc. Isso também funciona para frases: `"Johann Georg"*`.
-- **A última palavra é completada.** Se a consulta termina em uma letra ou dígito, ela é pesquisada como se terminasse em `*`, então `Anna Smi` já encontra "Anna Smith". Para pesquisar a última palavra exatamente, termine a consulta com um espaço ou coloque a palavra entre aspas. O mesmo se aplica às caixas de pesquisa dos seletores de objeto e ao [mapa](map.md#search).
+- **A última palavra é completada.** Se a consulta termina em uma letra ou dígito, ela é pesquisada como se terminasse em `*`, então `Anna Smi` já encontra "Anna Smith". Para pesquisar a última palavra exatamente, termine a consulta com um espaço ou coloque a palavra entre aspas. O mesmo se aplica às caixas de pesquisa dos seletores de objeto e ao [mapa](../map/#search).
 - `or` e `and` são reconhecidos em qualquer caso. Para pesquisar uma dessas palavras, coloque-a entre aspas.
 - Palavras não podem ser excluídas; não há "não".
 

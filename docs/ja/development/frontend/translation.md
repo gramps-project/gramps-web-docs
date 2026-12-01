@@ -1,6 +1,5 @@
 ---
-hide:
-  - toc
+title: 翻訳
 ---
 
 Gramps Webは、コミュニティによって提供された40以上の言語のGramps Desktopの翻訳を活用しています。Webアプリ専用の追加文字列は、Weblateを介して翻訳されています。

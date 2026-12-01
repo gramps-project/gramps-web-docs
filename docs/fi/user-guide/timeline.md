@@ -1,7 +1,10 @@
-# Aikajana
+---
+title: Aikajana
+---
 
-!!! info
-    Aikajanakatselu vaatii riittävän uuden Gramps Web API -version. Jos palvelimesi on vanhempi, **Aikajana**-kohta on piilotettu sivupalkista.
+:::note
+Aikajanakatselu vaatii riittävän uuden Gramps Web API -version. Jos palvelimesi on vanhempi, **Aikajana**-kohta on piilotettu sivupalkista.
+:::
 
 **Aikajana** on sivupalkin kohta, joka näyttää kaikki tapahtumat perhepuussasi aikajärjestyksessä vaakasuoralla, zoomattavalla aikajanalla.
 

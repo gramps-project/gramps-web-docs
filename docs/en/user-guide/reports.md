@@ -1,4 +1,6 @@
-# Reports
+---
+title: Reports
+---
 
 A report is a formatted, downloadable document generated from your family tree data. Reports are the same plugins available in Gramps Desktop – see the [Gramps Wiki page on Reports](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) for a full overview. The web interface runs the same report engine on the server and delivers the resulting file to your browser.
 
@@ -26,5 +28,6 @@ Click a report to open its options page, which shows:
 
 Adjust the options as needed, then click **Generate**. The report is generated on the server and the resulting file is downloaded to your browser automatically.
 
-!!! tip
-    Most reports default to the **database home person** – the home person set in the Gramps database, which may differ from your personal home person setting in the browser. If the report covers the wrong person, change the person option in the report's settings.
+:::tip
+Most reports default to the **database home person** – the home person set in the Gramps database, which may differ from your personal home person setting in the browser. If the report covers the wrong person, change the person option in the report's settings.
+:::

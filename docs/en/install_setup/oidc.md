@@ -1,9 +1,12 @@
-# OIDC Authentication
+---
+title: OIDC Authentication
+---
 
 Gramps Web supports OpenID Connect (OIDC) authentication, allowing users to log in using external identity providers. This includes the built-in providers Google and Microsoft, as well as custom OIDC providers like Keycloak, Authentik, and Authelia.
 
-!!! warning "GitHub as an OIDC provider is no longer supported"
-    If you have `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` set from an earlier version, remove them – they are now ignored, and users who previously signed in via GitHub can no longer log in that way. GitHub is an OAuth 2.0 provider, not an OpenID Connect provider, and never returned the claim Gramps Web relies on for identity, so it was never fully reliable.
+:::caution[GitHub as an OIDC provider is no longer supported]
+If you have `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` set from an earlier version, remove them – they are now ignored, and users who previously signed in via GitHub can no longer log in that way. GitHub is an OAuth 2.0 provider, not an OpenID Connect provider, and never returned the claim Gramps Web relies on for identity, so it was never fully reliable.
+:::
 
 ## Overview
 
@@ -17,10 +20,11 @@ OIDC authentication allows you to:
 
 ## Configuration
 
-To enable OIDC authentication, you need to configure the appropriate settings in your Gramps Web configuration file or environment variables. See the [Server Configuration](configuration.md#settings-for-oidc-authentication) page for a complete list of available OIDC settings.
+To enable OIDC authentication, you need to configure the appropriate settings in your Gramps Web configuration file or environment variables. See the [Server Configuration](../configuration/#settings-for-oidc-authentication) page for a complete list of available OIDC settings.
 
-!!! info
-    When using environment variables, remember to prefix each setting name with `GRAMPSWEB_` (e.g., `GRAMPSWEB_OIDC_ENABLED`). See [Configuration file vs. environment variables](configuration.md#configuration-file-vs-environment-variables) for details.
+:::note
+When using environment variables, remember to prefix each setting name with `GRAMPSWEB_` (e.g., `GRAMPSWEB_OIDC_ENABLED`). See [Configuration file vs. environment variables](../configuration/#configuration-file-vs-environment-variables) for details.
+:::
 
 ### Built-in Providers
 
@@ -31,8 +35,9 @@ Gramps Web has built-in support for popular identity providers. To use them, you
 
 You can configure multiple providers simultaneously. The system will automatically detect which providers are available based on the configuration values.
 
-!!! tip "Microsoft: single-tenant deployments"
-    The built-in Microsoft provider uses the multi-tenant `/common` endpoint and accepts logins from any Microsoft account by design. If you only want to allow users from your own tenant, use the [custom OIDC provider](#custom-oidc-providers) with your tenant-specific issuer URL instead, which keeps issuer validation active and restricts logins to that tenant.
+:::tip[Microsoft: single-tenant deployments]
+The built-in Microsoft provider uses the multi-tenant `/common` endpoint and accepts logins from any Microsoft account by design. If you only want to allow users from your own tenant, use the [custom OIDC provider](#custom-oidc-providers) with your tenant-specific issuer URL instead, which keeps issuer validation active and restricts logins to that tenant.
+:::
 
 ### Custom OIDC Providers
 
@@ -59,7 +64,7 @@ Whether PKCE is used is decided at login as follows:
 - If `OIDC_PKCE` is set to `False`, PKCE is not used, even if the provider supports it.
 - If `OIDC_PKCE` is not set, or set but empty, PKCE is used if the provider's discovery document (`/.well-known/openid-configuration`) lists `S256` in `code_challenge_methods_supported`, and not used otherwise.
 
-For most setups you don't need to set anything. Set `OIDC_PKCE` to `True` if your provider requires PKCE but doesn't advertise `S256` in its discovery document, and to `False` if your provider advertises `S256` but mishandles it. As environment variables, booleans must be lowercase (`GRAMPSWEB_OIDC_PKCE=true`), see [Configuration](configuration.md).
+For most setups you don't need to set anything. Set `OIDC_PKCE` to `True` if your provider requires PKCE but doesn't advertise `S256` in its discovery document, and to `False` if your provider advertises `S256` but mishandles it. As environment variables, booleans must be lowercase (`GRAMPSWEB_OIDC_PKCE=true`), see [Configuration](../configuration/).
 
 For the built-in providers, the corresponding options are `OIDC_GOOGLE_PKCE` and `OIDC_MICROSOFT_PKCE`.
 
@@ -69,7 +74,7 @@ The PKCE code verifier is kept in the user's session between the redirect to the
 
 On a multi-tree server, a user who signs in with an identity that is already linked to a Gramps Web account is logged into that account's tree, so the plain login page works for them.
 
-To create a *new* account with an OIDC identity, Gramps Web needs to know the tree it should belong to. New users therefore have to start from the tree's registration link (`/register/<tree_id>`, see [Registration link](../administration/users.md#registration-link-multi-tree-setup-only)), or from the login page of the tree (`/login/<tree_id>`). Both offer the configured providers. Signing in with an unknown identity from the plain login page is refused with a message pointing to the registration link. This requires Gramps Web API 3.25.3 and Gramps Web 26.11.2 or newer.
+To create a *new* account with an OIDC identity, Gramps Web needs to know the tree it should belong to. New users therefore have to start from the tree's registration link (`/register/<tree_id>`, see [Registration link](../../administration/users/#registration-link-multi-tree-setup-only)), or from the login page of the tree (`/login/<tree_id>`). Both offer the configured providers. Signing in with an unknown identity from the plain login page is refused with a message pointing to the registration link. This requires Gramps Web API 3.25.3 and Gramps Web 26.11.2 or newer.
 
 Behind the scenes, the login starts with:
 
@@ -81,8 +86,9 @@ where `tree` is optional unless a new account is created. Passing the ID of a tr
 
 An OIDC identity is bound to exactly one Gramps Web account, which in turn belongs to exactly one tree – logging in against a different tree fails rather than moving the account. There is no way to link a single identity at the provider to accounts in several trees; users who need access to multiple trees need separate identities at the provider (e.g. distinct usernames or accounts).
 
-!!! warning
-    A site administrator account with no associated tree (see [creating an admin account](../administration/owner.md)) cannot be created via OIDC, since an account created by an OIDC login always belongs to a tree. Create such accounts with a local username and password.
+:::caution
+A site administrator account with no associated tree (see [creating an admin account](../../administration/owner/)) cannot be created via OIDC, since an account created by an OIDC login always belongs to a tree. Create such accounts with a local username and password.
+:::
 
 ### Native apps
 
@@ -139,8 +145,9 @@ Once role mapping is configured, on every login:
 - If the role claim is present but the user belongs to no mapped group, their role is set to disabled. This is a fail-closed default, not a bug – Gramps Web cannot infer a role for a group it doesn't recognize.
 - If the role claim is absent from the token entirely, the existing role is left unchanged; a new account still defaults to disabled.
 
-!!! warning "Google does not send a groups claim"
-    Google's tokens never include a `groups` claim, so with role mapping enabled, Google logins fall under "claim absent" above: existing users keep their role, but new Google users are created disabled and need manual approval. Keep this in mind before enabling role mapping only for another provider – it does not, by itself, disable existing Google users.
+:::caution[Google does not send a groups claim]
+Google's tokens never include a `groups` claim, so with role mapping enabled, Google logins fall under "claim absent" above: existing users keep their role, but new Google users are created disabled and need manual approval. Keep this in mind before enabling role mapping only for another provider – it does not, by itself, disable existing Google users.
+:::
 
 Microsoft Entra returns app roles and group memberships only in the ID token, not from the userinfo endpoint. Gramps Web merges the ID token's claims into the userinfo response so that `OIDC_ROLE_CLAIM` works the same way as for other providers; where both contain a claim, the userinfo value takes precedence.
 
@@ -148,8 +155,9 @@ Microsoft Entra returns app roles and group memberships only in the ID token, no
 
 New accounts created through OIDC start out disabled unless role mapping assigns them a role (see above). On a brand-new instance nobody can approve a disabled account, and if `OIDC_DISABLE_LOCAL_AUTH` is also enabled there is no password login to fall back on either.
 
-!!! warning "Configure an owner/admin group before the first login"
-    Before anyone logs in via OIDC for the first time, set `OIDC_GROUP_OWNER` (or `OIDC_GROUP_ADMIN`) and make sure the first user belongs to that group at the provider. Otherwise the instance cannot be bootstrapped through OIDC at all.
+:::caution[Configure an owner/admin group before the first login]
+Before anyone logs in via OIDC for the first time, set `OIDC_GROUP_OWNER` (or `OIDC_GROUP_ADMIN`) and make sure the first user belongs to that group at the provider. Otherwise the instance cannot be bootstrapped through OIDC at all.
+:::
 
 ## Accounts and Usernames
 
@@ -162,7 +170,7 @@ A numeric suffix is appended on collision. There is no way to rename an OIDC-cre
 
 An OIDC login never attaches itself to an existing local account that happens to share its e-mail address – this is deliberate, since linking accounts by e-mail is an account-takeover vector. A user who already has a local account gets a second, separate account the first time they log in via OIDC, unless they first link the provider to their account.
 
-Since Gramps Web API 3.24, users can link OIDC identities to their existing account, and list and unlink them, under [User Settings > Linked sign-in methods](../user-guide/settings.md#linked-sign-in-methods). Linking requires a recent login and is confirmed with the user's own token, so it also works when the frontend is on a different origin than the API. An identity can belong to only one account; to link one that already has its own account, an administrator first deletes that account (its edits remain, but the revision history no longer shows its name). The last linked identity can only be unlinked with the account's current password, and not at all if `OIDC_DISABLE_LOCAL_AUTH` is set.
+Since Gramps Web API 3.24, users can link OIDC identities to their existing account, and list and unlink them, under [User Settings > Linked sign-in methods](../../user-guide/settings/#linked-sign-in-methods). Linking requires a recent login and is confirmed with the user's own token, so it also works when the frontend is on a different origin than the API. An identity can belong to only one account; to link one that already has its own account, an administrator first deletes that account (its edits remain, but the revision history no longer shows its name). The last linked identity can only be unlinked with the account's current password, and not at all if `OIDC_DISABLE_LOCAL_AUTH` is set.
 
 E-mail addresses from the provider are only stored if the provider marks them verified (or omits the `email_verified` claim entirely); otherwise the login proceeds without storing an e-mail address. Since e-mail addresses do not have to be unique (since Gramps Web API 3.22), an address is stored even if another account already uses it.
 
@@ -170,8 +178,9 @@ E-mail addresses from the provider are only stored if the provider marks them ve
 
 Gramps Web supports Single Sign-Out (SSO logout) for OIDC providers. `GET /api/oidc/logout/` looks up the provider's `end_session_endpoint` and returns it as `logout_url` in the response; it is the Gramps Web frontend that navigates the browser there to actually end the session at the identity provider. `logout_url` is `null` when the provider has no `end_session_endpoint`.
 
-!!! warning "Tokens are not revoked on logout"
-    Logging out only ends the browser session; there is currently no way to revoke a Gramps Web token that has already been issued. Tokens stay valid until they expire (`JWT_ACCESS_TOKEN_EXPIRES`, default 15 minutes for access tokens), regardless of whether the user has since logged out at Gramps Web or at the identity provider.
+:::caution[Tokens are not revoked on logout]
+Logging out only ends the browser session; there is currently no way to revoke a Gramps Web token that has already been issued. Tokens stay valid until they expire (`JWT_ACCESS_TOKEN_EXPIRES`, default 15 minutes for access tokens), regardless of whether the user has since logged out at Gramps Web or at the identity provider.
+:::
 
 ## Troubleshooting
 
@@ -215,8 +224,9 @@ Gramps Web decides whether to use PKCE when a login starts (see [PKCE](#pkce)). 
     - Present, but the login still fails at the callback: the provider rejected the code verifier. The session cookie may have been lost between the redirect and the callback (see branch 3 above), or the provider does not support `S256`, in which case set `OIDC_PKCE` to `False` if the provider does not require PKCE.
     - Absent: the settings above were not applied. Check that the environment variable has the right prefix and a lowercase value (for example `GRAMPSWEB_OIDC_PKCE=true` in Docker; `True` is not read as a boolean), restart the server, and look at the configuration again.
 
-!!! note
-    With PKCE enabled at the provider as *optional*, or not enabled at all, logins work whether or not Gramps Web sends a challenge. Only providers (or clients) configured to *require* PKCE make this setting matter.
+:::note
+With PKCE enabled at the provider as *optional*, or not enabled at all, logins work whether or not Gramps Web sends a challenge. Only providers (or clients) configured to *require* PKCE make this setting matter.
+:::
 
 ## Example Configurations
 

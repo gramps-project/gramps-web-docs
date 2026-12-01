@@ -1,16 +1,20 @@
-# Personalizar a árvore
+---
+title: Personalizar a árvore
+---
 
-Os proprietários e administradores da árvore podem adaptar o nome e a aparência da árvore, bem como sua página inicial, para todos os usuários. Essas configurações estão localizadas nas seções **Configurações da árvore** e **Personalização** das [Configurações de administração](settings.md).
+Os proprietários e administradores da árvore podem adaptar o nome e a aparência da árvore, bem como sua página inicial, para todos os usuários. Essas configurações estão localizadas nas seções **Configurações da árvore** e **Personalização** das [Configurações de administração](../settings/).
 
 ## Nome da Árvore Genealógica
 
-!!! note
-    Renomear a árvore só funciona em uma [configuração de múltiplas árvores](../install_setup/multi-tree.md) ou quando `TREE_ID` está explicitamente definido na [configuração do servidor](../install_setup/configuration.md). Em uma instalação padrão de árvore única sem `TREE_ID` definido, isso gerará um erro.
+:::note
+Renomear a árvore só funciona em uma [configuração de múltiplas árvores](../../install_setup/multi-tree/) ou quando `TREE_ID` está explicitamente definido na [configuração do servidor](../../install_setup/configuration/). Em uma instalação padrão de árvore única sem `TREE_ID` definido, isso gerará um erro.
+:::
 
 Isso permite mudar o nome do banco de dados subjacente da árvore genealógica Gramps. Digite um novo nome e clique em **Renomear** para aplicar.
 
-!!! tip
-    Se você só quiser mudar o nome exibido na barra do aplicativo sem renomear o banco de dados, use a configuração de [Título do aplicativo](#app-title) em vez disso.
+:::tip
+Se você só quiser mudar o nome exibido na barra do aplicativo sem renomear o banco de dados, use a configuração de [Título do aplicativo](#app-title) em vez disso.
+:::
 
 ## Informações do Pesquisador
 

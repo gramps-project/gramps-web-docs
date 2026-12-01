@@ -1,4 +1,6 @@
-# Historial de Revisiones
+---
+title: Historial de Revisiones
+---
 
 La vista del historial de revisiones muestra todas las ediciones que se han realizado en el árbol genealógico.
 
@@ -14,8 +16,9 @@ Para ver el historial de una persona, familia, evento u otro objeto en particula
 
 Haz clic en **Mostrar más** para cargar entradas más antiguas; para objetos con un historial muy largo, solo se muestran las revisiones más recientes. Para objetos que se cambiaron por última vez antes de que se registrara el historial de revisiones, la pestaña solo muestra la hora del último cambio.
 
-!!! nota
-    La pestaña Revisiones es visible para miembros y superiores y requiere la versión 3.22 o posterior de la API Web de Gramps.
+:::note
+La pestaña Revisiones es visible para miembros y superiores y requiere la versión 3.22 o posterior de la API Web de Gramps.
+:::
 
 ## Deshaciendo una revisión
 

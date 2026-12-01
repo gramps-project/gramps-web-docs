@@ -1,4 +1,6 @@
-# Tilpasning af frontend
+---
+title: Tilpasning af frontend
+---
 
 Gramps Web frontend er en Javascript-applikation, der distribueres som et sæt af statiske HTML-, CSS- og Javascript-filer. Normalt er der ikke behov for nogen særlig konfiguration af frontend. Dog kan nogle adfærd ændres ved at indstille passende muligheder i `config.js`-filen i roden af distributionen.
 
@@ -20,4 +22,4 @@ Nøgle | Type | Beskrivelse
 `mapBaseStyleLight` | string | MapLibre stil URL til basiskortet i lys tema (standard: `https://tiles.openfreemap.org/styles/liberty`)
 `mapBaseStyleDark` | string | MapLibre stil URL til basiskortet i mørkt tema (standard: `https://tiles.openfreemap.org/styles/dark`)
 `mapOhmStyle` | string | MapLibre stil URL til OpenHistoricalMap overlay (standard: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
-`mapWikidata` | boolean | Hvis falsk, fjern [Wikidata bygninger](../user-guide/map.md#wikidata-buildings) laget fra kortet (standard: sand)
+`mapWikidata` | boolean | Hvis falsk, fjern [Wikidata bygninger](../../user-guide/map/#wikidata-buildings) laget fra kortet (standard: sand)

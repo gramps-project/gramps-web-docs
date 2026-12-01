@@ -1,3 +1,7 @@
+---
+title: Registrazione
+---
+
 In un'installazione a singolo albero, chiunque può registrare un nuovo account in un'istanza di Gramps Web, ma dovrà essere abilitato manualmente da un proprietario del sito prima di poter essere utilizzato per accedere.
 
 In un'installazione a più alberi, gli utenti necessitano inoltre dell'ID dell'albero per registrarsi; in pratica, ciò significa che possono registrarsi utilizzando un link di registrazione condiviso dal proprietario dell'albero.
@@ -24,6 +28,6 @@ Se l'e-mail di conferma non arriva (e hai controllato la cartella Spam), potrebb
 
 ## 4. Abilita l'account
 
-Dopo che l'indirizzo e-mail è stato confermato, il proprietario dell'albero riceverà una notifica via e-mail e potrà abilitare il nuovo account utente andando nella sezione "Amministrazione utenti" nella pagina delle impostazioni (accessibile tramite l'icona utente nella barra superiore dell'app) e cambiando il ruolo dell'utente da "disabilitato" a uno degli [altri ruoli](../install_setup/users.md).
+Dopo che l'indirizzo e-mail è stato confermato, il proprietario dell'albero riceverà una notifica via e-mail e potrà abilitare il nuovo account utente andando nella sezione "Amministrazione utenti" nella pagina delle impostazioni (accessibile tramite l'icona utente nella barra superiore dell'app) e cambiando il ruolo dell'utente da "disabilitato" a uno degli [altri ruoli](../../install_setup/users/).
 
 Nota che il nuovo utente *non* riceverà una notifica automatica che il proprio account è stato abilitato, quindi è consigliabile che l'amministratore lo notifichi personalmente.

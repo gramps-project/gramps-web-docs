@@ -1,3 +1,7 @@
+---
+title: Kayıt
+---
+
 Tek ağaç kurulumunda, herkes Gramps Web örneğinde yeni bir hesap kaydedebilir, ancak bu hesabın kullanılabilmesi için site sahibi tarafından manuel olarak etkinleştirilmesi gerekir.
 
 Çoklu ağaç kurulumunda, kullanıcıların kaydolmak için ayrıca ağaç kimliğine ihtiyaçları vardır; pratikte bu, ağaç sahibi tarafından paylaşılan bir kayıt bağlantısı kullanarak kaydolabilecekleri anlamına gelir.
@@ -24,6 +28,6 @@ Eğer onay e-postası gelmezse (ve Spam klasörünüzü kontrol ettiyseniz), e-p
 
 ## 4. Hesabı etkinleştir
 
-E-posta adresi onaylandıktan sonra, ağaç sahibi bir e-posta bildirimi alacak ve ayarlar sayfasındaki "Kullanıcı yönetimi" bölümüne giderek yeni kullanıcı hesabını "devre dışı" durumundan [diğer rollere](../install_setup/users.md) değiştirebilir.
+E-posta adresi onaylandıktan sonra, ağaç sahibi bir e-posta bildirimi alacak ve ayarlar sayfasındaki "Kullanıcı yönetimi" bölümüne giderek yeni kullanıcı hesabını "devre dışı" durumundan [diğer rollere](../../install_setup/users/) değiştirebilir.
 
 Yeni kullanıcının hesabının etkinleştirildiğine dair otomatik bir bildirim almayacağını unutmayın, bu nedenle yöneticinin onları kişisel olarak bilgilendirmesi önerilir.

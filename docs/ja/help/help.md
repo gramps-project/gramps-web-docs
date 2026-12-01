@@ -1,13 +1,12 @@
 ---
-hide:
-  - navigation
+title: ヘルプを取得
 ---
 
 Gramps Webに関して問題が発生したり、助けが必要な場合は、以下のオプションのいずれかを選択してください。
 
-[フォーラム :material-forum:](https://gramps.discourse.group/c/gramps-web/){ .md-button }
-[バックエンドの問題 :material-github:](https://github.com/gramps-project/gramps-web-api/issues){ .md-button }
-[フロントエンドの問題 :material-github:](https://github.com/gramps-project/gramps-web/issues){ .md-button }
+<a class="gw-button" href="https://gramps.discourse.group/c/gramps-web/">フォーラム</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">バックエンドの問題</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">フロントエンドの問題</a>
 
 最初にどこに行くべきかについてのガイダンスは以下をご覧ください。
 

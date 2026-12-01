@@ -1,14 +1,12 @@
 ---
-hide:
-  - toc
+title: Käyttäjän opas
 ---
-
-# Käyttäjän opas
 
 Tässä osiossa dokumentoidaan Gramps Webin käyttäjille saatavilla olevat ominaisuudet.
 
-!!! note "Etkö näe kaikkia ominaisuuksia?"
-    Gramps Web käyttää rooliin perustuvaa käyttöoikeusjärjestelmää. Jotkin ominaisuudet – kuten tietojen muokkaaminen, tagien hallinta tai yksityisten tietojen katselu – ovat saatavilla vain käyttäjille, joilla on riittävät käyttöoikeudet. Voit tarkistaa nykyisen roolisi [Käyttäjäasetuksista](settings.md). Jos tarvitset lisää käyttöoikeuksia, ota yhteyttä puun omistajaan tai ylläpitäjään. Katso [Käyttäjäjärjestelmä](../install_setup/users.md) saadaksesi kuvauksen kaikista rooleista.
+:::note[Etkö näe kaikkia ominaisuuksia?]
+Gramps Web käyttää rooliin perustuvaa käyttöoikeusjärjestelmää. Jotkin ominaisuudet – kuten tietojen muokkaaminen, tagien hallinta tai yksityisten tietojen katselu – ovat saatavilla vain käyttäjille, joilla on riittävät käyttöoikeudet. Voit tarkistaa nykyisen roolisi [Käyttäjäasetuksista](settings/). Jos tarvitset lisää käyttöoikeuksia, ota yhteyttä puun omistajaan tai ylläpitäjään. Katso [Käyttäjäjärjestelmä](../install_setup/users/) saadaksesi kuvauksen kaikista rooleista.
+:::
 
 ## Käyttöliittymässä navigointi
 
@@ -32,8 +30,9 @@ Sivupalkki (tai hampurilaisvalikko mobiilissa) on ensisijainen tapa siirtyä osi
 - **Vienti** – vie sukupuu
 - **Muokkaukset** – täydellinen tapahtumahistoria (näkyvissä jäsenille ja sitä korkeammille)
 
-!!! note
-    Tägejä ei enää hallita sivupalkista – tagien hallinta on siirtynyt [Hallinta-asetuksiin](../administration/settings.md#tags) (Omistaja/Ylläpitäjä vain). Katso [Tägien käyttö](tags.md) saadaksesi tietoa siitä, miten tageja käytetään.
+:::note
+Tägejä ei enää hallita sivupalkista – tagien hallinta on siirtynyt [Hallinta-asetuksiin](../administration/settings/#tags) (Omistaja/Ylläpitäjä vain). Katso [Tägien käyttö](tags/) saadaksesi tietoa siitä, miten tageja käytetään.
+:::
 
 ### Ylävalikkopalkki
 
@@ -41,7 +40,7 @@ Jokaisen sivun yläreunassa oleva palkki sisältää:
 
 - **Lisää** (plus-kuvake, näkyvissä osallistujille ja sitä korkeammille) – avaa valikon uuden objektin luomiseksi: Henkilö, Perhe, Tapahtuma, Paikka, Lähde, Viittaus, Arkisto, Muistiinpano, Mediakohde tai Tehtävä
 - **Haku** (suurenennuslasi) – avaa hakusivun
-- **Kello** – avaa [ilmoitukset](notifications.md), mukaan lukien muiden käyttäjien tekemät muutokset ja valmiit taustatehtävät
+- **Kello** – avaa [ilmoitukset](notifications/), mukaan lukien muiden käyttäjien tekemät muutokset ja valmiit taustatehtävät
 - **Käyttäjäkuvake** – avaa asetusten valikon: Käyttäjäasetukset, Hallinta (vain omistajille), Käyttäjien hallinta (vain omistajille), Järjestelmätiedot
 
 ## Etusivu (hallintapaneeli)
@@ -56,15 +55,16 @@ Hallintapaneeli näkyy, kun kirjaudut ensimmäisen kerran sisään. Siinä on ka
 
 **Oikea sarake:**
 
-- **Äskettäin julkaistut blogikirjoitukset** – uusimmat merkinnät [blogista](blog.md), jos sellaisia on.
+- **Äskettäin julkaistut blogikirjoitukset** – uusimmat merkinnät [blogista](blog/), jos sellaisia on.
 - **Tilastot** – yhteenveto objektien määrästä puussa (ihmisten, perheiden, tapahtumien jne. määrä).
 
 Kun puu on vielä tyhjillään, hallintapaneeli piilottaa paneelit, joilla ei ole mitään näytettävää, ja näyttää sen sijaan **Aloita**-kortin käyttäjille, joilla on muokkausoikeudet: se tarjoaa ensin mahdollisuuden luoda henkilön tai tuoda perhesuhteetiedoston, ja kun henkilöitä on olemassa, yhdistää heidät perheen luomisen avulla. Kortti katoaa heti, kun puussa on perhe.
 
-Jos puun ylläpitäjä on määrittänyt **etusivun muistiinpanon** ja/tai **etusivun kuvan**, nämä näkyvät selvästi pääsarakkeiden yläpuolella. Kuva näkyy muistiinpanotekstin vieressä, kun molemmat on asetettu. Katso [Hallinta-asetukset](../administration/customization.md) saadaksesi tietoa näiden määrittämisestä.
+Jos puun ylläpitäjä on määrittänyt **etusivun muistiinpanon** ja/tai **etusivun kuvan**, nämä näkyvät selvästi pääsarakkeiden yläpuolella. Kuva näkyy muistiinpanotekstin vieressä, kun molemmat on asetettu. Katso [Hallinta-asetukset](../administration/customization/) saadaksesi tietoa näiden määrittämisestä.
 
-!!! tip
-    Jos puu on tyhjillään ja sinulla on muokkausoikeudet, hallintapaneeli näyttää "Aloita" -kehotteen, jossa on painikkeet ensimmäisen henkilön lisäämiseksi tai perhesuhteetiedoston tuomiseksi.
+:::tip
+Jos puu on tyhjillään ja sinulla on muokkausoikeudet, hallintapaneeli näyttää "Aloita" -kehotteen, jossa on painikkeet ensimmäisen henkilön lisäämiseksi tai perhesuhteetiedoston tuomiseksi.
+:::
 
 ## Gramps Webin asentaminen sovelluksena
 
@@ -79,5 +79,6 @@ Asennustapa riippuu selaimestasi:
 
 Mikään ei muutu siinä, miten Gramps Web toimii, eikä tietoja tallenneta eri tavalla – se on sama sovellus, vain esitetty erillisenä sovelluksena.
 
-!!! note
-    Gramps Web tarvitsee edelleen päästä palvelimellesi näyttääkseen tietosi, joten asennettu sovellus ei salli sinun selata perhesuhteitasi offline-tilassa.
+:::note
+Gramps Web tarvitsee edelleen päästä palvelimellesi näyttääkseen tietosi, joten asennettu sovellus ei salli sinun selata perhesuhteitasi offline-tilassa.
+:::

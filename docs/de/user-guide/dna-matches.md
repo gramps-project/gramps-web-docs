@@ -1,4 +1,6 @@
-# Mit DNA-Übereinstimmungen arbeiten
+---
+title: Mit DNA-Übereinstimmungen arbeiten
+---
 
 DNA-Übereinstimmungen sind DNA-Segmente, die bei zwei Personen übereinstimmen. Sie werden anhand des Vorhandenseins von Markern identifiziert, den sogenannten SNPs (die Abkürzung für „single nucleotide polymorphisms“, ausgesprochen „snips“).
 
@@ -6,7 +8,7 @@ Um diese Daten zu erhalten, benötigst du Zugriff auf einen DNA-Test, der in ein
 
 ## Eingeben von DNA-Übereinstimmungsdaten
 
-Um DNA-Übereinstimmungsdaten einzugeben, benötigst du [Bearbeitungsberechtigungen](../install_setup/users.md), da die Daten als Notiz in der Gramps-Datenbank gespeichert werden. Die über das Hauptmenü erreichbare DNA-Ansicht bietet eine bequeme Möglichkeit, diese Daten im richtigen Format einzugeben.
+Um DNA-Übereinstimmungsdaten einzugeben, benötigst du [Bearbeitungsberechtigungen](../../install_setup/users/), da die Daten als Notiz in der Gramps-Datenbank gespeichert werden. Die über das Hauptmenü erreichbare DNA-Ansicht bietet eine bequeme Möglichkeit, diese Daten im richtigen Format einzugeben.
 
 Um eine neue Übereinstimmung einzugeben, klicke unten rechts auf die Schaltfläche +. Wähle im daraufhin geöffneten Dialog die beiden Personen aus. Beachte, dass „Erste Person“ und „Zweite Person“ unterschiedlich behandelt werden: Die Übereinstimmung wird als Zuordnung von der ersten zur zweiten Person gespeichert. Nur die erste Person kann in der DNA-Übereinstimmungsansicht und im Chromosomenbrowser ausgewählt werden. Typischerweise ist die erste Person diejenige, auf deren DNA-Test du Zugriff hast, und die zweite Person ist ein entfernterer Verwandter.
 
@@ -68,7 +70,7 @@ Um eine Übereinstimmung zu bearbeiten, öffne ihre Seite und klicke auf die Bea
 
 ## Private Übereinstimmungen
 
-Die Dialoge zum Hinzufügen und Bearbeiten einer Übereinstimmung enthalten einen Schalter **Privat**. Eine private Übereinstimmung einschließlich ihrer Segmente wird vor Benutzern verborgen, die keine privaten Datensätze anzeigen können. Private Übereinstimmungen sind für alle anderen mit einem Schloss gekennzeichnet. Weitere Informationen zum Datenschutz findest du unter [Private Datensätze](privacy.md).
+Die Dialoge zum Hinzufügen und Bearbeiten einer Übereinstimmung enthalten einen Schalter **Privat**. Eine private Übereinstimmung einschließlich ihrer Segmente wird vor Benutzern verborgen, die keine privaten Datensätze anzeigen können. Private Übereinstimmungen sind für alle anderen mit einem Schloss gekennzeichnet. Weitere Informationen zum Datenschutz findest du unter [Private Datensätze](../privacy/).
 
 ## Arbeiten mit Übereinstimmungsdaten in Gramps Desktop
 
@@ -76,5 +78,6 @@ Die DNA-Übereinstimmungsdaten werden als Notiz in der Gramps-Datenbank gespeich
 [DNA Segment Map Addon](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet).
 Die Wiki-Seite enthält weitere Informationen darüber, wie du die Daten erhältst, wie du sie interpretierst und wie du die Daten in Gramps eingibst.
 
-!!! info
-    Gramps Web API v2.8.0 führte einige Änderungen ein, um einen größeren Bereich von DNA-Übereinstimmungsrohdaten zu akzeptieren. Diese Funktion ist im Gramps-Desktop-Addon noch nicht verfügbar. Das Gramps-Desktop-Addon wird künftig aktualisiert, um dieselben Formate zu unterstützen.
+:::note
+Gramps Web API v2.8.0 führte einige Änderungen ein, um einen größeren Bereich von DNA-Übereinstimmungsrohdaten zu akzeptieren. Diese Funktion ist im Gramps-Desktop-Addon noch nicht verfügbar. Das Gramps-Desktop-Addon wird künftig aktualisiert, um dieselben Formate zu unterstützen.
+:::

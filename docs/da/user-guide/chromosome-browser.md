@@ -1,4 +1,6 @@
-# Kromosombrowser
+---
+title: Kromosombrowser
+---
 
 Kromosombrowseren er et værktøj til at visualisere en persons DNA-matcher. Den viser de DNA-segmenter, der deles med andre personer i træet som farvede bjælker på kromosomerne.
 

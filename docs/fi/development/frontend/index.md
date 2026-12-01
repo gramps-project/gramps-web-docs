@@ -1,9 +1,6 @@
 ---
-hide:
-  - toc
+title: Gramps Web -frontendin kehitys
 ---
-
-# Gramps Web -frontendin kehitys
 
 [Gramps Web -frontend](https://github.com/gramps-project/gramps-web) on kirjoitettu Javascriptilla ja rakennettu web-komponenttien avulla käyttäen [Lit](https://lit.dev/). Tämä mahdollistaa toiminnallisuuden kapseloinnin uudelleenkäytettäviin komponentteihin.
 

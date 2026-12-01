@@ -1,4 +1,6 @@
-# Hệ thống người dùng
+---
+title: Hệ thống người dùng
+---
 
 Gramps Web không được thiết kế để công khai trên internet cho người dùng công cộng, mà chỉ dành cho những người dùng đã xác thực. Tài khoản người dùng có thể được tạo bởi chủ sở hữu trang web thông qua dòng lệnh hoặc giao diện web, hoặc bằng cách tự đăng ký và được phê duyệt sau đó bởi chủ sở hữu trang web.
 
@@ -15,13 +17,13 @@ Biên tập viên | 3 | Người đóng góp + chỉnh sửa và xóa đối tư
 Chủ sở hữu | 4 | Biên tập viên + quản lý người dùng
 Quản trị viên | 5 | Chủ sở hữu + chỉnh sửa các cây khác trong thiết lập nhiều cây
 
-Việc một bản ghi có riêng tư hay không được thiết lập theo từng bản ghi, xem [Bản ghi riêng tư](../user-guide/privacy.md). Không có gì là riêng tư theo mặc định, ngay cả những người còn sống.
+Việc một bản ghi có riêng tư hay không được thiết lập theo từng bản ghi, xem [Bản ghi riêng tư](../../user-guide/privacy/). Không có gì là riêng tư theo mặc định, ngay cả những người còn sống.
 
 \* Lưu ý rằng vai trò "Người đóng góp" hiện chỉ được hỗ trợ một phần; ví dụ, các đối tượng gia đình không thể được thêm vào vì chúng ngụ ý một sự thay đổi đối với các đối tượng người Gramps cơ bản của các thành viên trong gia đình. Nên sử dụng các vai trò khác khi có thể.
 
 ## Cấu hình ai có thể sử dụng trò chuyện AI
 
-Nếu bạn đã [cấu hình trò chuyện AI](chat.md), bạn sẽ thấy một tùy chọn ở đây để chọn nhóm người dùng nào được phép sử dụng tính năng trò chuyện.
+Nếu bạn đã [cấu hình trò chuyện AI](../chat/), bạn sẽ thấy một tùy chọn ở đây để chọn nhóm người dùng nào được phép sử dụng tính năng trò chuyện.
 
 ## Quản lý người dùng
 
@@ -34,7 +36,7 @@ Tài khoản chủ sở hữu cần thiết để truy cập lần đầu vào �
 
 ### Quản lý người dùng trên dòng lệnh
 
-Khi sử dụng [Docker Compose](deployment.md), lệnh cơ bản là
+Khi sử dụng [Docker Compose](../deployment/), lệnh cơ bản là
 
 ```bash
 docker compose run grampsweb python3 -m gramps_webapi user COMMAND [ARGS]

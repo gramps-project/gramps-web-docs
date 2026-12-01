@@ -1,4 +1,6 @@
-# Favoritos
+---
+title: Favoritos
+---
 
 Os favoritos permitem que você salve links para objetos frequentemente visitados (pessoas, famílias, lugares, fontes, etc.) para acesso rápido.
 
@@ -18,5 +20,6 @@ Um caso de uso típico é adicionar aos favoritos a pessoa ou família que você
 
 Os favoritos são armazenados no armazenamento local do navegador, limitados à árvore atual. Eles são específicos para o dispositivo e navegador que você está usando e não são sincronizados entre dispositivos ou compartilhados com outros usuários.
 
-!!! note
-    Os favoritos do Gramps Web são independentes dos favoritos no Gramps Desktop. Eles não são armazenados no banco de dados do Gramps e não aparecerão no Gramps Desktop, e vice-versa.
+:::note
+Os favoritos do Gramps Web são independentes dos favoritos no Gramps Desktop. Eles não são armazenados no banco de dados do Gramps e não aparecerão no Gramps Desktop, e vice-versa.
+:::

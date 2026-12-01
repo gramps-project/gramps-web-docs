@@ -1,6 +1,8 @@
-# Приложение Gramps Web DigitalOcean в 1 клик
+---
+title: Приложение Gramps Web DigitalOcean в 1 клик
+---
 
-Вместо [самостоятельной установки Gramps Web](deployment.md) вы также можете воспользоваться [приложением Gramps Web DigitalOcean в 1 клик](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy). Digital Ocean размещает демонстрационную версию Gramps Web.
+Вместо [самостоятельной установки Gramps Web](../deployment/) вы также можете воспользоваться [приложением Gramps Web DigitalOcean в 1 клик](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy). Digital Ocean размещает демонстрационную версию Gramps Web.
 
 <a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="Реферальный значок DigitalOcean" /></a>
 
@@ -8,8 +10,9 @@
 
 Можно утверждать, что на данный момент это самый простой способ развернуть собственный экземпляр Gramps Web на собственном хостинге с защитой SSL без использования собственного оборудования.
 
-!!! info
-    Обратите внимание, что за услуги хостинга вы будете платить DigitalOcean. Проект Gramps с открытым исходным кодом не предоставляет платную поддержку.
+:::note
+Обратите внимание, что за услуги хостинга вы будете платить DigitalOcean. Проект Gramps с открытым исходным кодом не предоставляет платную поддержку.
+:::
 
 ## Шаг 1: Создайте учётную запись DigitalOcean
 
@@ -40,7 +43,7 @@
 
 ## Последующее изменение конфигурации
 
-Скрипт настройки сохраняет базовый URL и параметры электронной почты в файле `/root/letsencrypt.env` в виде [параметров конфигурации](configuration.md) с префиксом `GRAMPSWEB_`, например:
+Скрипт настройки сохраняет базовый URL и параметры электронной почты в файле `/root/letsencrypt.env` в виде [параметров конфигурации](../configuration/) с префиксом `GRAMPSWEB_`, например:
 
 ```
 GRAMPSWEB_EMAIL_HOST=smtp.example.com

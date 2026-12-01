@@ -1,4 +1,6 @@
-# Mimari
+---
+title: Mimari
+---
 
 ## Bileşenler
 

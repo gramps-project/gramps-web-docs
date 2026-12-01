@@ -1,4 +1,6 @@
-# Gramps Webin päivitys
+---
+title: Gramps Webin päivitys
+---
 
 Jos käytät yhtä Docker Composeen perustuvaa asennusmenetelmää, Gramps Webin päivittäminen uusimpaan versioon on yksinkertaista. Siirry kansioon, jossa `docker-compose.yml` sijaitsee, ja suorita seuraavat komennot
 

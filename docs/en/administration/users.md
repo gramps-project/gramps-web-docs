@@ -1,10 +1,12 @@
-# Manage Users
+---
+title: Manage Users
+---
 
 The user management interface is accessible via **Settings > Manage Users** (the user icon in the top app bar). It is only available to users with the Owner or Administrator role.
 
 ## User roles
 
-See [User system](../install_setup/users.md) for a full description of the available user roles and their permissions. The main difference between guests and members is that guests can't see [private records](../user-guide/privacy.md), so choose the role together with what you mark as private.
+See [User system](../../install_setup/users/) for a full description of the available user roles and their permissions. The main difference between guests and members is that guests can't see [private records](../../user-guide/privacy/), so choose the role together with what you mark as private.
 
 ## View and filter users
 
@@ -32,8 +34,9 @@ E-mail addresses do not have to be unique (since Gramps Web API 3.22), so severa
 
 Disabling a user, or changing their password, ends all of their sessions within 15 minutes.
 
-!!! note
-    Owners cannot edit, change the password of, or delete users with a higher role, such as the site administrator. Users with the same role, such as two owners of a tree, can manage each other.
+:::note
+Owners cannot edit, change the password of, or delete users with a higher role, such as the site administrator. Users with the same role, such as two owners of a tree, can manage each other.
+:::
 
 ## Add a user manually
 
@@ -43,12 +46,13 @@ Click the **add user** (person-add) icon above the table to create a new user ac
 
 Click the delete (trash) icon on any row and confirm the dialog. This action cannot be undone.
 
-!!! note
-    To prevent a tree from being left without anybody who can administer it, you cannot lower your own role below Owner or delete your own account if you are the only Owner or Administrator of the tree. Promote another user to Owner first. An administrator can still change or remove the last owner of another user's tree, since they can appoint a new one.
+:::note
+To prevent a tree from being left without anybody who can administer it, you cannot lower your own role below Owner or delete your own account if you are the only Owner or Administrator of the tree. Promote another user to Owner first. An administrator can still change or remove the last owner of another user's tree, since they can appoint a new one.
+:::
 
 ## Export and import user accounts
 
-These buttons are useful when [migrating to a different Gramps Web instance](export.md).
+These buttons are useful when [migrating to a different Gramps Web instance](../export/).
 
 - **Export user details** (download icon) – downloads a JSON file containing all user accounts (without passwords, since passwords are stored in encrypted form).
 - **Import user accounts** (group-add icon) – uploads a previously exported JSON file to create user accounts in bulk. All imported users will need to set a new password via the "Forgot password" link, since passwords cannot be transferred.
@@ -57,8 +61,9 @@ These buttons are useful when [migrating to a different Gramps Web instance](exp
 
 In a multi-tree setup the registration link for new users is shown at the top of the manage users page. You can copy this link and share it with people you want to invite to register an account on your tree.
 
-!!! note
-    In a single-tree setup there is a generic "Register" link on the login page; the per-tree registration link is only needed in multi-tree installations.
+:::note
+In a single-tree setup there is a generic "Register" link on the login page; the per-tree registration link is only needed in multi-tree installations.
+:::
 
 ## AI chat permissions
 

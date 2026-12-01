@@ -1,7 +1,10 @@
-# Sử dụng Gramps Web để phân tích Y-DNA
+---
+title: Sử dụng Gramps Web để phân tích Y-DNA
+---
 
-!!! note "Lưu ý"
-    Tính năng này yêu cầu Gramps Web API phiên bản 3.3.0 trở lên và phiên bản giao diện Gramps Web 25.9.0 trở lên.
+:::note[Lưu ý]
+Tính năng này yêu cầu Gramps Web API phiên bản 3.3.0 trở lên và phiên bản giao diện Gramps Web 25.9.0 trở lên.
+:::
 
 Chế độ xem Y-DNA trong Gramps Web có thể sử dụng dữ liệu SNP đơn nucleotide (SNP) trên nhiễm sắc thể Y thô để xác định nhóm haplogroup Y-DNA có khả năng nhất của một người và hiển thị tổ tiên đã được suy diễn trong cây nhiễm sắc thể Y của con người cùng với ước lượng thời gian.
 
@@ -35,7 +38,7 @@ Biểu tượng trên mỗi ô nhánh mở nhánh đó trên trang web YFull.
 
 ## Dữ liệu Y-DNA riêng tư
 
-Các hộp thoại để thêm và chỉnh sửa dữ liệu Y-DNA có công tắc **Riêng tư**. Dữ liệu Y-DNA riêng tư bị ẩn khỏi những người không thể xem hồ sơ riêng tư. Xem [Hồ sơ riêng tư](privacy.md).
+Các hộp thoại để thêm và chỉnh sửa dữ liệu Y-DNA có công tắc **Riêng tư**. Dữ liệu Y-DNA riêng tư bị ẩn khỏi những người không thể xem hồ sơ riêng tư. Xem [Hồ sơ riêng tư](../privacy/).
 
 ## Hướng dẫn thu thập dữ liệu SNP từ các dịch vụ xét nghiệm
 

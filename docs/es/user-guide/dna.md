@@ -1,4 +1,6 @@
-# Usando Gramps Web para genealogía de ADN
+---
+title: Usando Gramps Web para genealogía de ADN
+---
 
 Hay tres ramas de la genealogía de ADN dependiendo del tipo de ADN utilizado:
 
@@ -6,4 +8,4 @@ Hay tres ramas de la genealogía de ADN dependiendo del tipo de ADN utilizado:
 - El cromosoma Y solo se transmite de padre a hijo, por lo que se puede utilizar para rastrear la línea paterna.
 - El ADN mitocondrial se transmite de madre a hija, por lo que se puede utilizar para rastrear la línea materna.
 
-En la actualidad, Gramps Web proporciona herramientas para trabajar con [coincidencias de pruebas de ADN autosómico](dna-matches.md). Para obtener estos datos, necesitas acceso a una prueba de ADN que esté subida a una base de datos de coincidencias que permita ver los datos de coincidencia de segmentos de ADN (por ejemplo, MyHeritage, Gedmatch, FamilytreeDNA). Gramps Web no realiza la coincidencia en sí, ya que solo tiene acceso a los datos que subes.
+En la actualidad, Gramps Web proporciona herramientas para trabajar con [coincidencias de pruebas de ADN autosómico](../dna-matches/). Para obtener estos datos, necesitas acceso a una prueba de ADN que esté subida a una base de datos de coincidencias que permita ver los datos de coincidencia de segmentos de ADN (por ejemplo, MyHeritage, Gedmatch, FamilytreeDNA). Gramps Web no realiza la coincidencia en sí, ya que solo tiene acceso a los datos que subes.

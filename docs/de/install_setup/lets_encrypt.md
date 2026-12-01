@@ -1,4 +1,6 @@
-# Einrichten von HTTPS mit Let's Encrypt und Docker Compose
+---
+title: Einrichten von HTTPS mit Let's Encrypt und Docker Compose
+---
 
 Wenn Gramps Web im öffentlichen Internet bereitgestellt wird, **muss** HTTPS-Verschlüsselung verwendet werden.
 

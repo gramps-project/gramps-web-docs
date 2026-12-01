@@ -1,9 +1,12 @@
-# Impostazioni utente
+---
+title: Impostazioni utente
+---
 
 Le impostazioni utente sono accessibili tramite l'icona dell'utente nella barra superiore dell'app, quindi **Impostazioni utente**. La pagina è organizzata in sezioni espandibili. Le modifiche hanno effetto immediato, a meno che non sia indicato diversamente.
 
-!!! note
-    Le modifiche nelle impostazioni utente influenzano solo il tuo account. Le impostazioni che influenzano tutti gli utenti dell'albero sono gestite nelle [Impostazioni di amministrazione](../administration/settings.md).
+:::note
+Le modifiche nelle impostazioni utente influenzano solo il tuo account. Le impostazioni che influenzano tutti gli utenti dell'albero sono gestite nelle [Impostazioni di amministrazione](../../administration/settings/).
+:::
 
 ## Account
 
@@ -21,11 +24,11 @@ Inserisci un nuovo indirizzo e-mail e fai clic su **Invia** per aggiornare l'ind
 
 Inserisci la tua password attuale e una nuova password, quindi fai clic su **Invia**. Rimani connesso sul dispositivo attuale, mentre le tue sessioni su altri dispositivi e browser termineranno entro 15 minuti. Se hai dimenticato la tua password attuale, utilizza il link **Password dimenticata** sulla pagina di accesso.
 
-Questa sezione è nascosta se il server consente solo l'accesso tramite un provider esterno (vedi [autenticazione OIDC](../install_setup/oidc.md)).
+Questa sezione è nascosta se il server consente solo l'accesso tramite un provider esterno (vedi [autenticazione OIDC](../../install_setup/oidc/)).
 
 ### Metodi di accesso collegati
 
-Se il tuo server offre il single sign-on (vedi [autenticazione OIDC](../install_setup/oidc.md)), puoi collegare un account di un provider, come Google o il login della tua organizzazione, al tuo account Gramps Web. Puoi quindi accedere con quel provider e atterrare nel tuo account esistente, con il tuo ruolo e le tue modifiche. Questa sezione appare solo quando il single sign-on è abilitato e il server supporta il collegamento (Gramps Web API 3.24 e versioni successive).
+Se il tuo server offre il single sign-on (vedi [autenticazione OIDC](../../install_setup/oidc/)), puoi collegare un account di un provider, come Google o il login della tua organizzazione, al tuo account Gramps Web. Puoi quindi accedere con quel provider e atterrare nel tuo account esistente, con il tuo ruolo e le tue modifiche. Questa sezione appare solo quando il single sign-on è abilitato e il server supporta il collegamento (Gramps Web API 3.24 e versioni successive).
 
 Per collegare un account, fai clic su **Collega con** e il nome del provider, accedi al provider e verrai riportato alle tue impostazioni. Se non hai effettuato l'accesso di recente, ti verrà chiesto di accedere di nuovo prima.
 
@@ -55,7 +58,7 @@ L'impostazione del tema è memorizzata nel local storage del browser.
 
 #### Vista predefinita dell'albero genealogico
 
-Imposta quale tipo di grafico si apre per impostazione predefinita quando navighi alla pagina [Albero genealogico](tree.md). Le opzioni sono Albero degli antenati, Albero dei discendenti, Grafico a clessidra, Grafico delle relazioni e Grafico a ventaglio.
+Imposta quale tipo di grafico si apre per impostazione predefinita quando navighi alla pagina [Albero genealogico](../tree/). Le opzioni sono Albero degli antenati, Albero dei discendenti, Grafico a clessidra, Grafico delle relazioni e Grafico a ventaglio.
 
 Questa preferenza è memorizzata nel local storage del browser.
 
@@ -67,5 +70,6 @@ Copia il tuo token di sessione attuale negli appunti. Il token può essere utili
 
 Fai clic su **Avvia Swagger** per aprire l'interfaccia Swagger in una nuova scheda con la tua sessione già disponibile.
 
-!!! note
-    Il token di sessione ha una durata limitata. Copialo immediatamente prima di utilizzarlo in Swagger, poiché potrebbe scadere.
+:::note
+Il token di sessione ha una durata limitata. Copialo immediatamente prima di utilizzarlo in Swagger, poiché potrebbe scadere.
+:::

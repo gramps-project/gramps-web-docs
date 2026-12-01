@@ -1,4 +1,6 @@
-# Tastaturkürzel verwenden
+---
+title: Tastaturkürzel verwenden
+---
 
 Mit Tastaturkürzeln kannst du dich schnell durch Gramps Web bewegen, ohne deine Maus zu verwenden, und dadurch Klicks und Zeit sparen.
 

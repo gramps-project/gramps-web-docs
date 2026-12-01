@@ -1,3 +1,7 @@
+---
+title: Aggiungi file multimediali
+---
+
 Ci sono due modi per aggiungere un nuovo file multimediale (un'immagine, un file audio, un file video o qualsiasi altro file), e i file multimediali esistenti possono essere collegati a nuovi oggetti man mano che vengono creati:
 
 ## Aggiungi un nuovo file multimediale autonomo
@@ -35,11 +39,11 @@ Quando crei una persona insieme ai suoi eventi di nascita e morte, gli oggetti m
 
 ## Navigazione nei media
 
-La vista multimediale mostra gli oggetti multimediali come una galleria di miniature o come un elenco; la scelta viene ricordata nel tuo browser. Come le altre [viste elenco](lists.md), può essere ordinata (incluso per data), filtrata e utilizzata per selezionare ed eliminare media in blocco.
+La vista multimediale mostra gli oggetti multimediali come una galleria di miniature o come un elenco; la scelta viene ricordata nel tuo browser. Come le altre [viste elenco](../lists/), può essere ordinata (incluso per data), filtrata e utilizzata per selezionare ed eliminare media in blocco.
 
 Facendo clic su una piastrella nella galleria si apre il media nella lightbox. Usa i tasti freccia, scorri o fai clic sui pulsanti freccia per scorrere i risultati filtrati e ordinati, attraverso le pagine. Il pulsante **Dettagli** nella lightbox apre la pagina dell'oggetto multimediale. Facendo clic su una riga nel layout dell'elenco si apre direttamente la pagina dell'oggetto multimediale.
 
-I video sono mostrati con una miniatura e un pulsante di riproduzione. I file audio e video possono essere riprodotti nella pagina dell'oggetto multimediale, nella lightbox, nei [post del blog](blog.md) e quando incorporati nelle note.
+I video sono mostrati con una miniatura e un pulsante di riproduzione. I file audio e video possono essere riprodotti nella pagina dell'oggetto multimediale, nella lightbox, nei [post del blog](../blog/) e quando incorporati nelle note.
 
 ## Riconoscimento del testo (OCR)
 
@@ -49,5 +53,6 @@ Fai clic su "Riconoscimento del testo", scegli la lingua del testo mostrato nell
 
 Se il tuo utente ha permessi di modifica, fai clic su "Salva come nota" per creare una nuova nota (di tipo "Trascrizione") contenente il testo riconosciuto e collegarla all'oggetto multimediale.
 
-!!! consiglio  
-    L'accuratezza dell'OCR dipende fortemente dalla qualità dell'immagine e dalla lingua selezionata. Se il risultato sembra errato, prova una lingua diversa – ad esempio, i documenti storici tedeschi spesso necessitano della variante Fraktur piuttosto che del tedesco semplice.
+:::note
+L'accuratezza dell'OCR dipende fortemente dalla qualità dell'immagine e dalla lingua selezionata. Se il risultato sembra errato, prova una lingua diversa – ad esempio, i documenti storici tedeschi spesso necessitano della variante Fraktur piuttosto che del tedesco semplice.
+:::

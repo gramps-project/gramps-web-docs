@@ -1,4 +1,6 @@
-# CPU ve bellek kullanımını sınırlama
+---
+title: CPU ve bellek kullanımını sınırlama
+---
 
 Önerilen docker tabanlı kurulumda, Gramps Web arka uç hizmetini sunmak için [Gunicorn](https://gunicorn.org/) ve arka plan görevleri için [Celery](https://docs.celeryq.dev) kullanır. Her iki durumda da, birden fazla işçi süreci paralel olarak çalıştırılabilir, bu da uygulamanın kullanıcı perspektifinden daha duyarlı olmasını sağlar. Ancak, işçi sayısını artırmak, kullanılan RAM miktarını da artırır (uygulama boşta olduğunda bile) ve isteklerin paralel olarak işlenmesine izin vermek, yüksek CPU kullanımına yol açabilir (özellikle birçok kullanıcı uygulamayı aynı anda kullanıyorsa). Hem Gunicorn hem de Celery, paralel işçi sayısını sınırlamaya izin verir.
 
@@ -29,8 +31,9 @@ services:
 
 İdeal işçi sayısını belirlemek için [Gunicorn belgelerine](https://docs.gunicorn.org/en/stable/design.html#how-many-workers) bakın.
 
-!!! info
-    Docker görüntüsü, işçilerin yüklenmiş uygulamanın belleğini paylaştığı için `--preload` seçeneği ile Gunicorn'u başlatır ve her ek işçi daha az bellek gerektirir. Gunicorn komutunu geçersiz kılarsanız, bundan faydalanmak için `--preload` seçeneğini koruyun.
+:::note
+Docker görüntüsü, işçilerin yüklenmiş uygulamanın belleğini paylaştığı için `--preload` seçeneği ile Gunicorn'u başlatır ve her ek işçi daha az bellek gerektirir. Gunicorn komutunu geçersiz kılarsanız, bundan faydalanmak için `--preload` seçeneğini koruyun.
+:::
 
 ## Celery işçi sayısını sınırlama
 
@@ -43,5 +46,6 @@ Celery işçi sayısını ayarlamak için, Docker compose dosyasındaki `concurr
 
 İdeal işçi sayısını belirlemek için [Celery belgelerine](https://docs.celeryq.dev/en/stable/userguide/workers.html#concurrency) bakın.
 
-!!! info
-    `concurrency` bayrağı atlanırsa (bu, Gramps Web belgelerinde v2.5.0'a kadar böyleydi), sistemde mevcut olan CPU çekirdek sayısına varsayılan olarak ayarlanır; bu da önemli miktarda bellek tüketebilir.
+:::note
+`concurrency` bayrağı atlanırsa (bu, Gramps Web belgelerinde v2.5.0'a kadar böyleydi), sistemde mevcut olan CPU çekirdek sayısına varsayılan olarak ayarlanır; bu da önemli miktarda bellek tüketebilir.
+:::

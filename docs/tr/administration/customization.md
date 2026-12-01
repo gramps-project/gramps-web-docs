@@ -1,16 +1,20 @@
-# Ağaç Özelleştirme
+---
+title: Ağaç Özelleştirme
+---
 
-Ağaç sahipleri ve yöneticileri, ağacın adını ve görünümünü, ayrıca ana sayfasını tüm kullanıcılar için uyarlayabilir. Bu ayarlar, [Yönetim ayarları](settings.md) bölümündeki **Ağaç ayarları** ve **Özelleştirme** kısımlarında bulunur.
+Ağaç sahipleri ve yöneticileri, ağacın adını ve görünümünü, ayrıca ana sayfasını tüm kullanıcılar için uyarlayabilir. Bu ayarlar, [Yönetim ayarları](../settings/) bölümündeki **Ağaç ayarları** ve **Özelleştirme** kısımlarında bulunur.
 
 ## Aile Ağacı Adı
 
-!!! note
-    Ağacın adını değiştirmek yalnızca bir [çoklu-ağaç kurulumunda](../install_setup/multi-tree.md) veya `TREE_ID` açıkça [sunucu yapılandırmasında](../install_setup/configuration.md) ayarlandığında çalışır. `TREE_ID` ayarlanmamış varsayılan tek ağaç kurulumunda bu bir hata verecektir.
+:::note
+Ağacın adını değiştirmek yalnızca bir [çoklu-ağaç kurulumunda](../../install_setup/multi-tree/) veya `TREE_ID` açıkça [sunucu yapılandırmasında](../../install_setup/configuration/) ayarlandığında çalışır. `TREE_ID` ayarlanmamış varsayılan tek ağaç kurulumunda bu bir hata verecektir.
+:::
 
 Bu, temel Gramps aile ağacı veritabanının adını değiştirmeye olanak tanır. Yeni bir ad girin ve uygulamak için **Yeniden Adlandır** butonuna tıklayın.
 
-!!! tip
-    Veritabanını yeniden adlandırmadan yalnızca uygulama çubuğunda gösterilen adı değiştirmek istiyorsanız, bunun yerine [Uygulama başlığı](#app-title) ayarını kullanın.
+:::tip
+Veritabanını yeniden adlandırmadan yalnızca uygulama çubuğunda gösterilen adı değiştirmek istiyorsanız, bunun yerine [Uygulama başlığı](#app-title) ayarını kullanın.
+:::
 
 ## Araştırmacı Bilgileri
 

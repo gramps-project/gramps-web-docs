@@ -1,4 +1,6 @@
-# Opret en konto for træejeren
+---
+title: Opret en konto for træejeren
+---
 
 Før du kan begynde at bruge Gramps Web, skal du oprette en konto for træejeren. Hvis der ikke findes en brugerkonto for et givet træ, vises en formular til at oprette en konto. Formularen afhænger af serveropsætningen, der er til et enkelt træ eller til flere træer.
 

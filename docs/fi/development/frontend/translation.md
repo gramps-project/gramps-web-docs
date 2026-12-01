@@ -1,6 +1,5 @@
 ---
-hide:
-  - toc
+title: Käännös
 ---
 
 Gramps Web hyödyntää yhteisön tarjoamia Gramps Desktopin käännöksiä yli 40 kielelle. Lisämerkkijonot, joita tarvitaan vain Web-sovelluksessa, käännetään Weblaten kautta.

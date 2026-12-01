@@ -1,4 +1,6 @@
-# Browser dei Cromosomi
+---
+title: Browser dei Cromosomi
+---
 
 Il browser dei cromosomi è uno strumento per visualizzare i corrispondenti del DNA di una persona. Mostra i segmenti di DNA condivisi con altre persone nell'albero come barre colorate sui cromosomi.
 

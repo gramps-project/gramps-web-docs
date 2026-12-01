@@ -1,3 +1,7 @@
+---
+title: Query manuali
+---
+
 Per lo sviluppo backend e frontend, può essere utile inviare query manuali all'API Web di Gramps. Utilizzando HTTPie e jq, questo può essere fatto comodamente includendo l'autenticazione JWT.
 
 ## Installazione

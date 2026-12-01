@@ -1,9 +1,6 @@
 ---
-hide:
-  - toc
+title: Entwicklung des Gramps-Web-Frontends
 ---
-
-# Entwicklung des Gramps-Web-Frontends
 
 Das [Gramps-Web-Frontend](https://github.com/gramps-project/gramps-web) ist in Javascript geschrieben und wird mithilfe von Webkomponenten mit [Lit](https://lit.dev/) erstellt. Dadurch können Funktionen in wiederverwendbaren Komponenten gekapselt werden.
 

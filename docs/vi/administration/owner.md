@@ -1,4 +1,6 @@
-# Tạo tài khoản cho chủ sở hữu cây
+---
+title: Tạo tài khoản cho chủ sở hữu cây
+---
 
 Trước khi bạn có thể bắt đầu sử dụng Gramps Web, bạn cần tạo một tài khoản cho chủ sở hữu cây. Nếu không có tài khoản người dùng nào tồn tại cho một cây cụ thể, một biểu mẫu sẽ được hiển thị để tạo tài khoản. Biểu mẫu phụ thuộc vào cấu hình máy chủ là cho một cây đơn lẻ hay cho nhiều cây.
 

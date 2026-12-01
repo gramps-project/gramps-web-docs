@@ -1,4 +1,6 @@
-# How Gramps organizes data
+---
+title: How Gramps organizes data
+---
 
 Gramps Web stores a family tree not as a chart, but as separate objects – people, families, events, places, sources, and so on – that are linked to each other. Once you know how these objects fit together, entering data becomes predictable: anything you want to link to has to exist first.
 
@@ -18,7 +20,7 @@ Gramps Web uses the same data model as Gramps Desktop, so everything on this pag
 | Note | Free text | A transcription, research remarks |
 | Media object | A file | A photo, a scanned certificate |
 
-Every object type has its own list in Gramps Web, see [Lists](lists.md).
+Every object type has its own list in Gramps Web, see [Lists](../lists/).
 
 ## People and families
 
@@ -30,7 +32,7 @@ Parents and children are not linked to each other directly, but through a **fami
 
 A person can be a child in one family and a partner in several. Each child has a relationship to each of the parents, such as birth, adoption, or stepchild, and each family has a relationship type, such as married or civil union.
 
-This is why "adding parents" to a person means adding the person as a child to a family – which the [tree chart](tree-edit.md) does for you in one step.
+This is why "adding parents" to a person means adding the person as a child to a family – which the [tree chart](../tree-edit/) does for you in one step.
 
 ## Events
 
@@ -49,30 +51,31 @@ Places, sources, citations, repositories, notes, and media objects exist in thei
 - **Places are nested.** A place can be enclosed by a larger one – a village by a county, the county by a country – so you don't have to repeat the whole hierarchy for every village.
 - **Sources and citations are separate.** A source is the parish register as a whole; a citation is the specific entry that supports a fact, with its page, date, and your confidence in it. Many citations can point to the same source.
 
-If you have accidentally created the same place or source twice, you can [merge the duplicates](lists.md#merge).
+If you have accidentally created the same place or source twice, you can [merge the duplicates](../lists/#merge).
 
 ## Editing an object's page
 
 On the page of a source, repository, or media object, click the title in edit mode to change it (for a media object, its description). Press Enter, click ✓, or click elsewhere to save; press Escape or click ✕ to cancel.
 
-Most lists on an object's page keep the order you give them, for example the events, names, attributes, addresses, citations, or the children of a family. In edit mode, select a row and move it with the up and down buttons, or drag it to its new position: with the mouse, press the row and move it; on a touch screen, press and hold the row until it is picked up. Press Escape while dragging to cancel. Media in the gallery can be reordered the same way, see [Profile pictures](media.md#profile-pictures).
+Most lists on an object's page keep the order you give them, for example the events, names, attributes, addresses, citations, or the children of a family. In edit mode, select a row and move it with the up and down buttons, or drag it to its new position: with the mouse, press the row and move it; on a touch screen, press and hold the row until it is picked up. Press Escape while dragging to cancel. Media in the gallery can be reordered the same way, see [Profile pictures](../media/#profile-pictures).
 
 ## The Home Person
 
-The Home Person is the person the family tree charts start from and the default starting point for reports. See [First login](first-login.md) for how to set it.
+The Home Person is the person the family tree charts start from and the default starting point for reports. See [First login](../first-login/) for how to set it.
 
-!!! note "Different from Gramps Desktop"
-    In Gramps Desktop, the Home Person is stored in the family tree database, so it is the same for everyone who opens that database. Gramps Web does not use it. Instead, the Home Person is stored in your browser, separately for each tree: it is not shared with other users, and it does not follow you to a different browser or device. After importing a tree from Gramps Desktop, or when you use Gramps Web on another device, you have to set it again.
+:::note[Different from Gramps Desktop]
+In Gramps Desktop, the Home Person is stored in the family tree database, so it is the same for everyone who opens that database. Gramps Web does not use it. Instead, the Home Person is stored in your browser, separately for each tree: it is not shared with other users, and it does not follow you to a different browser or device. After importing a tree from Gramps Desktop, or when you use Gramps Web on another device, you have to set it again.
+:::
 
 ## A recommended order
 
 When entering a new family by hand, this order avoids jumping back and forth between forms:
 
 1. **Places and sources.** Create the places you need and, if you record sources, the source you are working from.
-2. **People.** Add the people with their birth and death dates and places. This is fastest in the edit mode of the Family Tree chart, which creates the families for you – see [Start a new tree](start-tree.md) and [Editing the family tree](tree-edit.md).
+2. **People.** Add the people with their birth and death dates and places. This is fastest in the edit mode of the Family Tree chart, which creates the families for you – see [Start a new tree](../start-tree/) and [Editing the family tree](../tree-edit/).
 3. **Further events.** Open a family (for example from a person's Relationships tab) to add the marriage, and a person's page to add other events.
 4. **Citations.** On the Source Citations tab of the person, event, or other object that a source supports, add a new citation, select the source, and enter the page.
-5. **Notes and media.** Attach transcriptions, photos, and scans – see [Add media files](media.md).
+5. **Notes and media.** Attach transcriptions, photos, and scans – see [Add media files](../media/).
 
 ## Entering dates
 
@@ -91,9 +94,10 @@ For a Span, either of the two dates ("From" and "To") can be left empty, so "fro
 
 The **Quality** and **Calendar** fields are under **More options**, which opens by itself when a date uses either of them. The quality records how you arrived at a date: "Estimated" for an educated guess, "Calculated" for a date derived from other information, such as a birth year calculated from an age at death.
 
-!!! warning "About and estimated dates cover 50 years either way"
-    When Gramps compares dates, it treats a date of the type "about" – and any date with the quality "Estimated" – as a range reaching from 50 years before to 50 years after the given date. For example, filtering the People list for people born between 1840 and 1860 also finds a person born "about 1880", because that date is taken to cover 1830 to 1930. In the same way, "before" and "after" are taken to reach up to 50 years before or after the date.
+:::caution[About and estimated dates cover 50 years either way]
+When Gramps compares dates, it treats a date of the type "about" – and any date with the quality "Estimated" – as a range reaching from 50 years before to 50 years after the given date. For example, filtering the People list for people born between 1840 and 1860 also finds a person born "about 1880", because that date is taken to cover 1830 to 1930. In the same way, "before" and "after" are taken to reach up to 50 years before or after the date.
 
-    This can lead to surprising results, so use "about" and "Estimated" only when you can't narrow the date down. If you know a shorter period, a Range such as "between 1878 and 1882" is more precise.
+This can lead to surprising results, so use "about" and "Estimated" only when you can't narrow the date down. If you know a shorter period, a Range such as "between 1878 and 1882" is more precise.
+:::
 
 The calendar lets you enter a date in the calendar used in the original record, such as the Julian calendar, instead of converting it yourself.

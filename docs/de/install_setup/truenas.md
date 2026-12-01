@@ -1,9 +1,12 @@
-# TrueNAS-Einrichtung
+---
+title: TrueNAS-Einrichtung
+---
 
 Diese Anleitung erklärt, wie du Gramps Web unter TrueNAS Community Edition 25.04 einrichtest.
 
-!!! warning
-    Diese Anleitung ist für TrueNAS Community Edition 25.04 oder höher vorgesehen, das ein neues Docker-Compose-basiertes Apps-System eingeführt hat. Sie gilt nicht für frühere Versionen von TrueNAS.
+:::caution
+Diese Anleitung ist für TrueNAS Community Edition 25.04 oder höher vorgesehen, das ein neues Docker-Compose-basiertes Apps-System eingeführt hat. Sie gilt nicht für frühere Versionen von TrueNAS.
+:::
 
 ## Voraussetzungen
 
@@ -42,9 +45,9 @@ Dadurch gelangst du zur Konfigurationsseite der App.
 
 - **Zeitzone:** Lege deine lokale Zeitzone fest (z. B. `Europe/Berlin`)
 - **Redis-Passwort:** Lege ein Passwort für Redis fest. Dieses wird nur intern von der App verwendet.
-- **Telemetrie deaktivieren:** Bitte lasse dieses Kästchen deaktiviert – siehe [hier für weitere Informationen](telemetry.md).
-- **Geheimer Schlüssel:** Es ist entscheidend, dass du hier einen starken, eindeutigen Wert festlegst. Anweisungen zum Generieren eines zufälligen Schlüssels findest du unter [Serverkonfiguration](configuration.md#existing-configuration-settings).
-- **Zusätzliche Umgebungsvariablen:** Du musst alle zusätzlichen [Konfigurationsoptionen](configuration.md) als Umgebungsvariablen festlegen, denen `GRAMPSWEB_` vorangestellt wird. Lies die [Konfigurationsdokumentation](configuration.md) sorgfältig durch – insbesondere ist zu beachten, dass boolesche Werte bei Umgebungsvariablen als `true` oder `false` (alles kleingeschrieben) festgelegt werden müssen. Dies ist eine häufige Fehlerquelle.
+- **Telemetrie deaktivieren:** Bitte lasse dieses Kästchen deaktiviert – siehe [hier für weitere Informationen](../telemetry/).
+- **Geheimer Schlüssel:** Es ist entscheidend, dass du hier einen starken, eindeutigen Wert festlegst. Anweisungen zum Generieren eines zufälligen Schlüssels findest du unter [Serverkonfiguration](../configuration/#existing-configuration-settings).
+- **Zusätzliche Umgebungsvariablen:** Du musst alle zusätzlichen [Konfigurationsoptionen](../configuration/) als Umgebungsvariablen festlegen, denen `GRAMPSWEB_` vorangestellt wird. Lies die [Konfigurationsdokumentation](../configuration/) sorgfältig durch – insbesondere ist zu beachten, dass boolesche Werte bei Umgebungsvariablen als `true` oder `false` (alles kleingeschrieben) festgelegt werden müssen. Dies ist eine häufige Fehlerquelle.
 
 Lege **mindestens** `GRAMPSWEB_BASE_URL` auf die URL fest, unter der deine Gramps-Web-Instanz erreichbar sein wird – dies ist für den ordnungsgemäßen Betrieb erforderlich.
 

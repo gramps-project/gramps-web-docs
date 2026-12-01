@@ -1,11 +1,14 @@
-# Yeni bir ağaç başlat
+---
+title: Yeni bir ağaç başlat
+---
 
 Bu sayfa, boş bir aile ağacında ilk adımları atmanıza yardımcı olur: kendinizi eklemek, ebeveynlerinizi eklemek ve aile ağacı grafiğinde sonucu görmek. Bu işlem yaklaşık 15 dakika sürer.
 
-Eğer başka bir soy ağacı programında veya Gramps Desktop'ta zaten bir aile ağacınız varsa, tekrar elle girmenize gerek yok – bunun yerine [Veri İçe Aktarma](../administration/import.md) kısmına bakın.
+Eğer başka bir soy ağacı programında veya Gramps Desktop'ta zaten bir aile ağacınız varsa, tekrar elle girmenize gerek yok – bunun yerine [Veri İçe Aktarma](../../administration/import/) kısmına bakın.
 
-!!! not
-    İnsan eklemek için Editör rolü veya daha yüksek bir rol gereklidir. Bir ağacın sahibi her zaman bu role sahiptir. Tüm roller için [Kullanıcı sistemi](../install_setup/users.md) sayfasına bakın.
+:::note
+İnsan eklemek için Editör rolü veya daha yüksek bir rol gereklidir. Bir ağacın sahibi her zaman bu role sahiptir. Tüm roller için [Kullanıcı sistemi](../../install_setup/users/) sayfasına bakın.
+:::
 
 ## 1. Bir yer oluştur
 
@@ -15,7 +18,7 @@ Doğduğunuz yeri oluşturmak için:
 
 1. Uygulamanın üst çubuğundaki **+** (Ekle) butonuna tıklayın ve **Yer** seçeneğini seçin.
 2. Yerinin **Adı**nı girin ve isteğe bağlı olarak **Türü**nü (örneğin şehir veya köy) belirtin.
-3. İsteğe bağlı olarak, yerin koordinatlarını ayarlamak için **Haritada Seç** butonuna tıklayın, böylece yer [haritada](map.md) görünecektir.
+3. İsteğe bağlı olarak, yerin koordinatlarını ayarlamak için **Haritada Seç** butonuna tıklayın, böylece yer [haritada](../map/) görünecektir.
 4. **Ekle** butonuna tıklayın.
 
 Ebeveynlerinizin doğum yerlerini aynı şekilde oluşturun. Eğer bir yeri henüz bilmiyorsanız, atlayabilirsiniz – daha sonra ekleyebilirsiniz.
@@ -51,11 +54,11 @@ Aynı şekilde, grafikteki herhangi bir kartta **+** butonuna tıklayarak o kiş
 
 ## 4. Sonucu görün
 
-Grafik artık sizi ebeveynlerinizle birlikte gösteriyor. Sayfanın üstündeki sekmelerdeki diğer grafik türlerini deneyin – örneğin Fan Grafiği – ve grafiği o kişinin üzerine merkezlemek için herhangi bir kişinin kartına tıklayın. Tüm grafikler ve seçenekler için [Aile Ağacı](tree.md) sayfasına bakın.
+Grafik artık sizi ebeveynlerinizle birlikte gösteriyor. Sayfanın üstündeki sekmelerdeki diğer grafik türlerini deneyin – örneğin Fan Grafiği – ve grafiği o kişinin üzerine merkezlemek için herhangi bir kişinin kartına tıklayın. Tüm grafikler ve seçenekler için [Aile Ağacı](../tree/) sayfasına bakın.
 
 ## Sonraki adımlar
 
-- **Yapıyı anlayın.** İnsanların, ailelerin, olayların, yerlerin ve kaynakların nasıl bir araya geldiğini görmek için [Gramps'in verileri nasıl organize ettiğine](data-model.md) bakın.
-- **Daha fazla detay ekleyin.** Bir kişinin sayfasını açın – örneğin grafik araç çubuğundaki **Kişi Detayları** butonuyla – daha fazla olay, not, kaynak ve daha fazlasını eklemek için. Grafikte doğrudan nelerin yapılabileceği için [Ağaç görünümünde düzenleme](tree-edit.md) kısmına bakın.
-- **Fotoğraflar ve belgeler ekleyin.** [Medya dosyası ekleme](media.md) kısmına bakın.
-- **Ailenizi davet edin.** Akrabaların ağacınızda kendi hesaplarına ihtiyaçları vardır; [Kullanıcıları yönet](../administration/users.md) ve [Kayıt](registration.md) kısmına bakın.
+- **Yapıyı anlayın.** İnsanların, ailelerin, olayların, yerlerin ve kaynakların nasıl bir araya geldiğini görmek için [Gramps'in verileri nasıl organize ettiğine](../data-model/) bakın.
+- **Daha fazla detay ekleyin.** Bir kişinin sayfasını açın – örneğin grafik araç çubuğundaki **Kişi Detayları** butonuyla – daha fazla olay, not, kaynak ve daha fazlasını eklemek için. Grafikte doğrudan nelerin yapılabileceği için [Ağaç görünümünde düzenleme](../tree-edit/) kısmına bakın.
+- **Fotoğraflar ve belgeler ekleyin.** [Medya dosyası ekleme](../media/) kısmına bakın.
+- **Ailenizi davet edin.** Akrabaların ağacınızda kendi hesaplarına ihtiyaçları vardır; [Kullanıcıları yönet](../../administration/users/) ve [Kayıt](../registration/) kısmına bakın.

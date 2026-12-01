@@ -1,6 +1,8 @@
-# Tìm kiếm
+---
+title: Tìm kiếm
+---
 
-Trang tìm kiếm có thể truy cập bằng cách nhấp vào biểu tượng kính lúp ở thanh công cụ trên cùng, hoặc bằng cách nhấn phím `s` [phím tắt](shortcuts.md).
+Trang tìm kiếm có thể truy cập bằng cách nhấp vào biểu tượng kính lúp ở thanh công cụ trên cùng, hoặc bằng cách nhấn phím `s` [phím tắt](../shortcuts/).
 
 ## Tìm kiếm toàn văn
 
@@ -15,7 +17,7 @@ Mỗi kết quả hiển thị loại đối tượng, tên của nó và một 
 - `or` áp dụng cho các từ ngay bên cạnh: `Meyer or Maier Berlin` có nghĩa là "(Meyer or Maier) và Berlin". Dấu ngoặc không được hỗ trợ.
 - **Dấu ngoặc kép** khớp với một cụm từ, tức là các từ theo thứ tự này: `"Johann Georg"`.
 - **Ký tự đại diện:** một dấu `*` ở cuối khớp với bất kỳ kết thúc nào, ví dụ: `Mey*` khớp với "Meyer", "Meyers", "Meyerhofer", v.v. Điều này cũng hoạt động cho các cụm từ: `"Johann Georg"*`.
-- **Từ cuối cùng được hoàn thành.** Nếu truy vấn kết thúc bằng một chữ cái hoặc chữ số, nó sẽ được tìm kiếm như thể nó kết thúc bằng `*`, vì vậy `Anna Smi` đã tìm thấy "Anna Smith". Để tìm từ cuối cùng chính xác, hãy kết thúc truy vấn bằng một khoảng trắng, hoặc đặt từ đó trong dấu ngoặc kép. Điều này cũng áp dụng cho các hộp tìm kiếm của các bộ chọn đối tượng và [bản đồ](map.md#search).
+- **Từ cuối cùng được hoàn thành.** Nếu truy vấn kết thúc bằng một chữ cái hoặc chữ số, nó sẽ được tìm kiếm như thể nó kết thúc bằng `*`, vì vậy `Anna Smi` đã tìm thấy "Anna Smith". Để tìm từ cuối cùng chính xác, hãy kết thúc truy vấn bằng một khoảng trắng, hoặc đặt từ đó trong dấu ngoặc kép. Điều này cũng áp dụng cho các hộp tìm kiếm của các bộ chọn đối tượng và [bản đồ](../map/#search).
 - `or` và `and` được nhận diện ở bất kỳ dạng chữ nào. Để tìm kiếm một trong những từ này, hãy đặt nó trong dấu ngoặc kép.
 - Không thể loại trừ từ; không có "không".
 

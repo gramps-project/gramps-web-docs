@@ -1,15 +1,18 @@
-# Brug af AI-assistenten
+---
+title: Brug af AI-assistenten
+---
 
 **Assistent**-visningen i Gramps Web (hvis aktiveret i din installation) giver adgang til en AI-assistent, der besvarer spørgsmål om dit slægtstræ.
 
-!!! warning
-    Som med enhver AI-assistent kan svarene være forkerte. Brug linksene i svaret til at tjekke de optegnelser, det er baseret på.
+:::caution
+Som med enhver AI-assistent kan svarene være forkerte. Brug linksene i svaret til at tjekke de optegnelser, det er baseret på.
+:::
 
 ## Sådan fungerer det
 
 Assistenten kender ikke dit træ på forhånd. For at besvare et spørgsmål slår en stor sprogmodel op i de optegnelser, den har brug for, ligesom du ville gøre selv:
 
-- den søger i træet med [fuldtekst søgning](search.md),
+- den søger i træet med [fuldtekst søgning](../search/),
 - den filtrerer personer, begivenheder og familier efter kriterier som navne, datoer, steder eller antallet af børn,
 - den finder forfædre, efterkommere og andre slægtninge til en person, med deres relation,
 - den læser komplette optegnelser om personer, familier, begivenheder, steder og noter.
@@ -40,7 +43,7 @@ Billederne sendes kun med det spørgsmål, de er vedhæftet. Opfølgningsspørgs
 
 Hvis serveradministratoren har aktiveret det, kan redaktører, ejere og administratorer bede assistenten om at ændre træet, for eksempel "Tilføj en dåb den 3. maj 1802 i St. Mary's til Johann Meyer" eller "Ret fødselsåret for Anna Smith, det skal være 1871".
 
-Assistenten ændrer aldrig noget af sig selv. Den svarer med et **Foreslåede ændringer** kort, der viser hver optegnelse, den ville tilføje, redigere eller slette, med de gamle værdier gennemstreget og de nye værdier fremhævet. Intet sker, før du klikker på **Anvend**. Ændringerne foretages derefter i ét trin, som du kan fortryde ligesom enhver anden redigering, fra den besked, der vises, eller i [revisionshistorikken](revisions.md).
+Assistenten ændrer aldrig noget af sig selv. Den svarer med et **Foreslåede ændringer** kort, der viser hver optegnelse, den ville tilføje, redigere eller slette, med de gamle værdier gennemstreget og de nye værdier fremhævet. Intet sker, før du klikker på **Anvend**. Ændringerne foretages derefter i ét trin, som du kan fortryde ligesom enhver anden redigering, fra den besked, der vises, eller i [revisionshistorikken](../revisions/).
 
 Tjek et forslag grundigt, før du anvender det – især at assistenten har valgt den rigtige person, og at den ikke har tilføjet en ny optegnelse (såsom et sted eller en kilde), der allerede findes i dit træ under et lidt andet navn. Hvis et forslag ikke er helt korrekt, så sig, hvad der skal ændres, og assistenten foreslår igen.
 
@@ -53,5 +56,6 @@ Når et forslag er blevet anvendt, kan ældre forslag i den samme samtale ikke l
 - **Brug dit sprog.** Du kan spørge på dit eget sprog og modtage svar på samme sprog.
 - **Spørg igen anderledes** hvis et svar ser ufuldstændigt ud – for eksempel ved at nævne det sted eller tidsrum, du er interesseret i.
 
-!!! tip
-    Del venligst din erfaring med, hvad der fungerer og ikke fungerer med fællesskabet.
+:::tip
+Del venligst din erfaring med, hvad der fungerer og ikke fungerer med fællesskabet.
+:::

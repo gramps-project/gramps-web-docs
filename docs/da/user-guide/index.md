@@ -1,14 +1,12 @@
 ---
-hide:
-  - toc
+title: Brugervejledning
 ---
-
-# Brugervejledning
 
 Denne sektion dokumenterer de funktioner, der er tilgængelige for brugere af Gramps Web.
 
-!!! note "Ser du ikke alle funktioner?"
-    Gramps Web bruger et rollebaseret tilladelsessystem. Nogle funktioner – såsom redigering af data, administration af tags eller visning af private optegnelser – er kun tilgængelige for brugere med tilstrækkelige tilladelser. Du kan tjekke din nuværende rolle i [Brugerindstillinger](settings.md). Hvis du har brug for mere adgang, kontakt din træejere eller administrator. Se [Bruger system](../install_setup/users.md) for en beskrivelse af alle roller.
+:::note[Ser du ikke alle funktioner?]
+Gramps Web bruger et rollebaseret tilladelsessystem. Nogle funktioner – såsom redigering af data, administration af tags eller visning af private optegnelser – er kun tilgængelige for brugere med tilstrækkelige tilladelser. Du kan tjekke din nuværende rolle i [Brugerindstillinger](settings/). Hvis du har brug for mere adgang, kontakt din træejere eller administrator. Se [Bruger system](../install_setup/users/) for en beskrivelse af alle roller.
+:::
 
 ## Navigere i grænsefladen
 
@@ -32,8 +30,9 @@ Sidebaren (eller hamburger-menuen på mobil) er den primære måde at bevæge si
 - **Eksport** – eksportere slægtstræet
 - **Revisioner** – fuld transaktionshistorik (synlig for medlemmer og derover)
 
-!!! note
-    Tags administreres ikke længere fra sidebar – tagadministration er flyttet til [Administrationsindstillinger](../administration/settings.md#tags) (kun ejer/administrator). Se [Tags](tags.md) for hvordan tags bruges.
+:::note
+Tags administreres ikke længere fra sidebar – tagadministration er flyttet til [Administrationsindstillinger](../administration/settings/#tags) (kun ejer/administrator). Se [Tags](tags/) for hvordan tags bruges.
+:::
 
 ### Øverste app-bar
 
@@ -41,7 +40,7 @@ Baren øverst på hver side indeholder:
 
 - **Tilføj** (plus-ikon, synligt for bidragydere og derover) – åbner en menu for at oprette et nyt objekt: Person, Familie, Begivenhed, Sted, Kilde, Citations, Repository, Note, Medieobjekt eller Opgave
 - **Søg** (forstørrelsesglas) – åbner søgesiden
-- **Klokke** – åbner [notifikationer](notifications.md), herunder ændringer fra andre brugere og færdige baggrundsopgaver
+- **Klokke** – åbner [notifikationer](notifications/), herunder ændringer fra andre brugere og færdige baggrundsopgaver
 - **Brugerikon** – åbner indstillingsmenuen: Brugerindstillinger, Administration (kun ejere), Administrer brugere (kun ejere), Systeminfo
 
 ## Hjemmesiden (dashboard)
@@ -56,15 +55,16 @@ Dashboardet vises, når du logger ind for første gang. Det har to kolonner:
 
 **Højre kolonne:**
 
-- **Nye blogindlæg** – de seneste indlæg fra [bloggen](blog.md), hvis der findes nogen.
+- **Nye blogindlæg** – de seneste indlæg fra [bloggen](blog/), hvis der findes nogen.
 - **Statistik** – et resumé af objektantal i træet (antal personer, familier, begivenheder osv.).
 
 Mens træet stadig er tomt, skjuler dashboardet de paneler, der ikke ville have noget at vise, og viser i stedet et **Kom i gang**-kort for brugere med redigeringstilladelser: det tilbyder først at oprette en person eller importere en slægtstræfil, og når der findes personer, at forbinde dem ved at oprette en familie. Kortet forsvinder, så snart træet indeholder en familie.
 
-Hvis træadministrator har konfigureret en **hjemmeside note** og/eller et **hjemmeside billede**, vises disse fremtrædende over de vigtigste kolonner. Billedet vises ved siden af ​​noteteksten, når begge er indstillet. Se [Administrationsindstillinger](../administration/customization.md) for hvordan man konfigurerer disse.
+Hvis træadministrator har konfigureret en **hjemmeside note** og/eller et **hjemmeside billede**, vises disse fremtrædende over de vigtigste kolonner. Billedet vises ved siden af ​​noteteksten, når begge er indstillet. Se [Administrationsindstillinger](../administration/customization/) for hvordan man konfigurerer disse.
 
-!!! tip
-    Hvis træet er tomt, og du har redigeringstilladelser, viser dashboardet en "Kom i gang"-prompt med knapper til at tilføje din første person eller importere en slægtstræfil.
+:::tip
+Hvis træet er tomt, og du har redigeringstilladelser, viser dashboardet en "Kom i gang"-prompt med knapper til at tilføje din første person eller importere en slægtstræfil.
+:::
 
 ## Installation af Gramps Web som en app
 
@@ -79,5 +79,6 @@ Hvordan du installerer den afhænger af din browser:
 
 Intet ændrer sig i, hvordan Gramps Web fungerer, og ingen data gemmes anderledes – det er den samme applikation, bare præsenteret som en selvstændig app.
 
-!!! note
-    Gramps Web skal stadig nå din server for at vise dine data, så en installeret app giver dig ikke mulighed for at gennemse dit slægtstræ offline.
+:::note
+Gramps Web skal stadig nå din server for at vise dine data, så en installeret app giver dig ikke mulighed for at gennemse dit slægtstræ offline.
+:::

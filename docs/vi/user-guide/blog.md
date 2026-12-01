@@ -1,4 +1,6 @@
-# Sử dụng blog tích hợp sẵn
+---
+title: Sử dụng blog tích hợp sẵn
+---
 
 Blog được thiết kế để trình bày các câu chuyện về nghiên cứu lịch sử gia đình của bạn.
 
@@ -20,7 +22,7 @@ Lưu biểu mẫu sẽ tạo ra nguồn cơ bản, ghi chú và thẻ `Blog` cho
 
 ### Thêm một bài viết bằng tay
 
-Bạn cũng có thể tạo một bài viết bằng cách xây dựng các đối tượng cơ bản tự mình. Đây là cách duy nhất để thực hiện điều này trong Gramps Desktop ([đồng bộ hóa](../administration/sync.md) với Gramps Web), và các bước là giống nhau trong cả hai ứng dụng:
+Bạn cũng có thể tạo một bài viết bằng cách xây dựng các đối tượng cơ bản tự mình. Đây là cách duy nhất để thực hiện điều này trong Gramps Desktop ([đồng bộ hóa](../../administration/sync/) với Gramps Web), và các bước là giống nhau trong cả hai ứng dụng:
 
 - Thêm một nguồn mới. Tiêu đề của nguồn sẽ là tiêu đề của bài viết trên blog của bạn, tác giả của nguồn sẽ là tác giả của bài viết.
 - Tùy chọn, liên kết nguồn với một kho tương ứng với blog Gramps Web của bạn

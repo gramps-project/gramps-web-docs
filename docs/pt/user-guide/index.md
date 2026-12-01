@@ -1,14 +1,12 @@
 ---
-hide:
-  - toc
+title: Guia do Usuário
 ---
-
-# Guia do Usuário
 
 Esta seção documenta os recursos disponíveis para os usuários do Gramps Web.
 
-!!! note "Não está vendo todos os recursos?"
-    O Gramps Web utiliza um sistema de permissões baseado em funções. Alguns recursos – como editar dados, gerenciar tags ou visualizar registros privados – estão disponíveis apenas para usuários com permissões suficientes. Você pode verificar sua função atual em [Configurações do Usuário](settings.md). Se precisar de mais acesso, entre em contato com o proprietário da sua árvore ou administrador. Consulte [Sistema de Usuários](../install_setup/users.md) para uma descrição de todas as funções.
+:::note[Não está vendo todos os recursos?]
+O Gramps Web utiliza um sistema de permissões baseado em funções. Alguns recursos – como editar dados, gerenciar tags ou visualizar registros privados – estão disponíveis apenas para usuários com permissões suficientes. Você pode verificar sua função atual em [Configurações do Usuário](settings/). Se precisar de mais acesso, entre em contato com o proprietário da sua árvore ou administrador. Consulte [Sistema de Usuários](../install_setup/users/) para uma descrição de todas as funções.
+:::
 
 ## Navegando pela interface
 
@@ -32,8 +30,9 @@ A barra lateral (ou menu hambúrguer no celular) é a principal forma de se move
 - **Exportar** – exportar a árvore genealógica
 - **Revisões** – histórico completo de transações (visível para membros e acima)
 
-!!! note
-    As tags não são mais gerenciadas pela barra lateral – o gerenciamento de tags foi movido para [Configurações de Administração](../administration/settings.md#tags) (apenas Proprietário/Administrador). Consulte [Tags](tags.md) para saber como as tags são usadas.
+:::note
+As tags não são mais gerenciadas pela barra lateral – o gerenciamento de tags foi movido para [Configurações de Administração](../administration/settings/#tags) (apenas Proprietário/Administrador). Consulte [Tags](tags/) para saber como as tags são usadas.
+:::
 
 ### Barra superior do aplicativo
 
@@ -41,7 +40,7 @@ A barra na parte superior de cada página contém:
 
 - **Adicionar** (ícone de mais, visível para colaboradores e acima) – abre um menu para criar um novo objeto: Pessoa, Família, Evento, Local, Fonte, Citação, Repositório, Nota, Objeto de Mídia ou Tarefa
 - **Pesquisar** (lupa) – abre a página de pesquisa
-- **Sino** – abre as [notificações](notifications.md), incluindo alterações feitas por outros usuários e tarefas em segundo plano concluídas
+- **Sino** – abre as [notificações](notifications/), incluindo alterações feitas por outros usuários e tarefas em segundo plano concluídas
 - **Ícone do usuário** – abre o menu de configurações: Configurações do Usuário, Administração (apenas para proprietários), Gerenciar Usuários (apenas para proprietários), Informações do Sistema
 
 ## A página inicial (painel)
@@ -56,15 +55,16 @@ O painel é exibido quando você faz login pela primeira vez. Ele tem duas colun
 
 **Coluna direita:**
 
-- **Postagens recentes do blog** – as últimas entradas do [blog](blog.md), se existirem.
+- **Postagens recentes do blog** – as últimas entradas do [blog](blog/), se existirem.
 - **Estatísticas** – um resumo das contagens de objetos na árvore (número de pessoas, famílias, eventos, etc.).
 
 Enquanto a árvore ainda estiver vazia, o painel oculta os painéis que não teriam nada a mostrar e, em vez disso, exibe um cartão **Comece agora** para usuários com permissões de edição: ele primeiro oferece a opção de criar uma pessoa ou importar um arquivo de árvore genealógica e, uma vez que as pessoas existam, conectá-las criando uma família. O cartão desaparece assim que a árvore contém uma família.
 
-Se o administrador da árvore configurou uma **nota da página inicial** e/ou uma **imagem da página inicial**, estas são exibidas de forma proeminente acima das colunas principais. A imagem aparece ao lado do texto da nota quando ambas estão definidas. Consulte [Configurações de Administração](../administration/customization.md) para saber como configurá-las.
+Se o administrador da árvore configurou uma **nota da página inicial** e/ou uma **imagem da página inicial**, estas são exibidas de forma proeminente acima das colunas principais. A imagem aparece ao lado do texto da nota quando ambas estão definidas. Consulte [Configurações de Administração](../administration/customization/) para saber como configurá-las.
 
-!!! tip
-    Se a árvore estiver vazia e você tiver permissões de edição, o painel mostrará um prompt "Comece agora" com botões para adicionar sua primeira pessoa ou importar um arquivo de árvore genealógica.
+:::tip
+Se a árvore estiver vazia e você tiver permissões de edição, o painel mostrará um prompt "Comece agora" com botões para adicionar sua primeira pessoa ou importar um arquivo de árvore genealógica.
+:::
 
 ## Instalando o Gramps Web como um aplicativo
 
@@ -79,5 +79,6 @@ Como você o instala depende do seu navegador:
 
 Nada muda sobre como o Gramps Web funciona, e nenhum dado é armazenado de forma diferente – é o mesmo aplicativo, apenas apresentado como um aplicativo independente.
 
-!!! note
-    O Gramps Web ainda precisa acessar seu servidor para mostrar seus dados, então um aplicativo instalado não permite que você navegue em sua árvore genealógica offline.
+:::note
+O Gramps Web ainda precisa acessar seu servidor para mostrar seus dados, então um aplicativo instalado não permite que você navegue em sua árvore genealógica offline.
+:::

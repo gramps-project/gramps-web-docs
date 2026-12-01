@@ -1,9 +1,12 @@
-# OIDC Kimlik Doğrulama
+---
+title: OIDC Kimlik Doğrulama
+---
 
 Gramps Web, kullanıcıların harici kimlik sağlayıcıları kullanarak giriş yapmalarına olanak tanıyan OpenID Connect (OIDC) kimlik doğrulamasını destekler. Bu, yerleşik sağlayıcılar olan Google ve Microsoft'un yanı sıra Keycloak, Authentik ve Authelia gibi özel OIDC sağlayıcılarını da içerir.
 
-!!! warning "GitHub OIDC sağlayıcısı artık desteklenmiyor"
-    Eğer daha önceki bir sürümden `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` ayarlarını yaptıysanız, bunları kaldırın – artık göz ardı ediliyorlar ve daha önce GitHub üzerinden giriş yapan kullanıcılar bu şekilde giriş yapamazlar. GitHub bir OAuth 2.0 sağlayıcısıdır, OpenID Connect sağlayıcısı değildir ve Gramps Web'in kimlik için güvendiği talebi asla geri döndürmediği için tam olarak güvenilir olmamıştır.
+:::caution[GitHub OIDC sağlayıcısı artık desteklenmiyor]
+Eğer daha önceki bir sürümden `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` ayarlarını yaptıysanız, bunları kaldırın – artık göz ardı ediliyorlar ve daha önce GitHub üzerinden giriş yapan kullanıcılar bu şekilde giriş yapamazlar. GitHub bir OAuth 2.0 sağlayıcısıdır, OpenID Connect sağlayıcısı değildir ve Gramps Web'in kimlik için güvendiği talebi asla geri döndürmediği için tam olarak güvenilir olmamıştır.
+:::
 
 ## Genel Bakış
 
@@ -17,10 +20,11 @@ OIDC kimlik doğrulaması, şunları yapmanıza olanak tanır:
 
 ## Yapılandırma
 
-OIDC kimlik doğrulamasını etkinleştirmek için, Gramps Web yapılandırma dosyanızda veya ortam değişkenlerinde uygun ayarları yapılandırmanız gerekir. Mevcut OIDC ayarlarının tam listesini görmek için [Sunucu Yapılandırması](configuration.md#settings-for-oidc-authentication) sayfasına bakın.
+OIDC kimlik doğrulamasını etkinleştirmek için, Gramps Web yapılandırma dosyanızda veya ortam değişkenlerinde uygun ayarları yapılandırmanız gerekir. Mevcut OIDC ayarlarının tam listesini görmek için [Sunucu Yapılandırması](../configuration/#settings-for-oidc-authentication) sayfasına bakın.
 
-!!! info
-    Ortam değişkenlerini kullanırken, her ayar adını `GRAMPSWEB_` ile ön eklemeyi unutmayın (örneğin, `GRAMPSWEB_OIDC_ENABLED`). Ayrıntılar için [Yapılandırma dosyası vs. ortam değişkenleri](configuration.md#configuration-file-vs-environment-variables) sayfasına bakın.
+:::note
+Ortam değişkenlerini kullanırken, her ayar adını `GRAMPSWEB_` ile ön eklemeyi unutmayın (örneğin, `GRAMPSWEB_OIDC_ENABLED`). Ayrıntılar için [Yapılandırma dosyası vs. ortam değişkenleri](../configuration/#configuration-file-vs-environment-variables) sayfasına bakın.
+:::
 
 ### Yerleşik Sağlayıcılar
 
@@ -31,8 +35,9 @@ Gramps Web, popüler kimlik sağlayıcıları için yerleşik destek sunar. Bunl
 
 Birden fazla sağlayıcıyı aynı anda yapılandırabilirsiniz. Sistem, yapılandırma değerlerine dayanarak hangi sağlayıcıların mevcut olduğunu otomatik olarak algılayacaktır.
 
-!!! tip "Microsoft: tek kiracı dağıtımları"
-    Yerleşik Microsoft sağlayıcısı, tasarımı gereği çok kiracılı `/common` uç noktasını kullanır ve herhangi bir Microsoft hesabından girişleri kabul eder. Sadece kendi kiracınızdaki kullanıcıların giriş yapmasına izin vermek istiyorsanız, bunun yerine kiracınıza özel verici URL'si ile [özel OIDC sağlayıcısını](#custom-oidc-providers) kullanın; bu, verici doğrulamasını aktif tutar ve girişleri o kiracı ile sınırlar.
+:::tip[Microsoft: tek kiracı dağıtımları]
+Yerleşik Microsoft sağlayıcısı, tasarımı gereği çok kiracılı `/common` uç noktasını kullanır ve herhangi bir Microsoft hesabından girişleri kabul eder. Sadece kendi kiracınızdaki kullanıcıların giriş yapmasına izin vermek istiyorsanız, bunun yerine kiracınıza özel verici URL'si ile [özel OIDC sağlayıcısını](#custom-oidc-providers) kullanın; bu, verici doğrulamasını aktif tutar ve girişleri o kiracı ile sınırlar.
+:::
 
 ### Özel OIDC Sağlayıcıları
 
@@ -59,7 +64,7 @@ PKCE'nin kullanılıp kullanılmadığı, giriş sırasında şu şekilde belirl
 - `OIDC_PKCE` `False` olarak ayarlandığında, PKCE kullanılmaz, sağlayıcı desteklese bile.
 - `OIDC_PKCE` ayarlanmamışsa veya ayarlanmış ama boşsa, sağlayıcının keşif belgesinde (`/.well-known/openid-configuration`) `code_challenge_methods_supported` içinde `S256` listeleniyorsa PKCE kullanılır, aksi takdirde kullanılmaz.
 
-Çoğu yapılandırma için herhangi bir şey ayarlamanıza gerek yoktur. Sağlayıcınız PKCE gerektiriyorsa ancak keşif belgesinde `S256`'yı bildirmiyorsa `OIDC_PKCE`'yi `True` olarak ayarlayın ve `S256`'yı bildirdiği ancak yanlış yönettiği durumlarda `False` olarak ayarlayın. Ortam değişkenleri olarak, boolean değerler küçük harfle yazılmalıdır (`GRAMPSWEB_OIDC_PKCE=true`), [Yapılandırma](configuration.md) sayfasına bakın.
+Çoğu yapılandırma için herhangi bir şey ayarlamanıza gerek yoktur. Sağlayıcınız PKCE gerektiriyorsa ancak keşif belgesinde `S256`'yı bildirmiyorsa `OIDC_PKCE`'yi `True` olarak ayarlayın ve `S256`'yı bildirdiği ancak yanlış yönettiği durumlarda `False` olarak ayarlayın. Ortam değişkenleri olarak, boolean değerler küçük harfle yazılmalıdır (`GRAMPSWEB_OIDC_PKCE=true`), [Yapılandırma](../configuration/) sayfasına bakın.
 
 Yerleşik sağlayıcılar için karşılık gelen seçenekler `OIDC_GOOGLE_PKCE` ve `OIDC_MICROSOFT_PKCE`'dir.
 
@@ -69,7 +74,7 @@ PKCE kod doğrulayıcı, sağlayıcıya yönlendirme ile geri çağırma arasın
 
 Çok ağaçlı bir sunucuda, Gramps Web hesabına zaten bağlı bir kimlik ile giriş yapan bir kullanıcı, o hesabın ağacına giriş yapar, bu nedenle düz giriş sayfası onlar için çalışır.
 
-OIDC kimliği ile *yeni* bir hesap oluşturmak için, Gramps Web'in hangi ağaca ait olduğunu bilmesi gerekir. Bu nedenle yeni kullanıcılar, ağacın kayıt bağlantısından (`/register/<tree_id>`, [Kayıt bağlantısı](../administration/users.md#registration-link-multi-tree-setup-only) sayfasına bakın) veya ağacın giriş sayfasından (`/login/<tree_id>`) başlamalıdır. Her ikisi de yapılandırılmış sağlayıcıları sunar. Düz giriş sayfasından bilinmeyen bir kimlik ile giriş yapmak, kayıt bağlantısına işaret eden bir mesajla reddedilir. Bu, Gramps Web API 3.25.3 ve Gramps Web 26.11.2 veya daha yenisini gerektirir.
+OIDC kimliği ile *yeni* bir hesap oluşturmak için, Gramps Web'in hangi ağaca ait olduğunu bilmesi gerekir. Bu nedenle yeni kullanıcılar, ağacın kayıt bağlantısından (`/register/<tree_id>`, [Kayıt bağlantısı](../../administration/users/#registration-link-multi-tree-setup-only) sayfasına bakın) veya ağacın giriş sayfasından (`/login/<tree_id>`) başlamalıdır. Her ikisi de yapılandırılmış sağlayıcıları sunar. Düz giriş sayfasından bilinmeyen bir kimlik ile giriş yapmak, kayıt bağlantısına işaret eden bir mesajla reddedilir. Bu, Gramps Web API 3.25.3 ve Gramps Web 26.11.2 veya daha yenisini gerektirir.
 
 Arka planda, giriş şu şekilde başlar:
 
@@ -81,8 +86,9 @@ Burada `tree` isteğe bağlıdır, yeni bir hesap oluşturulmadıkça. Mevcut ol
 
 Bir OIDC kimliği tam olarak bir Gramps Web hesabına bağlıdır ve bu da tam olarak bir ağaca aittir – farklı bir ağaçta giriş yapmak, hesabı taşımak yerine başarısız olur. Sağlayıcıda tek bir kimliği birden fazla ağaçta hesaplara bağlamanın bir yolu yoktur; birden fazla ağaca erişim ihtiyacı olan kullanıcıların sağlayıcıda ayrı kimliklere sahip olmaları gerekir (örneğin, farklı kullanıcı adları veya hesaplar).
 
-!!! warning
-    İlişkili bir ağaç olmayan bir site yöneticisi hesabı (bkz. [bir yönetici hesabı oluşturma](../administration/owner.md)) OIDC aracılığıyla oluşturulamaz, çünkü OIDC girişi ile oluşturulan bir hesap her zaman bir ağaca aittir. Bu tür hesapları yerel kullanıcı adı ve parolayla oluşturun.
+:::caution
+İlişkili bir ağaç olmayan bir site yöneticisi hesabı (bkz. [bir yönetici hesabı oluşturma](../../administration/owner/)) OIDC aracılığıyla oluşturulamaz, çünkü OIDC girişi ile oluşturulan bir hesap her zaman bir ağaca aittir. Bu tür hesapları yerel kullanıcı adı ve parolayla oluşturun.
+:::
 
 ### Yerel Uygulamalar
 
@@ -138,8 +144,9 @@ Rol eşlemesi yapılandırıldıktan sonra, her girişte:
 - Rol talebi mevcutsa ancak kullanıcı eşlenen bir gruba ait değilse, rolü devre dışı olarak ayarlanır. Bu, kapalı bir varsayılan olup, bir grubun tanınmadığı durumlarda Gramps Web'in bir rol çıkarımı yapamamasıdır.
 - Rol talebi token'dan tamamen yoksa, mevcut rol değiştirilmez; yeni bir hesap yine devre dışı olarak varsayılan ayara sahiptir.
 
-!!! warning "Google bir gruplar talebi göndermez"
-    Google'ın token'ları asla `groups` talebini içermez, bu nedenle rol eşlemesi etkinleştirildiğinde, Google girişleri yukarıdaki "talep yok" durumuna girer: mevcut kullanıcılar rollerini korur, ancak yeni Google kullanıcıları devre dışı olarak oluşturulur ve manuel onay gerektirir. Başka bir sağlayıcı için rol eşlemesini etkinleştirmeden önce bunu göz önünde bulundurun – bu, mevcut Google kullanıcılarını kendiliğinden devre dışı bırakmaz.
+:::caution[Google bir gruplar talebi göndermez]
+Google'ın token'ları asla `groups` talebini içermez, bu nedenle rol eşlemesi etkinleştirildiğinde, Google girişleri yukarıdaki "talep yok" durumuna girer: mevcut kullanıcılar rollerini korur, ancak yeni Google kullanıcıları devre dışı olarak oluşturulur ve manuel onay gerektirir. Başka bir sağlayıcı için rol eşlemesini etkinleştirmeden önce bunu göz önünde bulundurun – bu, mevcut Google kullanıcılarını kendiliğinden devre dışı bırakmaz.
+:::
 
 Microsoft Entra, uygulama rollerini ve grup üyeliklerini yalnızca ID token'ında döndürür, kullanıcı bilgisi uç noktasından değil. Gramps Web, ID token'ının taleplerini kullanıcı bilgisi yanıtına birleştirir, böylece `OIDC_ROLE_CLAIM` diğer sağlayıcılar için olduğu gibi çalışır; her ikisi de bir talep içeriyorsa, kullanıcı bilgisi değeri önceliğe sahiptir.
 
@@ -147,8 +154,9 @@ Microsoft Entra, uygulama rollerini ve grup üyeliklerini yalnızca ID token'ın
 
 OIDC aracılığıyla oluşturulan yeni hesaplar, rol eşlemesi onlara bir rol atamadıkça devre dışı olarak başlar (bkz. yukarıda). Yepyeni bir örnekte kimse devre dışı bir hesabı onaylayamaz ve `OIDC_DISABLE_LOCAL_AUTH` da etkinse, geri dönmek için bir parola girişi de yoktur.
 
-!!! warning "İlk girişten önce bir sahip/yönetici grubunu yapılandırın"
-    Kimse OIDC aracılığıyla ilk kez giriş yapmadan önce, `OIDC_GROUP_OWNER` (veya `OIDC_GROUP_ADMIN`) ayarını yapın ve ilk kullanıcının sağlayıcıda o gruba ait olduğundan emin olun. Aksi takdirde, örnek OIDC aracılığıyla başlatılamaz.
+:::caution[İlk girişten önce bir sahip/yönetici grubunu yapılandırın]
+Kimse OIDC aracılığıyla ilk kez giriş yapmadan önce, `OIDC_GROUP_OWNER` (veya `OIDC_GROUP_ADMIN`) ayarını yapın ve ilk kullanıcının sağlayıcıda o gruba ait olduğundan emin olun. Aksi takdirde, örnek OIDC aracılığıyla başlatılamaz.
+:::
 
 ## Hesaplar ve Kullanıcı Adları
 
@@ -161,7 +169,7 @@ OIDC aracılığıyla oluşturulan hesaplar, hesap oluşturma sırasında bir ke
 
 Bir OIDC girişi, e-posta adresini paylaşan mevcut bir yerel hesaba asla bağlanmaz – bu kasıtlıdır, çünkü hesapları e-posta ile bağlamak bir hesap ele geçirme vektörüdür. Zaten bir yerel hesabı olan bir kullanıcı, OIDC aracılığıyla ilk kez giriş yaptığında ikinci, ayrı bir hesap alır, eğer önce sağlayıcıyı hesabına bağlamazsa.
 
-Gramps Web API 3.24 itibarıyla, kullanıcılar OIDC kimliklerini mevcut hesaplarına bağlayabilir ve bunları listeleyip ayırabilirler, [Kullanıcı Ayarları > Bağlı giriş yöntemleri](../user-guide/settings.md#linked-sign-in-methods) altında. Bağlama, yakın zamanda bir giriş gerektirir ve kullanıcının kendi token'ı ile onaylanır, bu nedenle ön uç API'den farklı bir kökene sahip olsa bile çalışır. Bir kimlik yalnızca bir hesaba ait olabilir; zaten kendi hesabı olan bir kimliği bağlamak için, bir yönetici önce o hesabı silmelidir (değişiklikleri kalır, ancak revizyon geçmişi artık adını göstermez). Son bağlı kimlik yalnızca hesabın mevcut parolası ile ayrılabilir ve `OIDC_DISABLE_LOCAL_AUTH` ayarı yapıldıysa hiç ayrılamaz.
+Gramps Web API 3.24 itibarıyla, kullanıcılar OIDC kimliklerini mevcut hesaplarına bağlayabilir ve bunları listeleyip ayırabilirler, [Kullanıcı Ayarları > Bağlı giriş yöntemleri](../../user-guide/settings/#linked-sign-in-methods) altında. Bağlama, yakın zamanda bir giriş gerektirir ve kullanıcının kendi token'ı ile onaylanır, bu nedenle ön uç API'den farklı bir kökene sahip olsa bile çalışır. Bir kimlik yalnızca bir hesaba ait olabilir; zaten kendi hesabı olan bir kimliği bağlamak için, bir yönetici önce o hesabı silmelidir (değişiklikleri kalır, ancak revizyon geçmişi artık adını göstermez). Son bağlı kimlik yalnızca hesabın mevcut parolası ile ayrılabilir ve `OIDC_DISABLE_LOCAL_AUTH` ayarı yapıldıysa hiç ayrılamaz.
 
 Sağlayıcıdan gelen e-posta adresleri yalnızca sağlayıcı bunları doğrulanmış olarak işaretlerse (veya `email_verified` talebini tamamen atlıyorsa) saklanır; aksi takdirde giriş, bir e-posta adresi saklamadan devam eder. E-posta adreslerinin benzersiz olması gerekmediğinden (Gramps Web API 3.22 itibarıyla), başka bir hesap zaten kullanıyorsa bile bir adres saklanır.
 
@@ -169,8 +177,9 @@ Sağlayıcıdan gelen e-posta adresleri yalnızca sağlayıcı bunları doğrula
 
 Gramps Web, OIDC sağlayıcıları için Tek Oturum Kapatma (SSO çıkışı) destekler. `GET /api/oidc/logout/` sağlayıcının `end_session_endpoint`'ini arar ve yanıt olarak `logout_url` olarak döndürür; tarayıcıyı oraya yönlendiren Gramps Web ön yüzüdür, böylece kimlik sağlayıcısındaki oturum gerçekten sonlanır. `logout_url`, sağlayıcının `end_session_endpoint`'i yoksa `null` olur.
 
-!!! warning "Çıkışta token'lar iptal edilmez"
-    Çıkış yapmak yalnızca tarayıcı oturumunu sonlandırır; şu anda daha önce verilmiş bir Gramps Web token'ını iptal etmenin bir yolu yoktur. Token'lar, kullanıcı Gramps Web'de veya kimlik sağlayıcısında çıkış yapsa bile, süresi dolana kadar geçerli kalır (`JWT_ACCESS_TOKEN_EXPIRES`, varsayılan 15 dakika erişim token'ları için).
+:::caution[Çıkışta token'lar iptal edilmez]
+Çıkış yapmak yalnızca tarayıcı oturumunu sonlandırır; şu anda daha önce verilmiş bir Gramps Web token'ını iptal etmenin bir yolu yoktur. Token'lar, kullanıcı Gramps Web'de veya kimlik sağlayıcısında çıkış yapsa bile, süresi dolana kadar geçerli kalır (`JWT_ACCESS_TOKEN_EXPIRES`, varsayılan 15 dakika erişim token'ları için).
+:::
 
 ## Sorun Giderme
 
@@ -214,8 +223,9 @@ Gramps Web, bir giriş başladığında PKCE kullanılıp kullanılmayacağına 
     - Varsa, ancak giriş hala geri çağırmada başarısız oluyorsa: sağlayıcı kod doğrulayıcıyı reddetti. Yönlendirme ile geri çağırma arasında oturum çerezi kaybolmuş olabilir (yukarıdaki dal 3'e bakın), veya sağlayıcı `S256`'yı desteklemiyordur, bu durumda sağlayıcı PKCE'yi gerektirmiyorsa `OIDC_PKCE`'yi `False` olarak ayarlayın.
     - Yoksa: yukarıdaki ayarlar uygulanmamış. Ortam değişkeninin doğru öneki ve küçük harfli bir değeri olduğundan emin olun (örneğin `GRAMPSWEB_OIDC_PKCE=true` Docker'da; `True` bir boolean olarak okunmaz), sunucuyu yeniden başlatın ve yapılandırmayı tekrar kontrol edin.
 
-!!! note
-    Sağlayıcıda PKCE *isteğe bağlı* olarak etkinse veya hiç etkin değilse, Gramps Web bir zorluk gönderip göndermediğine bakılmaksızın girişler çalışır. Sadece PKCE'yi *gerektiren* sağlayıcılar (veya istemciler) bu ayarın önemli olmasını sağlar.
+:::note
+Sağlayıcıda PKCE *isteğe bağlı* olarak etkinse veya hiç etkin değilse, Gramps Web bir zorluk gönderip göndermediğine bakılmaksızın girişler çalışır. Sadece PKCE'yi *gerektiren* sağlayıcılar (veya istemciler) bu ayarın önemli olmasını sağlar.
+:::
 
 ## Örnek Yapılandırmalar
 

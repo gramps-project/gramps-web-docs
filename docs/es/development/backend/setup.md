@@ -1,4 +1,6 @@
-# Configuración del desarrollo del backend
+---
+title: Configuración del desarrollo del backend
+---
 
 Esta página enumera los pasos necesarios para comenzar a desarrollar [Gramps Web API](https://github.com/gramps-project/gramps-web-api/), el backend (componente del servidor) de Gramps Web.
 
@@ -25,12 +27,13 @@ Puedes usar Linux, macOS o Windows como tu sistema operativo.
 
     `Successfully installed gramps-webapi-x.x.x.`
 
-    !!! info
-        Para reconstruir el contenedor en Visual Studio Code:
+    :::note
+    Para reconstruir el contenedor en Visual Studio Code:
 
-        - Si estás en el contenedor, usa el comando de paleta "Rebuild in container".
+    - Si estás en el contenedor, usa el comando de paleta "Rebuild in container".
 
-        - Si estás en la vista de carpeta (es decir, no en el contenedor) usa el comando de paleta "Rebuild and Reopen in Container".
+    - Si estás en la vista de carpeta (es decir, no en el contenedor) usa el comando de paleta "Rebuild and Reopen in Container".
+    :::
 
 ## Tareas
 
@@ -38,9 +41,9 @@ Si solo estás modificando el código del backend, no es necesario que inicies u
 
 Sin embargo, ejecutar un servidor es útil si
 
-- quieres probar tus cambios con solicitudes HTTP reales (ver [consultas manuales](queries.md)), 
+- quieres probar tus cambios con solicitudes HTTP reales (ver [consultas manuales](../queries/)), 
 - quieres previsualizar el impacto de los cambios en toda la aplicación Gramps Web, o
-- también deseas realizar cambios simultáneos en el frontend (ver [configuración del desarrollo del frontend](../frontend/setup.md)).
+- también deseas realizar cambios simultáneos en el frontend (ver [configuración del desarrollo del frontend](../../frontend/setup/)).
 
 Ejecutar el servidor se simplifica en el contenedor de desarrollo mediante tareas predefinidas. Puedes ejecutar estas tareas desde la paleta de comandos (Ctrl+Shift+P o Cmd+Shift+P) seleccionando "Tasks: Run Task" y luego eligiendo una de las siguientes:
 - "Serve Web API" - inicia el servidor de desarrollo de Flask en el puerto 5555 con el registro de depuración habilitado

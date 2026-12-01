@@ -1,4 +1,6 @@
-# Configurazione di HTTPS con Let's Encrypt e Docker Compose
+---
+title: Configurazione di HTTPS con Let's Encrypt e Docker Compose
+---
 
 Quando viene servito al pubblico su Internet, Gramps Web **deve** utilizzare la crittografia HTTPS.
 

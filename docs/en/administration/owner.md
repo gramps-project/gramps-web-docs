@@ -1,4 +1,6 @@
-# Create an account for the tree owner
+---
+title: Create an account for the tree owner
+---
 
 Before you can start using Gramps Web, you need to create an account for the tree owner. If no user account exists for a given tree, a form will be shown to create an account. The form depends on the server setup being for a single tree or for multiple trees.
 

@@ -1,18 +1,22 @@
-# Bearbeiten des Stammbaums
+---
+title: Bearbeiten des Stammbaums
+---
 
 Die Ansicht „Vorfahrenbaum“ bietet eine schnelle Möglichkeit, die Struktur deines Stammbaums direkt aus dem Diagramm heraus aufzubauen und zu erweitern, ohne die Baumansicht zu verlassen.
 
-!!! note
-    Die Baumbearbeitung ist in den Registerkarten „Vorfahrenbaum“, „Nachkommenbaum“, „Sanduhrdiagramm“ und „Verwandtschaftsdiagramm“ verfügbar. Im Fächerdiagramm ist sie nicht verfügbar. Nur Benutzer mit der Rolle „Editor“ oder höher können sie verwenden.
+:::note
+Die Baumbearbeitung ist in den Registerkarten „Vorfahrenbaum“, „Nachkommenbaum“, „Sanduhrdiagramm“ und „Verwandtschaftsdiagramm“ verfügbar. Im Fächerdiagramm ist sie nicht verfügbar. Nur Benutzer mit der Rolle „Editor“ oder höher können sie verwenden.
+:::
 
 ## Bearbeitungsmodus aufrufen und verlassen
 
-Benutzer mit Bearbeitungsberechtigungen sehen auf unterstützten Diagrammseiten eine schwebende Schaltfläche mit einem Stiftsymbol (unten rechts). Klicke darauf, um den Bearbeitungsmodus aufzurufen – oder drücke die Tastenkombination `e` [Tastenkürzel](shortcuts.md). Die App-Leiste zeigt einen Indikator für den Bearbeitungsmodus an.
+Benutzer mit Bearbeitungsberechtigungen sehen auf unterstützten Diagrammseiten eine schwebende Schaltfläche mit einem Stiftsymbol (unten rechts). Klicke darauf, um den Bearbeitungsmodus aufzurufen – oder drücke die Tastenkombination `e` [Tastenkürzel](../shortcuts/). Die App-Leiste zeigt einen Indikator für den Bearbeitungsmodus an.
 
 Jede Änderung (das Hinzufügen oder Verknüpfen einer Person) wird sofort nach der Bestätigung im Dialog in der Datenbank gespeichert. Um den Bearbeitungsmodus zu verlassen, klicke auf die Schaltfläche zum Schließen in der App-Leiste oder wechsle zu einer anderen Diagrammregisterkarte.
 
-!!! note
-    Beim Wechseln der Diagrammregisterkarte wird der Bearbeitungsmodus automatisch verlassen.
+:::note
+Beim Wechseln der Diagrammregisterkarte wird der Bearbeitungsmodus automatisch verlassen.
+:::
 
 ## Familienmitglied hinzufügen
 

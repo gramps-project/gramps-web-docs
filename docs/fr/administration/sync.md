@@ -1,4 +1,6 @@
-# Synchroniser Gramps Web et Gramps Desktop
+---
+title: Synchroniser Gramps Web et Gramps Desktop
+---
 
 *Gramps Web Sync* est un addon pour Gramps qui synchronise la base de données Gramps sur votre ordinateur de bureau avec Gramps Web, y compris les fichiers multimédias. Les modifications apportées de chaque côté sont transférées à l'autre, vous permettant de travailler localement et sur le web sur le même arbre généalogique.
 
@@ -8,7 +10,7 @@ Comme tout outil de synchronisation, ce n'est pas une sauvegarde : si vous suppr
 
 L'addon nécessite Gramps 6.0 fonctionnant sur Python 3.10 ou version ultérieure. Il est disponible dans Gramps Desktop et peut être installé [de la manière habituelle](https://www.gramps-project.org/wiki/index.php/5.2_Addons#Installing_Addons_in_Gramps). Cette documentation décrit la dernière version de l'addon ; utilisez le gestionnaire d'addons de Gramps pour le mettre à jour si nécessaire.
 
-Votre ordinateur de bureau et votre serveur doivent exécuter la même version de Gramps. La version a la forme `MAJOR.MINOR.PATCH`, et `MAJOR` et `MINOR` doivent correspondre. Consultez [Obtenir de l'aide](../help/help.md) pour savoir quelle version de Gramps votre serveur utilise.
+Votre ordinateur de bureau et votre serveur doivent exécuter la même version de Gramps. La version a la forme `MAJOR.MINOR.PATCH`, et `MAJOR` et `MINOR` doivent correspondre. Consultez [Obtenir de l'aide](../../help/help/) pour savoir quelle version de Gramps votre serveur utilise.
 
 ### Exigences du serveur
 

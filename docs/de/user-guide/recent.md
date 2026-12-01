@@ -1,4 +1,6 @@
-# Zuletzt durchsuchte Objekte
+---
+title: Zuletzt durchsuchte Objekte
+---
 
 **Verlauf** in der Seitenleiste öffnet die Seite „Zuletzt durchsuchte Objekte“, auf der die zuletzt in Gramps Web geöffneten Objekte aufgelistet werden, wobei das zuletzt angezeigte Objekt ganz oben steht. Es werden bis zu 20 Objekte gespeichert.
 

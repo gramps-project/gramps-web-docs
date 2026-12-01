@@ -1,7 +1,10 @@
-# Thiết lập trò chuyện AI
+---
+title: Thiết lập trò chuyện AI
+---
 
-!!! info
-    Trò chuyện AI yêu cầu Gramps Web API phiên bản 2.5.0 trở lên. Phiên bản 3.6.0 đã giới thiệu khả năng gọi công cụ để tương tác thông minh hơn.
+:::note
+Trò chuyện AI yêu cầu Gramps Web API phiên bản 2.5.0 trở lên. Phiên bản 3.6.0 đã giới thiệu khả năng gọi công cụ để tương tác thông minh hơn.
+:::
 
 Gramps Web API hỗ trợ việc đặt câu hỏi về cơ sở dữ liệu gia phả bằng cách sử dụng các mô hình ngôn ngữ lớn (LLM) với khả năng gọi công cụ.
 
@@ -16,7 +19,7 @@ Trò chuyện AI không cần mô hình nhúng vector. Các phiên bản của G
 1. Cài đặt các phụ thuộc cần thiết,
 2. Thiết lập nhà cung cấp LLM.
 
-Hai bước này sẽ được mô tả dưới đây. Cuối cùng, một chủ sở hữu hoặc quản trị viên phải [cấu hình ai có thể truy cập tính năng trò chuyện](users.md#configuring-who-can-use-ai-chat) trong cài đặt Quản lý Người dùng.
+Hai bước này sẽ được mô tả dưới đây. Cuối cùng, một chủ sở hữu hoặc quản trị viên phải [cấu hình ai có thể truy cập tính năng trò chuyện](../users/#configuring-who-can-use-ai-chat) trong cài đặt Quản lý Người dùng.
 
 ## Cài đặt các phụ thuộc cần thiết
 
@@ -34,7 +37,7 @@ Giao tiếp với LLM sử dụng framework Pydantic AI, hỗ trợ các API tư
 
 Ngoài các API tương thích với OpenAI, các tiền tố mô hình cụ thể của nhà cung cấp trong Pydantic AI có thể được sử dụng cho OpenAI, Anthropic, Google, Mistral, Groq, AWS Bedrock và Ollama. Các nhà cung cấp khác, chẳng hạn như Cohere, Hugging Face và xAI, không được cài đặt; Các Nhà cung cấp Dự đoán của Hugging Face vẫn có thể được sử dụng thông qua điểm cuối tương thích với OpenAI của họ (`LLM_BASE_URL` được đặt thành `https://router.huggingface.co/v1`).
 
-Nếu máy chủ mô hình của bạn không giới hạn độ dài của một phản hồi, hãy đặt `LLM_MAX_OUTPUT_TOKENS` thành số lượng tối đa các token mà mô hình có thể tạo ra cho mỗi phản hồi (xem [Cấu hình](configuration.md)).
+Nếu máy chủ mô hình của bạn không giới hạn độ dài của một phản hồi, hãy đặt `LLM_MAX_OUTPUT_TOKENS` thành số lượng tối đa các token mà mô hình có thể tạo ra cho mỗi phản hồi (xem [Cấu hình](../configuration/)).
 
 ### Sử dụng LLM được lưu trữ qua API OpenAI
 
@@ -42,8 +45,9 @@ Khi sử dụng API OpenAI, `LLM_BASE_URL` có thể để trống, trong khi `L
 
 Bạn cũng sẽ cần đăng ký một tài khoản, lấy một khóa API và lưu trữ nó trong biến môi trường `OPENAI_API_KEY`.
 
-!!! info
-    `LLM_MODEL` là một tham số cấu hình; nếu bạn muốn đặt nó qua một biến môi trường, hãy sử dụng `GRAMPSWEB_LLM_MODEL` (xem [Cấu hình](configuration.md)). `OPENAI_API_KEY` không phải là một tham số cấu hình mà là một biến môi trường được thư viện Pydantic AI sử dụng trực tiếp, vì vậy nó không nên có tiền tố.
+:::note
+`LLM_MODEL` là một tham số cấu hình; nếu bạn muốn đặt nó qua một biến môi trường, hãy sử dụng `GRAMPSWEB_LLM_MODEL` (xem [Cấu hình](../configuration/)). `OPENAI_API_KEY` không phải là một tham số cấu hình mà là một biến môi trường được thư viện Pydantic AI sử dụng trực tiếp, vì vậy nó không nên có tiền tố.
+:::
 
 ### Sử dụng Mistral AI
 
@@ -105,8 +109,9 @@ Một vài điều cần lưu ý:
 
 Để khắc phục sự cố với Ollama, bạn có thể bật ghi nhật ký gỡ lỗi bằng cách đặt biến môi trường `OLLAMA_DEBUG=1` trong môi trường dịch vụ Ollama.
 
-!!! info
-    Nếu bạn đang sử dụng Ollama cho trò chuyện AI Gramps Web, vui lòng hỗ trợ cộng đồng bằng cách hoàn thiện tài liệu này với bất kỳ chi tiết nào còn thiếu.
+:::note
+Nếu bạn đang sử dụng Ollama cho trò chuyện AI Gramps Web, vui lòng hỗ trợ cộng đồng bằng cách hoàn thiện tài liệu này với bất kỳ chi tiết nào còn thiếu.
+:::
 
 ### Sử dụng các nhà cung cấp khác
 
@@ -120,6 +125,6 @@ Nếu mô hình của bạn chấp nhận hình ảnh, hãy đặt `LLM_VISION` 
 
 ### Để trợ lý đề xuất thay đổi
 
-Với `LLM_ALLOW_WRITE_PROPOSALS` được đặt thành `True` (Gramps Web API 3.26+), trợ lý có thể [đề xuất thay đổi cho cây gia phả](../user-guide/chat.md#letting-the-assistant-change-your-tree), mà người dùng sẽ áp dụng sau khi xem xét. Trợ lý tự nó không bao giờ ghi vào cơ sở dữ liệu. Các đề xuất chỉ được đưa ra cho những người dùng được phép thêm, chỉnh sửa và xóa đối tượng, tức là các biên tập viên trở lên, và những người được phép sử dụng trò chuyện.
+Với `LLM_ALLOW_WRITE_PROPOSALS` được đặt thành `True` (Gramps Web API 3.26+), trợ lý có thể [đề xuất thay đổi cho cây gia phả](../../user-guide/chat/#letting-the-assistant-change-your-tree), mà người dùng sẽ áp dụng sau khi xem xét. Trợ lý tự nó không bao giờ ghi vào cơ sở dữ liệu. Các đề xuất chỉ được đưa ra cho những người dùng được phép thêm, chỉnh sửa và xóa đối tượng, tức là các biên tập viên trở lên, và những người được phép sử dụng trò chuyện.
 
 Việc viết các đề xuất chính xác khó hơn đối với một mô hình so với việc trả lời câu hỏi, vì vậy hãy kiểm tra nó với mô hình của bạn trước khi kích hoạt cho người dùng của bạn. Các công cụ bổ sung cũng làm cho mỗi yêu cầu đến mô hình lớn hơn một chút.

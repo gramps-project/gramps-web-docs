@@ -1,7 +1,10 @@
-# Gramps Webin käyttö Y-DNA-analyysissä
+---
+title: Gramps Webin käyttö Y-DNA-analyysissä
+---
 
-!!! note "Huomautus"
-    Tämä ominaisuus vaatii Gramps Web API -version 3.3.0 tai uudemman ja Gramps Web -frontend-version 25.9.0 tai uudemman.
+:::note[Huomautus]
+Tämä ominaisuus vaatii Gramps Web API -version 3.3.0 tai uudemman ja Gramps Web -frontend-version 25.9.0 tai uudemman.
+:::
 
 Gramps Webin Y-DNA-näkymä voi käyttää raakadataa Y-kromosomin yksittäisistä nukleotidipolymorfismeista (SNP) määrittääkseen henkilön todennäköisimmän Y-DNA-haplogrupi ja näyttää johdetut esi-isät ihmisen Y-kromosomipuussa aikahaarukoiden kanssa.
 
@@ -35,7 +38,7 @@ Jokaisen kladilaatikon kuvake avaa kyseisen kladin YFull-verkkosivustolla.
 
 ## Y-DNA-datan yksityisyys
 
-Y-DNA-datan lisäämiseen ja muokkaamiseen tarkoitetuissa dialogeissa on **Yksityinen** kytkin. Yksityiset Y-DNA-tiedot ovat piilossa käyttäjiltä, jotka eivät voi nähdä yksityisiä tietueita. Katso [Yksityiset tietueet](privacy.md).
+Y-DNA-datan lisäämiseen ja muokkaamiseen tarkoitetuissa dialogeissa on **Yksityinen** kytkin. Yksityiset Y-DNA-tiedot ovat piilossa käyttäjiltä, jotka eivät voi nähdä yksityisiä tietueita. Katso [Yksityiset tietueet](../privacy/).
 
 ## Ohjeet SNP-datan hankkimiseksi testauspalveluista
 

@@ -1,4 +1,6 @@
-# Crear una cuenta para el propietario del árbol
+---
+title: Crear una cuenta para el propietario del árbol
+---
 
 Antes de que puedas comenzar a usar Gramps Web, necesitas crear una cuenta para el propietario del árbol. Si no existe una cuenta de usuario para un árbol dado, se mostrará un formulario para crear una cuenta. El formulario depende de si la configuración del servidor es para un solo árbol o para múltiples árboles.
 

@@ -1,4 +1,6 @@
-# Configuration pour héberger plusieurs arbres
+---
+title: Configuration pour héberger plusieurs arbres
+---
 
 Par défaut, Gramps Web ne permet d'accéder qu'à une seule base de données d'arbres généalogiques (« arbre »), spécifiée dans le fichier de configuration.
 
@@ -28,7 +30,7 @@ Les noms d'utilisateur doivent être uniques à travers *tous* les arbres. Les a
 
 ## Créer un nouvel arbre
 
-Pour créer un nouvel arbre, il est recommandé de faire un POST vers le point de terminaison `/trees/` plutôt que d'utiliser le CLI de Gramps. Cela utilisera un UUIDv4 comme ID d'arbre, ce qui entraîne une sécurité supplémentaire car le nom ne peut pas être deviné. Les arbres nouvellement créés utilisent le backend de base de données défini dans l'option de configuration `NEW_DB_BACKEND` : SQLite (par défaut) ou SharedPostgreSQL. Voir [Utiliser une base de données PostgreSQL](postgres.md) pour plus de détails.
+Pour créer un nouvel arbre, il est recommandé de faire un POST vers le point de terminaison `/trees/` plutôt que d'utiliser le CLI de Gramps. Cela utilisera un UUIDv4 comme ID d'arbre, ce qui entraîne une sécurité supplémentaire car le nom ne peut pas être deviné. Les arbres nouvellement créés utilisent le backend de base de données défini dans l'option de configuration `NEW_DB_BACKEND` : SQLite (par défaut) ou SharedPostgreSQL. Voir [Utiliser une base de données PostgreSQL](../postgres/) pour plus de détails.
 
 ## Autoriser
 
@@ -56,4 +58,4 @@ python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 
 ## Personnaliser le frontend
 
-La page d'inscription accessible depuis la page de connexion ne fonctionne pas dans une configuration multi-arbres, car un arbre doit être spécifié pour l'inscription. Il est donc conseillé de définir `hideRegisterLink` sur `true` dans la [configuration du frontend](frontend-config.md).
+La page d'inscription accessible depuis la page de connexion ne fonctionne pas dans une configuration multi-arbres, car un arbre doit être spécifié pour l'inscription. Il est donc conseillé de définir `hideRegisterLink` sur `true` dans la [configuration du frontend](../frontend-config/).

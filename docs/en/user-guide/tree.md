@@ -1,4 +1,6 @@
-# Family Tree
+---
+title: Family Tree
+---
 
 The Family Tree page is accessible from the sidebar and displays interactive charts centred on a selected person. Five chart types are available via tabs at the top of the page.
 
@@ -28,8 +30,9 @@ Shows the relationship path between two people. The selected person is one endpo
 
 Each couple is joined by a small family node between the two partners. Hover over it, or click or tap it, to see the family's details – such as the marriage date and place and the children – without leaving the chart. The **Open** button in the preview leads to the family's page. The node of a couple who are not married has a dashed outline.
 
-!!! note
-    The same person may appear more than once in the graph – for example when someone has been married multiple times and appears in several family units along the path. This is intentional, not a bug.
+:::note
+The same person may appear more than once in the graph – for example when someone has been married multiple times and appears in several family units along the path. This is intentional, not a bug.
+:::
 
 ### Fan Chart
 
@@ -70,9 +73,8 @@ Chart preference settings are stored in the browser's local storage, so they per
 
 ## Default chart type
 
-The chart type shown when you first open the Family Tree page can be configured in [User Settings](settings.md). Your chosen default applies on all your devices.
+The chart type shown when you first open the Family Tree page can be configured in [User Settings](../settings/). Your chosen default applies on all your devices.
 
 ## Editing the tree
 
-Users with the Editor role or above can add and link people directly from the Ancestor Tree. See [Editing the family tree](tree-edit.md) for details.
-
+Users with the Editor role or above can add and link people directly from the Ancestor Tree. See [Editing the family tree](../tree-edit/) for details.

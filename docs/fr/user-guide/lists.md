@@ -1,4 +1,6 @@
-# Listes
+---
+title: Listes
+---
 
 Chaque type d'objet dans Gramps Web a une vue de liste : Personnes, Familles, Événements, Lieux, Sources, Citations, Dépôts, Notes et Médias. Ils fonctionnent tous de la même manière et partagent les mêmes outils pour trier, filtrer et éditer en masse.
 
@@ -26,7 +28,7 @@ Cliquez sur le bouton **filtrer** pour ouvrir le panneau de filtrage. Il propose
 
 - **Filtres prédéfinis** dans des sections réductibles qui dépendent du type d'objet. Pour les personnes, par exemple, vous pouvez filtrer par nom, année de naissance, année de décès, diverses propriétés de la personne, le nombre d'associations, des étiquettes, et si un objet est privé ou public. Les familles peuvent être filtrées par le nom du père, de la mère ou d'un enfant, les sources par auteur, et les lieux et dépôts par leur type.
 - **Filtre avancé** – un constructeur de conditions pour des filtres que les prédéfinis ne peuvent pas exprimer, décrit [ci-dessous](#advanced-filter).
-- **GOQL** – un champ de texte pour une expression dans le [Gramps Object Query Language](goql.md), avec coloration syntaxique. Tapez l'expression et appuyez sur Entrée ou cliquez sur **Appliquer**. Si l'expression est invalide, le champ est marqué comme une erreur. Une expression s'applique en plus des autres filtres.
+- **GOQL** – un champ de texte pour une expression dans le [Gramps Object Query Language](../goql/), avec coloration syntaxique. Tapez l'expression et appuyez sur Entrée ou cliquez sur **Appliquer**. Si l'expression est invalide, le champ est marqué comme une erreur. Une expression s'applique en plus des autres filtres.
 
 Les filtres actifs sont affichés sous forme de puces dans une rangée en dessous de la barre d'outils. Supprimez un filtre unique en cliquant sur le bouton de suppression de la puce, ou utilisez **Tout effacer** pour les supprimer tous en une fois.
 
@@ -44,8 +46,9 @@ Cliquez sur **Appliquer** pour filtrer la liste.
 
 Les filtres prédéfinis et l'expression GOQL qui sont actifs lorsque vous ouvrez le constructeur apparaissent là comme des conditions. Une expression GOQL peut également être ajoutée comme une condition à part entière, par exemple pour combiner plusieurs expressions avec **Toute condition**. Si le filtre que vous construisez peut être exprimé avec les filtres prédéfinis, il est affiché avec eux après application. Sinon, il est affiché comme une seule puce **Filtre avancé**, et le panneau de filtrage propose un bouton **Modifier** pour rouvrir le constructeur.
 
-!!! note
-    Les règles qui font référence à des filtres personnalisés enregistrés dans Gramps Desktop ne sont pas disponibles dans le constructeur. Les règles sont affichées dans votre langue avec l'API Gramps Web 3.24 ou plus récente.
+:::note
+Les règles qui font référence à des filtres personnalisés enregistrés dans Gramps Desktop ne sont pas disponibles dans le constructeur. Les règles sont affichées dans votre langue avec l'API Gramps Web 3.24 ou plus récente.
+:::
 
 #### Filtres enregistrés
 
@@ -67,10 +70,11 @@ La case à cocher dans l'en-tête du tableau sélectionne tous les objets de la 
 
 Sélectionnez un ou plusieurs objets, choisissez **Supprimer**, et cliquez sur **Appliquer**. Une boîte de dialogue de confirmation vous demande de confirmer, en avertissant que l'action ne peut pas être annulée.
 
-La suppression de plus de dix objets s'exécute en tant que tâche en arrière-plan. Son avancement est affiché à côté du bouton **Appliquer** et dans [Notifications](notifications.md), et la liste se recharge une fois terminée.
+La suppression de plus de dix objets s'exécute en tant que tâche en arrière-plan. Son avancement est affiché à côté du bouton **Appliquer** et dans [Notifications](../notifications/), et la liste se recharge une fois terminée.
 
-!!! tip
-    Les suppressions sont enregistrées dans l'[historique des révisions](revisions.md) comme tout autre changement, donc une suppression en masse par erreur peut être annulée en annulant la transaction correspondante.
+:::tip
+Les suppressions sont enregistrées dans l'[historique des révisions](../revisions/) comme tout autre changement, donc une suppression en masse par erreur peut être annulée en annulant la transaction correspondante.
+:::
 
 ### Étiquettes et confidentialité
 
@@ -78,9 +82,9 @@ Les actions **Ajouter une étiquette**, **Supprimer une étiquette**, et **Confi
 
 - **Ajouter une étiquette** ajoute une étiquette existante ou une nouvelle que vous créez dans la boîte de dialogue.
 - **Supprimer une étiquette** retire une étiquette des objets sélectionnés qui l'ont.
-- **Confidentialité** marque les objets sélectionnés comme privés ou publics. Cela ne change que les objets eux-mêmes, pas leurs parties ou les enregistrements auxquels ils sont liés – voir [Enregistrements privés](privacy.md).
+- **Confidentialité** marque les objets sélectionnés comme privés ou publics. Cela ne change que les objets eux-mêmes, pas leurs parties ou les enregistrements auxquels ils sont liés – voir [Enregistrements privés](../privacy/).
 
-Comme pour la suppression, l'édition de plus de dix objets s'exécute en tant que tâche en arrière-plan. Les changements sont enregistrés dans l'[historique des révisions](revisions.md) comme une seule transaction, donc ils peuvent être annulés ensemble.
+Comme pour la suppression, l'édition de plus de dix objets s'exécute en tant que tâche en arrière-plan. Les changements sont enregistrés dans l'[historique des révisions](../revisions/) comme une seule transaction, donc ils peuvent être annulés ensemble.
 
 ### Fusionner
 

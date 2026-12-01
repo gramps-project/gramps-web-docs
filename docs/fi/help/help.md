@@ -1,13 +1,12 @@
 ---
-hide:
-  - navigation
+title: Pyydä apua
 ---
 
 Jos kohtaat ongelmia tai tarvitset apua Gramps Webin kanssa, valitse jokin seuraavista vaihtoehdoista.
 
-[Forum :material-forum:](https://gramps.discourse.group/c/gramps-web/){ .md-button }
-[Backend-ongelmat :material-github:](https://github.com/gramps-project/gramps-web-api/issues){ .md-button }
-[Frontend-ongelmat :material-github:](https://github.com/gramps-project/gramps-web/issues){ .md-button }
+<a class="gw-button" href="https://gramps.discourse.group/c/gramps-web/">Forum</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Backend-ongelmat</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Frontend-ongelmat</a>
 
 Katso alla ohjeita siitä, mihin kannattaa ensiksi suunnata.
 

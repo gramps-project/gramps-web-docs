@@ -1,6 +1,5 @@
 ---
-hide:
-  - toc
+title: Übersetzung
 ---
 
 Gramps Web nutzt die von der Community bereitgestellten Übersetzungen von Gramps Desktop in über 40 Sprachen. Die zusätzlichen Zeichenfolgen, die nur für die Web-App benötigt werden, werden über Weblate übersetzt.

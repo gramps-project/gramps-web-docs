@@ -1,9 +1,6 @@
 ---
-hide:
-  - toc
+title: Разработка бэкенда Gramps Web
 ---
-
-# Разработка бэкенда Gramps Web
 
 Бэкенд Gramps Web называется [Gramps Web API](https://github.com/gramps-project/gramps-web-api/). На самом деле это больше, чем просто бэкенд приложения: он предоставляет RESTful API для чтения и изменения базы данных Gramps.
 

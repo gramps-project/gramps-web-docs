@@ -1,6 +1,8 @@
-# Hồ sơ riêng tư
+---
+title: Hồ sơ riêng tư
+---
 
-Bất kỳ hồ sơ nào trong cây có thể được đánh dấu là riêng tư. Cùng với [vai trò người dùng](../install_setup/users.md#user-roles), điều này quyết định ai thấy cái gì.
+Bất kỳ hồ sơ nào trong cây có thể được đánh dấu là riêng tư. Cùng với [vai trò người dùng](../../install_setup/users/#user-roles), điều này quyết định ai thấy cái gì.
 
 ## Ai có thể thấy cái gì
 
@@ -15,7 +17,7 @@ Gramps Web không bao giờ mở cho công chúng: chỉ có người dùng có 
 
 Đối với khách, hồ sơ riêng tư không tồn tại: chúng bị loại khỏi các trang, danh sách, kết quả tìm kiếm, biểu đồ, báo cáo, xuất khẩu và câu trả lời của trợ lý AI. Điều này được thực thi khi máy chủ đọc cơ sở dữ liệu, không phải bằng cách ẩn những thứ trong ứng dụng, vì vậy một khách không thể truy cập vào dữ liệu riêng tư bằng bất kỳ cách nào khác.
 
-Các tài khoản chưa được phê duyệt (sau khi [đăng ký tự động](registration.md)) không thể đăng nhập.
+Các tài khoản chưa được phê duyệt (sau khi [đăng ký tự động](../registration/)) không thể đăng nhập.
 
 Vì vậy, nếu người thân hoặc những người khác có tài khoản khách không nên thấy thông tin nhất định, hãy đánh dấu nó là riêng tư. Nếu tất cả người dùng của một cây có thể thấy mọi thứ, hãy cho họ vai trò thành viên (hoặc cao hơn) và không cần phải đánh dấu bất kỳ điều gì là riêng tư.
 
@@ -25,13 +27,13 @@ Không có gì được đánh dấu là riêng tư tự động – ngay cả n
 
 Để làm cho những người có khả năng còn sống trở thành riêng tư trong Gramps Web:
 
-1. Trong danh sách người, mở [bộ lọc nâng cao](lists.md#advanced-filter) và thêm điều kiện "Người có khả năng còn sống" (để trống ngày cho hôm nay). Áp dụng bộ lọc.
+1. Trong danh sách người, mở [bộ lọc nâng cao](../lists/#advanced-filter) và thêm điều kiện "Người có khả năng còn sống" (để trống ngày cho hôm nay). Áp dụng bộ lọc.
 2. Nhấp vào **Chọn**, đánh dấu ô kiểm trong tiêu đề, và chọn **Chọn tất cả**.
 3. Chọn hành động **Riêng tư** và đánh dấu các hồ sơ là riêng tư.
 
 "Khả năng còn sống" được ước tính từ các ngày tháng của người đó và của các người thân của họ. Những người không có bất kỳ ngày tháng nào có thể sử dụng được được coi là còn sống. Kiểm tra kết quả, và hãy nhớ rằng ước tính có thể thay đổi khi bạn thêm dữ liệu.
 
-Đánh dấu một người là riêng tư sẽ ẩn người đó, nhưng không ẩn các sự kiện, ghi chú, phương tiện hoặc gia đình của họ – xem bên dưới. Gramps Desktop có nhiều công cụ hơn để thiết lập quyền riêng tư cho nhiều hồ sơ liên quan cùng một lúc, mà bạn có thể sử dụng với [Tiện ích đồng bộ](../administration/sync.md).
+Đánh dấu một người là riêng tư sẽ ẩn người đó, nhưng không ẩn các sự kiện, ghi chú, phương tiện hoặc gia đình của họ – xem bên dưới. Gramps Desktop có nhiều công cụ hơn để thiết lập quyền riêng tư cho nhiều hồ sơ liên quan cùng một lúc, mà bạn có thể sử dụng với [Tiện ích đồng bộ](../../administration/sync/).
 
 Những người chết sau đó cũng không tự động trở thành công khai. Việc bạn có muốn điều đó hay không là tùy thuộc vào bạn – nhiều nhà nghiên cứu thích giữ thông tin đã thu thập riêng tư trong một thời gian.
 
@@ -55,7 +57,7 @@ Bạn cần quyền chỉnh sửa để thay đổi quyền riêng tư.
 - **Một sự kiện từ trang của một người hoặc gia đình**: hộp thoại chỉnh sửa của sự kiện có một công tắc quyền riêng tư cho chính sự kiện đó. Nếu sự kiện được chia sẻ với những người khác, nó chỉ trở nên có thể chỉnh sửa sau khi **Chỉnh sửa cho mọi người**, vì nó là riêng tư đối với tất cả họ.
 - **Liên kết của một người đến một sự kiện**: trên trang sự kiện, mở hàng của người tham gia trong chế độ chỉnh sửa. Công tắc quyền riêng tư ở đó chỉ áp dụng cho liên kết của người tham gia đó, vì vậy sự kiện vẫn hiển thị cho các người tham gia khác.
 - **Một đối tượng phương tiện trong một bộ sưu tập**: trong chế độ chỉnh sửa, nhấp vào khóa ở góc của ô.
-- **Nhiều hồ sơ cùng một lúc**: chọn chúng trong danh sách và sử dụng hành động **Riêng tư**, xem [Danh sách](lists.md#tags-and-privacy).
+- **Nhiều hồ sơ cùng một lúc**: chọn chúng trong danh sách và sử dụng hành động **Riêng tư**, xem [Danh sách](../lists/#tags-and-privacy).
 
 Để kiểm tra các hồ sơ nào trong danh sách là riêng tư, hãy bật cột **Riêng tư** trong trình chọn cột của danh sách.
 
@@ -63,6 +65,6 @@ Bạn cần quyền chỉnh sửa để thay đổi quyền riêng tư.
 
 - Việc làm cho một hồ sơ trở thành riêng tư không làm cho các hồ sơ mà nó liên kết đến trở thành riêng tư. Nếu một người là riêng tư, các sự kiện của họ, các gia đình mà họ thuộc về, và các ghi chú đính kèm vẫn có thể nhìn thấy trừ khi chúng cũng là riêng tư. Sử dụng bộ lọc nâng cao hoặc cột **Riêng tư** để kiểm tra các hồ sơ liên quan.
 - Việc làm cho một gia đình hoặc sự kiện trở thành riêng tư sẽ ẩn nó, nhưng không ẩn những người trong đó.
-- [Các kết quả DNA và dữ liệu Y-DNA](dna-matches.md#private-matches) có công tắc **Riêng tư** riêng trong các hộp thoại của chúng.
+- [Các kết quả DNA và dữ liệu Y-DNA](../dna-matches/#private-matches) có công tắc **Riêng tư** riêng trong các hộp thoại của chúng.
 - Các xuất khẩu và kho phương tiện được thực hiện bởi một người dùng không thể xem dữ liệu riêng tư sẽ không chứa hồ sơ hoặc tệp riêng tư.
 - Quyền riêng tư là một tính năng của Gramps, vì vậy các hồ sơ được đánh dấu là riêng tư trong Gramps Desktop cũng sẽ là riêng tư trong Gramps Web, và ngược lại.

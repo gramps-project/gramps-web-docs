@@ -1,18 +1,13 @@
 ---
-hide:
-  - toc
-  - navigation
+title: Features
 ---
-
-# Features
 
 Gramps Web is a web app for collaborative genealogy. It is built on [Gramps](https://gramps-project.org/), the open-source genealogy program, and works with the same data. You can run it on your own server or use a hosting provider.
 
-[Try the demo](#demo){ .md-button .md-button--primary } [Get started](../install_setup/setup.md){ .md-button }
+<a class="gw-button gw-button--primary" href="#demo">Try the demo</a> <a class="gw-button" href="../install_setup/setup/">Get started</a>
 
-## Explore your family tree { .feature-group }
-
-![Fan chart showing seven generations of ancestors](screenshots/fan.png){ align=right width="400"}
+## Explore your family tree
+<img src="/features/screenshots/fan.png" alt="Fan chart showing seven generations of ancestors" width="400" class="align-right" />
 
 ### Interactive family tree graphs
 
@@ -24,19 +19,19 @@ Hover over any person to see a preview card with their key facts, and jump strai
 
 ---
 
-![Timeline of family events between the 1940s and 1970s](screenshots/timeline.png){ align=left width="400"}
+<img src="/features/screenshots/timeline.png" alt="Timeline of family events between the 1940s and 1970s" width="400" class="align-left" />
 
 ### Chronological timeline
 
 See every event in your family tree laid out on a horizontal, zoomable timeline. Scroll and zoom through the centuries, then filter down to a single person – or to all of their ancestors or descendants – or to everything that happened in one place.
 
-See [Timeline](../user-guide/timeline.md).
+See [Timeline](../user-guide/timeline/).
 
 <div style="clear:both;"></div>
 
 ---
 
-![Map of London with a place selected, showing its photo and events](screenshots/map.png){ align=right width="400"}
+<img src="/features/screenshots/map.png" alt="Map of London with a place selected, showing its photo and events" width="400" class="align-right" />
 
 ### Interactive map
 
@@ -46,7 +41,7 @@ Display all places in your tree on an interactive, searchable map. Search for ne
 
 ---
 
-![London on the OpenHistoricalMap layer, with the time slider set to 1707](screenshots/ohm.png){ align=left width="400"}
+<img src="/features/screenshots/ohm.png" alt="London on the OpenHistoricalMap layer, with the time slider set to 1707" width="400" class="align-left" />
 
 ### Historical maps
 
@@ -58,33 +53,32 @@ You can also switch to the historical vector maps of the [OpenHistoricalMap](htt
 
 ---
 
-![Search results for "Albert" across people, events and media](screenshots/search.png){ align=right width="400"}
+<img src="/features/screenshots/search.png" alt="Search results for "Albert" across people, events and media" width="400" class="align-right" />
 
 ### Find anything
 
 The full-text search engine covers all Gramps object types, including the content of text notes, and supports wildcards and logical operators.
 
-For precise queries, the object list views offer an advanced filter mode based on the [Gramps Object Query Language](../user-guide/goql.md), alongside quick filters by text, tag, and privacy.
+For precise queries, the object list views offer an advanced filter mode based on the [Gramps Object Query Language](../user-guide/goql/), alongside quick filters by text, tag, and privacy.
 
-From any person's page, [External Search](../user-guide/external-search.md) opens a pre-filled search on FamilySearch, Ancestry, CompGen and other sites – and you can add your own.
+From any person's page, [External Search](../user-guide/external-search/) opens a pre-filled search on FamilySearch, Ancestry, CompGen and other sites – and you can add your own.
 
 <div style="clear:both;"></div>
 
-## Build and research { .feature-group }
-
-![Ancestor tree in edit mode with the dialog for adding a family member](screenshots/tree-edit.png){ align=left width="400"}
+## Build and research
+<img src="/features/screenshots/tree-edit.png" alt="Ancestor tree in edit mode with the dialog for adding a family member" width="400" class="align-left" />
 
 ### Build your tree right in the chart
 
 Switch the tree view into edit mode and grow your family tree without leaving the chart. Every person card gets a **+** button to add a father, mother, child, or spouse – either linking someone already in your database or creating a brand new person on the spot. Each change is saved immediately.
 
-See [Editing the Family Tree](../user-guide/tree-edit.md).
+See [Editing the Family Tree](../user-guide/tree-edit/).
 
 <div style="clear:both;"></div>
 
 ---
 
-![The AI assistant reading a birth certificate and proposing new records](screenshots/chat.png){ align=right width="400"}
+<img src="/features/screenshots/chat.png" alt="The AI assistant reading a birth certificate and proposing new records" width="400" class="align-right" />
 
 ### Integrated AI assistant
 
@@ -92,25 +86,25 @@ Ask questions about your family tree in your own language, and get answers based
 
 The assistant doesn't just search: it queries your database directly with a set of tools, filtering people, events, families and places, and calculating relationships between individuals. You can watch which tools it is using as it builds an answer, and longer questions run as background tasks so you can navigate away and come back.
 
-The assistant is optional and needs to be [set up by the server administrator](../install_setup/chat.md) with an AI model provider.
+The assistant is optional and needs to be [set up by the server administrator](../install_setup/chat/) with an AI model provider.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Chromosome browser showing the shared DNA segments of eleven matches](screenshots/dna.png){ align=left width="400"}
+<img src="/features/screenshots/dna.png" alt="Chromosome browser showing the shared DNA segments of eleven matches" width="400" class="align-left" />
 
 ### DNA matches, chromosome browser & Y-DNA
 
 Upload DNA match data from your DNA testing provider, store it alongside your family tree, and view your matches in an interactive chromosome browser.
 
-Raw Y chromosome SNP data can be used to determine a person's most likely [Y-DNA haplogroup](../user-guide/y-dna.md) and display their patrilineal ancestors in the human Y chromosome tree, with timing estimates. The analysis runs entirely on your own server – no data is sent to any third party.
+Raw Y chromosome SNP data can be used to determine a person's most likely [Y-DNA haplogroup](../user-guide/y-dna/) and display their patrilineal ancestors in the human Y chromosome tree, with timing estimates. The analysis runs entirely on your own server – no data is sent to any third party.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Painting with two people tagged and the other detected faces outlined](screenshots/tag.png){ align=right width="400"}
+<img src="/features/screenshots/tag.png" alt="Painting with two people tagged and the other detected faces outlined" width="400" class="align-right" />
 
 ### Tag people in photos with automated face detection
 
@@ -120,7 +114,7 @@ Identify ancestors in old family photos together with your relatives. Faces are 
 
 ---
 
-![List of research tasks with status, priority and tags](screenshots/tasks.png){ align=left width="400"}
+<img src="/features/screenshots/tasks.png" alt="List of research tasks with status, priority and tags" width="400" class="align-left" />
 
 ### Integrated task management app
 
@@ -132,7 +126,7 @@ The tasks are stored as sources in the Gramps database, so they form part of you
 
 ---
 
-![Blog post about identifying the people in a family photograph](screenshots/blog.png){ align=right width="400"}
+<img src="/features/screenshots/blog.png" alt="Blog post about identifying the people in a family photograph" width="400" class="align-right" />
 
 ### Genealogy blog included
 
@@ -140,45 +134,43 @@ Summarize your research in the form of blog stories with pictures, and share the
 
 <div style="clear:both;"></div>
 
-## Work together { .feature-group }
-
-![List of people in the family tree](screenshots/list.png){ align=left width="400"}
+## Work together
+<img src="/features/screenshots/list.png" alt="List of people in the family tree" width="400" class="align-left" />
 
 ### Privacy levels & user access
 
-You can [mark records as private](../user-guide/privacy.md) – down to a single name, event link, or DNA match – and control which users are allowed to view private records. Private records are filtered out at the database layer for maximum security. In addition, you can control what users are able to add and edit.
+You can [mark records as private](../user-guide/privacy/) – down to a single name, event link, or DNA match – and control which users are allowed to view private records. Private records are filtered out at the database layer for maximum security. In addition, you can control what users are able to add and edit.
 
-Users can sign in with a password, or through an external identity provider using [OpenID Connect](../install_setup/oidc.md) – Google and Microsoft out of the box, plus custom providers such as Keycloak, Authentik and Authelia.
+Users can sign in with a password, or through an external identity provider using [OpenID Connect](../install_setup/oidc/) – Google and Microsoft out of the box, plus custom providers such as Keycloak, Authentik and Authelia.
 
 <div style="clear:both;"></div>
 
 ---
 
-![A revision showing the fields changed in a person record](screenshots/revisions.png){ align=right width="400"}
+<img src="/features/screenshots/revisions.png" alt="A revision showing the fields changed in a person record" width="400" class="align-right" />
 
 ### Full revision history – with undo
 
 Every edit to your family tree is recorded. Browse the complete history grouped by transaction, drill down into any individual change to see exactly which fields were added, removed or modified, and undo a transaction if it turns out to be a mistake. Every object's page also has its own revision tab showing who changed it and when.
 
-See [Revision History](../user-guide/revisions.md).
+See [Revision History](../user-guide/revisions/).
 
 <div style="clear:both;"></div>
 
 ---
 
-![Gramps Desktop's Tools menu with the Gramps Web Sync entry](screenshots/sync.png){ align=left width="300"}
+<img src="/features/screenshots/sync.png" alt="Gramps Desktop's Tools menu with the Gramps Web Sync entry" width="300" class="align-left" />
 
 ### Full integration with Gramps Desktop
 
 Gramps Web uses the same data model and database as [Gramps Desktop](https://gramps-project.org/). You can browse and edit all the same [record types](https://gramps-project.org/wiki/index.php/Gramps_Data_Model): people, families, events, places, repositories, sources, citations, media objects, and notes.
 
-With the [Gramps Web Sync add-on](../administration/sync.md) for Gramps Desktop, you can synchronize your data in both directions, so you can keep working in Gramps Desktop and in Gramps Web side by side.
+With the [Gramps Web Sync add-on](../administration/sync/) for Gramps Desktop, you can synchronize your data in both directions, so you can keep working in Gramps Desktop and in Gramps Web side by side.
 
 <div style="clear:both;"></div>
 
-## Reports and data export { .feature-group }
-
-![Ancestor report generated as a PDF](screenshots/report.png){ align=right width="400"}
+## Reports and data export
+<img src="/features/screenshots/report.png" alt="Ancestor report generated as a PDF" width="400" class="align-right" />
 
 ### Generate printable reports
 
@@ -188,7 +180,7 @@ Gramps Web is built on the same core as Gramps Desktop, so you can generate almo
 
 ---
 
-![Export page with the list of available file formats](screenshots/export.png){ align=left width="300"}
+<img src="/features/screenshots/export.png" alt="Export page with the list of available file formats" width="300" class="align-left" />
 
 ### No lock-in – data import and export
 
@@ -198,21 +190,20 @@ Imports can be previewed as a dry run before anything is written, and a complete
 
 <div style="clear:both;"></div>
 
-## Use it anywhere { .feature-group }
-
-![The same person page on a desktop and on a phone](screenshots/mobile.png){ align=right width="400"}
+## Use it anywhere
+<img src="/features/screenshots/mobile.png" alt="The same person page on a desktop and on a phone" width="400" class="align-right" />
 
 ### Works on every device
 
 Use Gramps Web on any device with a web browser: upload photos, create or edit records, or show your family tree to relatives at the next family reunion.
 
-Gramps Web is a progressive web app: install it to your home screen or desktop and it behaves like a native app. On the desktop, [keyboard shortcuts](../user-guide/shortcuts.md) get you anywhere in a couple of keystrokes – press `?` to see them all.
+Gramps Web is a progressive web app: install it to your home screen or desktop and it behaves like a native app. On the desktop, [keyboard shortcuts](../user-guide/shortcuts/) get you anywhere in a couple of keystrokes – press `?` to see them all.
 
 <div style="clear:both;"></div>
 
 ---
 
-![Language selection menu](screenshots/lang.png){ align=left width="300"}
+<img src="/features/screenshots/lang.png" alt="Language selection menu" width="300" class="align-left" />
 
 ### Fully internationalized
 
@@ -242,7 +233,7 @@ To log in to the demo, use one of the following username/password pairs. Each re
 
 The demo is reset every two hours, so any changes you make are temporary.
 
-[Go to Demo Login](https://demo.grampsweb.org/){ .md-button .md-button--primary target="_blank"}
+<a class="gw-button gw-button--primary" href="https://demo.grampsweb.org/">Go to Demo Login</a>
 
 ### Thanks
 

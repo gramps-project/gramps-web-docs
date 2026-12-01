@@ -1,11 +1,14 @@
-# Iniciar uma nova árvore
+---
+title: Iniciar uma nova árvore
+---
 
 Esta página orienta você nos primeiros passos em uma árvore genealógica vazia: adicionando você mesmo, adicionando seus pais e vendo o resultado no gráfico da árvore genealógica. Leva cerca de 15 minutos.
 
-Se você já tem uma árvore genealógica em outro programa de genealogia ou no Gramps Desktop, não precisa inseri-la novamente manualmente – veja [Importar dados](../administration/import.md) em vez disso.
+Se você já tem uma árvore genealógica em outro programa de genealogia ou no Gramps Desktop, não precisa inseri-la novamente manualmente – veja [Importar dados](../../administration/import/) em vez disso.
 
-!!! nota
-    Adicionar pessoas requer o papel de Editor ou superior. O proprietário de uma árvore sempre o possui. Veja [Sistema de usuários](../install_setup/users.md) para todos os papéis.
+:::note
+Adicionar pessoas requer o papel de Editor ou superior. O proprietário de uma árvore sempre o possui. Veja [Sistema de usuários](../../install_setup/users/) para todos os papéis.
+:::
 
 ## 1. Criar um local
 
@@ -15,7 +18,7 @@ Para criar o local onde você nasceu:
 
 1. Clique no botão **+** (Adicionar) na barra superior do aplicativo e escolha **Local**.
 2. Insira o **Nome** do local e, opcionalmente, seu **Tipo** (como cidade ou vila).
-3. Opcionalmente, clique em **Selecionar no mapa** para definir suas coordenadas, para que o local apareça no [mapa](map.md).
+3. Opcionalmente, clique em **Selecionar no mapa** para definir suas coordenadas, para que o local apareça no [mapa](../map/).
 4. Clique em **Adicionar**.
 
 Crie os locais de nascimento de seus pais da mesma forma. Se você ainda não souber um local, pule esta etapa – você pode adicioná-lo mais tarde.
@@ -51,11 +54,11 @@ Da mesma forma, clique no **+** em qualquer cartão no gráfico para adicionar o
 
 ## 4. Ver o resultado
 
-O gráfico agora mostra você com seus pais. Experimente os outros tipos de gráfico nas abas na parte superior da página – por exemplo, o Gráfico em Leque – e clique no cartão de qualquer pessoa para centralizar o gráfico nela. Veja [Árvore Genealógica](tree.md) para todos os gráficos e opções.
+O gráfico agora mostra você com seus pais. Experimente os outros tipos de gráfico nas abas na parte superior da página – por exemplo, o Gráfico em Leque – e clique no cartão de qualquer pessoa para centralizar o gráfico nela. Veja [Árvore Genealógica](../tree/) para todos os gráficos e opções.
 
 ## Próximos passos
 
-- **Entender a estrutura.** Veja [Como o Gramps organiza dados](data-model.md) para entender como pessoas, famílias, eventos, locais e fontes se encaixam.
-- **Adicionar mais detalhes.** Abra a página de uma pessoa – por exemplo, com o botão **Detalhes da Pessoa** na barra de ferramentas do gráfico – para adicionar mais eventos, notas, fontes e mais. Veja [Edição na visualização da árvore](tree-edit.md) para o que pode ser feito diretamente no gráfico.
-- **Adicionar fotos e documentos.** Veja [Adicionar arquivos de mídia](media.md).
-- **Convidar sua família.** Os parentes precisam de sua própria conta em sua árvore; veja [Gerenciar usuários](../administration/users.md) e [Registro](registration.md).
+- **Entender a estrutura.** Veja [Como o Gramps organiza dados](../data-model/) para entender como pessoas, famílias, eventos, locais e fontes se encaixam.
+- **Adicionar mais detalhes.** Abra a página de uma pessoa – por exemplo, com o botão **Detalhes da Pessoa** na barra de ferramentas do gráfico – para adicionar mais eventos, notas, fontes e mais. Veja [Edição na visualização da árvore](../tree-edit/) para o que pode ser feito diretamente no gráfico.
+- **Adicionar fotos e documentos.** Veja [Adicionar arquivos de mídia](../media/).
+- **Convidar sua família.** Os parentes precisam de sua própria conta em sua árvore; veja [Gerenciar usuários](../../administration/users/) e [Registro](../registration/).

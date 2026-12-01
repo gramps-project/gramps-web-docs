@@ -1,13 +1,16 @@
-# Filtro usando a Linguagem de Consulta de Objetos Gramps
+---
+title: Filtro usando a Linguagem de Consulta de Objetos Gramps
+---
 
-As [visualizações de lista de objetos](lists.md) (pessoas, famílias, eventos, ...) e a [lista de tarefas](tasks.md) têm um campo de filtro para expressões na [Linguagem de Consulta de Objetos Gramps](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL).
+As [visualizações de lista de objetos](../lists/) (pessoas, famílias, eventos, ...) e a [lista de tarefas](../tasks/) têm um campo de filtro para expressões na [Linguagem de Consulta de Objetos Gramps](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL).
 
 Para usá-lo, abra o painel de filtro, digite uma expressão no campo **GOQL** e pressione Enter (ou clique em **Aplicar**). A lista é filtrada pela expressão, além de quaisquer outros filtros ativos. Se a expressão for inválida, o campo é marcado como um erro.
 
 A expressão sempre se aplica aos objetos da lista em que você está: na lista de Pessoas, `surname == 'Smith'` encontra as pessoas com o sobrenome Smith.
 
-!!! note
-    O campo GOQL precisa da API Web do Gramps 3.24 ou mais recente.
+:::note
+O campo GOQL precisa da API Web do Gramps 3.24 ou mais recente.
+:::
 
 ## Sintaxe
 

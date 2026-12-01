@@ -1,9 +1,6 @@
 ---
-hide:
-  - toc
+title: Gramps Web frontend udvikling
 ---
-
-# Gramps Web frontend udvikling
 
 Den [Gramps Web frontend](https://github.com/gramps-project/gramps-web) er skrevet i Javascript og bygget ved hjælp af webkomponenter med [Lit](https://lit.dev/). Dette muliggør indkapsling af funktionalitet i genanvendelige komponenter.
 

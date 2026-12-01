@@ -1,0 +1,29 @@
+---
+// Notice on pages shown in English because the translation is missing:
+// a quiet pill instead of Starlight's orange box.
+---
+
+<p class="gw-fallback">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6" /></svg>
+  <span>{Astro.locals.t('i18n.untranslatedContent')}</span>
+</p>
+
+<style>
+  .gw-fallback {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    max-width: 100%;
+    margin: 1.25rem 0 0;
+    padding: 0.375rem 0.875rem;
+    border-radius: 999px;
+    background: var(--sl-color-gray-7);
+    color: var(--sl-color-gray-3);
+    font-size: var(--sl-text-sm);
+    line-height: 1.4;
+  }
+  svg {
+    flex: none;
+    color: var(--sl-color-accent);
+  }
+</style>

@@ -1,4 +1,6 @@
-# Utiliser la gestion des tâches intégrée
+---
+title: Utiliser la gestion des tâches intégrée
+---
 
 Gramps Web contient un outil de gestion des tâches généalogiques intégré. Il est conçu pour permettre aux chercheurs de planifier et de prioriser, mais aussi de documenter leurs tâches. C'est pourquoi les tâches sont représentées comme des sources dans la base de données Gramps. Après avoir terminé une tâche, le contenu associé peut servir de source documentant le processus de recherche.
 
@@ -25,7 +27,7 @@ Par défaut, la liste des tâches est triée par statut – les tâches terminé
 
 Cliquez sur une tâche pour l'ouvrir. Les utilisateurs ayant des autorisations de modification peuvent également cliquer sur l'icône de statut d'une tâche pour changer son statut directement dans la liste, par exemple pour la marquer comme terminée.
 
-Le bouton **filtrer** au-dessus de la liste filtre les tâches par titre, statut, priorité ou étiquette, avec une expression [GOQL](goql.md), ou avec le [filtre avancé](lists.md#advanced-filter). Cocher plusieurs statuts ou priorités affiche les tâches avec l'un d'eux, par exemple toutes les tâches ouvertes et bloquées.
+Le bouton **filtrer** au-dessus de la liste filtre les tâches par titre, statut, priorité ou étiquette, avec une expression [GOQL](../goql/), ou avec le [filtre avancé](../lists/#advanced-filter). Cocher plusieurs statuts ou priorités affiche les tâches avec l'un d'eux, par exemple toutes les tâches ouvertes et bloquées.
 
 ## Modifier une tâche
 

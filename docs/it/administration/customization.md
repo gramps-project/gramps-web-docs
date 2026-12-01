@@ -1,16 +1,20 @@
-# Personalizza l'albero
+---
+title: Personalizza l'albero
+---
 
-I proprietari e gli amministratori dell'albero possono adattare il nome e l'aspetto dell'albero, così come la sua home page, per tutti gli utenti. Queste impostazioni si trovano nelle sezioni **Impostazioni dell'albero** e **Personalizzazione** delle [Impostazioni di amministrazione](settings.md).
+I proprietari e gli amministratori dell'albero possono adattare il nome e l'aspetto dell'albero, così come la sua home page, per tutti gli utenti. Queste impostazioni si trovano nelle sezioni **Impostazioni dell'albero** e **Personalizzazione** delle [Impostazioni di amministrazione](../settings/).
 
 ## Nome dell'albero genealogico
 
-!!! note
-    Rinominare l'albero funziona solo in una [configurazione multi-albero](../install_setup/multi-tree.md) o quando `TREE_ID` è esplicitamente impostato nella [configurazione del server](../install_setup/configuration.md). In un'installazione predefinita a singolo albero senza `TREE_ID` impostato, questo genererà un errore.
+:::note
+Rinominare l'albero funziona solo in una [configurazione multi-albero](../../install_setup/multi-tree/) o quando `TREE_ID` è esplicitamente impostato nella [configurazione del server](../../install_setup/configuration/). In un'installazione predefinita a singolo albero senza `TREE_ID` impostato, questo genererà un errore.
+:::
 
 Questo consente di cambiare il nome del database sottostante dell'albero genealogico di Gramps. Inserisci un nuovo nome e fai clic su **Rinomina** per applicare.
 
-!!! tip
-    Se desideri solo cambiare il nome visualizzato nella barra dell'app senza rinominare il database, utilizza invece l'impostazione [Titolo dell'app](#app-title).
+:::tip
+Se desideri solo cambiare il nome visualizzato nella barra dell'app senza rinominare il database, utilizza invece l'impostazione [Titolo dell'app](#app-title).
+:::
 
 ## Informazioni sul ricercatore
 

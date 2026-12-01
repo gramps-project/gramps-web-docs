@@ -1,8 +1,10 @@
-# AI-keskustelun asetukset
+---
+title: AI-keskustelun asetukset
+---
 
-!!! info
-    AI-keskustelu vaatii Gramps Web API -version 2.5.0 tai uudemman. Versiossa 3.6.0 esiteltiin työkalujen kutsumismahdollisuuksia älykkäämpiin vuorovaikutuksiin.
-
+:::note
+AI-keskustelu vaatii Gramps Web API -version 2.5.0 tai uudemman. Versiossa 3.6.0 esiteltiin työkalujen kutsumismahdollisuuksia älykkäämpiin vuorovaikutuksiin.
+:::
 
 Gramps Web API tukee kysymysten esittämistä sukututkimustietokannasta käyttäen suuria kielimalleja (LLM) työkalujen kutsumisen avulla.
 
@@ -17,7 +19,7 @@ Chat-päätepisteen mahdollistamiseksi Gramps Web API:ssa tarvitaan kaksi vaihet
 1. Vaadittavien riippuvuuksien asentaminen,
 2. LLM-toimittajan määrittäminen.
 
-Kaksi vaihetta kuvataan alla vuorotellen. Lopuksi omistajan tai ylläpitäjän on [määritettävä, mitkä käyttäjät voivat käyttää keskustelutoimintoa](users.md#configuring-who-can-use-ai-chat) Käyttäjien hallinta -asetuksissa.
+Kaksi vaihetta kuvataan alla vuorotellen. Lopuksi omistajan tai ylläpitäjän on [määritettävä, mitkä käyttäjät voivat käyttää keskustelutoimintoa](../users/#configuring-who-can-use-ai-chat) Käyttäjien hallinta -asetuksissa.
 
 ## Vaadittavien riippuvuuksien asentaminen
 
@@ -36,7 +38,7 @@ Viestintä LLM:n kanssa käyttää Pydantic AI -kehystä, joka tukee OpenAI-yhte
 
 OpenAI-yhteensopivien API:iden lisäksi Pydantic AI:n toimittajakohtaisia mallien etuliitteitä voidaan käyttää OpenAI:lle, Anthropicille, Googlelle, Mistralille, Groqille, AWS Bedrockille ja Ollamalle. Muut toimittajat, kuten Cohere, Hugging Face ja xAI, eivät ole asennettu; Hugging Face Inference Providers -palveluja voidaan silti käyttää niiden OpenAI-yhteensopivalla päätepisteellä (`LLM_BASE_URL` asetettuna `https://router.huggingface.co/v1`).
 
-Jos mallipalvelimesi ei rajoita vastauksen pituutta, aseta `LLM_MAX_OUTPUT_TOKENS` mallin mahdollisten tokenien maksimimääräksi per vastaus (katso [Konfiguraatio](configuration.md)).
+Jos mallipalvelimesi ei rajoita vastauksen pituutta, aseta `LLM_MAX_OUTPUT_TOKENS` mallin mahdollisten tokenien maksimimääräksi per vastaus (katso [Konfiguraatio](../configuration/)).
 
 
 ### Isännöidyn LLM:n käyttäminen OpenAI API:n kautta
@@ -45,9 +47,9 @@ Kun käytät OpenAI API:a, `LLM_BASE_URL` voidaan jättää määrittämättä, 
 
 Sinun on myös rekisteröidyttävä tilille, saatava API-avain ja tallennettava se `OPENAI_API_KEY` ympäristömuuttujaan.
 
-!!! info
-    `LLM_MODEL` on konfiguraatioparametri; jos haluat asettaa sen ympäristömuuttujan kautta, käytä `GRAMPSWEB_LLM_MODEL` (katso [Konfiguraatio](configuration.md)). `OPENAI_API_KEY` ei ole konfiguraatioparametri, vaan ympäristömuuttuja, jota Pydantic AI -kirjasto käyttää suoraan, joten sitä ei tule etuliittää.
-
+:::note
+`LLM_MODEL` on konfiguraatioparametri; jos haluat asettaa sen ympäristömuuttujan kautta, käytä `GRAMPSWEB_LLM_MODEL` (katso [Konfiguraatio](../configuration/)). `OPENAI_API_KEY` ei ole konfiguraatioparametri, vaan ympäristömuuttuja, jota Pydantic AI -kirjasto käyttää suoraan, joten sitä ei tule etuliittää.
+:::
 
 ### Mistral AI:n käyttäminen
 
@@ -110,8 +112,9 @@ Muutama asia, joista on syytä huomioida:
 
 Jos kohtaat ongelmia Ollaman kanssa, voit ottaa käyttöön virheenkorjauslokit asettamalla ympäristömuuttujan `OLLAMA_DEBUG=1` Ollama-palvelun ympäristöön.
 
-!!! info
-    Jos käytät Ollamaa Gramps Web AI -keskustelussa, tue yhteisöä täydentämällä tätä dokumentaatiota puuttuvilla tiedoilla.
+:::note
+Jos käytät Ollamaa Gramps Web AI -keskustelussa, tue yhteisöä täydentämällä tätä dokumentaatiota puuttuvilla tiedoilla.
+:::
 
 ### Muiden toimittajien käyttäminen
 
@@ -125,6 +128,6 @@ Jos mallisi hyväksyy kuvia, aseta `LLM_VISION` arvoon `True`, jotta käyttäjä
 
 ### Anna avustajan ehdottaa muutoksia
 
-Kun `LLM_ALLOW_WRITE_PROPOSALS` on asetettu arvoon `True` (Gramps Web API 3.26+), avustaja voi [ehdottaa muutoksia puuhun](../user-guide/chat.md#letting-the-assistant-change-your-tree), jotka käyttäjät hyväksyvät tarkastelun jälkeen. Avustaja ei koskaan kirjoita tietokantaan. Ehdotuksia tarjotaan vain käyttäjille, joilla on oikeus lisätä, muokata ja poistaa kohteita, eli toimittajille ja sitä korkeammille, ja jotka saavat käyttää keskustelua.
+Kun `LLM_ALLOW_WRITE_PROPOSALS` on asetettu arvoon `True` (Gramps Web API 3.26+), avustaja voi [ehdottaa muutoksia puuhun](../../user-guide/chat/#letting-the-assistant-change-your-tree), jotka käyttäjät hyväksyvät tarkastelun jälkeen. Avustaja ei koskaan kirjoita tietokantaan. Ehdotuksia tarjotaan vain käyttäjille, joilla on oikeus lisätä, muokata ja poistaa kohteita, eli toimittajille ja sitä korkeammille, ja jotka saavat käyttää keskustelua.
 
 Oikeiden ehdotusten kirjoittaminen on mallille vaikeampaa kuin kysymyksiin vastaaminen, joten testaa se mallisi kanssa ennen kuin otat sen käyttöön käyttäjillesi. Lisätyökalut tekevät myös jokaisesta pyynnöstä mallille hieman suuremman.

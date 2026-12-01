@@ -1,4 +1,6 @@
-# Informes
+---
+title: Informes
+---
 
 Un informe es un documento formateado y descargable generado a partir de los datos de su árbol genealógico. Los informes son los mismos complementos disponibles en Gramps Desktop – consulte la [página de Gramps Wiki sobre Informes](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) para una visión completa. La interfaz web ejecuta el mismo motor de informes en el servidor y entrega el archivo resultante a su navegador.
 
@@ -26,5 +28,6 @@ Haga clic en un informe para abrir su página de opciones, que muestra:
 
 Ajuste las opciones según sea necesario, luego haga clic en **Generar**. El informe se genera en el servidor y el archivo resultante se descarga automáticamente a su navegador.
 
-!!! tip
-    La mayoría de los informes predeterminan a la **persona principal de la base de datos** – la persona principal establecida en la base de datos de Gramps, que puede diferir de su configuración personal de persona principal en el navegador. Si el informe cubre a la persona incorrecta, cambie la opción de persona en la configuración del informe.
+:::tip
+La mayoría de los informes predeterminan a la **persona principal de la base de datos** – la persona principal establecida en la base de datos de Gramps, que puede diferir de su configuración personal de persona principal en el navegador. Si el informe cubre a la persona incorrecta, cambie la opción de persona en la configuración del informe.
+:::

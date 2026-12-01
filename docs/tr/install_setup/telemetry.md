@@ -1,4 +1,6 @@
-# Telemetri
+---
+title: Telemetri
+---
 
 Gramps Web API sürüm 3.2.0'dan itibaren, Gramps Web varsayılan olarak her 24 saatte bir Gramps Web ekibi tarafından kontrol edilen bir analiz uç noktasına tamamen anonimleştirilmiş telemetri verileri gönderir. Bu sayfa toplanan telemetri verileri, bunların nasıl kullanıldığı ve istenirse nasıl devre dışı bırakılacağı hakkında bilgi içermektedir.
 
@@ -45,4 +47,4 @@ Bu grafikler Gramps Web dokümantasyon sitesinde yayınlanacaktır.
 
 Yine de, Gramps Web kullanıcıları tam kontrol sağlar, bu nedenle isterseniz bu özelliği devre dışı bırakmayı seçebilirsiniz.
 
-Bunu yapmak için, `DISABLE_TELEMETRY` yapılandırma seçeneğini `True` olarak ayarlamanız yeterlidir (örneğin, `GRAMPSWEB_DISABLE_TELEMETRY` ortam değişkenini `true` olarak ayarlayarak &ndash; ayrıntılar için [yapılandırma belgelerine](configuration.md) bakın).
+Bunu yapmak için, `DISABLE_TELEMETRY` yapılandırma seçeneğini `True` olarak ayarlamanız yeterlidir (örneğin, `GRAMPSWEB_DISABLE_TELEMETRY` ortam değişkenini `true` olarak ayarlayarak &ndash; ayrıntılar için [yapılandırma belgelerine](../configuration/) bakın).

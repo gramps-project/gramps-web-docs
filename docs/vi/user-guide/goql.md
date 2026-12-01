@@ -1,13 +1,16 @@
-# Lọc bằng Ngôn ngữ Truy vấn Đối tượng Gramps
+---
+title: Lọc bằng Ngôn ngữ Truy vấn Đối tượng Gramps
+---
 
-Các [khung danh sách đối tượng](lists.md) (người, gia đình, sự kiện, ...) và [danh sách nhiệm vụ](tasks.md) có một trường lọc cho các biểu thức trong [Ngôn ngữ Truy vấn Đối tượng Gramps](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL).
+Các [khung danh sách đối tượng](../lists/) (người, gia đình, sự kiện, ...) và [danh sách nhiệm vụ](../tasks/) có một trường lọc cho các biểu thức trong [Ngôn ngữ Truy vấn Đối tượng Gramps](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL).
 
 Để sử dụng, mở bảng điều khiển lọc, gõ một biểu thức vào trường **GOQL** và nhấn Enter (hoặc nhấp vào **Áp dụng**). Danh sách sẽ được lọc theo biểu thức, trên bất kỳ bộ lọc nào khác đang hoạt động. Nếu biểu thức không hợp lệ, trường sẽ được đánh dấu là lỗi.
 
 Biểu thức luôn áp dụng cho các đối tượng trong danh sách mà bạn đang ở: trong danh sách Người, `surname == 'Smith'` tìm những người có họ là Smith.
 
-!!! note
-    Trường GOQL cần Gramps Web API 3.24 hoặc mới hơn.
+:::note
+Trường GOQL cần Gramps Web API 3.24 hoặc mới hơn.
+:::
 
 ## Cú pháp
 

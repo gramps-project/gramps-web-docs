@@ -1,4 +1,6 @@
-# Backend udviklingsopsætning
+---
+title: Backend udviklingsopsætning
+---
 
 Denne side opregner de trin, der kræves for at begynde at udvikle [Gramps Web API](https://github.com/gramps-project/gramps-web-api/), backend (serverkomponenten) af Gramps Web.
 
@@ -25,12 +27,13 @@ Du kan bruge Linux, macOS eller Windows som dit operativsystem.
 
     `Successfully installed gramps-webapi-x.x.x.`
 
-    !!! info
-        For at genopbygge containeren i Visual Studio Code:
+    :::note
+    For at genopbygge containeren i Visual Studio Code:
 
-        - Hvis du er i containeren, skal du bruge "Rebuild in container" paletkommandoen.
+    - Hvis du er i containeren, skal du bruge "Rebuild in container" paletkommandoen.
 
-        - Hvis du er i mappens visning (dvs. ikke i containeren), skal du bruge "Rebuild and Reopen in Container" paletkommandoen.
+    - Hvis du er i mappens visning (dvs. ikke i containeren), skal du bruge "Rebuild and Reopen in Container" paletkommandoen.
+    :::
 
 ## Opgaver
 
@@ -38,9 +41,9 @@ Hvis du kun ændrer backend-koden, behøver du ikke nødvendigvis at starte en w
 
 Men at køre en server er nyttigt, hvis du
 
-- vil prøve dine ændringer med rigtige HTTP-anmodninger (se [manuelle forespørgsler](queries.md)), 
+- vil prøve dine ændringer med rigtige HTTP-anmodninger (se [manuelle forespørgsler](../queries/)), 
 - vil forudse virkningen af ændringer på den fulde Gramps Web-applikation, eller
-- også vil foretage samtidige ændringer til frontend (se [frontend udviklingsopsætning](../frontend/setup.md)).
+- også vil foretage samtidige ændringer til frontend (se [frontend udviklingsopsætning](../../frontend/setup/)).
 
 At køre serveren er forenklet i dev containeren ved hjælp af foruddefinerede opgaver. Du kan køre disse opgaver fra kommando paletten (Ctrl+Shift+P eller Cmd+Shift+P) ved at vælge "Tasks: Run Task" og derefter vælge en af følgende:
 - "Serve Web API" - starter Flask udviklingsserveren på port 5555 med debug logging aktiveret

@@ -1,9 +1,6 @@
 ---
-hide:
-  - toc
+title: Gramps Web ön yüz geliştirme
 ---
-
-# Gramps Web ön yüz geliştirme
 
 [Gramps Web ön yüz](https://github.com/gramps-project/gramps-web) Javascript ile yazılmıştır ve [Lit](https://lit.dev/) kullanılarak web bileşenleri ile inşa edilmiştir. Bu, işlevselliği yeniden kullanılabilir bileşenler halinde kapsüllemeyi sağlar.
 

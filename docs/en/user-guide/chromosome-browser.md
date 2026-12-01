@@ -1,4 +1,6 @@
-# Chromosome Browser
+---
+title: Chromosome Browser
+---
 
 The chromosome browser is a tool to visualize a person's DNA matches. It shows the DNA segments shared with other people in the tree as colored bars on the chromosomes.
 

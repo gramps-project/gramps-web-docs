@@ -1,4 +1,6 @@
-# Raporlar
+---
+title: Raporlar
+---
 
 Bir rapor, aile ağacı verilerinizden oluşturulan biçimlendirilmiş, indirilebilir bir belgedir. Raporlar, Gramps Masaüstü'nde mevcut olan aynı eklentilerdir – tam bir genel bakış için [Gramps Wiki raporlar sayfasını](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) ziyaret edin. Web arayüzü, sunucuda aynı rapor motorunu çalıştırır ve ortaya çıkan dosyayı tarayıcınıza teslim eder.
 
@@ -26,5 +28,6 @@ Bir rapora tıklayarak seçenekler sayfasını açın, bu sayfa şunları göste
 
 Gerekli ayarları yapın, ardından **Oluştur** butonuna tıklayın. Rapor sunucuda oluşturulur ve ortaya çıkan dosya otomatik olarak tarayıcınıza indirilir.
 
-!!! ipucu
-    Çoğu rapor varsayılan olarak **veritabanı ana kişisi** olarak ayarlanmıştır – Gramps veritabanında ayarlanmış ana kişi, tarayıcıdaki kişisel ana kişi ayarınızdan farklı olabilir. Rapor yanlış kişiyi kapsıyorsa, raporun ayarlarında kişi seçeneğini değiştirin.
+:::note
+Çoğu rapor varsayılan olarak **veritabanı ana kişisi** olarak ayarlanmıştır – Gramps veritabanında ayarlanmış ana kişi, tarayıcıdaki kişisel ana kişi ayarınızdan farklı olabilir. Rapor yanlış kişiyi kapsıyorsa, raporun ayarlarında kişi seçeneğini değiştirin.
+:::

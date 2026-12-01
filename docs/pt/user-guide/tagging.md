@@ -1,3 +1,7 @@
+---
+title: Marcar pessoas em fotos
+---
+
 Gramps Web permite marcar pessoas em fotografias, semelhante ao Gramps Desktop, vinculando a pessoa e o objeto de mídia. Isso é simplificado pela detecção automática de rostos.
 
 Uma região de uma imagem pode ser vinculada não apenas a uma pessoa, mas também a uma família, evento, lugar, fonte ou citação – por exemplo, um edifício em uma foto ou uma citação em uma página digitalizada. Um objeto pode ter várias regiões na mesma imagem, por exemplo, em uma página de álbum com mais de uma foto da mesma pessoa.

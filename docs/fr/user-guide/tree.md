@@ -1,4 +1,6 @@
-# Arbre Généalogique
+---
+title: Arbre Généalogique
+---
 
 La page de l'Arbre Généalogique est accessible depuis la barre latérale et affiche des graphiques interactifs centrés sur une personne sélectionnée. Cinq types de graphiques sont disponibles via des onglets en haut de la page.
 
@@ -28,8 +30,9 @@ Montre le chemin de relation entre deux personnes. La personne sélectionnée es
 
 Chaque couple est relié par un petit nœud familial entre les deux partenaires. Survolez-le, ou cliquez ou tapez dessus, pour voir les détails de la famille – tels que la date et le lieu du mariage et les enfants – sans quitter le graphique. Le bouton **Ouvrir** dans l'aperçu mène à la page de la famille. Le nœud d'un couple qui n'est pas marié a un contour en pointillé.
 
-!!! note
-    La même personne peut apparaître plusieurs fois dans le graphique – par exemple, lorsqu'une personne a été mariée plusieurs fois et apparaît dans plusieurs unités familiales le long du chemin. C'est intentionnel, ce n'est pas un bug.
+:::note
+La même personne peut apparaître plusieurs fois dans le graphique – par exemple, lorsqu'une personne a été mariée plusieurs fois et apparaît dans plusieurs unités familiales le long du chemin. C'est intentionnel, ce n'est pas un bug.
+:::
 
 ### Graphique en éventail
 
@@ -70,8 +73,8 @@ Les paramètres de préférence de graphique sont stockés dans le stockage loca
 
 ## Type de graphique par défaut
 
-Le type de graphique affiché lorsque vous ouvrez pour la première fois la page de l'Arbre Généalogique peut être configuré dans [Paramètres Utilisateur](settings.md). Votre choix par défaut s'applique sur tous vos appareils.
+Le type de graphique affiché lorsque vous ouvrez pour la première fois la page de l'Arbre Généalogique peut être configuré dans [Paramètres Utilisateur](../settings/). Votre choix par défaut s'applique sur tous vos appareils.
 
 ## Édition de l'arbre
 
-Les utilisateurs ayant le rôle d'Éditeur ou supérieur peuvent ajouter et lier des personnes directement depuis l'Arbre des Ancêtres. Voir [Édition de l'arbre généalogique](tree-edit.md) pour plus de détails.
+Les utilisateurs ayant le rôle d'Éditeur ou supérieur peuvent ajouter et lier des personnes directement depuis l'Arbre des Ancêtres. Voir [Édition de l'arbre généalogique](../tree-edit/) pour plus de détails.

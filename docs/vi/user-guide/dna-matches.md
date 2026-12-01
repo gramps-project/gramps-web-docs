@@ -1,4 +1,6 @@
-# Làm việc với các kết quả DNA
+---
+title: Làm việc với các kết quả DNA
+---
 
 Các kết quả DNA là các đoạn DNA mà hai cá nhân có sự đồng nhất, được xác định bởi sự hiện diện của các dấu hiệu, được gọi là SNP (viết tắt của biến thể nucleotide đơn, phát âm là “snips”).
 
@@ -6,7 +8,7 @@ Các kết quả DNA là các đoạn DNA mà hai cá nhân có sự đồng nh�
 
 ## Nhập dữ liệu đối sánh DNA
 
-Để nhập dữ liệu đối sánh DNA, bạn cần [quyền chỉnh sửa](../install_setup/users.md) vì dữ liệu được lưu trữ dưới dạng ghi chú trong cơ sở dữ liệu Gramps. Chế độ xem DNA, có thể truy cập từ menu chính, cung cấp cách thuận tiện để nhập dữ liệu này theo định dạng đúng.
+Để nhập dữ liệu đối sánh DNA, bạn cần [quyền chỉnh sửa](../../install_setup/users/) vì dữ liệu được lưu trữ dưới dạng ghi chú trong cơ sở dữ liệu Gramps. Chế độ xem DNA, có thể truy cập từ menu chính, cung cấp cách thuận tiện để nhập dữ liệu này theo định dạng đúng.
 
 Để nhập một kết quả mới, nhấp vào nút + ở góc dưới bên phải. Trong hộp thoại mở ra, chọn hai cá nhân. Lưu ý rằng “Người đầu tiên” và “Người thứ hai” được xử lý khác nhau: kết quả được lưu trữ như một liên kết từ người đầu tiên đến người thứ hai. Chỉ người đầu tiên sẽ có thể được chọn cho chế độ xem đối sánh DNA và trình duyệt nhiễm sắc thể. Thông thường, người đầu tiên là người có bài kiểm tra DNA mà bạn có quyền truy cập và người thứ hai là một người họ hàng xa hơn.
 
@@ -68,7 +70,7 @@ Các mối quan hệ không phải do sinh ra, chẳng hạn như qua một sự
 
 ## Kết quả riêng tư
 
-Các hộp thoại để thêm và chỉnh sửa một kết quả có một công tắc **Riêng tư**. Một kết quả riêng tư, bao gồm các đoạn của nó, bị ẩn khỏi những người không thể xem các hồ sơ riêng tư. Các kết quả riêng tư được đánh dấu bằng một ổ khóa cho mọi người khác. Xem [Hồ sơ riêng tư](privacy.md) để biết thêm về quyền riêng tư.
+Các hộp thoại để thêm và chỉnh sửa một kết quả có một công tắc **Riêng tư**. Một kết quả riêng tư, bao gồm các đoạn của nó, bị ẩn khỏi những người không thể xem các hồ sơ riêng tư. Các kết quả riêng tư được đánh dấu bằng một ổ khóa cho mọi người khác. Xem [Hồ sơ riêng tư](../privacy/) để biết thêm về quyền riêng tư.
 
 ## Làm việc với dữ liệu đối sánh trong Gramps Desktop
 
@@ -76,5 +78,6 @@ Dữ liệu đối sánh DNA được lưu trữ dưới dạng ghi chú trong c
 [DNA Segment Map Addon](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
 có sẵn cho Gramps Desktop. Trang wiki của nó chứa thêm thông tin về cách lấy dữ liệu, cách diễn giải nó, và cách nhập dữ liệu vào Gramps.
 
-!!! info
-    Gramps Web API v2.8.0 đã giới thiệu một số thay đổi để chấp nhận một loạt dữ liệu đối sánh DNA thô rộng hơn, điều này vẫn chưa có sẵn trong Gramps Desktop Addon. Gramps Desktop Addon sẽ được cập nhật trong tương lai để hỗ trợ các định dạng tương tự như vậy.
+:::note
+Gramps Web API v2.8.0 đã giới thiệu một số thay đổi để chấp nhận một loạt dữ liệu đối sánh DNA thô rộng hơn, điều này vẫn chưa có sẵn trong Gramps Desktop Addon. Gramps Desktop Addon sẽ được cập nhật trong tương lai để hỗ trợ các định dạng tương tự như vậy.
+:::

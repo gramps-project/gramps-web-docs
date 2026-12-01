@@ -1,3 +1,7 @@
+---
+title: Đăng ký
+---
+
 Trong một cài đặt cây đơn, bất kỳ ai cũng có thể đăng ký một tài khoản mới tại một phiên bản Gramps Web, nhưng tài khoản đó sẽ cần được chủ sở hữu trang kích hoạt thủ công trước khi có thể sử dụng để đăng nhập.
 
 Trong một cài đặt nhiều cây, người dùng cũng cần ID cây để đăng ký; trên thực tế, điều này có nghĩa là họ có thể đăng ký bằng cách sử dụng liên kết đăng ký được chia sẻ bởi chủ sở hữu cây.
@@ -24,6 +28,6 @@ Nếu e-mail xác nhận không đến (và bạn đã kiểm tra thư mục Spa
 
 ## 4. Kích hoạt tài khoản
 
-Sau khi địa chỉ e-mail đã được xác nhận, chủ sở hữu cây sẽ nhận được thông báo qua e-mail và có thể kích hoạt tài khoản người dùng mới bằng cách vào phần "Quản trị người dùng" trong trang cài đặt (có thể truy cập qua biểu tượng người dùng ở thanh ứng dụng trên cùng) và thay đổi vai trò người dùng từ "vô hiệu hóa" sang bất kỳ [vai trò nào khác](../install_setup/users.md).
+Sau khi địa chỉ e-mail đã được xác nhận, chủ sở hữu cây sẽ nhận được thông báo qua e-mail và có thể kích hoạt tài khoản người dùng mới bằng cách vào phần "Quản trị người dùng" trong trang cài đặt (có thể truy cập qua biểu tượng người dùng ở thanh ứng dụng trên cùng) và thay đổi vai trò người dùng từ "vô hiệu hóa" sang bất kỳ [vai trò nào khác](../../install_setup/users/).
 
 Lưu ý rằng người dùng mới sẽ *không* nhận được thông báo tự động rằng tài khoản của họ đã được kích hoạt, vì vậy nên khuyến nghị quản trị viên thông báo cho họ một cách cá nhân.

@@ -1,18 +1,22 @@
-# Aile Ağacını Düzenleme
+---
+title: Aile Ağacını Düzenleme
+---
 
 Ata Ağacı görünümü, aile ağacınızın yapısını doğrudan grafikten hızlı bir şekilde oluşturma ve genişletme imkanı sunar; ağaç görünümünden ayrılmadan.
 
-!!! not
-    Ağaç düzenleme, Ata Ağacı, Soy Ağacı, Kum Saati Grafiği ve İlişki Grafiği sekmelerinde mevcuttur. Fan Grafiği'nde mevcut değildir. Sadece Editör rolü veya üstü olan kullanıcılar bunu kullanabilir.
+:::note
+Ağaç düzenleme, Ata Ağacı, Soy Ağacı, Kum Saati Grafiği ve İlişki Grafiği sekmelerinde mevcuttur. Fan Grafiği'nde mevcut değildir. Sadece Editör rolü veya üstü olan kullanıcılar bunu kullanabilir.
+:::
 
 ## Düzenleme moduna girme ve çıkma
 
-Düzenleme izinlerine sahip kullanıcılar, desteklenen grafik sayfalarında sağ altta yüzen bir kalem butonu görür. Düzenleme moduna girmek için üzerine tıklayın – veya `e` [klavye kısayolu](shortcuts.md) tuşuna basın. Uygulama çubuğu, düzenleme modu göstergesini gösterecektir.
+Düzenleme izinlerine sahip kullanıcılar, desteklenen grafik sayfalarında sağ altta yüzen bir kalem butonu görür. Düzenleme moduna girmek için üzerine tıklayın – veya `e` [klavye kısayolu](../shortcuts/) tuşuna basın. Uygulama çubuğu, düzenleme modu göstergesini gösterecektir.
 
 Her değişiklik (bir kişiyi ekleme veya bağlama) onaylandığında veritabanına hemen kaydedilir. Düzenleme modundan çıkmak için uygulama çubuğundaki kapatma butonuna tıklayın veya farklı bir grafik sekmesine geçin.
 
-!!! not
-    Grafik sekmeleri arasında geçiş yapmak, otomatik olarak düzenleme modundan çıkar.
+:::note
+Grafik sekmeleri arasında geçiş yapmak, otomatik olarak düzenleme modundan çıkar.
+:::
 
 ## Bir aile üyesi ekleme
 

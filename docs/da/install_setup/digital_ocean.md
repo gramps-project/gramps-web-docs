@@ -1,6 +1,8 @@
-# Gramps Web DigitalOcean-appen med installation med ét klik
+---
+title: Gramps Web DigitalOcean-appen med installation med ét klik
+---
 
-I stedet for [selv at konfigurere Gramps Web](deployment.md) kan du også bruge [Gramps Web DigitalOcean-appen med installation med ét klik](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy). Digital Ocean hoster demoversionen af Gramps Web.
+I stedet for [selv at konfigurere Gramps Web](../deployment/) kan du også bruge [Gramps Web DigitalOcean-appen med installation med ét klik](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy). Digital Ocean hoster demoversionen af Gramps Web.
 
 <a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="DigitalOcean-henvisningsbadge" /></a>
 
@@ -8,8 +10,9 @@ Som en del af konfigurationsproceduren skal du oprette en konto hos DigitalOcean
 
 Dette er muligvis i øjeblikket den enkleste måde at implementere din egen, selvhostede Gramps Web-instans på, sikret med SSL, uden at bruge din egen hardware.
 
-!!! info
-    Bemærk, at du skal betale DigitalOcean for hostingtjenesterne. Gramps' open source-projekt tilbyder ikke betalt support.
+:::note
+Bemærk, at du skal betale DigitalOcean for hostingtjenesterne. Gramps' open source-projekt tilbyder ikke betalt support.
+:::
 
 ## Trin 1: Opret en DigitalOcean-konto
 
@@ -40,7 +43,7 @@ Din Gramps Web-instans bør nu være tilgængelig på roden af dit domæne med e
 
 ## Ændring af konfigurationen senere
 
-Konfigurationsscriptet gemmer basis-URL'en og e-mailindstillingerne i filen `/root/letsencrypt.env` som [konfigurationsindstillinger](configuration.md) med præfikset `GRAMPSWEB_`, f.eks.
+Konfigurationsscriptet gemmer basis-URL'en og e-mailindstillingerne i filen `/root/letsencrypt.env` som [konfigurationsindstillinger](../configuration/) med præfikset `GRAMPSWEB_`, f.eks.
 
 ```
 GRAMPSWEB_EMAIL_HOST=smtp.example.com

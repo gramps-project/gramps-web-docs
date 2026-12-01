@@ -1,18 +1,22 @@
-# Édition de l'Arbre Généalogique
+---
+title: Édition de l'Arbre Généalogique
+---
 
 La vue de l'Arbre Ancêtre offre un moyen rapide de construire et d'étendre la structure de votre arbre généalogique directement à partir du graphique, sans quitter la vue de l'arbre.
 
-!!! note
-    L'édition de l'arbre est disponible dans les onglets Arbre Ancêtre, Arbre Descendant, Graphique Sablier et Graphique de Relation. Elle n'est pas disponible dans le Graphique en éventail. Seuls les utilisateurs ayant le rôle d'Éditeur ou supérieur peuvent l'utiliser.
+:::note
+L'édition de l'arbre est disponible dans les onglets Arbre Ancêtre, Arbre Descendant, Graphique Sablier et Graphique de Relation. Elle n'est pas disponible dans le Graphique en éventail. Seuls les utilisateurs ayant le rôle d'Éditeur ou supérieur peuvent l'utiliser.
+:::
 
 ## Entrer et sortir du mode édition
 
-Les utilisateurs ayant des permissions d'édition voient un bouton crayon flottant (en bas à droite) sur les pages de graphique prises en charge. Cliquez dessus pour entrer en mode édition – ou appuyez sur le raccourci clavier `e` [raccourci clavier](shortcuts.md). La barre d'application affichera un indicateur de mode édition.
+Les utilisateurs ayant des permissions d'édition voient un bouton crayon flottant (en bas à droite) sur les pages de graphique prises en charge. Cliquez dessus pour entrer en mode édition – ou appuyez sur le raccourci clavier `e` [raccourci clavier](../shortcuts/). La barre d'application affichera un indicateur de mode édition.
 
 Chaque changement (ajout ou liaison d'une personne) est enregistré dans la base de données immédiatement lorsqu'il est confirmé dans la boîte de dialogue. Pour sortir du mode édition, cliquez sur le bouton de fermeture dans la barre d'application, ou passez à un autre onglet de graphique.
 
-!!! note
-    Changer d'onglet de graphique quitte automatiquement le mode édition.
+:::note
+Changer d'onglet de graphique quitte automatiquement le mode édition.
+:::
 
 ## Ajouter un membre de la famille
 

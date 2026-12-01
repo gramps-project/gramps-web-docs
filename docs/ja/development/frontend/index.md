@@ -1,9 +1,6 @@
 ---
-hide:
-  - toc
+title: Gramps Web フロントエンド開発
 ---
-
-# Gramps Web フロントエンド開発
 
 [Gramps Web フロントエンド](https://github.com/gramps-project/gramps-web)は、Javascriptで書かれており、[Lit](https://lit.dev/)を使用してウェブコンポーネントで構築されています。これにより、機能を再利用可能なコンポーネントにカプセル化することができます。
 

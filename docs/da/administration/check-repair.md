@@ -1,6 +1,8 @@
-# Tjek og verificer data
+---
+title: Tjek og verificer data
+---
 
-Afdelingen **Familietræbehandling** i [Administrationsindstillinger](settings.md) indeholder to værktøjer, der tjekker familietræet: et til tekniske problemer i databasen og et til usandsynlige data.
+Afdelingen **Familietræbehandling** i [Administrationsindstillinger](../settings/) indeholder to værktøjer, der tjekker familietræet: et til tekniske problemer i databasen og et til usandsynlige data.
 
 ## Tjek og reparer database
 
@@ -21,5 +23,6 @@ Under **Indstillinger** kan du justere tærsklerne, som testene bruger – maksi
 
 Klik på **Verificer dataene** for at starte. Tjekket kører som en baggrundsopgave, og resultaterne listes derefter under **Dataverifikationsresultater**. Intet ændres af dette værktøj: det rapporterer kun, hvad det finder.
 
-!!! note
-    Et fund er ikke bevis på en fejl. Lange liv og store aldersforskelle forekommer, så behandl resultaterne som en liste over ting, der skal tjekkes, snarere end en liste over ting, der skal rettes.
+:::note
+Et fund er ikke bevis på en fejl. Lange liv og store aldersforskelle forekommer, så behandl resultaterne som en liste over ting, der skal tjekkes, snarere end en liste over ting, der skal rettes.
+:::

@@ -1,9 +1,6 @@
 ---
-hide:
-  - toc
+title: Phát triển backend Gramps Web
 ---
-
-# Phát triển backend Gramps Web
 
 Backend của Gramps Web được gọi là [Gramps Web API](https://github.com/gramps-project/gramps-web-api/). Thực tế, nó không chỉ là một backend ứng dụng: nó cung cấp một API RESTful để đọc và sửa đổi cơ sở dữ liệu Gramps.
 

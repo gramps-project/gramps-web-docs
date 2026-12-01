@@ -1,11 +1,14 @@
-# Verwenden einer PostgreSQL-Datenbank
+---
+title: Verwenden einer PostgreSQL-Datenbank
+---
 
-Standardmäßig speichert Gramps Web jeden Familienstammbaum in einer eigenen SQLite-Datenbankdatei. Dafür ist kein zusätzlicher Dienst erforderlich, Backups sind so einfach wie das Kopieren von Dateien, und diese Lösung funktioniert für die meisten Installationen gut, auch für solche, die [mehrere Stammbäume hosten](multi-tree.md).
+Standardmäßig speichert Gramps Web jeden Familienstammbaum in einer eigenen SQLite-Datenbankdatei. Dafür ist kein zusätzlicher Dienst erforderlich, Backups sind so einfach wie das Kopieren von Dateien, und diese Lösung funktioniert für die meisten Installationen gut, auch für solche, die [mehrere Stammbäume hosten](../multi-tree/).
 
 Alternativ können Familienstammbäume auf einem PostgreSQL-Server gehostet werden. Dazu wird das SharedPostgreSQL-Add-on verwendet, das alle Stammbäume in einer einzigen Datenbank speichert. Dies kann sinnvoll sein, wenn du bereits einen PostgreSQL-Server betreibst und Backups sowie Überwachung dort verwalten möchtest oder wenn du damit rechnest, dass viele Benutzer gleichzeitig Änderungen vornehmen. PostgreSQL kann außerdem unabhängig davon, wo die Familienstammbäume gespeichert sind, die [Benutzerdatenbank](#verwenden-einer-postgresql-datenbank-für-die-benutzerdatenbank) und den [Suchindex](#verwenden-einer-postgresql-datenbank-für-den-suchindex) hosten.
 
-!!! warning "PostgreSQL-Add-on veraltet"
-    Das ältere PostgreSQL-Add-on, das einen einzelnen Familienstammbaum pro Datenbank speichert, ist seit Gramps Web API 3.24 veraltet und wird in Gramps Web API 4.0 nicht mehr unterstützt, da es nicht mit dem Hosting mehrerer Stammbäume kompatibel ist, das in dieser Version zum Standard wird. Wenn du es verwendest, siehe [Verschieben eines Stammbaums vom PostgreSQL-Add-on zu SharedPostgreSQL](#verschieben-eines-stammbaums-vom-postgresql-add-on-zu-sharedpostgresql).
+:::caution[PostgreSQL-Add-on veraltet]
+Das ältere PostgreSQL-Add-on, das einen einzelnen Familienstammbaum pro Datenbank speichert, ist seit Gramps Web API 3.24 veraltet und wird in Gramps Web API 4.0 nicht mehr unterstützt, da es nicht mit dem Hosting mehrerer Stammbäume kompatibel ist, das in dieser Version zum Standard wird. Wenn du es verwendest, siehe [Verschieben eines Stammbaums vom PostgreSQL-Add-on zu SharedPostgreSQL](#verschieben-eines-stammbaums-vom-postgresql-add-on-zu-sharedpostgresql).
+:::
 
 ## Einrichten des PostgreSQL-Servers
 
@@ -29,7 +32,7 @@ Wenn du stattdessen deinen eigenen PostgreSQL-Server verwendest, erstelle eine D
 
 ## Konfigurieren von Gramps Web
 
-Neue Familienstammbäume werden in der SharedPostgreSQL-Datenbank erstellt, wenn Gramps Web im [Modus für mehrere Stammbäume](multi-tree.md) ausgeführt wird und die Konfigurationsoption `NEW_DB_BACKEND` auf `sharedpostgresql` gesetzt ist. Füge bei der oben beschriebenen Docker-Compose-Einrichtung Folgendes unter dem Schlüssel `environment:` des Dienstes `grampsweb` in `docker-compose.yml` hinzu:
+Neue Familienstammbäume werden in der SharedPostgreSQL-Datenbank erstellt, wenn Gramps Web im [Modus für mehrere Stammbäume](../multi-tree/) ausgeführt wird und die Konfigurationsoption `NEW_DB_BACKEND` auf `sharedpostgresql` gesetzt ist. Füge bei der oben beschriebenen Docker-Compose-Einrichtung Folgendes unter dem Schlüssel `environment:` des Dienstes `grampsweb` in `docker-compose.yml` hinzu:
 
 ```yaml
       # enable multi-tree mode
@@ -47,13 +50,13 @@ Neue Familienstammbäume werden in der SharedPostgreSQL-Datenbank erstellt, wenn
       GRAMPSWEB_POSTGRES_PASSWORD: postgres_password_gramps
 ```
 
-Eine Beschreibung all dieser Optionen findest du unter [Konfiguration](configuration.md). Beachte, dass Host und Port beim Erstellen mit jedem Stammbaum gespeichert werden. Eine spätere Änderung wirkt sich daher nur auf neue Stammbäume aus.
+Eine Beschreibung all dieser Optionen findest du unter [Konfiguration](../configuration/). Beachte, dass Host und Port beim Erstellen mit jedem Stammbaum gespeichert werden. Eine spätere Änderung wirkt sich daher nur auf neue Stammbäume aus.
 
 ## Erstellen eines Stammbaums und Importieren von Daten
 
-Um einen neuen Stammbaum zu erstellen, sende wie unter [Einrichtung für das Hosting mehrerer Stammbäume](multi-tree.md#create-a-new-tree) beschrieben eine POST-Anfrage an den Endpunkt `/trees/`. Die Antwort enthält die ID des neuen Stammbaums. Diese benötigst du, um [das Konto des Stammbaumbesitzers zu erstellen](../administration/owner.md#multi-tree-setup-create-tree-owner-account).
+Um einen neuen Stammbaum zu erstellen, sende wie unter [Einrichtung für das Hosting mehrerer Stammbäume](../multi-tree/#create-a-new-tree) beschrieben eine POST-Anfrage an den Endpunkt `/trees/`. Die Antwort enthält die ID des neuen Stammbaums. Diese benötigst du, um [das Konto des Stammbaumbesitzers zu erstellen](../../administration/owner/#multi-tree-setup-create-tree-owner-account).
 
-Sobald sich der Stammbaumbesitzer angemeldet hat, kann er über die Weboberfläche einen vorhandenen Familienstammbaum [importieren](../administration/import.md), beispielsweise eine aus Gramps Desktop exportierte Gramps-XML-Datei.
+Sobald sich der Stammbaumbesitzer angemeldet hat, kann er über die Weboberfläche einen vorhandenen Familienstammbaum [importieren](../../administration/import/), beispielsweise eine aus Gramps Desktop exportierte Gramps-XML-Datei.
 
 ## Verwenden einer PostgreSQL-Datenbank für die Benutzerdatenbank
 
@@ -77,16 +80,16 @@ Der Suchindex benötigt PostgreSQL 12 oder neuer.
 
 Um einen Stammbaum innerhalb derselben Installation vom PostgreSQL-Add-on zu SharedPostgreSQL zu verschieben und dabei deine Benutzerkonten sowie Mediendateien beizubehalten:
 
-1. [Exportiere deinen Familienstammbaum](../administration/export.md#export-the-family-tree-as-gramps-xml) als Gramps-XML-Datei (`.gramps`) mit einem Konto, das private Datensätze anzeigen kann.
+1. [Exportiere deinen Familienstammbaum](../../administration/export/#export-the-family-tree-as-gramps-xml) als Gramps-XML-Datei (`.gramps`) mit einem Konto, das private Datensätze anzeigen kann.
 2. Ändere deine Konfiguration wie unter [Konfigurieren von Gramps Web](#konfigurieren-von-gramps-web) beschrieben. Du kannst deinen vorhandenen `gramps-postgres`-Container weiterverwenden.
-3. [Erstelle einen neuen Stammbaum](multi-tree.md#create-a-new-tree) und notiere dir dessen Stammbaum-ID.
-4. Weise deine vorhandenen Benutzerkonten dem neuen Stammbaum zu, wie unter [Vorhandene Benutzerdatenbank migrieren](multi-tree.md#migrate-existing-user-database) beschrieben.
-5. Verschiebe deine Mediendateien an den für den neuen Stammbaum erwarteten Speicherort, wie unter [Vorhandene Mediendateien migrieren](multi-tree.md#migrate-existing-media-files) beschrieben.
-6. Melde dich an und [importiere](../administration/import.md) die Gramps-XML-Datei in den neuen Stammbaum.
+3. [Erstelle einen neuen Stammbaum](../multi-tree/#create-a-new-tree) und notiere dir dessen Stammbaum-ID.
+4. Weise deine vorhandenen Benutzerkonten dem neuen Stammbaum zu, wie unter [Vorhandene Benutzerdatenbank migrieren](../multi-tree/#migrate-existing-user-database) beschrieben.
+5. Verschiebe deine Mediendateien an den für den neuen Stammbaum erwarteten Speicherort, wie unter [Vorhandene Mediendateien migrieren](../multi-tree/#migrate-existing-media-files) beschrieben.
+6. Melde dich an und [importiere](../../administration/import/) die Gramps-XML-Datei in den neuen Stammbaum.
 
 Bewahre die Gramps-XML-Datei auf, bis du überprüft hast, dass der neue Stammbaum vollständig ist.
 
-Wenn du stattdessen zu einer separaten Gramps-Web-Installation wechselst, befolge die Schritte unter [Zu einer anderen Gramps-Web-Instanz wechseln](../administration/export.md#move-to-a-different-gramps-web-instance).
+Wenn du stattdessen zu einer separaten Gramps-Web-Installation wechselst, befolge die Schritte unter [Zu einer anderen Gramps-Web-Instanz wechseln](../../administration/export/#move-to-a-different-gramps-web-instance).
 
 ## Probleme
 

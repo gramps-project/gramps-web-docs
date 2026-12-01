@@ -1,9 +1,12 @@
-# TrueNAS 设置
+---
+title: TrueNAS 设置
+---
 
 本指南解释了如何在 TrueNAS Community Edition 25.04 上设置 Gramps Web。
 
-!!! warning
-    本指南适用于 TrueNAS Community Edition 25.04 或更高版本，该版本引入了基于 Docker Compose 的新应用程序系统。它不适用于早期版本的 TrueNAS。
+:::caution
+本指南适用于 TrueNAS Community Edition 25.04 或更高版本，该版本引入了基于 Docker Compose 的新应用程序系统。它不适用于早期版本的 TrueNAS。
+:::
 
 ## 先决条件
 
@@ -40,9 +43,9 @@ TrueNAS Community Edition 25.04 引入了一种基于 Docker Compose 的新应�
 
 - **时区：** 设置为您的本地时区（例如，`Europe/Berlin`）
 - **Redis 密码：** 为 Redis 设置一个密码。此密码仅供应用程序内部使用。
-- **禁用遥测：** 请保持此框未选中 – 详细信息请参见 [这里](telemetry.md)。
-- **密钥：** 您必须将其设置为强大且唯一的值。有关生成随机密钥的说明，请参见 [服务器配置](configuration.md#existing-configuration-settings)。
-- **附加环境变量：** 您需要将所有附加的 [配置选项](configuration.md) 设置为以 `GRAMPSWEB_` 为前缀的环境变量。请详细检查 [配置文档](configuration.md) – 例如，布尔值需要在环境变量中设置为 `true` 或 `false`（全小写），这是一个常见的陷阱。
+- **禁用遥测：** 请保持此框未选中 – 详细信息请参见 [这里](../telemetry/)。
+- **密钥：** 您必须将其设置为强大且唯一的值。有关生成随机密钥的说明，请参见 [服务器配置](../configuration/#existing-configuration-settings)。
+- **附加环境变量：** 您需要将所有附加的 [配置选项](../configuration/) 设置为以 `GRAMPSWEB_` 为前缀的环境变量。请详细检查 [配置文档](../configuration/) – 例如，布尔值需要在环境变量中设置为 `true` 或 `false`（全小写），这是一个常见的陷阱。
 
 请 **至少** 将 `GRAMPSWEB_BASE_URL` 设置为您的 Gramps Web 实例可访问的 URL – 这是正常操作所必需的。
 

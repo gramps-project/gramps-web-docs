@@ -1,10 +1,12 @@
-# Quản lý Người dùng
+---
+title: Quản lý Người dùng
+---
 
 Giao diện quản lý người dùng có thể truy cập qua **Cài đặt > Quản lý Người dùng** (biểu tượng người dùng trên thanh ứng dụng ở phía trên). Nó chỉ có sẵn cho những người dùng có vai trò Chủ sở hữu hoặc Quản trị viên.
 
 ## Vai trò người dùng
 
-Xem [Hệ thống người dùng](../install_setup/users.md) để biết mô tả đầy đủ về các vai trò người dùng có sẵn và quyền của họ. Sự khác biệt chính giữa khách và thành viên là khách không thể xem [các hồ sơ riêng tư](../user-guide/privacy.md), vì vậy hãy chọn vai trò cùng với những gì bạn đánh dấu là riêng tư.
+Xem [Hệ thống người dùng](../../install_setup/users/) để biết mô tả đầy đủ về các vai trò người dùng có sẵn và quyền của họ. Sự khác biệt chính giữa khách và thành viên là khách không thể xem [các hồ sơ riêng tư](../../user-guide/privacy/), vì vậy hãy chọn vai trò cùng với những gì bạn đánh dấu là riêng tư.
 
 ## Xem và lọc người dùng
 
@@ -32,8 +34,9 @@ Nhấp vào biểu tượng chỉnh sửa (bút chì) trên bất kỳ hàng nà
 
 Việc vô hiệu hóa một người dùng, hoặc thay đổi mật khẩu của họ, sẽ kết thúc tất cả các phiên của họ trong vòng 15 phút.
 
-!!! note
-    Các chủ sở hữu không thể chỉnh sửa, thay đổi mật khẩu của, hoặc xóa người dùng có vai trò cao hơn, chẳng hạn như quản trị viên trang. Những người dùng có cùng vai trò, chẳng hạn như hai chủ sở hữu của một cây, có thể quản lý lẫn nhau.
+:::note
+Các chủ sở hữu không thể chỉnh sửa, thay đổi mật khẩu của, hoặc xóa người dùng có vai trò cao hơn, chẳng hạn như quản trị viên trang. Những người dùng có cùng vai trò, chẳng hạn như hai chủ sở hữu của một cây, có thể quản lý lẫn nhau.
+:::
 
 ## Thêm một người dùng thủ công
 
@@ -43,12 +46,13 @@ Nhấp vào biểu tượng **thêm người dùng** (thêm người) ở trên 
 
 Nhấp vào biểu tượng xóa (thùng rác) trên bất kỳ hàng nào và xác nhận trong hộp thoại. Hành động này không thể hoàn tác.
 
-!!! note
-    Để ngăn một cây không còn ai có thể quản lý nó, bạn không thể hạ vai trò của mình xuống dưới Chủ sở hữu hoặc xóa tài khoản của mình nếu bạn là Chủ sở hữu hoặc Quản trị viên duy nhất của cây. Hãy nâng cấp một người dùng khác lên Chủ sở hữu trước. Một quản trị viên vẫn có thể thay đổi hoặc xóa chủ sở hữu cuối cùng của cây của người dùng khác, vì họ có thể chỉ định một người mới.
+:::note
+Để ngăn một cây không còn ai có thể quản lý nó, bạn không thể hạ vai trò của mình xuống dưới Chủ sở hữu hoặc xóa tài khoản của mình nếu bạn là Chủ sở hữu hoặc Quản trị viên duy nhất của cây. Hãy nâng cấp một người dùng khác lên Chủ sở hữu trước. Một quản trị viên vẫn có thể thay đổi hoặc xóa chủ sở hữu cuối cùng của cây của người dùng khác, vì họ có thể chỉ định một người mới.
+:::
 
 ## Xuất và nhập tài khoản người dùng
 
-Các nút này hữu ích khi [di chuyển đến một phiên bản Gramps Web khác](export.md).
+Các nút này hữu ích khi [di chuyển đến một phiên bản Gramps Web khác](../export/).
 
 - **Xuất chi tiết người dùng** (biểu tượng tải xuống) – tải xuống một tệp JSON chứa tất cả các tài khoản người dùng (không có mật khẩu, vì mật khẩu được lưu trữ ở dạng mã hóa).
 - **Nhập tài khoản người dùng** (biểu tượng thêm nhóm) – tải lên một tệp JSON đã xuất trước đó để tạo tài khoản người dùng hàng loạt. Tất cả người dùng được nhập sẽ cần đặt một mật khẩu mới qua liên kết "Quên mật khẩu", vì mật khẩu không thể được chuyển giao.
@@ -57,8 +61,9 @@ Các nút này hữu ích khi [di chuyển đến một phiên bản Gramps Web 
 
 Trong một thiết lập đa cây, liên kết đăng ký cho người dùng mới được hiển thị ở đầu trang quản lý người dùng. Bạn có thể sao chép liên kết này và chia sẻ với những người mà bạn muốn mời đăng ký tài khoản trên cây của bạn.
 
-!!! note
-    Trong một thiết lập đơn cây, có một liên kết "Đăng ký" chung trên trang đăng nhập; liên kết đăng ký theo cây chỉ cần thiết trong các cài đặt đa cây.
+:::note
+Trong một thiết lập đơn cây, có một liên kết "Đăng ký" chung trên trang đăng nhập; liên kết đăng ký theo cây chỉ cần thiết trong các cài đặt đa cây.
+:::
 
 ## Quyền truy cập trò chuyện AI
 

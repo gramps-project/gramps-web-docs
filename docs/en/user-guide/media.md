@@ -1,3 +1,7 @@
+---
+title: Add media files
+---
+
 There are two ways to add a new media file (an image, audio file, video file, or any other file), and existing media files can be linked to new objects as they are created:
 
 ## Add a new standalone media file
@@ -35,11 +39,11 @@ When you create a person together with their birth and death events, the selecte
 
 ## Browsing media
 
-The media view shows the media objects as a gallery of thumbnails or as a list; the choice is remembered in your browser. Like the other [list views](lists.md), it can be sorted (including by date), filtered and used to select and delete media in bulk.
+The media view shows the media objects as a gallery of thumbnails or as a list; the choice is remembered in your browser. Like the other [list views](../lists/), it can be sorted (including by date), filtered and used to select and delete media in bulk.
 
 Clicking a tile in the gallery opens the media in the lightbox. Use the arrow keys, swipe, or click the arrow buttons to step through the filtered and sorted results, across pages. The **Details** button in the lightbox opens the media object's page. Clicking a row in the list layout opens the media object's page directly.
 
-Videos are shown with a thumbnail and a play button. Audio and video files can be played on the media object's page, in the lightbox, in [blog posts](blog.md) and when embedded in notes.
+Videos are shown with a thumbnail and a play button. Audio and video files can be played on the media object's page, in the lightbox, in [blog posts](../blog/) and when embedded in notes.
 
 ## Text recognition (OCR)
 
@@ -49,5 +53,6 @@ Click "Text Recognition", choose the language of the text shown in the image, th
 
 If your user has edit permissions, click "Save as Note" to create a new note (of type "Transcript") containing the recognized text and link it to the media object.
 
-!!! tip
-    OCR accuracy depends heavily on image quality and the selected language. If the result looks wrong, try a different language – for example, historical German documents often need the Fraktur variant rather than plain German.
+:::tip
+OCR accuracy depends heavily on image quality and the selected language. If the result looks wrong, try a different language – for example, historical German documents often need the Fraktur variant rather than plain German.
+:::

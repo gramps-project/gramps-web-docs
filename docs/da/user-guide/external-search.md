@@ -1,4 +1,6 @@
-# Ekstern Søgning
+---
+title: Ekstern Søgning
+---
 
 Gramps Web giver dig mulighed for at søge efter personer på eksterne slægtsforskningswebsteder direkte fra en persons detaljeside.
 

@@ -1,13 +1,16 @@
-# Filtrering ved hjælp af Gramps Object Query Language
+---
+title: Filtrering ved hjælp af Gramps Object Query Language
+---
 
-De [objektlistevisninger](lists.md) (personer, familier, begivenheder, ...) og [opgavelisten](tasks.md) har et filterfelt til udtryk i [Gramps Object Query Language](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL).
+De [objektlistevisninger](../lists/) (personer, familier, begivenheder, ...) og [opgavelisten](../tasks/) har et filterfelt til udtryk i [Gramps Object Query Language](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL).
 
 For at bruge det, åbn filterpanelet, skriv et udtryk i **GOQL**-feltet og tryk på Enter (eller klik på **Anvend**). Listen filtreres efter udtrykket, oven på eventuelle andre aktive filtre. Hvis udtrykket er ugyldigt, markeres feltet som en fejl.
 
 Udtrykket gælder altid for objekterne i den liste, du er i: i Personer-listen finder `surname == 'Smith'` personer med efternavnet Smith.
 
-!!! note
-    GOQL-feltet kræver Gramps Web API 3.24 eller nyere.
+:::note
+GOQL-feltet kræver Gramps Web API 3.24 eller nyere.
+:::
 
 ## Syntaks
 

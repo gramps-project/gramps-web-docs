@@ -1,4 +1,6 @@
-# Configurazione del server
+---
+title: Configurazione del server
+---
 
 Utilizzando l'immagine Docker predefinita, tutta la configurazione necessaria può essere eseguita dal browser. Tuttavia, a seconda della distribuzione, potrebbe essere necessario personalizzare la configurazione del server.
 
@@ -9,7 +11,7 @@ Questa pagina elenca tutti i metodi per modificare la configurazione e tutte le 
 
 Per le impostazioni puoi utilizzare un file di configurazione oppure variabili d'ambiente.
 
-Quando utilizzi la [configurazione basata su Docker Compose](deployment.md), puoi includere un file di configurazione aggiungendo il seguente elemento all'elenco sotto la chiave `volumes:` nel blocco `grampsweb:`:
+Quando utilizzi la [configurazione basata su Docker Compose](../deployment/), puoi includere un file di configurazione aggiungendo il seguente elemento all'elenco sotto la chiave `volumes:` nel blocco `grampsweb:`:
 
 ```yaml
       - /path/to/config.cfg:/app/config/config.cfg
@@ -23,15 +25,17 @@ Quando utilizzi variabili d'ambiente,
 
 Nota che le opzioni di configurazione impostate tramite l'ambiente hanno la precedenza su quelle presenti nel file di configurazione. Se sono presenti entrambe, la variabile d'ambiente "vince".
 
-!!! warning "Le variabili d'ambiente senza prefisso sono deprecate"
-    Per motivi storici, alcune impostazioni – `TREE`, `SECRET_KEY`, `USER_DB_URI`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `MEDIA_BASE_DIR`, `SEARCH_INDEX_DIR`, `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`, `DEFAULT_FROM_EMAIL`, `BASE_URL` e `STATIC_PATH` – possono ancora essere impostate tramite una variabile d'ambiente *senza* il prefisso `GRAMPSWEB_`. Questa modalità è deprecata, genera un avviso all'avvio e smetterà di funzionare in una versione futura. Usa sempre la forma con prefisso, ad esempio `GRAMPSWEB_TREE` invece di `TREE`.
+:::caution[Le variabili d'ambiente senza prefisso sono deprecate]
+Per motivi storici, alcune impostazioni – `TREE`, `SECRET_KEY`, `USER_DB_URI`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `MEDIA_BASE_DIR`, `SEARCH_INDEX_DIR`, `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`, `DEFAULT_FROM_EMAIL`, `BASE_URL` e `STATIC_PATH` – possono ancora essere impostate tramite una variabile d'ambiente *senza* il prefisso `GRAMPSWEB_`. Questa modalità è deprecata, genera un avviso all'avvio e smetterà di funzionare in una versione futura. Usa sempre la forma con prefisso, ad esempio `GRAMPSWEB_TREE` invece di `TREE`.
 
-    Nota che questo riguarda solo le variabili d'ambiente. In un file di configurazione, i nomi delle impostazioni vengono sempre utilizzati senza prefisso.
+Nota che questo riguarda solo le variabili d'ambiente. In un file di configurazione, i nomi delle impostazioni vengono sempre utilizzati senza prefisso.
+:::
 
-!!! tip "Controllare le opzioni deprecate"
-    Le opzioni di configurazione deprecate da cui il tuo server dipende ancora – come le variabili d'ambiente senza prefisso, `SEARCH_INDEX_DIR` o `EMAIL_USE_TLS` – vengono registrate come avvisi all'avvio. A partire da Gramps Web API 3.22, sono inoltre elencate, insieme alla relativa sostituzione e alla versione in cui il supporto verrà rimosso, nella parte superiore della pagina **Informazioni di sistema** (accessibile tramite l'icona utente nella barra superiore dell'app) quando hai effettuato l'accesso come amministratore.
+:::tip[Controllare le opzioni deprecate]
+Le opzioni di configurazione deprecate da cui il tuo server dipende ancora – come le variabili d'ambiente senza prefisso, `SEARCH_INDEX_DIR` o `EMAIL_USE_TLS` – vengono registrate come avvisi all'avvio. A partire da Gramps Web API 3.22, sono inoltre elencate, insieme alla relativa sostituzione e alla versione in cui il supporto verrà rimosso, nella parte superiore della pagina **Informazioni di sistema** (accessibile tramite l'icona utente nella barra superiore dell'app) quando hai effettuato l'accesso come amministratore.
 
-    Anche le impostazioni e-mail e l'URL di base che la procedura guidata di primo avvio delle versioni precedenti memorizzava nel database vengono elencati qui. Impostali nella tua configurazione con i valori memorizzati; l'avviso scompare quando coincidono.
+Anche le impostazioni e-mail e l'URL di base che la procedura guidata di primo avvio delle versioni precedenti memorizzava nel database vengono elencati qui. Impostali nella tua configurazione con i valori memorizzati; l'avviso scompare quando coincidono.
+:::
 
 ## Impostazioni di configurazione esistenti
 Sono disponibili le seguenti opzioni di configurazione.
@@ -44,18 +48,19 @@ Chiave | Descrizione
 `SECRET_KEY` | La chiave segreta per Flask. Il segreto non deve essere condiviso pubblicamente. Modificandola, tutti i token di accesso verranno invalidati.
 `USER_DB_URI` | L'URL del database degli utenti. È consentito qualsiasi URL compatibile con SQLAlchemy.
 
-!!! info
-    Puoi generare una chiave segreta sicura, ad esempio con il comando
+:::note
+Puoi generare una chiave segreta sicura, ad esempio con il comando
 
-    ```
-    python3 -c "import secrets;print(secrets.token_urlsafe(32))"
-    ```
+```
+python3 -c "import secrets;print(secrets.token_urlsafe(32))"
+```
+:::
 
 ### Impostazioni facoltative
 
 Chiave | Descrizione
 ----|-------------
-`MEDIA_BASE_DIR` | Percorso da utilizzare come directory di base per i file multimediali, sovrascrivendo la directory di base dei file multimediali impostata in Gramps. Quando utilizzi [S3](s3.md), deve avere il formato `s3://<bucket_name>`
+`MEDIA_BASE_DIR` | Percorso da utilizzare come directory di base per i file multimediali, sovrascrivendo la directory di base dei file multimediali impostata in Gramps. Quando utilizzi [S3](../s3/), deve avere il formato `s3://<bucket_name>`
 `TREE_ID` | Il nome della directory del database dell'albero genealogico da utilizzare in modalità albero singolo (quando `TREE` non è impostato su `*`). Se impostato, il server identifica l'albero tramite il nome della directory anziché tramite il nome visualizzato, una modalità più robusta rispetto alla ridenominazione. Obbligatorio se vuoi rinominare l'albero tramite l'API. Il nome della directory può essere trovato tramite `GET /api/trees/-` (il campo `id`).
 `SEARCH_INDEX_DB_URI` | URL del database per l'indice di ricerca. Come backend sono consentiti solo `sqlite` o `postgresql`. Il valore predefinito è `sqlite:///indexdir/search_index.db`, che crea un file SQLite nella cartella `indexdir` relativa al percorso da cui viene eseguito lo script
 `SEARCH_INDEX_DIR` | **Deprecato** (usa invece `SEARCH_INDEX_DB_URI`). Directory contenente l'indice di ricerca. Se impostata mentre `SEARCH_INDEX_DB_URI` non è impostato, l'URL dell'indice di ricerca viene derivato come `sqlite:///<SEARCH_INDEX_DIR>/search_index.db`.
@@ -76,24 +81,24 @@ Chiave | Descrizione
 `CELERY_CONFIG` | Impostazioni per la coda di attività in background Celery. Consulta [Celery](https://docs.celeryq.dev/en/stable/userguide/configuration.html) per le impostazioni disponibili.
 `REPORT_DIR` | Directory temporanea in cui verrà memorizzato l'output dei report Gramps eseguiti
 `EXPORT_DIR` | Directory temporanea in cui verrà memorizzato l'output dell'esportazione del database Gramps
-`BACKUP_DIR` | Directory in cui vengono memorizzati i [backup](../administration/backups.md), in una sottodirectory per ogni albero (v3.24.0+). Se non impostata (valore predefinito), i backup non possono essere memorizzati sul server, ma possono comunque essere ripristinati da un file caricato. Usa una posizione persistente, ad esempio un volume Docker, e preferibilmente una posizione a sua volta sottoposta a backup o sincronizzata altrove.
+`BACKUP_DIR` | Directory in cui vengono memorizzati i [backup](../../administration/backups/), in una sottodirectory per ogni albero (v3.24.0+). Se non impostata (valore predefinito), i backup non possono essere memorizzati sul server, ma possono comunque essere ripristinati da un file caricato. Usa una posizione persistente, ad esempio un volume Docker, e preferibilmente una posizione a sua volta sottoposta a backup o sincronizzata altrove.
 `BACKUP_KEEP` | Numero di backup memorizzati da conservare per ogni albero; quelli più vecchi vengono eliminati quando viene creato un nuovo backup (v3.24.0+). Il valore predefinito è `5`
 `RATE_LIMIT_BACKUP` | Limite di frequenza per la creazione dei backup, per albero (v3.24.0+). Il valore predefinito è `"10 per day"`
 `RATE_LIMIT_MEDIA_ARCHIVE` | Limite di frequenza per la creazione degli archivi multimediali nella pagina Esporta. Il valore predefinito è `"1 per hour"`
 `REGISTRATION_DISABLED` | Se `True`, impedisce la registrazione di nuovi utenti (valore predefinito `False`). A partire da Gramps Web API 3.26, la pagina di accesso nasconde anche il relativo link di registrazione.
 `PROXY_FIX_X_FOR` | Numero di proxy inversi attendibili davanti a Gramps Web (v3.26.0+). Impostalo su `1` quando ti trovi dietro un singolo proxy inverso, in modo che i limiti di frequenza si applichino per client anziché complessivamente a tutti gli utenti. Il valore predefinito è `0`. Impostalo solo se il server è raggiungibile esclusivamente tramite questi proxy.
-`DISABLE_TELEMETRY` | Se `True`, disabilita la telemetria delle statistiche (valore predefinito `False`). Per i dettagli, consulta la [telemetria](telemetry.md).
+`DISABLE_TELEMETRY` | Se `True`, disabilita la telemetria delle statistiche (valore predefinito `False`). Per i dettagli, consulta la [telemetria](../telemetry/).
 `PILLOW_MAX_IMAGE_PIXELS` | Imposta il parametro PIL.Image.MAX_IMAGE_PIXELS, che indica il numero di pixel che può contenere l'immagine elaborata. Per i dettagli, consulta la [documentazione](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.MAX_IMAGE_PIXELS).
 `MAX_THUMBNAIL_FILE_BYTES` | Imposta una dimensione massima rigida per i file delle miniature. Il valore predefinito è `50 * 1024 * 1024` (50 MB). Aumentarlo può incrementare notevolmente l'utilizzo della memoria e causare arresti anomali per esaurimento della memoria o perdita di dati se file di grandi dimensioni vengono decompressi in memoria.
 
 
-!!! info
-    Quando utilizzi variabili d'ambiente per la configurazione, le opzioni booleane come `EMAIL_USE_SSL` devono essere esattamente la stringa `true` o `false` (con distinzione tra maiuscole e minuscole!).
-
+:::note
+Quando utilizzi variabili d'ambiente per la configurazione, le opzioni booleane come `EMAIL_USE_SSL` devono essere esattamente la stringa `true` o `false` (con distinzione tra maiuscole e minuscole!).
+:::
 
 ### Impostazioni per i database PostgreSQL
 
-Queste impostazioni sono obbligatorie se i tuoi alberi genealogici sono ospitati in un [database PostgreSQL](postgres.md) utilizzando l'addon SharedPostgreSQL.
+Queste impostazioni sono obbligatorie se i tuoi alberi genealogici sono ospitati in un [database PostgreSQL](../postgres/) utilizzando l'addon SharedPostgreSQL.
 
 Chiave | Descrizione
 ----|-------------
@@ -103,7 +108,7 @@ Chiave | Descrizione
 
 ### Impostazioni rilevanti per l'hosting di più alberi
 
-Le seguenti impostazioni sono rilevanti quando [ospiti più alberi](multi-tree.md).
+Le seguenti impostazioni sono rilevanti quando [ospiti più alberi](../multi-tree/).
 
 
 Chiave | Descrizione
@@ -116,7 +121,7 @@ Chiave | Descrizione
 
 ### Impostazioni per l'autenticazione OIDC
 
-Queste impostazioni sono necessarie se vuoi utilizzare l'autenticazione OpenID Connect (OIDC) con provider esterni. Per istruzioni dettagliate sulla configurazione ed esempi, consulta [Autenticazione OIDC](oidc.md).
+Queste impostazioni sono necessarie se vuoi utilizzare l'autenticazione OpenID Connect (OIDC) con provider esterni. Per istruzioni dettagliate sulla configurazione ed esempi, consulta [Autenticazione OIDC](../oidc/).
 
 Chiave | Descrizione
 ----|-------------
@@ -128,10 +133,10 @@ Chiave | Descrizione
 `OIDC_SCOPES` | Ambiti OAuth. Il valore predefinito è "openid email profile"
 `OIDC_USERNAME_CLAIM` | Claim da utilizzare per il nome utente. Il valore predefinito è "preferred_username"
 `OIDC_OPENID_CONFIG_URL` | Facoltativo: URL dell'endpoint di configurazione OpenID Connect (se non utilizzi il percorso standard `/.well-known/openid-configuration`)
-`OIDC_PKCE` | Valore booleano che indica se utilizzare PKCE. Se non impostato, PKCE viene utilizzato quando il documento di discovery del provider elenca `S256`. Consulta [PKCE](oidc.md#pkce)
+`OIDC_PKCE` | Valore booleano che indica se utilizzare PKCE. Se non impostato, PKCE viene utilizzato quando il documento di discovery del provider elenca `S256`. Consulta [PKCE](../oidc/#pkce)
 `OIDC_DISABLE_LOCAL_AUTH` | Valore booleano che indica se disabilitare l'autenticazione locale tramite nome utente/password. Il valore predefinito è `False`
 `OIDC_AUTO_REDIRECT` | Valore booleano che indica se reindirizzare automaticamente a OIDC quando è configurato un solo provider. Il valore predefinito è `False`
-`OIDC_ALLOWED_REDIRECT_URIS` | Elenco di URI `https` presso i quali le app native possono ricevere il risultato dell'accesso (v3.26.0+), impostato come elenco JSON in una variabile d'ambiente. Vuoto per impostazione predefinita. Necessario solo se richiesto dalla documentazione di un'app nativa. Consulta [App native](oidc.md#native-apps)
+`OIDC_ALLOWED_REDIRECT_URIS` | Elenco di URI `https` presso i quali le app native possono ricevere il risultato dell'accesso (v3.26.0+), impostato come elenco JSON in una variabile d'ambiente. Vuoto per impostazione predefinita. Necessario solo se richiesto dalla documentazione di un'app nativa. Consulta [App native](../oidc/#native-apps)
 
 #### Provider OIDC integrati
 
@@ -143,8 +148,8 @@ Chiave | Descrizione
 `OIDC_GOOGLE_CLIENT_SECRET` | Segreto client per OAuth Google
 `OIDC_MICROSOFT_CLIENT_ID` | ID client per OAuth Microsoft
 `OIDC_MICROSOFT_CLIENT_SECRET` | Segreto client per OAuth Microsoft
-`OIDC_GOOGLE_PKCE` | Impostazione PKCE per Google, consulta [PKCE](oidc.md#pkce)
-`OIDC_MICROSOFT_PKCE` | Impostazione PKCE per Microsoft, consulta [PKCE](oidc.md#pkce)
+`OIDC_GOOGLE_PKCE` | Impostazione PKCE per Google, consulta [PKCE](../oidc/#pkce)
+`OIDC_MICROSOFT_PKCE` | Impostazione PKCE per Microsoft, consulta [PKCE](../oidc/#pkce)
 
 #### Mappatura dei ruoli OIDC
 
@@ -162,10 +167,11 @@ Chiave | Descrizione
 
 ### Impostazioni solo per le funzionalità di IA
 
-Queste impostazioni sono necessarie se vuoi utilizzare la chat IA. Per i dettagli, consulta [Configurazione della chat IA](chat.md).
+Queste impostazioni sono necessarie se vuoi utilizzare la chat IA. Per i dettagli, consulta [Configurazione della chat IA](../chat/).
 
-!!! note
-    Le impostazioni `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` e `VECTOR_EMBEDDING_API_KEY` per la ricerca semantica vengono ignorate a partire da Gramps Web API 3.25, che ha rimosso la ricerca semantica. La chat IA richiede solo `LLM_MODEL`.
+:::note
+Le impostazioni `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` e `VECTOR_EMBEDDING_API_KEY` per la ricerca semantica vengono ignorate a partire da Gramps Web API 3.25, che ha rimosso la ricerca semantica. La chat IA richiede solo `LLM_MODEL`.
+:::
 
 Chiave | Descrizione
 ----|-------------
@@ -174,8 +180,8 @@ Chiave | Descrizione
 `LLM_MAX_OUTPUT_TOKENS` | Numero massimo di token che il modello può generare in una singola risposta. Non impostato per impostazione predefinita, lasciando il limite al server del modello. Utile per i server dei modelli che non dispongono di un proprio limite, dove altrimenti una risposta potrebbe continuare indefinitamente.
 `LLM_MAX_CONTEXT_LENGTH` | Limite di caratteri per il contesto dell'albero genealogico fornito al LLM. Il valore predefinito è 50000.
 `LLM_SYSTEM_PROMPT` | Prompt di sistema personalizzato per l'assistente della chat LLM (v3.6.0+). Se non impostato, utilizza il prompt predefinito ottimizzato per la genealogia.
-`LLM_VISION` | Valore booleano che indica se gli utenti possono allegare immagini alle proprie domande (v3.26.0+). Abilitalo solo se il modello accetta immagini. Il valore predefinito è `False`. Consulta [Immagini nelle domande](chat.md#images-in-questions)
-`LLM_ALLOW_WRITE_PROPOSALS` | Valore booleano che indica se l'assistente può proporre modifiche all'albero affinché gli utenti le esaminino e le applichino (v3.26.0+). Il valore predefinito è `False`. Consulta [Consentire all'assistente di proporre modifiche](chat.md#letting-the-assistant-propose-changes)
+`LLM_VISION` | Valore booleano che indica se gli utenti possono allegare immagini alle proprie domande (v3.26.0+). Abilitalo solo se il modello accetta immagini. Il valore predefinito è `False`. Consulta [Immagini nelle domande](../chat/#images-in-questions)
+`LLM_ALLOW_WRITE_PROPOSALS` | Valore booleano che indica se l'assistente può proporre modifiche all'albero affinché gli utenti le esaminino e le applichino (v3.26.0+). Il valore predefinito è `False`. Consulta [Consentire all'assistente di proporre modifiche](../chat/#letting-the-assistant-propose-changes)
 
 
 ## Esempio di file di configurazione

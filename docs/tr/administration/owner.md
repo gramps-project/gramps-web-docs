@@ -1,4 +1,6 @@
-# Ağaç sahibi için bir hesap oluşturun
+---
+title: Ağaç sahibi için bir hesap oluşturun
+---
 
 Gramps Web'i kullanmaya başlamadan önce, ağaç sahibi için bir hesap oluşturmanız gerekir. Belirli bir ağaç için kullanıcı hesabı yoksa, bir hesap oluşturmak için bir form gösterilecektir. Form, sunucunun tek ağaç veya çoklu ağaç için yapılandırılmasına bağlıdır.
 

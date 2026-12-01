@@ -1,4 +1,6 @@
-# Frontend development setup
+---
+title: Frontend development setup
+---
 
 This page describes the steps needed to start with frontend development. 
 
@@ -6,7 +8,7 @@ This page describes the steps needed to start with frontend development.
 
 The recommended development setup uses Visual Studio Code with devcontainers. This approach will create a preconfigured development environment with all the tools you need.
 
-See [Backend development setup](../backend/setup.md#prerequisites) for the prerequisites needed.
+See [Backend development setup](../../backend/setup/#prerequisites) for the prerequisites needed.
 
 ## Getting started
 
@@ -20,9 +22,8 @@ See [Backend development setup](../backend/setup.md#prerequisites) for the prere
 
 To run the frontend development server and preview the impact of your changes in the browser, you can use the predefined tasks in the dev container.
 
-For that to work, you first need to spin up an instance of the [Gramps Web API backend](../backend/setup.md#tasks). The easiest way to do this is to use the backend dev container and [run the "Serve Web API" task](../backend/setup.md#tasks) in a separate VS Code window.
+For that to work, you first need to spin up an instance of the [Gramps Web API backend](../../backend/setup/#tasks). The easiest way to do this is to use the backend dev container and [run the "Serve Web API" task](../../backend/setup/#tasks) in a separate VS Code window.
 
 Once the backend is running, you can run the frontend development server by selecting "Tasks: Run Task" from the command palette (Ctrl+Shift+P or Cmd+Shift+P) and then choosing "Serve Gramps Web frontend".
 
 This will start the frontend development server on port 8001, which you can access in your browser at `http://localhost:8001`. The browser will automatically reload when you make changes to the frontend code, allowing you to see the impact of your changes immediately.
-

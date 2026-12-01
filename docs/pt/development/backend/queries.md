@@ -1,3 +1,7 @@
+---
+title: Consultas manuais
+---
+
 Para desenvolvimento de backend e frontend, pode ser útil enviar consultas manuais à API Web do Gramps. Usando HTTPie e jq, isso pode ser feito de forma conveniente, incluindo autenticação JWT.
 
 ## Instalação

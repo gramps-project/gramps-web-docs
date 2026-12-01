@@ -1,4 +1,6 @@
-# Instalación / Configuración de Gramps Web
+---
+title: Instalación / Configuración de Gramps Web
+---
 
 Esta sección trata sobre la instalación y configuración de Gramps Web, así como otras opciones para comenzar.
 
@@ -14,20 +16,21 @@ Si deseas utilizar Gramps Web para tus datos de investigación genealógica, deb
 
 Mientras que la primera opción te brinda máxima flexibilidad y control, también puede ser técnicamente desafiante.
 
-!!! tip
-    Uno de los principios principales de Gramps Web es poner a los usuarios en control de sus propios datos en todo momento, por lo que migrar datos de una instancia a otra es simple. ¡No te preocupes por quedar atrapado después de haber elegido una de las opciones!
+:::tip
+Uno de los principios principales de Gramps Web es poner a los usuarios en control de sus propios datos en todo momento, por lo que migrar datos de una instancia a otra es simple. ¡No te preocupes por quedar atrapado después de haber elegido una de las opciones!
+:::
 
 ## Autoalojamiento en tu propio hardware
 
 La forma más conveniente de autoalojar Gramps Web es a través de Docker Compose. También proporcionamos imágenes de Docker para la arquitectura ARM, por lo que puedes ejecutar Gramps Web en una Raspberry Pi en tu sótano.
 
-Consulta [Implementar con Docker](deployment.md) para obtener instrucciones de configuración.
+Consulta [Implementar con Docker](../deployment/) para obtener instrucciones de configuración.
 
 ## Autoalojamiento en la nube
 
-Instalar Gramps Web puede ser más desafiante que otras aplicaciones web simples y no es compatible con proveedores de "hosting compartido" ordinarios. Puedes registrarte para un servidor virtual e instalar Gramps Web [manualmente](deployment.md).
+Instalar Gramps Web puede ser más desafiante que otras aplicaciones web simples y no es compatible con proveedores de "hosting compartido" ordinarios. Puedes registrarte para un servidor virtual e instalar Gramps Web [manualmente](../deployment/).
 
-Una opción más sencilla es utilizar una imagen de nube preinstalada. Un ejemplo es nuestra [aplicación de un clic de DigitalOcean](digital_ocean.md).
+Una opción más sencilla es utilizar una imagen de nube preinstalada. Un ejemplo es nuestra [aplicación de un clic de DigitalOcean](../digital_ocean/).
 
 ## Registrarte para una instancia alojada
 
@@ -37,4 +40,4 @@ Aquí hay una lista de proveedores de hosting dedicados para Gramps Web (la comu
 
 - Grampshub ([www.grampshub.com](https://www.grampshub.com)), ofrecido por uno de los principales colaboradores de Gramps Web
 
-Si utilizas una opción alojada para Gramps Web, puedes omitir el resto de esta sección y saltar directamente a la sección de [Administración](../administration/admin.md).
+Si utilizas una opción alojada para Gramps Web, puedes omitir el resto de esta sección y saltar directamente a la sección de [Administración](../../administration/admin/).

@@ -1,6 +1,8 @@
-# Suche
+---
+title: Suche
+---
 
-Die Suchseite ist erreichbar, indem du auf das Lupensymbol in der oberen App-Leiste klickst oder die Tastenkombination `s` [Tastenkombination](shortcuts.md) drückst.
+Die Suchseite ist erreichbar, indem du auf das Lupensymbol in der oberen App-Leiste klickst oder die Tastenkombination `s` [Tastenkombination](../shortcuts/) drückst.
 
 ## Volltextsuche
 
@@ -15,7 +17,7 @@ Jedes Ergebnis zeigt den Objekttyp, seinen Namen und einige Details an, zum Beis
 - `or` gilt für die direkt angrenzenden Wörter: `Meyer or Maier Berlin` bedeutet „(Meyer oder Maier) und Berlin“. Klammern werden nicht unterstützt.
 - **Anführungszeichen** finden eine Wortgruppe, d. h. Wörter in dieser Reihenfolge: `"Johann Georg"`.
 - **Platzhalter:** Ein abschließendes `*` entspricht jeder beliebigen Endung, z. B. findet `Mey*` „Meyer“, „Meyers“, „Meyerhofer“ usw. Dies funktioniert auch für Wortgruppen: `"Johann Georg"*`.
-- **Das letzte Wort wird vervollständigt.** Wenn die Suchanfrage mit einem Buchstaben oder einer Ziffer endet, wird so gesucht, als würde sie mit `*` enden. Daher findet `Anna Smi` bereits „Anna Smith“. Um exakt nach dem letzten Wort zu suchen, beende die Suchanfrage mit einem Leerzeichen oder setze das Wort in Anführungszeichen. Dies gilt auch für die Suchfelder der Objektauswahl und der [Karte](map.md#search).
+- **Das letzte Wort wird vervollständigt.** Wenn die Suchanfrage mit einem Buchstaben oder einer Ziffer endet, wird so gesucht, als würde sie mit `*` enden. Daher findet `Anna Smi` bereits „Anna Smith“. Um exakt nach dem letzten Wort zu suchen, beende die Suchanfrage mit einem Leerzeichen oder setze das Wort in Anführungszeichen. Dies gilt auch für die Suchfelder der Objektauswahl und der [Karte](../map/#search).
 - `or` und `and` werden unabhängig von der Groß- und Kleinschreibung erkannt. Um nach einem dieser Wörter selbst zu suchen, setze es in Anführungszeichen.
 - Wörter können nicht ausgeschlossen werden; es gibt kein „not“.
 

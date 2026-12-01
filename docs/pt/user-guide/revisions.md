@@ -1,4 +1,6 @@
-# Histórico de Revisões
+---
+title: Histórico de Revisões
+---
 
 A visualização do histórico de revisões mostra todas as edições que foram feitas na árvore genealógica.
 
@@ -14,8 +16,9 @@ Para ver o histórico de uma pessoa, família, evento ou outro objeto em particu
 
 Clique em **Mostrar mais** para carregar entradas mais antigas; para objetos com um histórico muito longo, apenas as revisões mais recentes são mostradas. Para objetos alterados pela última vez antes do histórico de revisões ser registrado, a aba mostra apenas o horário da última alteração.
 
-!!! nota
-    A aba Revisões é visível para membros e acima e requer a versão 3.22 ou posterior da API Web do Gramps.
+:::note
+A aba Revisões é visível para membros e acima e requer a versão 3.22 ou posterior da API Web do Gramps.
+:::
 
 ## Desfazendo uma revisão
 

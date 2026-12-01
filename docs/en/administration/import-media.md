@@ -1,6 +1,8 @@
-# Import media files
+---
+title: Import media files
+---
 
-If you have [imported a family tree](import.md) and need to upload the corresponding media files, use **Import Media Files** on the [Import page](import.md), below the family tree import. It expects a ZIP file containing the missing media files. The upload is only possible once the tree contains media objects, since the files are matched to existing media objects – a family tree file only refers to its media files, so import it first.
+If you have [imported a family tree](../import/) and need to upload the corresponding media files, use **Import Media Files** on the [Import page](../import/), below the family tree import. It expects a ZIP file containing the missing media files. The upload is only possible once the tree contains media objects, since the files are matched to existing media objects – a family tree file only refers to its media files, so import it first.
 
 Files are matched to media objects in your tree in one of two ways:
 
@@ -9,11 +11,11 @@ Files are matched to media objects in your tree in one of two ways:
 
 After the upload, the result says for how many media objects a file was found, and lists those for which the ZIP file had no file, with their Gramps ID and stored path. Use this list to find the missing files, then upload another ZIP file with just these – files that are already on the server are not affected.
 
-If several media objects have the same file name in different folders, matching by file name doesn't work for them. Either recreate the folder structure from the stored paths in the ZIP file, or import everything into Gramps Desktop first, which has more options to associate existing media files with an imported tree, and then move to Gramps Web as described in [Coming from Gramps Desktop](import.md#coming-from-gramps-desktop).
+If several media objects have the same file name in different folders, matching by file name doesn't work for them. Either recreate the folder structure from the stored paths in the ZIP file, or import everything into Gramps Desktop first, which has more options to associate existing media files with an imported tree, and then move to Gramps Web as described in [Coming from Gramps Desktop](../import/#coming-from-gramps-desktop).
 
 ## Media file status
 
-The **Data** section of the [Administration settings](settings.md) shows:
+The **Data** section of the [Administration settings](../settings/) shows:
 
 - The total number of media objects in the tree and whether any are missing a checksum
 - The number of media objects whose associated file is missing from the server

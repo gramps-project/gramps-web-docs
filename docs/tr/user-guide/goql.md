@@ -1,13 +1,16 @@
-# Gramps Nesne Sorgu Dili ile Filtreleme
+---
+title: Gramps Nesne Sorgu Dili ile Filtreleme
+---
 
-[nesne liste görünümleri](lists.md) (kişiler, aileler, olaylar, ...) ve [görev listesi](tasks.md) bir [Gramps Nesne Sorgu Dili](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL) ifadeleri için bir filtre alanına sahiptir.
+[nesne liste görünümleri](../lists/) (kişiler, aileler, olaylar, ...) ve [görev listesi](../tasks/) bir [Gramps Nesne Sorgu Dili](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL) ifadeleri için bir filtre alanına sahiptir.
 
 Bunu kullanmak için, filtre panelini açın, **GOQL** alanına bir ifade yazın ve Enter tuşuna basın (veya **Uygula**'ya tıklayın). Liste, ifadenin yanı sıra aktif diğer filtrelerle de filtrelenir. Eğer ifade geçersizse, alan bir hata olarak işaretlenir.
 
 İfade, bulunduğunuz listedeki nesnelere her zaman uygulanır: Kişiler listesinde, `surname == 'Smith'` Smith soyadına sahip kişileri bulur.
 
-!!! not
-    GOQL alanı Gramps Web API 3.24 veya daha yenisini gerektirir.
+:::note
+GOQL alanı Gramps Web API 3.24 veya daha yenisini gerektirir.
+:::
 
 ## Sözdizimi
 

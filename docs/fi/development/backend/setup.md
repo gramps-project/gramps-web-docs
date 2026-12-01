@@ -1,4 +1,6 @@
-# Backend-kehityksen asetukset
+---
+title: Backend-kehityksen asetukset
+---
 
 Tällä sivulla luetellaan vaiheet, jotka tarvitaan [Gramps Web API](https://github.com/gramps-project/gramps-web-api/) -sovelluksen, Gramps Webin taustapalvelimen, kehittämisen aloittamiseksi.
 
@@ -25,12 +27,13 @@ Voit käyttää käyttöjärjestelmänä Linuxia, macOS:ää tai Windowsia.
 
     `Successfully installed gramps-webapi-x.x.x.`
 
-    !!! info
-        Uudelleenrakentaminen Visual Studio Codessa:
+    :::note
+    Uudelleenrakentaminen Visual Studio Codessa:
 
-        - Jos olet kontissa, käytä "Uudelleenrakennus kontissa" komentoikkunassa.
+    - Jos olet kontissa, käytä "Uudelleenrakennus kontissa" komentoikkunassa.
 
-        - Jos olet kansiorakenteessa (eli et ole kontissa), käytä "Uudelleenrakennus ja avaa uudelleen kontissa" komentoikkunassa.
+    - Jos olet kansiorakenteessa (eli et ole kontissa), käytä "Uudelleenrakennus ja avaa uudelleen kontissa" komentoikkunassa.
+    :::
 
 ## Tehtävät
 
@@ -38,9 +41,9 @@ Jos muokkaat vain taustakoodia, sinun ei välttämättä tarvitse käynnistää 
 
 Kuitenkin palvelimen käynnistäminen on hyödyllistä, jos
 
-- haluat kokeilla muutoksiasi oikeilla HTTP-pyynnöillä (katso [manuaaliset kyselyt](queries.md)), 
+- haluat kokeilla muutoksiasi oikeilla HTTP-pyynnöillä (katso [manuaaliset kyselyt](../queries/)), 
 - haluat esikatsella muutosten vaikutusta koko Gramps Web -sovellukseen tai
-- haluat myös tehdä samanaikaisia muutoksia etupäähän (katso [etupään kehityksen asetukset](../frontend/setup.md)).
+- haluat myös tehdä samanaikaisia muutoksia etupäähän (katso [etupään kehityksen asetukset](../../frontend/setup/)).
 
 Palvelimen käynnistäminen on yksinkertaistettu devcontainerissa ennalta määritellyillä tehtävillä. Voit suorittaa nämä tehtävät komentoikkunasta (Ctrl+Shift+P tai Cmd+Shift+P) valitsemalla "Tehtävät: Suorita tehtävä" ja sitten valitsemalla jonkin seuraavista:
 - "Palvelin Web API" - käynnistää Flaskin kehityspalvelimen portissa 5555 debug-lokitus käytössä

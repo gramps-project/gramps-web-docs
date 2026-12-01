@@ -1,4 +1,6 @@
-# Raportit
+---
+title: Raportit
+---
 
 Raportti on muotoiltu, ladattava asiakirja, joka on luotu perheesi puun tiedoista. Raportit ovat samoja liitännäisiä, jotka ovat saatavilla Gramps Desktopissa – katso [Gramps Wiki -sivua Raporteista](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) saadaksesi täydellisen yleiskatsauksen. Verkkoliittymä käyttää samaa raporttimoottoria palvelimella ja toimittaa tuloksena olevan tiedoston selaimeesi.
 
@@ -26,5 +28,6 @@ Napsauta raporttia avataksesi sen asetussivun, joka näyttää:
 
 Säädä asetuksia tarpeen mukaan ja napsauta sitten **Generoi**. Raportti luodaan palvelimella ja tuloksena oleva tiedosto ladataan automaattisesti selaimeesi.
 
-!!! vinkki
-    Useimmat raportit oletuksena käyttävät **tietokannan kotihenkilöä** – kotihenkilöä, joka on asetettu Gramps-tietokantaan, joka saattaa poiketa henkilökohtaisesta kotihenkilöasetuksestasi selaimessa. Jos raportti kattaa väärän henkilön, muuta henkilövaihtoehto raportin asetuksissa.
+:::note
+Useimmat raportit oletuksena käyttävät **tietokannan kotihenkilöä** – kotihenkilöä, joka on asetettu Gramps-tietokantaan, joka saattaa poiketa henkilökohtaisesta kotihenkilöasetuksestasi selaimessa. Jos raportti kattaa väärän henkilön, muuta henkilövaihtoehto raportin asetuksissa.
+:::

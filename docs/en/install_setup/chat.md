@@ -1,8 +1,10 @@
-# Setting up AI chat
+---
+title: Setting up AI chat
+---
 
-!!! info
-    AI chat requires Gramps Web API version 2.5.0 or higher. Version 3.6.0 introduced tool calling capabilities for more intelligent interactions.
-
+:::note
+AI chat requires Gramps Web API version 2.5.0 or higher. Version 3.6.0 introduced tool calling capabilities for more intelligent interactions.
+:::
 
 Gramps Web API supports asking questions about the genealogical database using large language models (LLM) with tool calling.
 
@@ -17,7 +19,7 @@ To enable the chat endpoint in Gramps Web API, two steps are necessary:
 1. Installing required dependencies,
 2. Setting up an LLM provider.
 
-The two steps are described below in turn. Finally, an owner or administrator must [configure which users can access the chat feature](users.md#configuring-who-can-use-ai-chat) in the Manage Users settings.
+The two steps are described below in turn. Finally, an owner or administrator must [configure which users can access the chat feature](../users/#configuring-who-can-use-ai-chat) in the Manage Users settings.
 
 ## Installing required dependencies
 
@@ -36,7 +38,7 @@ Communication with the LLM uses the Pydantic AI framework, which supports OpenAI
 
 Besides OpenAI-compatible APIs, the provider-specific model prefixes of Pydantic AI can be used for OpenAI, Anthropic, Google, Mistral, Groq, AWS Bedrock and Ollama. Other providers, such as Cohere, Hugging Face and xAI, are not installed; Hugging Face Inference Providers can still be used through their OpenAI-compatible endpoint (`LLM_BASE_URL` set to `https://router.huggingface.co/v1`).
 
-If your model server does not limit the length of a response, set `LLM_MAX_OUTPUT_TOKENS` to the maximum number of tokens the model may generate per response (see [Configuration](configuration.md)).
+If your model server does not limit the length of a response, set `LLM_MAX_OUTPUT_TOKENS` to the maximum number of tokens the model may generate per response (see [Configuration](../configuration/)).
 
 
 ### Using a hosted LLM via the OpenAI API
@@ -45,9 +47,9 @@ When using the OpenAI API, `LLM_BASE_URL` can be left unset, while `LLM_MODEL` h
 
 You will also need to sign up for an account, get an API key and store it in the `OPENAI_API_KEY` environment variable.
 
-!!! info
-    `LLM_MODEL` is a configuration parameter; if you want to set it via an environment variable, use `GRAMPSWEB_LLM_MODEL` (see [Configuration](configuration.md)). `OPENAI_API_KEY` is not a configuration parameter but an environment variable directly used by the Pydantic AI library, so it should not be prefixed.
-
+:::note
+`LLM_MODEL` is a configuration parameter; if you want to set it via an environment variable, use `GRAMPSWEB_LLM_MODEL` (see [Configuration](../configuration/)). `OPENAI_API_KEY` is not a configuration parameter but an environment variable directly used by the Pydantic AI library, so it should not be prefixed.
+:::
 
 ### Using Mistral AI
 
@@ -110,8 +112,9 @@ A few things to note:
 
 To troubleshoot problems with Ollama, you can enable debug logging by setting environment variable `OLLAMA_DEBUG=1` in the Ollama service environment.
 
-!!! info
-    If you are using Ollama for Gramps Web AI chat, please support the community by completing this documentation with any missing details.
+:::note
+If you are using Ollama for Gramps Web AI chat, please support the community by completing this documentation with any missing details.
+:::
 
 ### Using other providers
 
@@ -125,6 +128,6 @@ If your model accepts images, set `LLM_VISION` to `True` to let users attach ima
 
 ### Letting the assistant propose changes
 
-With `LLM_ALLOW_WRITE_PROPOSALS` set to `True` (Gramps Web API 3.26+), the assistant can [propose changes to the tree](../user-guide/chat.md#letting-the-assistant-change-your-tree), which users apply after reviewing them. The assistant itself never writes to the database. Proposals are only offered to users who are allowed to add, edit, and delete objects, i.e. editors and above, and who are allowed to use the chat.
+With `LLM_ALLOW_WRITE_PROPOSALS` set to `True` (Gramps Web API 3.26+), the assistant can [propose changes to the tree](../../user-guide/chat/#letting-the-assistant-change-your-tree), which users apply after reviewing them. The assistant itself never writes to the database. Proposals are only offered to users who are allowed to add, edit, and delete objects, i.e. editors and above, and who are allowed to use the chat.
 
 Writing correct proposals is harder for a model than answering questions, so test it with your model before enabling it for your users. The additional tools also make each request to the model somewhat larger.

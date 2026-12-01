@@ -1,9 +1,12 @@
-# TrueNAS-asennus
+---
+title: TrueNAS-asennus
+---
 
 Tämä opas selittää, kuinka Gramps Web asetetaan TrueNAS Community Edition 25.04:ssä.
 
-!!! warning
-    Tämä opas on tarkoitettu TrueNAS Community Edition 25.04:lle tai uudemmille versioille, jotka esittelivät uuden Docker Compose -pohjaisen sovellusten järjestelmän. Se ei koske aikaisempia TrueNAS-versioita.
+:::caution
+Tämä opas on tarkoitettu TrueNAS Community Edition 25.04:lle tai uudemmille versioille, jotka esittelivät uuden Docker Compose -pohjaisen sovellusten järjestelmän. Se ei koske aikaisempia TrueNAS-versioita.
+:::
 
 ## Esivaatimukset
 
@@ -40,9 +43,9 @@ Tämä vie sinut sovelluksen konfigurointisivulle.
 
 - **Aikavyöhyke:** Aseta paikalliseksi aikavyöhykkeeksi (esim. `Europe/Berlin`)
 - **Redis-salasana:** Aseta salasana Redisille. Tätä käytetään vain sovelluksen sisäisesti.
-- **Poista telemetria käytöstä:** jätä tämä ruutu valitsematta – katso [täältä lisätietoja](telemetry.md).
-- **Salainen avain:** on tärkeää, että asetat tämän vahvaksi, ainutlaatuiseksi arvoksi. Katso [palvelimen konfigurointi](configuration.md#existing-configuration-settings) ohjeita satunnaisen avaimen luomiseksi.
-- **Lisäympäristömuuttujat:** Sinun on asetettava kaikki lisä [konfigurointivaihtoehdot](configuration.md) ympäristömuuttujina, jotka alkavat `GRAMPSWEB_`. Tarkista [konfigurointidokumentaatio](configuration.md) tarkasti – esimerkiksi se, että boolean-arvot on asetettava `true` tai `false` (kaikki pienellä) ympäristömuuttujina, mikä on yleinen sudenkuoppa.
+- **Poista telemetria käytöstä:** jätä tämä ruutu valitsematta – katso [täältä lisätietoja](../telemetry/).
+- **Salainen avain:** on tärkeää, että asetat tämän vahvaksi, ainutlaatuiseksi arvoksi. Katso [palvelimen konfigurointi](../configuration/#existing-configuration-settings) ohjeita satunnaisen avaimen luomiseksi.
+- **Lisäympäristömuuttujat:** Sinun on asetettava kaikki lisä [konfigurointivaihtoehdot](../configuration/) ympäristömuuttujina, jotka alkavat `GRAMPSWEB_`. Tarkista [konfigurointidokumentaatio](../configuration/) tarkasti – esimerkiksi se, että boolean-arvot on asetettava `true` tai `false` (kaikki pienellä) ympäristömuuttujina, mikä on yleinen sudenkuoppa.
 
 Aseta **vähintään** `GRAMPSWEB_BASE_URL` URL-osoitteeksi, josta Gramps Web -instanssisi on saavutettavissa – tämä on tarpeen asianmukaisen toiminnan varmistamiseksi.
 

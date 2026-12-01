@@ -1,4 +1,6 @@
-# Kirjanmerkit
+---
+title: Kirjanmerkit
+---
 
 Kirjanmerkit antavat sinun tallentaa linkkejä usein vierailluille kohteille (ihmiset, perheet, paikat, lähteet jne.) nopeaa pääsyä varten.
 
@@ -18,5 +20,6 @@ Tyypillinen käyttötapaus on tallentaa kirjanmerkki henkilölle tai perheelle, 
 
 Kirjanmerkit tallennetaan selaimen paikalliseen tallennustilaan, joka on rajattu nykyiseen puuhun. Ne ovat laite- ja selainkohtaisia, eivätkä ne synkronoidu laitteiden välillä tai jaa muiden käyttäjien kanssa.
 
-!!! note
-    Gramps Web -kirjanmerkit ovat itsenäisiä Gramps Desktopin kirjanmerkeistä. Ne eivät tallennu Gramps-tietokantaan eivätkä näy Gramps Desktopissa, ja päinvastoin.
+:::note
+Gramps Web -kirjanmerkit ovat itsenäisiä Gramps Desktopin kirjanmerkeistä. Ne eivät tallennu Gramps-tietokantaan eivätkä näy Gramps Desktopissa, ja päinvastoin.
+:::

@@ -1,4 +1,6 @@
-# Backend-Entwicklungsumgebung
+---
+title: Backend-Entwicklungsumgebung
+---
 
 Diese Seite listet die Schritte auf, die erforderlich sind, um mit der Entwicklung der [Gramps Web API](https://github.com/gramps-project/gramps-web-api), des Backends (Serverkomponente) von Gramps Web, zu beginnen.
 
@@ -25,12 +27,13 @@ Du kannst Linux, macOS oder Windows als Betriebssystem verwenden.
 
     `Successfully installed gramps-webapi-x.x.x.`
 
-    !!! info
-        So erstellst du den Container in Visual Studio Code neu:
+    :::note
+    So erstellst du den Container in Visual Studio Code neu:
 
-        - Wenn du dich im Container befindest, verwende den Palettenbefehl „Rebuild in container“.
+    - Wenn du dich im Container befindest, verwende den Palettenbefehl „Rebuild in container“.
 
-        - Wenn du dich in der Ordneransicht befindest (d. h. nicht im Container), verwende den Palettenbefehl „Rebuild and Reopen in Container“.
+    - Wenn du dich in der Ordneransicht befindest (d. h. nicht im Container), verwende den Palettenbefehl „Rebuild and Reopen in Container“.
+    :::
 
 ## Aufgaben
 
@@ -38,9 +41,9 @@ Wenn du nur den Backend-Code änderst, musst du nicht unbedingt einen Webserver 
 
 Das Ausführen eines Servers ist jedoch hilfreich, wenn du
 
-- deine Änderungen mit echten HTTP-Anfragen ausprobieren möchtest (siehe [manuelle Abfragen](queries.md)), 
+- deine Änderungen mit echten HTTP-Anfragen ausprobieren möchtest (siehe [manuelle Abfragen](../queries/)), 
 - die Auswirkungen von Änderungen auf die vollständige Gramps-Web-Anwendung überprüfen möchtest oder
-- gleichzeitig Änderungen am Frontend vornehmen möchtest (siehe [Frontend-Entwicklungsumgebung](../frontend/setup.md)).
+- gleichzeitig Änderungen am Frontend vornehmen möchtest (siehe [Frontend-Entwicklungsumgebung](../../frontend/setup/)).
 
 Das Ausführen des Servers wird im Dev-Container durch vordefinierte Aufgaben vereinfacht. Du kannst diese Aufgaben über die Befehlspalette (Ctrl+Shift+P oder Cmd+Shift+P) ausführen, indem du „Tasks: Run Task“ auswählst und anschließend eine der folgenden Aufgaben auswählst:
 - „Serve Web API“ – startet den Flask-Entwicklungsserver auf Port 5555 mit aktivierter Debug-Protokollierung

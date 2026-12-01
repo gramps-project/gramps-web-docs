@@ -1,4 +1,6 @@
-# Utilisation des Raccourcis Clavier
+---
+title: Utilisation des Raccourcis Clavier
+---
 
 Les raccourcis clavier vous permettent de naviguer rapidement dans Gramps Web sans utiliser votre souris, vous faisant économiser des clics et du temps.
 

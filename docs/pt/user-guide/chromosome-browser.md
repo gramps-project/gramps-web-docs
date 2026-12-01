@@ -1,4 +1,6 @@
-# Navegador de Cromossomos
+---
+title: Navegador de Cromossomos
+---
 
 O navegador de cromossomos é uma ferramenta para visualizar as correspondências de DNA de uma pessoa. Ele mostra os segmentos de DNA compartilhados com outras pessoas na árvore como barras coloridas nos cromossomos.
 

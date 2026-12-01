@@ -1,9 +1,12 @@
-# Authentification OIDC
+---
+title: Authentification OIDC
+---
 
 Gramps Web prend en charge l'authentification OpenID Connect (OIDC), permettant aux utilisateurs de se connecter en utilisant des fournisseurs d'identité externes. Cela inclut les fournisseurs intégrés Google et Microsoft, ainsi que des fournisseurs OIDC personnalisés comme Keycloak, Authentik et Authelia.
 
-!!! warning "GitHub en tant que fournisseur OIDC n'est plus pris en charge"
-    Si vous avez `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` définis à partir d'une version antérieure, supprimez-les – ils sont désormais ignorés, et les utilisateurs qui se sont précédemment connectés via GitHub ne peuvent plus se connecter de cette manière. GitHub est un fournisseur OAuth 2.0, pas un fournisseur OpenID Connect, et n'a jamais renvoyé la revendication sur laquelle Gramps Web s'appuie pour l'identité, donc il n'a jamais été totalement fiable.
+:::caution[GitHub en tant que fournisseur OIDC n'est plus pris en charge]
+Si vous avez `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` définis à partir d'une version antérieure, supprimez-les – ils sont désormais ignorés, et les utilisateurs qui se sont précédemment connectés via GitHub ne peuvent plus se connecter de cette manière. GitHub est un fournisseur OAuth 2.0, pas un fournisseur OpenID Connect, et n'a jamais renvoyé la revendication sur laquelle Gramps Web s'appuie pour l'identité, donc il n'a jamais été totalement fiable.
+:::
 
 ## Vue d'ensemble
 
@@ -17,10 +20,11 @@ L'authentification OIDC vous permet de :
 
 ## Configuration
 
-Pour activer l'authentification OIDC, vous devez configurer les paramètres appropriés dans votre fichier de configuration Gramps Web ou dans les variables d'environnement. Consultez la page [Configuration du serveur](configuration.md#settings-for-oidc-authentication) pour une liste complète des paramètres OIDC disponibles.
+Pour activer l'authentification OIDC, vous devez configurer les paramètres appropriés dans votre fichier de configuration Gramps Web ou dans les variables d'environnement. Consultez la page [Configuration du serveur](../configuration/#settings-for-oidc-authentication) pour une liste complète des paramètres OIDC disponibles.
 
-!!! info
-    Lorsque vous utilisez des variables d'environnement, n'oubliez pas de préfixer chaque nom de paramètre avec `GRAMPSWEB_` (par exemple, `GRAMPSWEB_OIDC_ENABLED`). Consultez [Fichier de configuration vs. variables d'environnement](configuration.md#configuration-file-vs-environment-variables) pour plus de détails.
+:::note
+Lorsque vous utilisez des variables d'environnement, n'oubliez pas de préfixer chaque nom de paramètre avec `GRAMPSWEB_` (par exemple, `GRAMPSWEB_OIDC_ENABLED`). Consultez [Fichier de configuration vs. variables d'environnement](../configuration/#configuration-file-vs-environment-variables) pour plus de détails.
+:::
 
 ### Fournisseurs intégrés
 
@@ -31,8 +35,9 @@ Gramps Web prend en charge les fournisseurs d'identité populaires intégrés. P
 
 Vous pouvez configurer plusieurs fournisseurs simultanément. Le système détectera automatiquement quels fournisseurs sont disponibles en fonction des valeurs de configuration.
 
-!!! tip "Microsoft : déploiements à locataire unique"
-    Le fournisseur Microsoft intégré utilise le point de terminaison multi-locataire `/common` et accepte les connexions de tout compte Microsoft par conception. Si vous souhaitez uniquement autoriser les utilisateurs de votre propre locataire, utilisez le [fournisseur OIDC personnalisé](#custom-oidc-providers) avec l'URL de l'émetteur spécifique à votre locataire à la place, ce qui maintient la validation de l'émetteur active et restreint les connexions à ce locataire.
+:::tip[Microsoft : déploiements à locataire unique]
+Le fournisseur Microsoft intégré utilise le point de terminaison multi-locataire `/common` et accepte les connexions de tout compte Microsoft par conception. Si vous souhaitez uniquement autoriser les utilisateurs de votre propre locataire, utilisez le [fournisseur OIDC personnalisé](#custom-oidc-providers) avec l'URL de l'émetteur spécifique à votre locataire à la place, ce qui maintient la validation de l'émetteur active et restreint les connexions à ce locataire.
+:::
 
 ### Fournisseurs OIDC personnalisés
 
@@ -59,7 +64,7 @@ La décision d'utiliser PKCE est prise lors de la connexion comme suit :
 - Si `OIDC_PKCE` est défini sur `False`, PKCE n'est pas utilisé, même si le fournisseur le prend en charge.
 - Si `OIDC_PKCE` n'est pas défini, ou défini mais vide, PKCE est utilisé si le document de découverte du fournisseur (`/.well-known/openid-configuration`) liste `S256` dans `code_challenge_methods_supported`, et n'est pas utilisé sinon.
 
-Pour la plupart des configurations, vous n'avez pas besoin de définir quoi que ce soit. Définissez `OIDC_PKCE` sur `True` si votre fournisseur exige PKCE mais ne fait pas de publicité pour `S256` dans son document de découverte, et sur `False` si votre fournisseur fait de la publicité pour `S256` mais le gère mal. En tant que variables d'environnement, les booléens doivent être en minuscules (`GRAMPSWEB_OIDC_PKCE=true`), voir [Configuration](configuration.md).
+Pour la plupart des configurations, vous n'avez pas besoin de définir quoi que ce soit. Définissez `OIDC_PKCE` sur `True` si votre fournisseur exige PKCE mais ne fait pas de publicité pour `S256` dans son document de découverte, et sur `False` si votre fournisseur fait de la publicité pour `S256` mais le gère mal. En tant que variables d'environnement, les booléens doivent être en minuscules (`GRAMPSWEB_OIDC_PKCE=true`), voir [Configuration](../configuration/).
 
 Pour les fournisseurs intégrés, les options correspondantes sont `OIDC_GOOGLE_PKCE` et `OIDC_MICROSOFT_PKCE`.
 
@@ -69,7 +74,7 @@ Le vérificateur de code PKCE est conservé dans la session de l'utilisateur ent
 
 Sur un serveur multi-arbres, un utilisateur qui se connecte avec une identité déjà liée à un compte Gramps Web est connecté à l'arbre de ce compte, donc la page de connexion simple fonctionne pour eux.
 
-Pour créer un compte *nouveau* avec une identité OIDC, Gramps Web doit savoir à quel arbre il doit appartenir. Les nouveaux utilisateurs doivent donc commencer par le lien d'enregistrement de l'arbre (`/register/<tree_id>`, voir [Lien d'enregistrement](../administration/users.md#registration-link-multi-tree-setup-only)), ou depuis la page de connexion de l'arbre (`/login/<tree_id>`). Les deux offrent les fournisseurs configurés. Se connecter avec une identité inconnue depuis la page de connexion simple est refusé avec un message pointant vers le lien d'enregistrement. Cela nécessite l'API Gramps Web 3.25.3 et Gramps Web 26.11.2 ou plus récent.
+Pour créer un compte *nouveau* avec une identité OIDC, Gramps Web doit savoir à quel arbre il doit appartenir. Les nouveaux utilisateurs doivent donc commencer par le lien d'enregistrement de l'arbre (`/register/<tree_id>`, voir [Lien d'enregistrement](../../administration/users/#registration-link-multi-tree-setup-only)), ou depuis la page de connexion de l'arbre (`/login/<tree_id>`). Les deux offrent les fournisseurs configurés. Se connecter avec une identité inconnue depuis la page de connexion simple est refusé avec un message pointant vers le lien d'enregistrement. Cela nécessite l'API Gramps Web 3.25.3 et Gramps Web 26.11.2 ou plus récent.
 
 En coulisses, la connexion commence par :
 
@@ -81,8 +86,9 @@ où `tree` est optionnel sauf si un nouveau compte est créé. Passer l'ID d'un 
 
 Une identité OIDC est liée à exactement un compte Gramps Web, qui appartient à son tour à exactement un arbre – se connecter à un arbre différent échoue plutôt que de déplacer le compte. Il n'y a aucun moyen de lier une seule identité au fournisseur à des comptes dans plusieurs arbres ; les utilisateurs qui ont besoin d'accéder à plusieurs arbres ont besoin d'identités distinctes chez le fournisseur (par exemple, des noms d'utilisateur ou des comptes distincts).
 
-!!! warning
-    Un compte administrateur de site sans arbre associé (voir [création d'un compte admin](../administration/owner.md)) ne peut pas être créé via OIDC, car un compte créé par une connexion OIDC appartient toujours à un arbre. Créez de tels comptes avec un nom d'utilisateur et un mot de passe locaux.
+:::caution
+Un compte administrateur de site sans arbre associé (voir [création d'un compte admin](../../administration/owner/)) ne peut pas être créé via OIDC, car un compte créé par une connexion OIDC appartient toujours à un arbre. Créez de tels comptes avec un nom d'utilisateur et un mot de passe locaux.
+:::
 
 ### Applications natives
 
@@ -138,8 +144,9 @@ Une fois le mapping des rôles configuré, à chaque connexion :
 - Si la revendication de rôle est présente mais que l'utilisateur n'appartient à aucun groupe mappé, son rôle est défini sur désactivé. C'est un défaut de sécurité, pas un bug – Gramps Web ne peut pas déduire un rôle pour un groupe qu'il ne reconnaît pas.
 - Si la revendication de rôle est complètement absente du jeton, le rôle existant reste inchangé ; un nouveau compte est toujours par défaut désactivé.
 
-!!! warning "Google n'envoie pas de revendication de groupes"
-    Les jetons de Google n'incluent jamais de revendication `groups`, donc avec le mapping des rôles activé, les connexions Google tombent sous "revendication absente" ci-dessus : les utilisateurs existants conservent leur rôle, mais les nouveaux utilisateurs Google sont créés désactivés et nécessitent une approbation manuelle. Gardez cela à l'esprit avant d'activer le mapping des rôles uniquement pour un autre fournisseur – cela ne désactive pas, en soi, les utilisateurs Google existants.
+:::caution[Google n'envoie pas de revendication de groupes]
+Les jetons de Google n'incluent jamais de revendication `groups`, donc avec le mapping des rôles activé, les connexions Google tombent sous "revendication absente" ci-dessus : les utilisateurs existants conservent leur rôle, mais les nouveaux utilisateurs Google sont créés désactivés et nécessitent une approbation manuelle. Gardez cela à l'esprit avant d'activer le mapping des rôles uniquement pour un autre fournisseur – cela ne désactive pas, en soi, les utilisateurs Google existants.
+:::
 
 Microsoft Entra renvoie des rôles d'application et des adhésions de groupe uniquement dans le jeton ID, pas depuis le point de terminaison userinfo. Gramps Web fusionne les revendications du jeton ID dans la réponse userinfo afin que `OIDC_ROLE_CLAIM` fonctionne de la même manière que pour les autres fournisseurs ; lorsque les deux contiennent une revendication, la valeur userinfo prend le pas.
 
@@ -147,8 +154,9 @@ Microsoft Entra renvoie des rôles d'application et des adhésions de groupe uni
 
 Les nouveaux comptes créés via OIDC commencent désactivés à moins que le mapping des rôles ne leur attribue un rôle (voir ci-dessus). Sur une instance toute neuve, personne ne peut approuver un compte désactivé, et si `OIDC_DISABLE_LOCAL_AUTH` est également activé, il n'y a pas de connexion par mot de passe sur laquelle se rabattre.
 
-!!! warning "Configurez un groupe propriétaire/admin avant la première connexion"
-    Avant que quiconque ne se connecte via OIDC pour la première fois, définissez `OIDC_GROUP_OWNER` (ou `OIDC_GROUP_ADMIN`) et assurez-vous que le premier utilisateur appartient à ce groupe chez le fournisseur. Sinon, l'instance ne peut pas être initialisée via OIDC.
+:::caution[Configurez un groupe propriétaire/admin avant la première connexion]
+Avant que quiconque ne se connecte via OIDC pour la première fois, définissez `OIDC_GROUP_OWNER` (ou `OIDC_GROUP_ADMIN`) et assurez-vous que le premier utilisateur appartient à ce groupe chez le fournisseur. Sinon, l'instance ne peut pas être initialisée via OIDC.
+:::
 
 ## Comptes et noms d'utilisateur
 
@@ -161,7 +169,7 @@ Un suffixe numérique est ajouté en cas de collision. Il n'y a aucun moyen de r
 
 Une connexion OIDC ne s'attache jamais à un compte local existant qui partage par hasard son adresse e-mail – c'est délibéré, car lier des comptes par e-mail est un vecteur de prise de contrôle de compte. Un utilisateur qui a déjà un compte local obtient un deuxième compte distinct la première fois qu'il se connecte via OIDC, à moins qu'il ne lie d'abord le fournisseur à son compte.
 
-Depuis l'API Gramps Web 3.24, les utilisateurs peuvent lier des identités OIDC à leur compte existant, et les lister et les dissocier, sous [Paramètres utilisateur > Méthodes de connexion liées](../user-guide/settings.md#linked-sign-in-methods). Le lien nécessite une connexion récente et est confirmé avec le propre jeton de l'utilisateur, donc cela fonctionne également lorsque le frontend est sur une origine différente de l'API. Une identité ne peut appartenir qu'à un seul compte ; pour lier une identité qui a déjà son propre compte, un administrateur doit d'abord supprimer ce compte (ses modifications restent, mais l'historique des révisions ne montre plus son nom). La dernière identité liée ne peut être dissociée qu'avec le mot de passe actuel du compte, et pas du tout si `OIDC_DISABLE_LOCAL_AUTH` est défini.
+Depuis l'API Gramps Web 3.24, les utilisateurs peuvent lier des identités OIDC à leur compte existant, et les lister et les dissocier, sous [Paramètres utilisateur > Méthodes de connexion liées](../../user-guide/settings/#linked-sign-in-methods). Le lien nécessite une connexion récente et est confirmé avec le propre jeton de l'utilisateur, donc cela fonctionne également lorsque le frontend est sur une origine différente de l'API. Une identité ne peut appartenir qu'à un seul compte ; pour lier une identité qui a déjà son propre compte, un administrateur doit d'abord supprimer ce compte (ses modifications restent, mais l'historique des révisions ne montre plus son nom). La dernière identité liée ne peut être dissociée qu'avec le mot de passe actuel du compte, et pas du tout si `OIDC_DISABLE_LOCAL_AUTH` est défini.
 
 Les adresses e-mail du fournisseur ne sont stockées que si le fournisseur les marque comme vérifiées (ou omet complètement la revendication `email_verified`) ; sinon, la connexion se poursuit sans stocker d'adresse e-mail. Étant donné que les adresses e-mail n'ont pas à être uniques (depuis l'API Gramps Web 3.22), une adresse est stockée même si un autre compte l'utilise déjà.
 
@@ -169,8 +177,9 @@ Les adresses e-mail du fournisseur ne sont stockées que si le fournisseur les m
 
 Gramps Web prend en charge la déconnexion unique (déconnexion SSO) pour les fournisseurs OIDC. `GET /api/oidc/logout/` recherche le `end_session_endpoint` du fournisseur et le renvoie comme `logout_url` dans la réponse ; c'est le frontend de Gramps Web qui navigue vers cette URL pour mettre réellement fin à la session auprès du fournisseur d'identité. `logout_url` est `null` lorsque le fournisseur n'a pas de `end_session_endpoint`.
 
-!!! warning "Les jetons ne sont pas révoqués lors de la déconnexion"
-    Se déconnecter ne met fin qu'à la session du navigateur ; il n'y a actuellement aucun moyen de révoquer un jeton Gramps Web qui a déjà été émis. Les jetons restent valides jusqu'à leur expiration (`JWT_ACCESS_TOKEN_EXPIRES`, par défaut 15 minutes pour les jetons d'accès), peu importe si l'utilisateur s'est depuis déconnecté de Gramps Web ou du fournisseur d'identité.
+:::caution[Les jetons ne sont pas révoqués lors de la déconnexion]
+Se déconnecter ne met fin qu'à la session du navigateur ; il n'y a actuellement aucun moyen de révoquer un jeton Gramps Web qui a déjà été émis. Les jetons restent valides jusqu'à leur expiration (`JWT_ACCESS_TOKEN_EXPIRES`, par défaut 15 minutes pour les jetons d'accès), peu importe si l'utilisateur s'est depuis déconnecté de Gramps Web ou du fournisseur d'identité.
+:::
 
 ## Dépannage
 
@@ -214,8 +223,9 @@ Gramps Web décide d'utiliser PKCE lorsque le processus de connexion commence (v
     - Présent, mais la connexion échoue toujours au rappel : le fournisseur a rejeté le vérificateur de code. Le cookie de session peut avoir été perdu entre la redirection et le rappel (voir la branche 3 ci-dessus), ou le fournisseur ne prend pas en charge `S256`, auquel cas définissez `OIDC_PKCE` sur `False` si le fournisseur n'exige pas PKCE.
     - Absent : les paramètres ci-dessus n'ont pas été appliqués. Vérifiez que la variable d'environnement a le bon préfixe et une valeur en minuscules (par exemple `GRAMPSWEB_OIDC_PKCE=true` dans Docker ; `True` n'est pas lu comme un booléen), redémarrez le serveur et vérifiez à nouveau la configuration.
 
-!!! note
-    Avec PKCE activé chez le fournisseur comme *optionnel*, ou pas activé du tout, les connexions fonctionnent que Gramps Web envoie ou non un défi. Seuls les fournisseurs (ou clients) configurés pour *exiger* PKCE rendent ce paramètre important.
+:::note
+Avec PKCE activé chez le fournisseur comme *optionnel*, ou pas activé du tout, les connexions fonctionnent que Gramps Web envoie ou non un défi. Seuls les fournisseurs (ou clients) configurés pour *exiger* PKCE rendent ce paramètre important.
+:::
 
 ## Exemples de configurations
 

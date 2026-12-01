@@ -1,4 +1,6 @@
-# Kiến trúc
+---
+title: Kiến trúc
+---
 
 ## Thành phần
 

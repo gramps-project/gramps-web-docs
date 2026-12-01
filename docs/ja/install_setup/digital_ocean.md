@@ -1,6 +1,8 @@
-# Gramps Web DigitalOcean 1-Click App
+---
+title: Gramps Web DigitalOcean 1-Click App
+---
 
-[Gramps Web を自分でセットアップする](deployment.md)代わりに、[Gramps Web DigitalOcean 1-Click App](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy)も使用できます。Digital Ocean は Gramps Web のデモ版をホストしています。
+[Gramps Web を自分でセットアップする](../deployment/)代わりに、[Gramps Web DigitalOcean 1-Click App](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy)も使用できます。Digital Ocean は Gramps Web のデモ版をホストしています。
 
 <a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="DigitalOcean Referral Badge" /></a>
 
@@ -8,8 +10,9 @@
 
 これは、現在のところ、自分のハードウェアを使用せずに、SSL で保護された独自のセルフホスト型 Gramps Web インスタンスをデプロイする最も簡単な方法と言えるでしょう。
 
-!!! info
-    DigitalOcean のホスティングサービスに対して料金を支払う必要があることに注意してください。Gramps オープンソースプロジェクトでは、有料サポートを提供していません。
+:::note
+DigitalOcean のホスティングサービスに対して料金を支払う必要があることに注意してください。Gramps オープンソースプロジェクトでは、有料サポートを提供していません。
+:::
 
 ## 手順 1: DigitalOcean アカウントを作成する
 
@@ -40,7 +43,7 @@ droplet に SSH 接続してください。「Welcome to the Gramps Web DigitalO
 
 ## 後から設定を変更する
 
-セットアップスクリプトは、ベース URL とメール設定を、`GRAMPSWEB_` をプレフィックスとする[設定オプション](configuration.md)としてファイル `/root/letsencrypt.env` に保存します。例:
+セットアップスクリプトは、ベース URL とメール設定を、`GRAMPSWEB_` をプレフィックスとする[設定オプション](../configuration/)としてファイル `/root/letsencrypt.env` に保存します。例:
 
 ```
 GRAMPSWEB_EMAIL_HOST=smtp.example.com

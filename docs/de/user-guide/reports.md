@@ -1,4 +1,6 @@
-# Berichte
+---
+title: Berichte
+---
 
 Ein Bericht ist ein formatiertes, herunterladbares Dokument, das aus den Daten deines Familienstammbaums erstellt wird. Berichte sind dieselben Plugins, die in Gramps Desktop verfügbar sind – eine vollständige Übersicht findest du auf der [Gramps-Wiki-Seite zu Berichten](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports). Die Weboberfläche verwendet dieselbe Bericht-Engine auf dem Server und stellt die resultierende Datei deinem Browser bereit.
 
@@ -26,5 +28,6 @@ Klicke auf einen Bericht, um seine Optionsseite zu öffnen. Dort werden folgende
 
 Passe die Optionen nach Bedarf an und klicke dann auf **Generieren**. Der Bericht wird auf dem Server erstellt und die resultierende Datei automatisch in deinen Browser heruntergeladen.
 
-!!! tip
-    Bei den meisten Berichten ist standardmäßig die **Hauptperson der Datenbank** ausgewählt – die Hauptperson, die in der Gramps-Datenbank festgelegt ist und sich von deiner persönlichen Einstellung der Hauptperson im Browser unterscheiden kann. Wenn der Bericht die falsche Person betrifft, ändere die Personenoption in den Berichtseinstellungen.
+:::tip
+Bei den meisten Berichten ist standardmäßig die **Hauptperson der Datenbank** ausgewählt – die Hauptperson, die in der Gramps-Datenbank festgelegt ist und sich von deiner persönlichen Einstellung der Hauptperson im Browser unterscheiden kann. Wenn der Bericht die falsche Person betrifft, ändere die Personenoption in den Berichtseinstellungen.
+:::

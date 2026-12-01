@@ -1,4 +1,6 @@
-# Configuración para alojar múltiples árboles
+---
+title: Configuración para alojar múltiples árboles
+---
 
 Por defecto, Gramps Web solo permite acceder a una única base de datos de árbol genealógico (“árbol”), especificada en el archivo de configuración.
 
@@ -28,7 +30,7 @@ Los nombres de usuario deben ser únicos en *todos* los árboles. Las direccione
 
 ## Crear un nuevo árbol
 
-Para crear un nuevo árbol, se recomienda hacer un POST al endpoint `/trees/` en lugar de usar la CLI de Gramps. Esto utilizará un UUIDv4 como ID de árbol, lo que proporciona una seguridad adicional ya que el nombre no puede ser adivinado. Los árboles recién creados utilizan el backend de base de datos establecido en la opción de configuración `NEW_DB_BACKEND`: SQLite (el predeterminado) o SharedPostgreSQL. Consulta [Usando una base de datos PostgreSQL](postgres.md) para más detalles.
+Para crear un nuevo árbol, se recomienda hacer un POST al endpoint `/trees/` en lugar de usar la CLI de Gramps. Esto utilizará un UUIDv4 como ID de árbol, lo que proporciona una seguridad adicional ya que el nombre no puede ser adivinado. Los árboles recién creados utilizan el backend de base de datos establecido en la opción de configuración `NEW_DB_BACKEND`: SQLite (el predeterminado) o SharedPostgreSQL. Consulta [Usando una base de datos PostgreSQL](../postgres/) para más detalles.
 
 ## Autorizar
 
@@ -56,4 +58,4 @@ python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 
 ## Personalizar el frontend
 
-La página de registro accesible desde la página de inicio de sesión no funciona en una configuración de múltiples árboles, ya que se necesita especificar un árbol para el registro. Por lo tanto, es aconsejable establecer `hideRegisterLink` en `true` en la [configuración del frontend](frontend-config.md).
+La página de registro accesible desde la página de inicio de sesión no funciona en una configuración de múltiples árboles, ya que se necesita especificar un árbol para el registro. Por lo tanto, es aconsejable establecer `hideRegisterLink` en `true` en la [configuración del frontend](../frontend-config/).

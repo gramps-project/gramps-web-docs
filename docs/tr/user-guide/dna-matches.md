@@ -1,4 +1,6 @@
-# DNA eşleşmeleri ile çalışma
+---
+title: DNA eşleşmeleri ile çalışma
+---
 
 DNA eşleşmeleri, iki birey arasında uyumlu olan DNA segmentleridir ve bu segmentler, SNP'ler (tek nükleotid polimorfizmleri, "snips" olarak telaffuz edilir) olarak adlandırılan işaretlerin varlığı ile tanımlanır.
 
@@ -6,7 +8,7 @@ Bu verileri elde etmek için, DNA segment eşleşme verilerini görüntülemeye 
 
 ## DNA eşleşme verilerini girme
 
-DNA eşleşme verilerini girmek için, veriler Gramps veritabanında bir not olarak saklandığı için [düzenleme izinlerine](../install_setup/users.md) ihtiyacınız var. Ana menüden erişilebilen DNA görünümü, bu verileri doğru formatta girmek için uygun bir yol sağlar.
+DNA eşleşme verilerini girmek için, veriler Gramps veritabanında bir not olarak saklandığı için [düzenleme izinlerine](../../install_setup/users/) ihtiyacınız var. Ana menüden erişilebilen DNA görünümü, bu verileri doğru formatta girmek için uygun bir yol sağlar.
 
 Yeni bir eşleşme girmek için, sağ alttaki + butonuna tıklayın. Açılan pencerede, iki bireyi seçin. "İlk kişi" ve "İkinci kişi" farklı şekilde ele alınır: eşleşme, ilk kişiden ikinci kişiye bir ilişki olarak saklanır. DNA eşleşme görünümü ve kromozom tarayıcısı için yalnızca ilk kişi seçilebilir. Genellikle, ilk kişi, erişiminiz olan DNA testine sahip olan kişidir ve ikinci kişi daha uzak bir akrabadır.
 
@@ -68,7 +70,7 @@ Bir eşleşmeyi düzenlemek için, sayfasını açın ve düzenleme butonuna tı
 
 ## Özel eşleşmeler
 
-Eşleşme ekleme ve düzenleme diyaloglarında bir **Özel** anahtarı bulunmaktadır. Özel bir eşleşme, segmentleri de dahil olmak üzere, özel kayıtları görüntüleyemeyen kullanıcılardan gizlidir. Özel eşleşmeler, diğer herkes için bir kilit ile işaretlenir. Gizlilik hakkında daha fazla bilgi için [Özel kayıtlar](privacy.md) sayfasına bakın.
+Eşleşme ekleme ve düzenleme diyaloglarında bir **Özel** anahtarı bulunmaktadır. Özel bir eşleşme, segmentleri de dahil olmak üzere, özel kayıtları görüntüleyemeyen kullanıcılardan gizlidir. Özel eşleşmeler, diğer herkes için bir kilit ile işaretlenir. Gizlilik hakkında daha fazla bilgi için [Özel kayıtlar](../privacy/) sayfasına bakın.
 
 ## Gramps Masaüstünde eşleşme verileri ile çalışma
 
@@ -76,5 +78,6 @@ DNA eşleşme verileri, Gramps veritabanında bir not olarak saklanır. Format,
 [DNA Segment Haritası Eklentisi](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
 Gramps Masaüstü için mevcut olan ile uyumludur. Wiki sayfası, verileri nasıl elde edeceğiniz, nasıl yorumlayacağınız ve verileri Gramps'a nasıl gireceğiniz hakkında daha fazla ayrıntı içerir.
 
-!!! info
-    Gramps Web API v2.8.0, daha geniş bir ham DNA eşleşme verisi yelpazesini kabul etmek için bazı değişiklikler getirmiştir; bu, henüz Gramps Masaüstü Eklentisi'nde mevcut değildir. Gramps Masaüstü Eklentisi, gelecekte aynı formatları destekleyecek şekilde güncellenecektir.
+:::note
+Gramps Web API v2.8.0, daha geniş bir ham DNA eşleşme verisi yelpazesini kabul etmek için bazı değişiklikler getirmiştir; bu, henüz Gramps Masaüstü Eklentisi'nde mevcut değildir. Gramps Masaüstü Eklentisi, gelecekte aynı formatları destekleyecek şekilde güncellenecektir.
+:::

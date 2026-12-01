@@ -1,13 +1,12 @@
 ---
-hide:
-  - navigation
+title: Ottieni Aiuto
 ---
 
 Se riscontri problemi o hai bisogno di aiuto con Gramps Web, ti preghiamo di scegliere una delle seguenti opzioni.
 
-[Forum :material-forum:](https://gramps.discourse.group/c/gramps-web/){ .md-button }
-[Problemi backend :material-github:](https://github.com/gramps-project/gramps-web-api/issues){ .md-button }
-[Problemi frontend :material-github:](https://github.com/gramps-project/gramps-web/issues){ .md-button }
+<a class="gw-button" href="https://gramps.discourse.group/c/gramps-web/">Forum</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Problemi backend</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Problemi frontend</a>
 
 Vedi di seguito alcune indicazioni su dove dirigerti per prima cosa.
 

@@ -1,4 +1,6 @@
-# Aile Ağacı
+---
+title: Aile Ağacı
+---
 
 Aile Ağacı sayfası yan menüden erişilebilir ve seçilen kişi etrafında merkezlenmiş etkileşimli grafikler gösterir. Sayfanın üst kısmındaki sekmelerden beş grafik türü mevcuttur.
 
@@ -28,8 +30,9 @@ Seçilen kişinin üstünde ataları ve altında soylarını tek bir görünümd
 
 Her çift, iki partner arasında küçük bir aile düğümü ile bağlanır. Üzerine gelin veya tıklayın, ailenin detaylarını – evlilik tarihi ve yeri ile çocuklar gibi – grafiği terk etmeden görebilirsiniz. Önizlemedeki **Aç** butonu ailenin sayfasına yönlendirir. Evli olmayan bir çiftin düğümünün kesik bir çerçevesi vardır.
 
-!!! not
-    Aynı kişi grafikte birden fazla kez görünebilir – örneğin, birinin birden fazla kez evlenmesi ve yol boyunca birkaç aile biriminde görünmesi durumunda. Bu kasıtlıdır, bir hata değildir.
+:::note
+Aynı kişi grafikte birden fazla kez görünebilir – örneğin, birinin birden fazla kez evlenmesi ve yol boyunca birkaç aile biriminde görünmesi durumunda. Bu kasıtlıdır, bir hata değildir.
+:::
 
 ### Fan Grafiği
 
@@ -70,8 +73,8 @@ Grafik tercih ayarları, tarayıcının yerel depolamasında saklanır, bu neden
 
 ## Varsayılan grafik türü
 
-Aile Ağacı sayfasını ilk açtığınızda gösterilen grafik türü, [Kullanıcı Ayarları](settings.md) bölümünde yapılandırılabilir. Seçtiğiniz varsayılan, tüm cihazlarınızda geçerli olur.
+Aile Ağacı sayfasını ilk açtığınızda gösterilen grafik türü, [Kullanıcı Ayarları](../settings/) bölümünde yapılandırılabilir. Seçtiğiniz varsayılan, tüm cihazlarınızda geçerli olur.
 
 ## Ağacı düzenleme
 
-Editör rolü veya üstündeki kullanıcılar, Ata Ağacı'ndan doğrudan kişiler ekleyip bağlayabilir. Ayrıntılar için [Aile ağacını düzenleme](tree-edit.md) sayfasına bakın.
+Editör rolü veya üstündeki kullanıcılar, Ata Ağacı'ndan doğrudan kişiler ekleyip bağlayabilir. Ayrıntılar için [Aile ağacını düzenleme](../tree-edit/) sayfasına bakın.

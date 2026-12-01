@@ -1,4 +1,6 @@
-# Revizyon Geçmişi
+---
+title: Revizyon Geçmişi
+---
 
 Revizyon geçmişi görünümü, aile ağacında yapılan tüm düzenlemeleri gösterir.
 
@@ -14,8 +16,9 @@ Belirli bir kişi, aile, olay veya diğer nesnelerin geçmişini görmek için, 
 
 Eski girişleri yüklemek için **Daha fazla göster** butonuna tıklayın; çok uzun bir geçmişe sahip nesneler için yalnızca en son revizyonlar gösterilir. Revizyon geçmişinin kaydedilmesinden önce son değişikliği yapılan nesneler için, sekme yalnızca son değişiklik zamanını gösterir.
 
-!!! not
-    Revizyonlar sekmesi, üyeler ve üstü için görünürdür ve Gramps Web API sürümü 3.22 veya daha yenisini gerektirir.
+:::note
+Revizyonlar sekmesi, üyeler ve üstü için görünürdür ve Gramps Web API sürümü 3.22 veya daha yenisini gerektirir.
+:::
 
 ## Bir revizyonu geri alma
 

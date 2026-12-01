@@ -1,13 +1,12 @@
 ---
-hide:
-  - navigation
+title: 获取帮助
 ---
 
 如果您在使用 Gramps Web 时遇到问题或需要帮助，请选择以下选项之一。
 
-[论坛 :material-forum:](https://gramps.discourse.group/c/gramps-web/){ .md-button }
-[后端问题 :material-github:](https://github.com/gramps-project/gramps-web-api/issues){ .md-button }
-[前端问题 :material-github:](https://github.com/gramps-project/gramps-web/issues){ .md-button }
+<a class="gw-button" href="https://gramps.discourse.group/c/gramps-web/">论坛</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">后端问题</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">前端问题</a>
 
 请参阅以下内容以获取有关首先该去哪里的一些指导。
 

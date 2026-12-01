@@ -1,4 +1,6 @@
-# Äskettäin Selatut Objektit
+---
+title: Äskettäin Selatut Objektit
+---
 
 **Historia** sivupaneelissa avaa Äskettäin Selatut Objektit -sivun, joka listaa viimeisimmät objektit, joita olet avannut Gramps Webissä, uusimmat ensin. Muistissa on enintään 20 objektia.
 

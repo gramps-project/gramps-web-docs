@@ -1,4 +1,6 @@
-# Harici Arama
+---
+title: Harici Arama
+---
 
 Gramps Web, bir kişinin detay sayfasından doğrudan harici soybilim web sitelerinde insanları aramanıza olanak tanır.
 

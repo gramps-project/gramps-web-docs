@@ -1,13 +1,16 @@
-# Suodatin Gramps Object Query Language -kielellä
+---
+title: Suodatin Gramps Object Query Language -kielellä
+---
 
-[Objektin listan näkymät](lists.md) (henkilöt, perheet, tapahtumat, ...) ja [tehtävälista](tasks.md) sisältävät suodatin kentän lausekkeille [Gramps Object Query Language](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL) -kielellä.
+[Objektin listan näkymät](../lists/) (henkilöt, perheet, tapahtumat, ...) ja [tehtävälista](../tasks/) sisältävät suodatin kentän lausekkeille [Gramps Object Query Language](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL) -kielellä.
 
 Käyttääksesi sitä, avaa suodatinpaneeli, kirjoita lauseke **GOQL**-kenttään ja paina Enter (tai napsauta **Käytä**). Lista suodatetaan lausekkeen mukaan, muiden aktiivisten suodattimien lisäksi. Jos lauseke on virheellinen, kenttä merkitään virheeksi.
 
 Lauseke koskee aina listan objekteja, joissa olet: Henkilöt-listassa `surname == 'Smith'` löytää henkilöt, joiden sukunimi on Smith.
 
-!!! huomautus
-    GOQL-kenttä tarvitsee Gramps Web API 3.24 tai uudemman.
+:::note
+GOQL-kenttä tarvitsee Gramps Web API 3.24 tai uudemman.
+:::
 
 ## Sintaksi
 

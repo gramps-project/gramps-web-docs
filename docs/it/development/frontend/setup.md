@@ -1,4 +1,6 @@
-# Configurazione dello sviluppo frontend
+---
+title: Configurazione dello sviluppo frontend
+---
 
 Questa pagina descrive i passaggi necessari per iniziare con lo sviluppo frontend.
 
@@ -6,7 +8,7 @@ Questa pagina descrive i passaggi necessari per iniziare con lo sviluppo fronten
 
 La configurazione di sviluppo consigliata utilizza Visual Studio Code con devcontainers. Questo approccio creerà un ambiente di sviluppo preconfigurato con tutti gli strumenti di cui hai bisogno.
 
-Consulta [Configurazione dello sviluppo backend](../backend/setup.md#prerequisites) per i requisiti necessari.
+Consulta [Configurazione dello sviluppo backend](../../backend/setup/#prerequisites) per i requisiti necessari.
 
 ## Iniziare
 
@@ -19,7 +21,7 @@ Consulta [Configurazione dello sviluppo backend](../backend/setup.md#prerequisit
 
 Per eseguire il server di sviluppo frontend e visualizzare l'impatto delle tue modifiche nel browser, puoi utilizzare i task predefiniti nel dev container.
 
-Per farlo funzionare, devi prima avviare un'istanza del [backend API di Gramps Web](../backend/setup.md#tasks). Il modo più semplice per farlo è utilizzare il dev container del backend e [eseguire il task "Serve Web API"](../backend/setup.md#tasks) in una finestra separata di VS Code.
+Per farlo funzionare, devi prima avviare un'istanza del [backend API di Gramps Web](../../backend/setup/#tasks). Il modo più semplice per farlo è utilizzare il dev container del backend e [eseguire il task "Serve Web API"](../../backend/setup/#tasks) in una finestra separata di VS Code.
 
 Una volta che il backend è in esecuzione, puoi avviare il server di sviluppo frontend selezionando "Tasks: Run Task" dal palette dei comandi (Ctrl+Shift+P o Cmd+Shift+P) e poi scegliendo "Serve Gramps Web frontend".
 

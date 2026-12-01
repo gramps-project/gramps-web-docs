@@ -1,4 +1,6 @@
-# Utilizzo delle Scorciatoie da Tastiera
+---
+title: Utilizzo delle Scorciatoie da Tastiera
+---
 
 Le scorciatoie da tastiera ti permettono di navigare rapidamente attraverso Gramps Web senza utilizzare il mouse, risparmiando clic e tempo.
 

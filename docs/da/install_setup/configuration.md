@@ -1,4 +1,6 @@
-# Serverkonfiguration
+---
+title: Serverkonfiguration
+---
 
 Ved brug af standard-Docker-imaget kan al nødvendig konfiguration foretages fra browseren. Afhængigt af implementeringen kan det dog være nødvendigt at tilpasse serverkonfigurationen.
 
@@ -9,7 +11,7 @@ Denne side viser alle metoder til at ændre konfigurationen samt alle eksisteren
 
 For indstillingerne kan du enten bruge en konfigurationsfil eller miljøvariabler.
 
-Når du bruger den [Docker Compose-baserede opsætning](deployment.md), kan du inkludere en konfigurationsfil ved at tilføje følgende listeelement under nøglen `volumes:` i blokken `grampsweb:`:
+Når du bruger den [Docker Compose-baserede opsætning](../deployment/), kan du inkludere en konfigurationsfil ved at tilføje følgende listeelement under nøglen `volumes:` i blokken `grampsweb:`:
 
 ```yaml
       - /path/to/config.cfg:/app/config/config.cfg
@@ -23,15 +25,17 @@ Når du bruger miljøvariabler,
 
 Bemærk, at konfigurationsindstillinger, der angives via miljøet, har forrang for dem i konfigurationsfilen. Hvis begge findes, vinder miljøvariablen.
 
-!!! warning "Miljøvariabler uden præfiks er forældede"
-    Af historiske årsager kan en håndfuld indstillinger – `TREE`, `SECRET_KEY`, `USER_DB_URI`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `MEDIA_BASE_DIR`, `SEARCH_INDEX_DIR`, `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`, `DEFAULT_FROM_EMAIL`, `BASE_URL` og `STATIC_PATH` – stadig angives via en miljøvariabel *uden* præfikset `GRAMPSWEB_`. Dette er forældet, medfører en advarsel i loggen ved opstart og vil ophøre med at fungere i en fremtidig version. Brug altid formen med præfiks, f.eks. `GRAMPSWEB_TREE` i stedet for `TREE`.
+:::caution[Miljøvariabler uden præfiks er forældede]
+Af historiske årsager kan en håndfuld indstillinger – `TREE`, `SECRET_KEY`, `USER_DB_URI`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `MEDIA_BASE_DIR`, `SEARCH_INDEX_DIR`, `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`, `DEFAULT_FROM_EMAIL`, `BASE_URL` og `STATIC_PATH` – stadig angives via en miljøvariabel *uden* præfikset `GRAMPSWEB_`. Dette er forældet, medfører en advarsel i loggen ved opstart og vil ophøre med at fungere i en fremtidig version. Brug altid formen med præfiks, f.eks. `GRAMPSWEB_TREE` i stedet for `TREE`.
 
-    Bemærk, at dette kun vedrører miljøvariabler. I en konfigurationsfil bruges indstillingsnavnene altid uden præfiks.
+Bemærk, at dette kun vedrører miljøvariabler. I en konfigurationsfil bruges indstillingsnavnene altid uden præfiks.
+:::
 
-!!! tip "Kontrol af forældede indstillinger"
-    Forældede konfigurationsindstillinger, som din server stadig er afhængig af – f.eks. miljøvariabler uden præfiks, `SEARCH_INDEX_DIR` eller `EMAIL_USE_TLS` – logges som advarsler ved opstart. Siden Gramps Web API 3.22 vises de også sammen med deres erstatning og den version, hvor understøttelsen fjernes, øverst på siden **Systemoplysninger** (tilgængelig via brugerikonet i den øverste applinje), når du er logget ind som administrator.
+:::tip[Kontrol af forældede indstillinger]
+Forældede konfigurationsindstillinger, som din server stadig er afhængig af – f.eks. miljøvariabler uden præfiks, `SEARCH_INDEX_DIR` eller `EMAIL_USE_TLS` – logges som advarsler ved opstart. Siden Gramps Web API 3.22 vises de også sammen med deres erstatning og den version, hvor understøttelsen fjernes, øverst på siden **Systemoplysninger** (tilgængelig via brugerikonet i den øverste applinje), når du er logget ind som administrator.
 
-    E-mailindstillingerne og basis-URL'en, som førstegangsopsætningsguiden i ældre versioner gemte i databasen, vises også dér. Angiv dem i din konfiguration med de gemte værdier; advarslen forsvinder, når de stemmer overens.
+E-mailindstillingerne og basis-URL'en, som førstegangsopsætningsguiden i ældre versioner gemte i databasen, vises også dér. Angiv dem i din konfiguration med de gemte værdier; advarslen forsvinder, når de stemmer overens.
+:::
 
 ## Eksisterende konfigurationsindstillinger
 Følgende konfigurationsindstillinger findes.
@@ -44,18 +48,19 @@ Nøgle | Beskrivelse
 `SECRET_KEY` | Den hemmelige nøgle til flask. Hemmeligheden må ikke deles offentligt. Hvis du ændrer den, ugyldiggøres alle adgangstokens.
 `USER_DB_URI` | Database-URL'en til brugerdatabasen. Alle URL'er, der er kompatible med SQLAlchemy, er tilladt.
 
-!!! info
-    Du kan generere en sikker hemmelig nøgle, f.eks. med kommandoen
+:::note
+Du kan generere en sikker hemmelig nøgle, f.eks. med kommandoen
 
-    ```
-    python3 -c "import secrets;print(secrets.token_urlsafe(32))"
-    ```
+```
+python3 -c "import secrets;print(secrets.token_urlsafe(32))"
+```
+:::
 
 ### Valgfrie indstillinger
 
 Nøgle | Beskrivelse
 ----|-------------
-`MEDIA_BASE_DIR` | Sti, der skal bruges som basismappe for mediefiler, og som tilsidesætter den mediebasismappe, der er angivet i Gramps. Ved brug af [S3](s3.md) skal den have formen `s3://<bucket_name>`
+`MEDIA_BASE_DIR` | Sti, der skal bruges som basismappe for mediefiler, og som tilsidesætter den mediebasismappe, der er angivet i Gramps. Ved brug af [S3](../s3/) skal den have formen `s3://<bucket_name>`
 `TREE_ID` | Mappenavnet på den familietredatabase, der skal bruges i enkelttræstilstand (når `TREE` ikke er angivet til `*`). Når den er angivet, identificerer serveren træet via mappenavnet i stedet for visningsnavnet, hvilket er mere robust over for omdøbninger. Påkrævet, hvis du vil omdøbe træet via API'et. Mappenavnet kan findes via `GET /api/trees/-` (feltet `id`).
 `SEARCH_INDEX_DB_URI` | Database-URL til søgeindekset. Kun `sqlite` eller `postgresql` er tilladt som backends. Standardværdien er `sqlite:///indexdir/search_index.db`, hvilket opretter en SQLite-fil i mappen `indexdir` i forhold til den sti, hvor scriptet køres
 `SEARCH_INDEX_DIR` | **Forældet** (brug `SEARCH_INDEX_DB_URI` i stedet). Mappe, der indeholder søgeindekset. Hvis den er angivet, mens `SEARCH_INDEX_DB_URI` ikke er angivet, udledes søgeindeksets URL som `sqlite:///<SEARCH_INDEX_DIR>/search_index.db`.
@@ -76,24 +81,24 @@ Nøgle | Beskrivelse
 `CELERY_CONFIG` | Indstillinger for Celery-køen til baggrundsopgaver. Se [Celery](https://docs.celeryq.dev/en/stable/userguide/configuration.html) for mulige indstillinger.
 `REPORT_DIR` | Midlertidig mappe, hvor outputtet fra kørsel af Gramps-rapporter gemmes
 `EXPORT_DIR` | Midlertidig mappe, hvor outputtet fra eksport af Gramps-databasen gemmes
-`BACKUP_DIR` | Mappe, hvor [sikkerhedskopier](../administration/backups.md) gemmes, i en undermappe pr. træ (v3.24.0+). Hvis den ikke er angivet (standardværdien), kan sikkerhedskopier ikke gemmes på serveren, men de kan stadig gendannes fra en uploadet fil. Brug en permanent placering, f.eks. en Docker-diskenhed, og helst en placering, der selv sikkerhedskopieres eller synkroniseres et andet sted.
+`BACKUP_DIR` | Mappe, hvor [sikkerhedskopier](../../administration/backups/) gemmes, i en undermappe pr. træ (v3.24.0+). Hvis den ikke er angivet (standardværdien), kan sikkerhedskopier ikke gemmes på serveren, men de kan stadig gendannes fra en uploadet fil. Brug en permanent placering, f.eks. en Docker-diskenhed, og helst en placering, der selv sikkerhedskopieres eller synkroniseres et andet sted.
 `BACKUP_KEEP` | Antallet af gemte sikkerhedskopier, der bevares pr. træ; ældre sikkerhedskopier slettes, når en ny sikkerhedskopi oprettes (v3.24.0+). Standardværdien er `5`
 `RATE_LIMIT_BACKUP` | Hastighedsbegrænsning for oprettelse af sikkerhedskopier pr. træ (v3.24.0+). Standardværdien er `"10 per day"`
 `RATE_LIMIT_MEDIA_ARCHIVE` | Hastighedsbegrænsning for oprettelse af mediearkiver på eksportsiden. Standardværdien er `"1 per hour"`
 `REGISTRATION_DISABLED` | Hvis `True`, deaktiveres registrering af nye brugere (standardværdien er `False`). Siden Gramps Web API 3.26 skjuler login-siden derefter også sit registreringslink.
 `PROXY_FIX_X_FOR` | Antallet af betroede reverse proxy-servere foran Gramps Web (v3.26.0+). Angiv `1` bag en enkelt reverse proxy, så hastighedsbegrænsninger gælder pr. klient i stedet for alle brugere samlet. Standardværdien er `0`. Angiv den kun, hvis serveren udelukkende er tilgængelig via disse proxyservere.
-`DISABLE_TELEMETRY` | Hvis `True`, deaktiveres statistiktelemetri (standardværdien er `False`). Se [telemetri](telemetry.md) for detaljer.
+`DISABLE_TELEMETRY` | Hvis `True`, deaktiveres statistiktelemetri (standardværdien er `False`). Se [telemetri](../telemetry/) for detaljer.
 `PILLOW_MAX_IMAGE_PIXELS` | Angiver parameteren PIL.Image.MAX_IMAGE_PIXELS, som angiver det antal pixels, det behandlede billede må indeholde. Se [dokumentationen](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.MAX_IMAGE_PIXELS) for detaljer.
 `MAX_THUMBNAIL_FILE_BYTES` | Angiver en absolut maksimal filstørrelse for miniaturer. Standardværdien er `50 * 1024 * 1024` (50 MB). Hvis værdien hæves, kan hukommelsesforbruget stige kraftigt og medføre nedbrud på grund af manglende hukommelse eller datatab, hvis store filer dekomprimeres i hukommelsen.
 
 
-!!! info
-    Når du bruger miljøvariabler til konfiguration, skal booleske indstillinger som `EMAIL_USE_SSL` være enten strengen `true` eller `false` (forskel på store og små bogstaver!).
-
+:::note
+Når du bruger miljøvariabler til konfiguration, skal booleske indstillinger som `EMAIL_USE_SSL` være enten strengen `true` eller `false` (forskel på store og små bogstaver!).
+:::
 
 ### Indstillinger for PostgreSQL-databaser
 
-Disse indstillinger er påkrævede, hvis dine familietræer hostes i en [PostgreSQL-database](postgres.md) ved hjælp af tilføjelsesprogrammet SharedPostgreSQL.
+Disse indstillinger er påkrævede, hvis dine familietræer hostes i en [PostgreSQL-database](../postgres/) ved hjælp af tilføjelsesprogrammet SharedPostgreSQL.
 
 Nøgle | Beskrivelse
 ----|-------------
@@ -103,7 +108,7 @@ Nøgle | Beskrivelse
 
 ### Indstillinger, der er relevante ved hosting af flere træer
 
-Følgende indstillinger er relevante, når du [hoster flere træer](multi-tree.md).
+Følgende indstillinger er relevante, når du [hoster flere træer](../multi-tree/).
 
 
 Nøgle | Beskrivelse
@@ -116,7 +121,7 @@ Nøgle | Beskrivelse
 
 ### Indstillinger for OIDC-godkendelse
 
-Disse indstillinger er nødvendige, hvis du vil bruge OpenID Connect-godkendelse (OIDC) med eksterne udbydere. Se [OIDC-godkendelse](oidc.md) for detaljerede opsætningsinstruktioner og eksempler.
+Disse indstillinger er nødvendige, hvis du vil bruge OpenID Connect-godkendelse (OIDC) med eksterne udbydere. Se [OIDC-godkendelse](../oidc/) for detaljerede opsætningsinstruktioner og eksempler.
 
 Nøgle | Beskrivelse
 ----|-------------
@@ -128,10 +133,10 @@ Nøgle | Beskrivelse
 `OIDC_SCOPES` | OAuth-scopes. Standardværdien er "openid email profile"
 `OIDC_USERNAME_CLAIM` | Det claim, der skal bruges til brugernavnet. Standardværdien er "preferred_username"
 `OIDC_OPENID_CONFIG_URL` | Valgfrit: URL til OpenID Connect-konfigurationens endpoint (hvis standarden `/.well-known/openid-configuration` ikke bruges)
-`OIDC_PKCE` | Boolsk værdi, der angiver, om PKCE skal bruges. Hvis den ikke angives, bruges PKCE, når udbyderens discovery-dokument angiver `S256`. Se [PKCE](oidc.md#pkce)
+`OIDC_PKCE` | Boolsk værdi, der angiver, om PKCE skal bruges. Hvis den ikke angives, bruges PKCE, når udbyderens discovery-dokument angiver `S256`. Se [PKCE](../oidc/#pkce)
 `OIDC_DISABLE_LOCAL_AUTH` | Boolsk værdi, der angiver, om lokal brugernavns-/adgangskodegodkendelse skal deaktiveres. Standardværdien er `False`
 `OIDC_AUTO_REDIRECT` | Boolsk værdi, der angiver, om der automatisk skal omdirigeres til OIDC, når kun én udbyder er konfigureret. Standardværdien er `False`
-`OIDC_ALLOWED_REDIRECT_URIS` | Liste over `https`-URI'er, hvor native apps kan modtage loginresultatet (v3.26.0+), angivet som en JSON-liste i en miljøvariabel. Tom som standard. Kun nødvendig, hvis dokumentationen til en native app beder om det. Se [Native apps](oidc.md#native-apps)
+`OIDC_ALLOWED_REDIRECT_URIS` | Liste over `https`-URI'er, hvor native apps kan modtage loginresultatet (v3.26.0+), angivet som en JSON-liste i en miljøvariabel. Tom som standard. Kun nødvendig, hvis dokumentationen til en native app beder om det. Se [Native apps](../oidc/#native-apps)
 
 #### Indbyggede OIDC-udbydere
 
@@ -143,8 +148,8 @@ Nøgle | Beskrivelse
 `OIDC_GOOGLE_CLIENT_SECRET` | Klienthemmelighed til Google OAuth
 `OIDC_MICROSOFT_CLIENT_ID` | Klient-ID til Microsoft OAuth
 `OIDC_MICROSOFT_CLIENT_SECRET` | Klienthemmelighed til Microsoft OAuth
-`OIDC_GOOGLE_PKCE` | Boolsk PKCE-indstilling for Google, se [PKCE](oidc.md#pkce)
-`OIDC_MICROSOFT_PKCE` | Boolsk PKCE-indstilling for Microsoft, se [PKCE](oidc.md#pkce)
+`OIDC_GOOGLE_PKCE` | Boolsk PKCE-indstilling for Google, se [PKCE](../oidc/#pkce)
+`OIDC_MICROSOFT_PKCE` | Boolsk PKCE-indstilling for Microsoft, se [PKCE](../oidc/#pkce)
 
 #### OIDC-rolletilknytning
 
@@ -162,10 +167,11 @@ Nøgle | Beskrivelse
 
 ### Indstillinger kun til AI-funktioner
 
-Disse indstillinger er nødvendige, hvis du vil bruge AI-chat. Se [Opsætning af AI-chat](chat.md) for detaljer.
+Disse indstillinger er nødvendige, hvis du vil bruge AI-chat. Se [Opsætning af AI-chat](../chat/) for detaljer.
 
-!!! note
-    Indstillingerne `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` og `VECTOR_EMBEDDING_API_KEY` til semantisk søgning ignoreres siden Gramps Web API 3.25, hvor semantisk søgning blev fjernet. AI-chat kræver kun `LLM_MODEL`.
+:::note
+Indstillingerne `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` og `VECTOR_EMBEDDING_API_KEY` til semantisk søgning ignoreres siden Gramps Web API 3.25, hvor semantisk søgning blev fjernet. AI-chat kræver kun `LLM_MODEL`.
+:::
 
 Nøgle | Beskrivelse
 ----|-------------
@@ -174,8 +180,8 @@ Nøgle | Beskrivelse
 `LLM_MAX_OUTPUT_TOKENS` | Det maksimale antal tokens, modellen må generere i et enkelt svar. Ikke angivet som standard, så begrænsningen overlades til modelserveren. Nyttigt til modelservere uden egen begrænsning, hvor et svar ellers kunne fortsætte uendeligt.
 `LLM_MAX_CONTEXT_LENGTH` | Tegngrænsen for den familietræskontekst, der leveres til LLM'en. Standardværdien er 50000.
 `LLM_SYSTEM_PROMPT` | Brugerdefineret systemprompt til LLM-chatassistenten (v3.6.0+). Hvis den ikke er angivet, bruges standardprompten, der er optimeret til slægtsforskning.
-`LLM_VISION` | Boolsk værdi, der angiver, om brugere kan vedhæfte billeder til deres spørgsmål (v3.26.0+). Aktivér den kun, hvis modellen accepterer billeder. Standardværdien er `False`. Se [Billeder i spørgsmål](chat.md#images-in-questions)
-`LLM_ALLOW_WRITE_PROPOSALS` | Boolsk værdi, der angiver, om assistenten kan foreslå ændringer til træet, som brugerne kan gennemgå og anvende (v3.26.0+). Standardværdien er `False`. Se [Lad assistenten foreslå ændringer](chat.md#letting-the-assistant-propose-changes)
+`LLM_VISION` | Boolsk værdi, der angiver, om brugere kan vedhæfte billeder til deres spørgsmål (v3.26.0+). Aktivér den kun, hvis modellen accepterer billeder. Standardværdien er `False`. Se [Billeder i spørgsmål](../chat/#images-in-questions)
+`LLM_ALLOW_WRITE_PROPOSALS` | Boolsk værdi, der angiver, om assistenten kan foreslå ændringer til træet, som brugerne kan gennemgå og anvende (v3.26.0+). Standardværdien er `False`. Se [Lad assistenten foreslå ændringer](../chat/#letting-the-assistant-propose-changes)
 
 
 ## Eksempel på konfigurationsfil

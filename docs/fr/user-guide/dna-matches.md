@@ -1,4 +1,6 @@
-# Travailler avec les correspondances ADN
+---
+title: Travailler avec les correspondances ADN
+---
 
 Les correspondances ADN sont des segments d'ADN qui concordent entre deux individus, identifiés par la présence de marqueurs, appelés SNP (l'acronyme pour polymorphismes nucléotidiques uniques, prononcé « snips »).
 
@@ -6,7 +8,7 @@ Pour obtenir ces données, vous devez avoir accès à un test ADN qui est télé
 
 ## Saisie des données de correspondance ADN
 
-Pour entrer des données de correspondance ADN, vous avez besoin de [permissions d'édition](../install_setup/users.md) car les données sont stockées sous forme de note dans la base de données Gramps. La vue ADN, accessible depuis le menu principal, fournit un moyen pratique d'entrer ces données dans le bon format.
+Pour entrer des données de correspondance ADN, vous avez besoin de [permissions d'édition](../../install_setup/users/) car les données sont stockées sous forme de note dans la base de données Gramps. La vue ADN, accessible depuis le menu principal, fournit un moyen pratique d'entrer ces données dans le bon format.
 
 Pour entrer une nouvelle correspondance, cliquez sur le bouton + dans le coin inférieur droit. Dans la boîte de dialogue qui s'ouvre, sélectionnez les deux individus. Notez que la « Première personne » et la « Deuxième personne » sont traitées différemment : la correspondance est stockée comme une association de la première à la deuxième personne. Seule la première personne sera sélectionnable pour la vue de correspondance ADN et le navigateur de chromosomes. En général, la première personne est celle dont vous avez accès au test ADN et la deuxième personne est un parent plus éloigné.
 
@@ -68,7 +70,7 @@ Pour éditer une correspondance, ouvrez sa page et cliquez sur le bouton d'édit
 
 ## Correspondances privées
 
-Les boîtes de dialogue pour ajouter et éditer une correspondance ont un interrupteur **Privé**. Une correspondance privée, y compris ses segments, est cachée aux utilisateurs qui ne peuvent pas voir les enregistrements privés. Les correspondances privées sont marquées par un cadenas pour tous les autres. Voir [Enregistrements privés](privacy.md) pour en savoir plus sur la confidentialité.
+Les boîtes de dialogue pour ajouter et éditer une correspondance ont un interrupteur **Privé**. Une correspondance privée, y compris ses segments, est cachée aux utilisateurs qui ne peuvent pas voir les enregistrements privés. Les correspondances privées sont marquées par un cadenas pour tous les autres. Voir [Enregistrements privés](../privacy/) pour en savoir plus sur la confidentialité.
 
 ## Travailler avec les données de correspondance dans Gramps Desktop
 
@@ -76,5 +78,6 @@ Les données de correspondance ADN sont stockées sous forme de note dans la bas
 [DNA Segment Map Addon](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
 disponible pour Gramps Desktop. Sa page wiki contient plus de détails sur la façon d'obtenir les données, comment les interpréter et comment entrer les données dans Gramps.
 
-!!! info
-    Gramps Web API v2.8.0 a introduit des changements pour accepter une gamme plus large de données brutes de correspondance ADN, qui ne sont pas encore disponibles dans l'Addon Gramps Desktop. L'Addon Gramps Desktop sera mis à jour à l'avenir pour prendre en charge les mêmes formats également.
+:::note
+Gramps Web API v2.8.0 a introduit des changements pour accepter une gamme plus large de données brutes de correspondance ADN, qui ne sont pas encore disponibles dans l'Addon Gramps Desktop. L'Addon Gramps Desktop sera mis à jour à l'avenir pour prendre en charge les mêmes formats également.
+:::

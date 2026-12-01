@@ -1,4 +1,6 @@
-# Kartta
+---
+title: Kartta
+---
 
 Karttasivu näyttää kaikki paikat perhepuussasi interaktiivisina merkkeinä maantieteellisellä kartalla. Se on saatavilla sivupalkista.
 
@@ -6,8 +8,9 @@ Karttasivu näyttää kaikki paikat perhepuussasi interaktiivisina merkkeinä ma
 
 Vain paikat, joilla on GPS-koordinaatit tallennettuna Gramps-tietokantaan, näkyvät kartalla. Paikat ilman koordinaatteja jätetään hiljaa pois. GPS-koordinaatit voidaan asettaa paikan yksityiskohtasivulla (muokkaa paikkaa ja täytä leveys- ja pituusasteen kentät).
 
-!!! vinkki
-    Jos monet paikoistasi puuttuvat kartalta, avaa paikan yksityiskohtasivu ja tarkista, onko leveys- ja pituusasteet asetettu. Voit lisätä tai korjata koordinaatteja suoraan paikan muokkausnäkymästä.
+:::note
+Jos monet paikoistasi puuttuvat kartalta, avaa paikan yksityiskohtasivu ja tarkista, onko leveys- ja pituusasteet asetettu. Voit lisätä tai korjata koordinaatteja suoraan paikan muokkausnäkymästä.
+:::
 
 Jokainen paikka, jolla on koordinaatit, näkyy merkkinä. Klikkaamalla merkkiä avautuu yhteenvetokortti, jossa näkyy paikan nimi sekä siihen liittyvät tapahtumat ja henkilöt. Klikkaa paikan nimeä kortissa avataksesi koko paikan yksityiskohtasivun.
 
@@ -51,8 +54,9 @@ Vaihtaa peruskartan [OpenHistoricalMap](https://www.openhistoricalmap.org) (OHM)
 
 Kun historiallinen karttakerros on aktiivinen, aikajousi suodattaa myös karttalaatat itse: OHM renderöi kartan sellaisena kuin se näytti valittuna vuonna, joten historialliset rajat, paikannimet ja ominaisuudet näkyvät modernien sijaan. Tämä mahdollistaa esi-isäsi sijainnin ja nykyaikaisen maantieteellisen ja poliittisen kontekstin näkemisen yhdellä näkymällä.
 
-!!! huomautus
-    OpenHistoricalMapin kattavuus vaihtelee alueittain ja aikakausittain. Alueet tai aikakaudet, joilla on harvinaisia panoksia, saattavat näyttää rajoitettua historiallista tietoa. Jos huomaat puuttuvaa tai epätarkkaa historiallista tietoa, harkitse [panostamista OpenHistoricalMapiin](https://www.openhistoricalmap.org) – se on avoin yhteisöprojekti, jota kuka tahansa voi muokata.
+:::note
+OpenHistoricalMapin kattavuus vaihtelee alueittain ja aikakausittain. Alueet tai aikakaudet, joilla on harvinaisia panoksia, saattavat näyttää rajoitettua historiallista tietoa. Jos huomaat puuttuvaa tai epätarkkaa historiallista tietoa, harkitse [panostamista OpenHistoricalMapiin](https://www.openhistoricalmap.org) – se on avoin yhteisöprojekti, jota kuka tahansa voi muokata.
+:::
 
 ## Mukautetut karttakerrokset
 
@@ -81,7 +85,7 @@ Paikoilla voi olla karttatiedostoja liitettyinä mediaobjekteina – esimerkiksi
 
 Kun valitset paikan kartalla, sen karttatiedostot piirretään kartan päälle käyttäen tiedostossa tallennettuja värejä. Tämä toimii myös paikoille ilman koordinaatteja: kartta zoomaa sitten alueelle, jonka tiedostot kattavat. Kun paikka on valittuna, sen tiedostot luetellaan kerrosvalitsimessa "Omat kartat" -otsikon alla, jossa voit kytkeä jokaisen niistä pois.
 
-Lisätäksesi karttatiedoston paikkaan, lisää se paikan galleriaan kuten mikä tahansa muu [mediafile](media.md).
+Lisätäksesi karttatiedoston paikkaan, lisää se paikan galleriaan kuten mikä tahansa muu [mediafile](../media/).
 
 ## Wikidata-rakennukset
 
@@ -95,5 +99,6 @@ Käyttäjät, joilla on oikeus lisätä objekteja, näkevät rakennuksen yksityi
 
 Jos paikka puussasi on samassa sijainnissa kuin rakennus, painike lukee **Avaa tallennettu paikka** sen sijaan ja näyttää sen paikan.
 
-!!! info
-    Palvelimen ylläpitäjä voi poistaa Wikidata-rakennukset -kerroksen `mapWikidata` -vaihtoehdolla [frontend-konfiguraatiossa](../install_setup/frontend-config.md).
+:::note
+Palvelimen ylläpitäjä voi poistaa Wikidata-rakennukset -kerroksen `mapWikidata` -vaihtoehdolla [frontend-konfiguraatiossa](../../install_setup/frontend-config/).
+:::

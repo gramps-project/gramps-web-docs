@@ -1,4 +1,6 @@
-# Ön Uç Geliştirme Kurulumu
+---
+title: Ön Uç Geliştirme Kurulumu
+---
 
 Bu sayfa, ön uç geliştirmeye başlamak için gereken adımları açıklar.
 
@@ -6,7 +8,7 @@ Bu sayfa, ön uç geliştirmeye başlamak için gereken adımları açıklar.
 
 Önerilen geliştirme kurulumu, devcontainer'lar ile Visual Studio Code kullanır. Bu yaklaşım, ihtiyaç duyduğunuz tüm araçlarla önceden yapılandırılmış bir geliştirme ortamı oluşturur.
 
-Gerekli ön koşullar için [Arka Uç Geliştirme Kurulumu](../backend/setup.md#prerequisites) sayfasına bakın.
+Gerekli ön koşullar için [Arka Uç Geliştirme Kurulumu](../../backend/setup/#prerequisites) sayfasına bakın.
 
 ## Başlarken
 
@@ -19,7 +21,7 @@ Gerekli ön koşullar için [Arka Uç Geliştirme Kurulumu](../backend/setup.md#
 
 Ön uç geliştirme sunucusunu çalıştırmak ve değişikliklerinizin tarayıcıda etkisini önizlemek için, dev konteynerdeki önceden tanımlı görevleri kullanabilirsiniz.
 
-Bunun çalışması için, önce [Gramps Web API arka uç](../backend/setup.md#tasks) örneğini başlatmanız gerekir. Bunu yapmanın en kolay yolu, arka uç dev konteynerini kullanmak ve ayrı bir VS Code penceresinde [“Web API'yi Sun” görevini](../backend/setup.md#tasks) çalıştırmaktır.
+Bunun çalışması için, önce [Gramps Web API arka uç](../../backend/setup/#tasks) örneğini başlatmanız gerekir. Bunu yapmanın en kolay yolu, arka uç dev konteynerini kullanmak ve ayrı bir VS Code penceresinde [“Web API'yi Sun” görevini](../../backend/setup/#tasks) çalıştırmaktır.
 
 Arka uç çalışmaya başladıktan sonra, komut paletinden (Ctrl+Shift+P veya Cmd+Shift+P) "Görevler: Görev Çalıştır" seçeneğini seçerek ve ardından "Gramps Web ön uçunu Sun" seçeneğini seçerek ön uç geliştirme sunucusunu çalıştırabilirsiniz.
 

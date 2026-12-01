@@ -1,3 +1,7 @@
+---
+title: Gắn thẻ người trong ảnh
+---
+
 Gramps Web cho phép gán thẻ cho người trong các bức ảnh, tương tự như Gramps Desktop, liên kết người đó với đối tượng phương tiện. Điều này được đơn giản hóa bằng việc phát hiện khuôn mặt tự động.
 
 Một vùng của hình ảnh có thể được liên kết không chỉ với một người, mà còn với một gia đình, sự kiện, địa điểm, nguồn hoặc trích dẫn – ví dụ như một tòa nhà trong một bức ảnh, hoặc một trích dẫn trên một trang quét. Một đối tượng có thể có nhiều vùng trong cùng một hình ảnh, chẳng hạn như trên một trang album với nhiều bức ảnh của cùng một người.

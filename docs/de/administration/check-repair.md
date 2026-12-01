@@ -1,6 +1,8 @@
-# Daten prüfen und verifizieren
+---
+title: Daten prüfen und verifizieren
+---
 
-Der Abschnitt **Stammbaumverarbeitung** in den [Administrationseinstellungen](settings.md) enthält zwei Werkzeuge zur Prüfung des Stammbaums: eines für technische Probleme in der Datenbank und eines für unplausible Daten.
+Der Abschnitt **Stammbaumverarbeitung** in den [Administrationseinstellungen](../settings/) enthält zwei Werkzeuge zur Prüfung des Stammbaums: eines für technische Probleme in der Datenbank und eines für unplausible Daten.
 
 ## Datenbank prüfen und reparieren
 
@@ -21,5 +23,6 @@ Unter **Optionen** kannst du die Schwellenwerte für die Tests anpassen – Höc
 
 Klicke zum Starten auf **Daten verifizieren**. Die Prüfung läuft als Hintergrundaufgabe, und die Ergebnisse werden anschließend unter **Ergebnisse der Datenverifizierung** aufgelistet. Dieses Werkzeug nimmt keine Änderungen vor: Es meldet lediglich, was es findet.
 
-!!! note
-    Ein Ergebnis ist kein Beweis für einen Fehler. Lange Lebensspannen und große Altersunterschiede kommen tatsächlich vor. Betrachte die Ergebnisse daher als Liste von Dingen, die geprüft werden sollten, und nicht als Liste von Dingen, die korrigiert werden müssen.
+:::note
+Ein Ergebnis ist kein Beweis für einen Fehler. Lange Lebensspannen und große Altersunterschiede kommen tatsächlich vor. Betrachte die Ergebnisse daher als Liste von Dingen, die geprüft werden sollten, und nicht als Liste von Dingen, die korrigiert werden müssen.
+:::

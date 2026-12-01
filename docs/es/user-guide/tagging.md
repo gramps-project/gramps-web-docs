@@ -1,3 +1,7 @@
+---
+title: Etiquetar personas en fotos
+---
+
 Gramps Web permite etiquetar personas en fotografías, similar a Gramps Desktop, vinculando a la persona y el objeto multimedia. Esto se simplifica mediante la detección automática de rostros.
 
 Una región de una imagen puede estar vinculada no solo a una persona, sino también a una familia, evento, lugar, fuente o cita; por ejemplo, un edificio en una foto, o una cita en una página escaneada. Un objeto puede tener varias regiones en la misma imagen, por ejemplo, en una página de álbum con más de una foto de la misma persona.

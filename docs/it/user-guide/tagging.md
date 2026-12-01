@@ -1,3 +1,7 @@
+---
+title: Tagga persone nelle foto
+---
+
 Gramps Web consente di contrassegnare le persone nelle fotografie, simile a Gramps Desktop, collegando la persona e l'oggetto multimediale. Questo è semplificato dalla rilevazione automatica dei volti.
 
 Una regione di un'immagine può essere collegata non solo a una persona, ma anche a una famiglia, evento, luogo, fonte o citazione – ad esempio un edificio in una foto, o una citazione su una pagina scansionata. Un oggetto può avere diverse regioni nella stessa immagine, ad esempio su una pagina di un album con più di una foto della stessa persona.

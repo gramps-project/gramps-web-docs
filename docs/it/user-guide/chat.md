@@ -1,15 +1,18 @@
-# Utilizzo dell'Assistente AI
+---
+title: Utilizzo dell'Assistente AI
+---
 
 La vista **Assistente** in Gramps Web (se abilitata nella tua installazione) offre accesso a un assistente AI che risponde a domande riguardanti il tuo albero genealogico.
 
-!!! warning
-    Come con qualsiasi assistente AI, le risposte possono essere errate. Usa i link nella risposta per controllare i registri su cui si basa.
+:::caution
+Come con qualsiasi assistente AI, le risposte possono essere errate. Usa i link nella risposta per controllare i registri su cui si basa.
+:::
 
 ## Come funziona
 
 L'assistente non conosce il tuo albero in anticipo. Per rispondere a una domanda, un modello linguistico di grandi dimensioni cerca i registri di cui ha bisogno, proprio come faresti tu:
 
-- cerca nell'albero con la [ricerca full-text](search.md),
+- cerca nell'albero con la [ricerca full-text](../search/),
 - filtra persone, eventi e famiglie in base a criteri come nomi, date, luoghi o numero di figli,
 - trova antenati, discendenti e altri parenti di una persona, con il loro rapporto,
 - legge registri completi di persone, famiglie, eventi, luoghi e note.
@@ -40,7 +43,7 @@ Le immagini vengono inviate solo con la domanda a cui sono allegate. Le domande 
 
 Se l'amministratore del server lo ha abilitato, editor, proprietari e amministratori possono chiedere all'assistente di modificare l'albero, ad esempio "Aggiungi un battesimo il 3 maggio 1802 a St. Mary's per Johann Meyer" o "Correggi l'anno di nascita di Anna Smith, dovrebbe essere 1871".
 
-L'assistente non modifica mai nulla autonomamente. Risponde con una scheda **Modifiche proposte** che elenca ogni registro che aggiungerebbe, modificherebbe o eliminerebbe, con i vecchi valori barrati e i nuovi valori evidenziati. Nulla accade finché non fai clic su **Applica**. Le modifiche vengono quindi apportate in un'unica operazione, che puoi annullare come qualsiasi altra modifica, dal messaggio che appare o nella [cronologia delle revisioni](revisions.md).
+L'assistente non modifica mai nulla autonomamente. Risponde con una scheda **Modifiche proposte** che elenca ogni registro che aggiungerebbe, modificherebbe o eliminerebbe, con i vecchi valori barrati e i nuovi valori evidenziati. Nulla accade finché non fai clic su **Applica**. Le modifiche vengono quindi apportate in un'unica operazione, che puoi annullare come qualsiasi altra modifica, dal messaggio che appare o nella [cronologia delle revisioni](../revisions/).
 
 Controlla attentamente una proposta prima di applicarla – in particolare che l'assistente abbia scelto la persona giusta e che non abbia aggiunto un nuovo registro (come un luogo o una fonte) che esiste già nel tuo albero con un nome leggermente diverso. Se una proposta non è del tutto corretta, indica cosa cambiare e l'assistente proporrà di nuovo.
 
@@ -53,5 +56,6 @@ Una volta che una proposta è stata applicata, le proposte più vecchie nella st
 - **Usa la tua lingua.** Puoi chiedere nella tua lingua e ricevere risposte nella stessa lingua.
 - **Chiedi di nuovo in modo diverso** se una risposta sembra incompleta – ad esempio, nominando il luogo o il periodo di tempo che ti interessa.
 
-!!! tip
-    Ti preghiamo di condividere la tua esperienza riguardo a ciò che funziona e non funziona con la comunità.
+:::tip
+Ti preghiamo di condividere la tua esperienza riguardo a ciò che funziona e non funziona con la comunità.
+:::

@@ -1,7 +1,10 @@
-# Cronologia
+---
+title: Cronologia
+---
 
-!!! info
-    La vista Cronologia richiede una versione sufficientemente recente dell'API Gramps Web. Se il tuo server è più vecchio, l'elemento **Cronologia** è nascosto dalla barra laterale.
+:::note
+La vista Cronologia richiede una versione sufficientemente recente dell'API Gramps Web. Se il tuo server è più vecchio, l'elemento **Cronologia** è nascosto dalla barra laterale.
+:::
 
 **Cronologia** è un elemento della barra laterale che mostra tutti gli eventi nel tuo albero genealogico disposti cronologicamente su una linea temporale orizzontale e zoomabile.
 

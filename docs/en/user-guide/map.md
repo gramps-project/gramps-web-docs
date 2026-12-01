@@ -1,4 +1,6 @@
-# Map
+---
+title: Map
+---
 
 The Map page displays all places in your family tree as interactive markers on a geographic map. It is accessible from the sidebar.
 
@@ -6,8 +8,9 @@ The Map page displays all places in your family tree as interactive markers on a
 
 Only places that have GPS coordinates stored in the Gramps database are shown on the map. Places without coordinates are silently omitted. GPS coordinates can be set on the place detail page (edit the place and fill in the latitude and longitude fields).
 
-!!! tip
-    If many of your places are missing from the map, open a place detail page and check whether latitude and longitude are set. You can add or correct coordinates directly from the place's edit view.
+:::tip
+If many of your places are missing from the map, open a place detail page and check whether latitude and longitude are set. You can add or correct coordinates directly from the place's edit view.
+:::
 
 Each place with coordinates is shown as a marker. Clicking a marker opens a summary card showing the place name and its linked events and people. Click the place name in the card to open the full place detail page.
 
@@ -51,8 +54,9 @@ Switches the base map to [OpenHistoricalMap](https://www.openhistoricalmap.org) 
 
 When the Historical Map layer is active, the time slider also filters the map tiles themselves: OHM renders the map as it appeared in the selected year, so historical borders, place names, and features are shown instead of the modern ones. This makes it possible to see both your ancestor's location and the contemporary geographic and political context in a single view.
 
-!!! note
-    OpenHistoricalMap coverage varies by region and period. Areas or eras with sparse contributions may show limited historical detail. If you notice missing or inaccurate historical data, consider [contributing to OpenHistoricalMap](https://www.openhistoricalmap.org) – it is an open community project that anyone can edit.
+:::note
+OpenHistoricalMap coverage varies by region and period. Areas or eras with sparse contributions may show limited historical detail. If you notice missing or inaccurate historical data, consider [contributing to OpenHistoricalMap](https://www.openhistoricalmap.org) – it is an open community project that anyone can edit.
+:::
 
 ## Custom map overlays
 
@@ -81,7 +85,7 @@ Places can have map files attached as media objects – for example the boundari
 
 When you select a place on the map, its map files are drawn on top of the map, using the colours stored in the file where it has them. This also works for places without coordinates: the map then zooms to the area covered by the files. While the place is selected, its files are listed in the layer switcher under "Your maps", where you can switch each of them off.
 
-To add a map file to a place, add it to the place's gallery like any other [media file](media.md).
+To add a map file to a place, add it to the place's gallery like any other [media file](../media/).
 
 ## Wikidata buildings
 
@@ -95,5 +99,6 @@ Users who can add objects see a **Save as place** button in the building's detai
 
 If a place in your tree is at the same location as the building, the button reads **Open saved place** instead and shows that place.
 
-!!! info
-    The server administrator can remove the Wikidata buildings layer with the `mapWikidata` option of the [frontend configuration](../install_setup/frontend-config.md).
+:::note
+The server administrator can remove the Wikidata buildings layer with the `mapWikidata` option of the [frontend configuration](../../install_setup/frontend-config/).
+:::

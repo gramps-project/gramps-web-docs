@@ -1,4 +1,6 @@
-# Lesezeichen
+---
+title: Lesezeichen
+---
 
 Mit Lesezeichen kannst du Links zu häufig aufgerufenen Objekten (Personen, Familien, Orten, Quellen usw.) speichern, um schnell auf sie zuzugreifen.
 
@@ -18,5 +20,6 @@ Ein typischer Anwendungsfall besteht darin, die Person oder Familie, die du gera
 
 Lesezeichen werden im lokalen Speicher des Browsers gespeichert und sind auf den aktuellen Stammbaum beschränkt. Sie gelten nur für das von dir verwendete Gerät und den verwendeten Browser und werden nicht zwischen Geräten synchronisiert oder für andere Benutzer freigegeben.
 
-!!! note
-    Die Lesezeichen in Gramps Web sind unabhängig von den Lesezeichen in Gramps Desktop. Sie werden nicht in der Gramps-Datenbank gespeichert und erscheinen weder in Gramps Desktop noch umgekehrt.
+:::note
+Die Lesezeichen in Gramps Web sind unabhängig von den Lesezeichen in Gramps Desktop. Sie werden nicht in der Gramps-Datenbank gespeichert und erscheinen weder in Gramps Desktop noch umgekehrt.
+:::

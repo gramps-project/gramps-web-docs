@@ -1,4 +1,6 @@
-# Use the built-in blog
+---
+title: Use the built-in blog
+---
 
 The blog is meant for presenting stories about your family history research.
 
@@ -20,7 +22,7 @@ Saving the form creates the underlying source, note, and `Blog` tag for you, as 
 
 ### Adding a post manually
 
-You can also create a post by building the underlying objects yourself. This is the only way to do it in Gramps Desktop ([synchronized](../administration/sync.md) with Gramps Web), and the steps are the same in both applications:
+You can also create a post by building the underlying objects yourself. This is the only way to do it in Gramps Desktop ([synchronized](../../administration/sync/) with Gramps Web), and the steps are the same in both applications:
 
 - Add a new source. The title of the source will be the title of your blog post, the author of the source will be the author of the post.
 - Optionally, associate the source with a repository corresponding to your Gramps Web blog

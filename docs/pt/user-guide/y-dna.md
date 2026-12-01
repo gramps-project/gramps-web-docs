@@ -1,7 +1,10 @@
-# Usando o Gramps Web para Análise de Y-DNA
+---
+title: Usando o Gramps Web para Análise de Y-DNA
+---
 
-!!! note "Nota"
-    Este recurso requer a versão 3.3.0 ou posterior da API do Gramps Web e a versão 25.9.0 ou posterior do frontend do Gramps Web.
+:::note[Nota]
+Este recurso requer a versão 3.3.0 ou posterior da API do Gramps Web e a versão 25.9.0 ou posterior do frontend do Gramps Web.
+:::
 
 A visualização de Y-DNA no Gramps Web pode usar dados brutos de polimorfismo de nucleotídeo único (SNP) do cromossomo Y para determinar o haplogrupo Y-DNA mais provável de uma pessoa e exibir os ancestrais derivados na árvore do cromossomo Y humano, juntamente com estimativas de tempo.
 
@@ -35,7 +38,7 @@ O ícone em cada caixa de clade abre essa clade no site YFull.
 
 ## Dados privados de Y-DNA
 
-As janelas para adicionar e editar dados de Y-DNA têm um interruptor **Privado**. Dados privados de Y-DNA são ocultados de usuários que não podem visualizar registros privados. Veja [Registros privados](privacy.md).
+As janelas para adicionar e editar dados de Y-DNA têm um interruptor **Privado**. Dados privados de Y-DNA são ocultados de usuários que não podem visualizar registros privados. Veja [Registros privados](../privacy/).
 
 ## Instruções para obter dados SNP de serviços de teste
 

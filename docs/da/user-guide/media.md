@@ -1,3 +1,7 @@
+---
+title: Tilføj mediefiler
+---
+
 Der er to måder at tilføje en ny mediefil (et billede, lydfil, videofil eller enhver anden fil), og eksisterende mediefiler kan linkes til nye objekter, når de oprettes:
 
 ## Tilføj en ny selvstændig mediefil
@@ -35,11 +39,11 @@ Når du opretter en person sammen med deres fødsels- og dødsbegivenheder, er d
 
 ## Gennemse medier
 
-Medievisningen viser medieobjekterne som et galleri af miniaturebilleder eller som en liste; valget huskes i din browser. Ligesom de andre [listevisninger](lists.md) kan den sorteres (inklusive efter dato), filtreres og bruges til at vælge og slette medier i bulk.
+Medievisningen viser medieobjekterne som et galleri af miniaturebilleder eller som en liste; valget huskes i din browser. Ligesom de andre [listevisninger](../lists/) kan den sorteres (inklusive efter dato), filtreres og bruges til at vælge og slette medier i bulk.
 
 Klik på en flise i galleriet for at åbne mediet i lysboksen. Brug piletasterne, swipe, eller klik på pilknapperne for at træde igennem de filtrerede og sorterede resultater, på tværs af sider. **Detaljer** knappen i lysboksen åbner medieobjektets side. Klik på en række i liste-layoutet åbner medieobjektets side direkte.
 
-Videoer vises med et miniaturebillede og en afspilningsknap. Lyd- og videofiler kan afspilles på medieobjektets side, i lysboksen, i [blogindlæg](blog.md) og når de er indlejret i noter.
+Videoer vises med et miniaturebillede og en afspilningsknap. Lyd- og videofiler kan afspilles på medieobjektets side, i lysboksen, i [blogindlæg](../blog/) og når de er indlejret i noter.
 
 ## Tekstgenkendelse (OCR)
 
@@ -49,5 +53,6 @@ Klik på "Tekstgenkendelse", vælg sproget for teksten vist i billedet, og klik 
 
 Hvis din bruger har redigeringsrettigheder, klik på "Gem som note" for at oprette en ny note (af typen "Transkript") indeholdende den genkendte tekst og linke den til medieobjektet.
 
-!!! tip
-    OCR-nøjagtighed afhænger i høj grad af billedkvalitet og det valgte sprog. Hvis resultatet ser forkert ud, så prøv et andet sprog – for eksempel kræver historiske tyske dokumenter ofte Fraktur-varianten frem for almindelig tysk.
+:::tip
+OCR-nøjagtighed afhænger i høj grad af billedkvalitet og det valgte sprog. Hvis resultatet ser forkert ud, så prøv et andet sprog – for eksempel kræver historiske tyske dokumenter ofte Fraktur-varianten frem for almindelig tysk.
+:::

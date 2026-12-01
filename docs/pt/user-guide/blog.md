@@ -1,4 +1,6 @@
-# Use o blog embutido
+---
+title: Use o blog embutido
+---
 
 O blog é destinado a apresentar histórias sobre sua pesquisa de história familiar.
 
@@ -20,7 +22,7 @@ Salvar o formulário cria a fonte subjacente, a nota e a tag `Blog` para você, 
 
 ### Adicionando uma postagem manualmente
 
-Você também pode criar uma postagem construindo os objetos subjacentes você mesmo. Esta é a única maneira de fazê-lo no Gramps Desktop ([sincronizado](../administration/sync.md) com o Gramps Web), e os passos são os mesmos em ambos os aplicativos:
+Você também pode criar uma postagem construindo os objetos subjacentes você mesmo. Esta é a única maneira de fazê-lo no Gramps Desktop ([sincronizado](../../administration/sync/) com o Gramps Web), e os passos são os mesmos em ambos os aplicativos:
 
 - Adicione uma nova fonte. O título da fonte será o título da sua postagem no blog, o autor da fonte será o autor da postagem.
 - Opcionalmente, associe a fonte a um repositório correspondente ao seu blog no Gramps Web.

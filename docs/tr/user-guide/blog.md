@@ -1,4 +1,6 @@
-# Yerleşik Blogu Kullanma
+---
+title: Yerleşik Blogu Kullanma
+---
 
 Blog, ailenizin tarih araştırmaları hakkında hikayeler sunmak için tasarlanmıştır.
 
@@ -20,7 +22,7 @@ Formu kaydetmek, sizin için temel kaynak, not ve `Blog` etiketini oluşturur; b
 
 ### Gönderiyi manuel olarak ekleme
 
-Ayrıca, temel nesneleri kendiniz oluşturarak bir gönderi oluşturabilirsiniz. Bu, Gramps Desktop'ta ([Gramps Web ile senkronize](../administration/sync.md)) yapmanın tek yoludur ve adımlar her iki uygulamada da aynıdır:
+Ayrıca, temel nesneleri kendiniz oluşturarak bir gönderi oluşturabilirsiniz. Bu, Gramps Desktop'ta ([Gramps Web ile senkronize](../../administration/sync/)) yapmanın tek yoludur ve adımlar her iki uygulamada da aynıdır:
 
 - Yeni bir kaynak ekleyin. Kaynağın başlığı, blog gönderinizin başlığı olacak, kaynağın yazarı ise gönderinin yazarı olacaktır.
 - İsteğe bağlı olarak, kaynağı Gramps Web blogunuza karşılık gelen bir depo ile ilişkilendirin.

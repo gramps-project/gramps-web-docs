@@ -1,13 +1,12 @@
 ---
-hide:
-  - navigation
+title: Отримати допомогу
 ---
 
 Якщо у вас виникли проблеми або вам потрібна допомога з Gramps Web, будь ласка, виберіть один із наведених варіантів.
 
-[Форум :material-forum:](https://gramps.discourse.group/c/gramps-web/){ .md-button }
-[Проблеми з бекендом :material-github:](https://github.com/gramps-project/gramps-web-api/issues){ .md-button }
-[Проблеми з фронтендом :material-github:](https://github.com/gramps-project/gramps-web/issues){ .md-button }
+<a class="gw-button" href="https://gramps.discourse.group/c/gramps-web/">Форум</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Проблеми з бекендом</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Проблеми з фронтендом</a>
 
 Дивіться нижче кілька порад, з чого почати.
 

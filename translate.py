@@ -109,7 +109,10 @@ TERMINOLOGY (always use these translations, consistent with official Gramps Germ
 INSTRUCTIONS:
 - Translate ALL text content to {target_lang_name}
 - Preserve ALL Markdown formatting exactly (tables, links, code blocks, etc.)
-- Keep URLs, file paths, and code unchanged
+- Keep the YAML frontmatter between the `---` lines: translate only the values of `title` and `description`, keep all keys and other values unchanged
+- Keep aside markers such as `:::note`, `:::tip`, `:::caution`, `:::danger` and the closing `:::` unchanged; translate only a title in square brackets after them, e.g. `:::note[Title]`
+- Keep HTML tags and their attributes unchanged, translating only the text between tags and `alt` texts
+- Keep URLs, file paths, and code unchanged, including relative links such as `../search/`
 - Maintain the exact structure and line breaks
 {glossary}
 Document to translate:

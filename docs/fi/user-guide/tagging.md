@@ -1,3 +1,7 @@
+---
+title: Merkitse henkilöt kuviin
+---
+
 Gramps Web mahdollistaa ihmisten merkitsemisen valokuvissa, samoin kuin Gramps Desktop, yhdistäen henkilön ja mediaobjektin. Tämä helpottuu automaattisen kasvojentunnistuksen avulla.
 
 Kuvan alue voidaan liittää ei vain henkilöön, vaan myös perheeseen, tapahtumaan, paikkaan, lähteeseen tai lainaukseen – esimerkiksi rakennukseen valokuvassa tai lainaukseen skannatulla sivulla. Yhdellä objektilla voi olla useita alueita samassa kuvassa, esimerkiksi albumisivulla, jossa on useampi valokuva samasta henkilöstä.

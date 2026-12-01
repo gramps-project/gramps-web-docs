@@ -1,4 +1,6 @@
-# Cài đặt phát triển frontend
+---
+title: Cài đặt phát triển frontend
+---
 
 Trang này mô tả các bước cần thiết để bắt đầu với phát triển frontend.
 
@@ -6,7 +8,7 @@ Trang này mô tả các bước cần thiết để bắt đầu với phát tr
 
 Cài đặt phát triển được khuyến nghị sử dụng Visual Studio Code với devcontainers. Cách tiếp cận này sẽ tạo ra một môi trường phát triển được cấu hình sẵn với tất cả các công cụ bạn cần.
 
-Xem [Cài đặt phát triển backend](../backend/setup.md#prerequisites) để biết các yêu cầu cần thiết.
+Xem [Cài đặt phát triển backend](../../backend/setup/#prerequisites) để biết các yêu cầu cần thiết.
 
 ## Bắt đầu
 
@@ -19,7 +21,7 @@ Xem [Cài đặt phát triển backend](../backend/setup.md#prerequisites) để
 
 Để chạy máy chủ phát triển frontend và xem trước tác động của các thay đổi của bạn trong trình duyệt, bạn có thể sử dụng các tác vụ được định nghĩa sẵn trong dev container.
 
-Để điều này hoạt động, trước tiên bạn cần khởi động một phiên bản của [Gramps Web API backend](../backend/setup.md#tasks). Cách dễ nhất để làm điều này là sử dụng dev container backend và [chạy tác vụ "Serve Web API"](../backend/setup.md#tasks) trong một cửa sổ VS Code riêng biệt.
+Để điều này hoạt động, trước tiên bạn cần khởi động một phiên bản của [Gramps Web API backend](../../backend/setup/#tasks). Cách dễ nhất để làm điều này là sử dụng dev container backend và [chạy tác vụ "Serve Web API"](../../backend/setup/#tasks) trong một cửa sổ VS Code riêng biệt.
 
 Khi backend đang chạy, bạn có thể chạy máy chủ phát triển frontend bằng cách chọn "Tasks: Run Task" từ bảng lệnh (Ctrl+Shift+P hoặc Cmd+Shift+P) và sau đó chọn "Serve Gramps Web frontend".
 

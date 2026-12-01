@@ -1,10 +1,12 @@
-# Käyttäjien hallinta
+---
+title: Käyttäjien hallinta
+---
 
 Käyttäjien hallintaliittymä on saatavilla **Asetukset > Hallitse käyttäjiä** (käyttäjäkuvake ylävalikkopalkissa). Se on vain käyttäjien käytettävissä, joilla on Omistaja- tai Ylläpitäjärooli.
 
 ## Käyttäjäroolit
 
-Katso [Käyttäjäjärjestelmä](../install_setup/users.md) saadaksesi täydellisen kuvauksen saatavilla olevista käyttäjärooleista ja niiden oikeuksista. Pääero vieraiden ja jäsenten välillä on se, että vieraat eivät näe [yksityisiä tietoja](../user-guide/privacy.md), joten valitse rooli yhdessä sen kanssa, mitä merkitset yksityiseksi.
+Katso [Käyttäjäjärjestelmä](../../install_setup/users/) saadaksesi täydellisen kuvauksen saatavilla olevista käyttäjärooleista ja niiden oikeuksista. Pääero vieraiden ja jäsenten välillä on se, että vieraat eivät näe [yksityisiä tietoja](../../user-guide/privacy/), joten valitse rooli yhdessä sen kanssa, mitä merkitset yksityiseksi.
 
 ## Näytä ja suodata käyttäjiä
 
@@ -32,8 +34,9 @@ Sähköpostiosoitteiden ei tarvitse olla ainutlaatuisia (Gramps Web API 3.22:sta
 
 Käyttäjän poistaminen tai salasanan muuttaminen päättää kaikki heidän istuntonsa 15 minuutin sisällä.
 
-!!! note
-    Omistajat eivät voi muokata, muuttaa salasanan tai poistaa käyttäjiä, joilla on korkeampi rooli, kuten sivuston ylläpitäjä. Samalla roolilla olevat käyttäjät, kuten kaksi puun omistajaa, voivat hallita toisiaan.
+:::note
+Omistajat eivät voi muokata, muuttaa salasanan tai poistaa käyttäjiä, joilla on korkeampi rooli, kuten sivuston ylläpitäjä. Samalla roolilla olevat käyttäjät, kuten kaksi puun omistajaa, voivat hallita toisiaan.
+:::
 
 ## Lisää käyttäjä manuaalisesti
 
@@ -43,12 +46,13 @@ Napsauta **lisää käyttäjä** (henkilö-lisää) kuvaketta taulukon yläpuole
 
 Napsauta poisto (roskakori) kuvaketta missä tahansa rivissä ja vahvista dialogi. Tätä toimintoa ei voi peruuttaa.
 
-!!! note
-    Jotta puu ei jäisi ilman ketään, joka voi hallita sitä, et voi alentaa omaa rooliasi alle Omistajan tai poistaa omaa tiliäsi, jos olet puun ainoa Omistaja tai Ylläpitäjä. Edistä toista käyttäjää ensin Omistajaksi. Ylläpitäjä voi silti muuttaa tai poistaa toisen käyttäjän puun viimeisen omistajan, koska he voivat nimittää uuden.
+:::note
+Jotta puu ei jäisi ilman ketään, joka voi hallita sitä, et voi alentaa omaa rooliasi alle Omistajan tai poistaa omaa tiliäsi, jos olet puun ainoa Omistaja tai Ylläpitäjä. Edistä toista käyttäjää ensin Omistajaksi. Ylläpitäjä voi silti muuttaa tai poistaa toisen käyttäjän puun viimeisen omistajan, koska he voivat nimittää uuden.
+:::
 
 ## Vie ja tuo käyttäjätilit
 
-Nämä painikkeet ovat hyödyllisiä, kun [siirretään toiseen Gramps Web -instanssiin](export.md).
+Nämä painikkeet ovat hyödyllisiä, kun [siirretään toiseen Gramps Web -instanssiin](../export/).
 
 - **Vie käyttäjätiedot** (latauskuvake) – lataa JSON-tiedosto, joka sisältää kaikki käyttäjätilit (ilman salasanoja, koska salasanat tallennetaan salattuna).
 - **Tuo käyttäjätilit** (ryhmä-lisää kuvake) – lataa aiemmin viety JSON-tiedosto luodaksesi käyttäjätilit suurina erinä. Kaikkien tuotuja käyttäjiä on asetettava uusi salasana "Unohditko salasanan" linkin kautta, koska salasanoja ei voida siirtää.
@@ -57,8 +61,9 @@ Nämä painikkeet ovat hyödyllisiä, kun [siirretään toiseen Gramps Web -inst
 
 Monipuun asetuksissa rekisteröintilinkki uusille käyttäjille näkyy käyttäjien hallintapaneelin yläosassa. Voit kopioida tämän linkin ja jakaa sen ihmisten kanssa, joita haluat kutsua rekisteröimään tilin puussasi.
 
-!!! note
-    Yksittäisen puun asetuksissa on yleinen "Rekisteröidy" linkki kirjautumissivulla; puukohtainen rekisteröintilinkki on tarpeen vain monipuun asennuksissa.
+:::note
+Yksittäisen puun asetuksissa on yleinen "Rekisteröidy" linkki kirjautumissivulla; puukohtainen rekisteröintilinkki on tarpeen vain monipuun asennuksissa.
+:::
 
 ## AI-chat-oikeudet
 

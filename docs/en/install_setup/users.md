@@ -1,4 +1,6 @@
-# User system
+---
+title: User system
+---
 
 Gramps Web is not meant to be exposed to the internet for public access, but only by authenticated users. User accounts can be created by the site owner via the command line or web interface, or by self-registration and subsequent approval by the site owner.
 
@@ -15,13 +17,13 @@ Editor | 3 | Contributor + edit and delete objects
 Owner | 4 | Editor + manage users
 Admin | 5 | Owner + edit other trees in multi-tree setup
 
-Whether a record is private is set per record, see [Private records](../user-guide/privacy.md). Nothing is private by default, not even living people.
+Whether a record is private is set per record, see [Private records](../../user-guide/privacy/). Nothing is private by default, not even living people.
 
 \* Note that the "Contributor" role is currently only partially supported; e.g., family objects cannot be added since they imply a modification of the underlying Gramps person objects of family members. It is recommended to use the other roles whenever possible.
 
 ## Configuring who can use AI chat
 
-If you have [configured AI chat](chat.md), you will see an option here to choose which user groups are allowed to use the chat feature.
+If you have [configured AI chat](../chat/), you will see an option here to choose which user groups are allowed to use the chat feature.
 
 ## Managing users
 
@@ -34,7 +36,7 @@ The owner account required to first access the web app can be added in the onboa
 
 ### Managing users on the command line
 
-When using [Docker Compose](deployment.md), the basic command is
+When using [Docker Compose](../deployment/), the basic command is
 
 ```bash
 docker compose run grampsweb python3 -m gramps_webapi user COMMAND [ARGS]

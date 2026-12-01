@@ -1,6 +1,8 @@
-# Kiểm tra và xác minh dữ liệu
+---
+title: Kiểm tra và xác minh dữ liệu
+---
 
-Phần **Xử lý Cây Gia Đình** trong [Cài đặt Quản trị](settings.md) chứa hai công cụ kiểm tra cây gia đình: một cho các vấn đề kỹ thuật trong cơ sở dữ liệu và một cho dữ liệu không hợp lý.
+Phần **Xử lý Cây Gia Đình** trong [Cài đặt Quản trị](../settings/) chứa hai công cụ kiểm tra cây gia đình: một cho các vấn đề kỹ thuật trong cơ sở dữ liệu và một cho dữ liệu không hợp lý.
 
 ## Kiểm tra và Sửa chữa Cơ sở Dữ liệu
 
@@ -21,5 +23,6 @@ Dưới **Tùy chọn**, bạn có thể điều chỉnh các ngưỡng mà các
 
 Nhấn **Xác minh Dữ liệu** để bắt đầu. Kiểm tra sẽ chạy như một tác vụ nền, và các phát hiện sau đó sẽ được liệt kê dưới **Kết quả Xác minh Dữ liệu**. Công cụ này không thay đổi gì: nó chỉ báo cáo những gì nó tìm thấy.
 
-!!! note
-    Một phát hiện không phải là bằng chứng của một lỗi. Những cuộc sống dài và khoảng cách tuổi tác lớn thực sự xảy ra, vì vậy hãy coi kết quả như một danh sách những điều cần kiểm tra hơn là một danh sách những điều cần sửa chữa.
+:::note
+Một phát hiện không phải là bằng chứng của một lỗi. Những cuộc sống dài và khoảng cách tuổi tác lớn thực sự xảy ra, vì vậy hãy coi kết quả như một danh sách những điều cần kiểm tra hơn là một danh sách những điều cần sửa chữa.
+:::

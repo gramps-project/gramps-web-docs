@@ -1,18 +1,22 @@
-# Sukupuun muokkaaminen
+---
+title: Sukupuun muokkaaminen
+---
 
 Esivanhempien puun näkymä tarjoaa nopean tavan rakentaa ja laajentaa sukupuun rakennetta suoraan kaaviosta, ilman että tarvitsee poistua puun näkymästä.
 
-!!! note
-    Puun muokkaaminen on saatavilla Esivanhempien puussa, Jälkeläisten puussa, Tiimalasikaaviossa ja Suhdekaaviossa. Se ei ole saatavilla Fanikaaviossa. Vain käyttäjät, joilla on Toimittajan rooli tai korkeampi, voivat käyttää sitä.
+:::note
+Puun muokkaaminen on saatavilla Esivanhempien puussa, Jälkeläisten puussa, Tiimalasikaaviossa ja Suhdekaaviossa. Se ei ole saatavilla Fanikaaviossa. Vain käyttäjät, joilla on Toimittajan rooli tai korkeampi, voivat käyttää sitä.
+:::
 
 ## Muokkaustilaan siirtyminen ja sieltä poistuminen
 
-Muokkausoikeudet omaavat käyttäjät näkevät kelluvan kynäpainikkeen (alhaalla oikealla) tuetuilla kaaviopäivillä. Napsauta sitä siirtyäksesi muokkaustilaan – tai paina `e` [näppäinoikoreittiä](shortcuts.md). Sovelluspalkki näyttää muokkaustilan indikaattorin.
+Muokkausoikeudet omaavat käyttäjät näkevät kelluvan kynäpainikkeen (alhaalla oikealla) tuetuilla kaaviopäivillä. Napsauta sitä siirtyäksesi muokkaustilaan – tai paina `e` [näppäinoikoreittiä](../shortcuts/). Sovelluspalkki näyttää muokkaustilan indikaattorin.
 
 Jokainen muutos (henkilön lisääminen tai yhdistäminen) tallennetaan tietokantaan heti, kun se vahvistetaan dialogissa. Poistuaksesi muokkaustilasta, napsauta sulkemispainiketta sovelluspalkissa tai vaihda toiseen kaaviovälilehteen.
 
-!!! note
-    Kaaviovälilehtien vaihtaminen poistaa automaattisesti muokkaustilan.
+:::note
+Kaaviovälilehtien vaihtaminen poistaa automaattisesti muokkaustilan.
+:::
 
 ## Perheenjäsenen lisääminen
 

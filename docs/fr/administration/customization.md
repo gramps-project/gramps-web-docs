@@ -1,16 +1,20 @@
-# Personnaliser l'arbre
+---
+title: Personnaliser l'arbre
+---
 
-Les propriétaires et administrateurs d'arbre peuvent adapter le nom et l'apparence de l'arbre, ainsi que sa page d'accueil, pour tous les utilisateurs. Ces paramètres se trouvent dans les sections **Paramètres de l'arbre** et **Personnalisation** des [Paramètres d'administration](settings.md).
+Les propriétaires et administrateurs d'arbre peuvent adapter le nom et l'apparence de l'arbre, ainsi que sa page d'accueil, pour tous les utilisateurs. Ces paramètres se trouvent dans les sections **Paramètres de l'arbre** et **Personnalisation** des [Paramètres d'administration](../settings/).
 
 ## Nom de l'arbre généalogique
 
-!!! note
-    Renommer l'arbre ne fonctionne que dans une [configuration multi-arbre](../install_setup/multi-tree.md) ou lorsque `TREE_ID` est explicitement défini dans la [configuration du serveur](../install_setup/configuration.md). Dans une installation par défaut à arbre unique sans `TREE_ID` défini, cela générera une erreur.
+:::note
+Renommer l'arbre ne fonctionne que dans une [configuration multi-arbre](../../install_setup/multi-tree/) ou lorsque `TREE_ID` est explicitement défini dans la [configuration du serveur](../../install_setup/configuration/). Dans une installation par défaut à arbre unique sans `TREE_ID` défini, cela générera une erreur.
+:::
 
 Cela permet de changer le nom de la base de données d'arbre généalogique Gramps sous-jacente. Entrez un nouveau nom et cliquez sur **Renommer** pour appliquer.
 
-!!! tip
-    Si vous souhaitez uniquement changer le nom affiché dans la barre de l'application sans renommer la base de données, utilisez plutôt le paramètre [Titre de l'application](#app-title).
+:::tip
+Si vous souhaitez uniquement changer le nom affiché dans la barre de l'application sans renommer la base de données, utilisez plutôt le paramètre [Titre de l'application](#app-title).
+:::
 
 ## Informations sur le chercheur
 

@@ -1,8 +1,2 @@
-mkdocs
-mkdocs-material>=9.7.0
-mkdocs-glightbox
-mkdocs-redirects
-mkdocs-static-i18n
-
 openai
 python-dotenv

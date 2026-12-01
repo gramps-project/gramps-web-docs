@@ -1,4 +1,6 @@
-# Listeler
+---
+title: Listeler
+---
 
 Gramps Web'deki her nesne türünün bir liste görünümü vardır: İnsanlar, Aileler, Olaylar, Yerler, Kaynaklar, Alıntılar, Depolar, Notlar ve Medya. Hepsi aynı şekilde çalışır ve sıralama, filtreleme ve toplu düzenleme için aynı araçları paylaşır.
 
@@ -26,7 +28,7 @@ Filtre panelini açmak için **filtre** butonuna tıklayın. Birleştirilebilen 
 
 - **Hazır filtreler**, nesne türüne bağlı olarak katlanabilir bölümlerde bulunur. Örneğin, insanlar için isim, doğum yılı, ölüm yılı, çeşitli kişi özellikleri, ilişki sayısı, etiketler ve bir nesnenin özel mi yoksa kamuya açık mı olduğunu filtreleyebilirsiniz. Aileler baba, anne veya bir çocuğun adıyla, kaynaklar yazarla ve yerler ile depolar türlerine göre filtrelenebilir.
 - **Gelişmiş filtre** – hazır filtrelerin ifade edemediği koşullar için bir koşul oluşturucu, [aşağıda](#advanced-filter) açıklanmıştır.
-- **GOQL** – [Gramps Nesne Sorgu Dili](goql.md) için bir ifade yazmak üzere bir metin alanı, sözdizimi vurgulaması ile. İfadeyi yazın ve Enter tuşuna basın veya **Uygula** butonuna tıklayın. İfade geçersizse, alan hata olarak işaretlenir. Bir ifade diğer filtrelerin üzerine uygulanır.
+- **GOQL** – [Gramps Nesne Sorgu Dili](../goql/) için bir ifade yazmak üzere bir metin alanı, sözdizimi vurgulaması ile. İfadeyi yazın ve Enter tuşuna basın veya **Uygula** butonuna tıklayın. İfade geçersizse, alan hata olarak işaretlenir. Bir ifade diğer filtrelerin üzerine uygulanır.
 
 Aktif filtreler, araç çubuğunun altında bir satırda çipler olarak gösterilir. Tek bir filtreyi kaldırmak için çipin temizleme butonuna tıklayın veya hepsini birden kaldırmak için **Tüm filtreleri temizle** seçeneğini kullanın.
 
@@ -44,8 +46,9 @@ Listeyi filtrelemek için **Uygula** butonuna tıklayın.
 
 Hazır filtreler ve yapılandırıcıyı açtığınızda aktif olan GOQL ifadesi burada koşul olarak görünür. Bir GOQL ifadesi, kendi koşulu olarak da eklenebilir; örneğin, birkaç ifadeyi **Herhangi bir koşul** ile birleştirmek için. Oluşturduğunuz filtre, hazır filtrelerle ifade edilebiliyorsa, uygulandıktan sonra onlarla birlikte gösterilir. Aksi takdirde, tek bir **Gelişmiş filtre** çipi olarak gösterilir ve filtre paneli, yapılandırıcıyı yeniden açmak için bir **Düzenle** butonu sunar.
 
-!!! not
-    Gramps Masaüstü'nde kaydedilen özel filtrelere atıfta bulunan kurallar yapılandırıcıda mevcut değildir. Kurallar, Gramps Web API 3.24 veya daha yenisi ile dilinizde gösterilir.
+:::note
+Gramps Masaüstü'nde kaydedilen özel filtrelere atıfta bulunan kurallar yapılandırıcıda mevcut değildir. Kurallar, Gramps Web API 3.24 veya daha yenisi ile dilinizde gösterilir.
+:::
 
 #### Kaydedilmiş filtreler
 
@@ -67,10 +70,11 @@ Tablo başlığındaki onay kutusu, mevcut sayfadaki tüm nesneleri seçer. Eğe
 
 Bir veya daha fazla nesneyi seçin, **Sil** seçeneğini seçin ve **Uygula** butonuna tıklayın. Bir onay iletişim kutusu, işlemi onaylamanızı ister ve bu işlemin geri alınamayacağına dair uyarıda bulunur.
 
-On nesneden fazla silme işlemi arka planda bir görev olarak çalışır. İlerleme, **Uygula** butonunun yanında ve [Bildirimler](notifications.md) bölümünde gösterilir ve işlem tamamlandığında liste yeniden yüklenir.
+On nesneden fazla silme işlemi arka planda bir görev olarak çalışır. İlerleme, **Uygula** butonunun yanında ve [Bildirimler](../notifications/) bölümünde gösterilir ve işlem tamamlandığında liste yeniden yüklenir.
 
-!!! ipucu
-    Silme işlemleri, [revizyon geçmişinde](revisions.md) diğer değişiklikler gibi kaydedilir, bu nedenle yanlış bir toplu silme işlemi, ilgili işlemi geri alarak tersine çevrilebilir.
+:::note
+Silme işlemleri, [revizyon geçmişinde](../revisions/) diğer değişiklikler gibi kaydedilir, bu nedenle yanlış bir toplu silme işlemi, ilgili işlemi geri alarak tersine çevrilebilir.
+:::
 
 ### Etiketler ve gizlilik
 
@@ -78,9 +82,9 @@ On nesneden fazla silme işlemi arka planda bir görev olarak çalışır. İler
 
 - **Etiket Ekle**, mevcut bir etiketi veya iletişim kutusunda oluşturduğunuz yeni bir etiketi ekler.
 - **Etiket Kaldır**, seçilen nesnelerden mevcut olan bir etiketi kaldırır.
-- **Gizlilik**, seçilen nesneleri özel veya kamuya açık olarak işaretler. Bu yalnızca nesnelerin kendilerini değiştirir, parçalarını veya bağlantılı kayıtları değil – [Özel kayıtlar](privacy.md) bölümüne bakın.
+- **Gizlilik**, seçilen nesneleri özel veya kamuya açık olarak işaretler. Bu yalnızca nesnelerin kendilerini değiştirir, parçalarını veya bağlantılı kayıtları değil – [Özel kayıtlar](../privacy/) bölümüne bakın.
 
-Silme işlemlerinde olduğu gibi, on nesneden fazla düzenleme işlemi arka planda bir görev olarak çalışır. Değişiklikler, [revizyon geçmişinde](revisions.md) bir işlem olarak kaydedilir, böylece birlikte geri alınabilirler.
+Silme işlemlerinde olduğu gibi, on nesneden fazla düzenleme işlemi arka planda bir görev olarak çalışır. Değişiklikler, [revizyon geçmişinde](../revisions/) bir işlem olarak kaydedilir, böylece birlikte geri alınabilirler.
 
 ### Birleştir
 

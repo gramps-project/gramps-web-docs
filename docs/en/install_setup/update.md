@@ -1,4 +1,6 @@
-# Update Gramps Web
+---
+title: Update Gramps Web
+---
 
 If you are using one of the installation methods based on Docker Compose, updating Gramps Web to the latest version is simple. In the folder where your `docker-compose.yml` is located, run the following commands
 

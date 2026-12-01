@@ -1,3 +1,7 @@
+---
+title: Rekisteröityminen
+---
+
 Yksittäisen puun asennuksessa kuka tahansa voi rekisteröidä uuden tilin Gramps Web -instanssiin, mutta se on aktivoitava manuaalisesti sivuston omistajan toimesta ennen kuin siihen voi kirjautua.
 
 Monipuun asennuksessa käyttäjät tarvitsevat lisäksi puun ID:n rekisteröityäkseen; käytännössä tämä tarkoittaa, että he voivat rekisteröityä käyttämällä puun omistajan jakamaa rekisteröintilinkkiä.
@@ -24,6 +28,6 @@ Jos vahvistussähköposti ei saavu (ja olet tarkistanut roskapostikansion), voi 
 
 ## 4. Ota tili käyttöön
 
-Kun sähköpostiosoite on vahvistettu, puun omistaja saa sähköpostiviestin ja voi ottaa uuden käyttäjätilin käyttöön siirtymällä "Käyttäjähallinta" -osioon asetussivulla (johon pääsee käyttäjäkuvakkeen kautta sovelluksen yläreunassa) ja muuttamalla käyttäjän roolin "poistettu käytöstä" -tilasta johonkin [muiden roolien](../install_setup/users.md) vaihtoehdoista.
+Kun sähköpostiosoite on vahvistettu, puun omistaja saa sähköpostiviestin ja voi ottaa uuden käyttäjätilin käyttöön siirtymällä "Käyttäjähallinta" -osioon asetussivulla (johon pääsee käyttäjäkuvakkeen kautta sovelluksen yläreunassa) ja muuttamalla käyttäjän roolin "poistettu käytöstä" -tilasta johonkin [muiden roolien](../../install_setup/users/) vaihtoehdoista.
 
 Huomaa, että uusi käyttäjä *ei* saa automaattista ilmoitusta siitä, että heidän tiliään on aktivoitu, joten on suositeltavaa, että ylläpitäjä ilmoittaa heille henkilökohtaisesti.

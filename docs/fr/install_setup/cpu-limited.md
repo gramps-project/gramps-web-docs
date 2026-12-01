@@ -1,4 +1,6 @@
-# Limiter l'utilisation du CPU et de la mémoire
+---
+title: Limiter l'utilisation du CPU et de la mémoire
+---
 
 Dans la configuration recommandée basée sur Docker, Gramps Web utilise [Gunicorn](https://gunicorn.org/) pour servir le backend et [Celery](https://docs.celeryq.dev) pour les tâches en arrière-plan. Dans les deux cas, plusieurs processus de travail peuvent être exécutés en parallèle, ce qui rend l'application plus réactive du point de vue de l'utilisateur. Cependant, augmenter le nombre de travailleurs augmente également la quantité de RAM utilisée (même lorsque l'application est inactive) et permettre le traitement des requêtes en parallèle peut entraîner une forte utilisation du CPU (en particulier lorsque de nombreux utilisateurs utilisent l'application simultanément). Tant Gunicorn que Celery permettent de limiter le nombre de travailleurs parallèles.
 
@@ -30,10 +32,9 @@ services:
 
 Consultez [la documentation de Gunicorn](https://docs.gunicorn.org/en/stable/design.html#how-many-workers) pour décider du nombre idéal de travailleurs.
 
-!!! info
-    L'image Docker démarre Gunicorn avec l'option `--preload`, de sorte que les travailleurs partagent la mémoire de l'application chargée et chaque travailleur supplémentaire nécessite moins de mémoire. Si vous remplacez la commande Gunicorn, conservez `--preload` pour bénéficier de cela.
-
-
+:::note
+L'image Docker démarre Gunicorn avec l'option `--preload`, de sorte que les travailleurs partagent la mémoire de l'application chargée et chaque travailleur supplémentaire nécessite moins de mémoire. Si vous remplacez la commande Gunicorn, conservez `--preload` pour bénéficier de cela.
+:::
 
 ## Limiter le nombre de travailleurs Celery
 
@@ -46,5 +47,6 @@ Pour définir le nombre de travailleurs Celery, adaptez le paramètre `concurren
 
 Consultez [la documentation de Celery](https://docs.celeryq.dev/en/stable/userguide/workers.html#concurrency) pour décider du nombre idéal de travailleurs.
 
-!!! info
-    Si le drapeau `concurrency` est omis (ce qui était le cas dans la documentation de Gramps Web jusqu'à la version 2.5.0), il par défaut au nombre de cœurs CPU disponibles sur le système, ce qui pourrait consommer une quantité substantielle de mémoire.
+:::note
+Si le drapeau `concurrency` est omis (ce qui était le cas dans la documentation de Gramps Web jusqu'à la version 2.5.0), il par défaut au nombre de cœurs CPU disponibles sur le système, ce qui pourrait consommer une quantité substantielle de mémoire.
+:::

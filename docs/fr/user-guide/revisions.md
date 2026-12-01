@@ -1,4 +1,6 @@
-# Historique des révisions
+---
+title: Historique des révisions
+---
 
 La vue de l'historique des révisions montre toutes les modifications qui ont été apportées à l'arbre généalogique.
 
@@ -14,8 +16,9 @@ Pour voir l'historique d'une personne, d'une famille, d'un événement ou d'un a
 
 Cliquez sur **Afficher plus** pour charger des entrées plus anciennes ; pour les objets ayant un historique très long, seules les révisions les plus récentes sont affichées. Pour les objets modifiés avant que l'historique des révisions ne soit enregistré, l'onglet n'affiche que le moment de la dernière modification.
 
-!!! note
-    L'onglet Révisions est visible pour les membres et au-dessus et nécessite la version 3.22 ou ultérieure de l'API Web Gramps.
+:::note
+L'onglet Révisions est visible pour les membres et au-dessus et nécessite la version 3.22 ou ultérieure de l'API Web Gramps.
+:::
 
 ## Annuler une révision
 

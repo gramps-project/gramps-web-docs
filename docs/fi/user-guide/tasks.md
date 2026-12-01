@@ -1,4 +1,6 @@
-# Käytä sisäänrakennettua tehtävien hallintaa
+---
+title: Käytä sisäänrakennettua tehtävien hallintaa
+---
 
 Gramps Web sisältää sisäänrakennetun sukututkimustehtävien hallintatyökalun. Sen tarkoituksena on mahdollistaa tutkijoiden suunnitella ja priorisoida, mutta myös dokumentoida tehtävänsä. Tästä syystä tehtävät esitetään lähteinä Gramps-tietokannassa. Tehtävän valmistuttua siihen liittyvä sisältö voi toimia lähteenä, joka dokumentoi tutkimusprosessia.
 
@@ -25,7 +27,7 @@ Oletusarvoisesti tehtävälista on järjestetty tilan mukaan – valmiit tehtäv
 
 Napsauta tehtävää avataksesi sen. Muokkausoikeudet omaavat käyttäjät voivat myös napsauttaa tehtävän tilakuvaketta muuttaakseen sen tilaa suoraan listassa, esimerkiksi merkitäkseen sen valmiiksi.
 
-**Suodatin**-painike listan yläpuolella suodattaa tehtävät otsikon, tilan, prioriteetin tai tunnisteen mukaan, GOQL-ilmaisulla tai [edistyneellä suodattimella](lists.md#advanced-filter). Useiden tilojen tai prioriteettien valitseminen näyttää tehtäviä, joilla on jokin niistä, esimerkiksi kaikki avoimet ja estetyt tehtävät.
+**Suodatin**-painike listan yläpuolella suodattaa tehtävät otsikon, tilan, prioriteetin tai tunnisteen mukaan, GOQL-ilmaisulla tai [edistyneellä suodattimella](../lists/#advanced-filter). Useiden tilojen tai prioriteettien valitseminen näyttää tehtäviä, joilla on jokin niistä, esimerkiksi kaikki avoimet ja estetyt tehtävät.
 
 ## Muokkaa tehtävää
 

@@ -1,4 +1,6 @@
-# Impostazione dello sviluppo backend
+---
+title: Impostazione dello sviluppo backend
+---
 
 Questa pagina elenca i passaggi necessari per iniziare a sviluppare il [Gramps Web API](https://github.com/gramps-project/gramps-web-api/), il backend (componente server) di Gramps Web.
 
@@ -25,12 +27,13 @@ Puoi utilizzare Linux, macOS o Windows come sistema operativo.
 
     `Successfully installed gramps-webapi-x.x.x.`
 
-    !!! info
-        Per ricostruire il container in Visual Studio Code:
+    :::note
+    Per ricostruire il container in Visual Studio Code:
 
-        - Se sei nel container, utilizza il comando palette "Rebuild in container".
+    - Se sei nel container, utilizza il comando palette "Rebuild in container".
 
-        - Se sei nella vista cartella (cioè non nel container) utilizza il comando palette "Rebuild and Reopen in Container".
+    - Se sei nella vista cartella (cioè non nel container) utilizza il comando palette "Rebuild and Reopen in Container".
+    :::
 
 ## Attività
 
@@ -38,9 +41,9 @@ Se stai solo modificando il codice backend, non è necessario avviare un server 
 
 Tuttavia, eseguire un server è utile se
 
-- vuoi provare le tue modifiche con richieste HTTP reali (vedi [query manuali](queries.md)), 
+- vuoi provare le tue modifiche con richieste HTTP reali (vedi [query manuali](../queries/)), 
 - vuoi visualizzare l'impatto delle modifiche sull'intera applicazione Gramps Web, o
-- vuoi anche apportare modifiche simultanee al frontend (vedi [impostazione dello sviluppo frontend](../frontend/setup.md)).
+- vuoi anche apportare modifiche simultanee al frontend (vedi [impostazione dello sviluppo frontend](../../frontend/setup/)).
 
 L'esecuzione del server è semplificata nel dev container da attività predefinite. Puoi eseguire queste attività dal palette dei comandi (Ctrl+Shift+P o Cmd+Shift+P) selezionando "Tasks: Run Task" e poi scegliendo una delle seguenti:
 - "Serve Web API" - avvia il server di sviluppo Flask sulla porta 5555 con il logging di debug abilitato

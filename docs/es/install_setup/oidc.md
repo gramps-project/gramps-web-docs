@@ -1,9 +1,12 @@
-# Autenticación OIDC
+---
+title: Autenticación OIDC
+---
 
 Gramps Web admite la autenticación OpenID Connect (OIDC), lo que permite a los usuarios iniciar sesión utilizando proveedores de identidad externos. Esto incluye los proveedores integrados Google y Microsoft, así como proveedores OIDC personalizados como Keycloak, Authentik y Authelia.
 
-!!! warning "GitHub como proveedor OIDC ya no es compatible"
-    Si tienes `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` configurados de una versión anterior, elimínalos; ahora se ignoran y los usuarios que anteriormente iniciaron sesión a través de GitHub ya no pueden iniciar sesión de esa manera. GitHub es un proveedor de OAuth 2.0, no un proveedor de OpenID Connect, y nunca devolvió el reclamo en el que Gramps Web se basa para la identidad, por lo que nunca fue completamente confiable.
+:::caution[GitHub como proveedor OIDC ya no es compatible]
+Si tienes `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` configurados de una versión anterior, elimínalos; ahora se ignoran y los usuarios que anteriormente iniciaron sesión a través de GitHub ya no pueden iniciar sesión de esa manera. GitHub es un proveedor de OAuth 2.0, no un proveedor de OpenID Connect, y nunca devolvió el reclamo en el que Gramps Web se basa para la identidad, por lo que nunca fue completamente confiable.
+:::
 
 ## Descripción general
 
@@ -17,10 +20,11 @@ La autenticación OIDC te permite:
 
 ## Configuración
 
-Para habilitar la autenticación OIDC, necesitas configurar los ajustes apropiados en tu archivo de configuración de Gramps Web o en las variables de entorno. Consulta la página de [Configuración del Servidor](configuration.md#settings-for-oidc-authentication) para obtener una lista completa de los ajustes OIDC disponibles.
+Para habilitar la autenticación OIDC, necesitas configurar los ajustes apropiados en tu archivo de configuración de Gramps Web o en las variables de entorno. Consulta la página de [Configuración del Servidor](../configuration/#settings-for-oidc-authentication) para obtener una lista completa de los ajustes OIDC disponibles.
 
-!!! info
-    Al usar variables de entorno, recuerda anteponer cada nombre de configuración con `GRAMPSWEB_` (por ejemplo, `GRAMPSWEB_OIDC_ENABLED`). Consulta [Archivo de configuración vs. variables de entorno](configuration.md#configuration-file-vs-environment-variables) para más detalles.
+:::note
+Al usar variables de entorno, recuerda anteponer cada nombre de configuración con `GRAMPSWEB_` (por ejemplo, `GRAMPSWEB_OIDC_ENABLED`). Consulta [Archivo de configuración vs. variables de entorno](../configuration/#configuration-file-vs-environment-variables) para más detalles.
+:::
 
 ### Proveedores Integrados
 
@@ -31,8 +35,9 @@ Gramps Web tiene soporte integrado para proveedores de identidad populares. Para
 
 Puedes configurar múltiples proveedores simultáneamente. El sistema detectará automáticamente qué proveedores están disponibles según los valores de configuración.
 
-!!! tip "Microsoft: implementaciones de inquilino único"
-    El proveedor integrado de Microsoft utiliza el punto final multi-inquilino `/common` y acepta inicios de sesión de cualquier cuenta de Microsoft por diseño. Si solo deseas permitir usuarios de tu propio inquilino, utiliza el [proveedor OIDC personalizado](#custom-oidc-providers) con la URL del emisor específica de tu inquilino, lo que mantiene la validación del emisor activa y restringe los inicios de sesión a ese inquilino.
+:::tip[Microsoft: implementaciones de inquilino único]
+El proveedor integrado de Microsoft utiliza el punto final multi-inquilino `/common` y acepta inicios de sesión de cualquier cuenta de Microsoft por diseño. Si solo deseas permitir usuarios de tu propio inquilino, utiliza el [proveedor OIDC personalizado](#custom-oidc-providers) con la URL del emisor específica de tu inquilino, lo que mantiene la validación del emisor activa y restringe los inicios de sesión a ese inquilino.
+:::
 
 ### Proveedores OIDC Personalizados
 
@@ -59,7 +64,7 @@ Si se utiliza PKCE se decide al iniciar sesión de la siguiente manera:
 - Si `OIDC_PKCE` está establecido en `False`, no se utiliza PKCE, incluso si el proveedor lo soporta.
 - Si `OIDC_PKCE` no está establecido, o está establecido pero vacío, se utiliza PKCE si el documento de descubrimiento del proveedor (`/.well-known/openid-configuration`) lista `S256` en `code_challenge_methods_supported`, y no se utiliza de otra manera.
 
-Para la mayoría de las configuraciones no necesitas establecer nada. Establece `OIDC_PKCE` en `True` si tu proveedor requiere PKCE pero no publicita `S256` en su documento de descubrimiento, y en `False` si tu proveedor publicita `S256` pero lo maneja incorrectamente. Como variables de entorno, los booleanos deben estar en minúsculas (`GRAMPSWEB_OIDC_PKCE=true`), consulta [Configuración](configuration.md).
+Para la mayoría de las configuraciones no necesitas establecer nada. Establece `OIDC_PKCE` en `True` si tu proveedor requiere PKCE pero no publicita `S256` en su documento de descubrimiento, y en `False` si tu proveedor publicita `S256` pero lo maneja incorrectamente. Como variables de entorno, los booleanos deben estar en minúsculas (`GRAMPSWEB_OIDC_PKCE=true`), consulta [Configuración](../configuration/).
 
 Para los proveedores integrados, las opciones correspondientes son `OIDC_GOOGLE_PKCE` y `OIDC_MICROSOFT_PKCE`.
 
@@ -69,7 +74,7 @@ El verificador de código PKCE se mantiene en la sesión del usuario entre la re
 
 En un servidor de múltiples árboles, un usuario que inicia sesión con una identidad que ya está vinculada a una cuenta de Gramps Web inicia sesión en el árbol de esa cuenta, por lo que la página de inicio de sesión simple funciona para ellos.
 
-Para crear una cuenta *nueva* con una identidad OIDC, Gramps Web necesita saber a qué árbol debe pertenecer. Por lo tanto, los nuevos usuarios deben comenzar desde el enlace de registro del árbol (`/register/<tree_id>`, consulta [Enlace de registro](../administration/users.md#registration-link-multi-tree-setup-only)), o desde la página de inicio de sesión del árbol (`/login/<tree_id>`). Ambos ofrecen los proveedores configurados. Iniciar sesión con una identidad desconocida desde la página de inicio de sesión simple se rechaza con un mensaje que apunta al enlace de registro. Esto requiere Gramps Web API 3.25.3 y Gramps Web 26.11.2 o versiones más recientes.
+Para crear una cuenta *nueva* con una identidad OIDC, Gramps Web necesita saber a qué árbol debe pertenecer. Por lo tanto, los nuevos usuarios deben comenzar desde el enlace de registro del árbol (`/register/<tree_id>`, consulta [Enlace de registro](../../administration/users/#registration-link-multi-tree-setup-only)), o desde la página de inicio de sesión del árbol (`/login/<tree_id>`). Ambos ofrecen los proveedores configurados. Iniciar sesión con una identidad desconocida desde la página de inicio de sesión simple se rechaza con un mensaje que apunta al enlace de registro. Esto requiere Gramps Web API 3.25.3 y Gramps Web 26.11.2 o versiones más recientes.
 
 Detrás de escena, el inicio de sesión comienza con:
 
@@ -81,8 +86,9 @@ donde `tree` es opcional a menos que se cree una nueva cuenta. Pasar el ID de un
 
 Una identidad OIDC está vinculada a exactamente una cuenta de Gramps Web, que a su vez pertenece a exactamente un árbol; iniciar sesión contra un árbol diferente falla en lugar de mover la cuenta. No hay forma de vincular una única identidad en el proveedor a cuentas en varios árboles; los usuarios que necesitan acceso a múltiples árboles necesitan identidades separadas en el proveedor (por ejemplo, nombres de usuario o cuentas distintas).
 
-!!! warning
-    No se puede crear una cuenta de administrador del sitio sin árbol asociado (consulta [creando una cuenta de administrador](../administration/owner.md)) a través de OIDC, ya que una cuenta creada por un inicio de sesión OIDC siempre pertenece a un árbol. Crea tales cuentas con un nombre de usuario y contraseña locales.
+:::caution
+No se puede crear una cuenta de administrador del sitio sin árbol asociado (consulta [creando una cuenta de administrador](../../administration/owner/)) a través de OIDC, ya que una cuenta creada por un inicio de sesión OIDC siempre pertenece a un árbol. Crea tales cuentas con un nombre de usuario y contraseña locales.
+:::
 
 ### Aplicaciones Nativas
 
@@ -138,8 +144,9 @@ Una vez que el mapeo de roles está configurado, en cada inicio de sesión:
 - Si el reclamo de rol está presente pero el usuario no pertenece a ningún grupo mapeado, su rol se establece como deshabilitado. Este es un valor por defecto de cierre seguro, no un error; Gramps Web no puede inferir un rol para un grupo que no reconoce.
 - Si el reclamo de rol está ausente del token por completo, el rol existente permanece sin cambios; una nueva cuenta aún se establece como deshabilitada.
 
-!!! warning "Google no envía un reclamo de grupos"
-    Los tokens de Google nunca incluyen un reclamo de `groups`, por lo que con el mapeo de roles habilitado, los inicios de sesión de Google caen bajo "reclamo ausente" arriba: los usuarios existentes mantienen su rol, pero los nuevos usuarios de Google se crean deshabilitados y necesitan aprobación manual. Ten esto en cuenta antes de habilitar el mapeo de roles solo para otro proveedor; no desactiva, por sí mismo, a los usuarios existentes de Google.
+:::caution[Google no envía un reclamo de grupos]
+Los tokens de Google nunca incluyen un reclamo de `groups`, por lo que con el mapeo de roles habilitado, los inicios de sesión de Google caen bajo "reclamo ausente" arriba: los usuarios existentes mantienen su rol, pero los nuevos usuarios de Google se crean deshabilitados y necesitan aprobación manual. Ten esto en cuenta antes de habilitar el mapeo de roles solo para otro proveedor; no desactiva, por sí mismo, a los usuarios existentes de Google.
+:::
 
 Microsoft Entra devuelve roles de aplicación y membresías de grupo solo en el token de ID, no desde el punto final de userinfo. Gramps Web fusiona los reclamos del token de ID en la respuesta de userinfo para que `OIDC_ROLE_CLAIM` funcione de la misma manera que para otros proveedores; donde ambos contienen un reclamo, el valor de userinfo tiene prioridad.
 
@@ -147,8 +154,9 @@ Microsoft Entra devuelve roles de aplicación y membresías de grupo solo en el 
 
 Las nuevas cuentas creadas a través de OIDC comienzan deshabilitadas a menos que el mapeo de roles les asigne un rol (consulta arriba). En una instancia completamente nueva, nadie puede aprobar una cuenta deshabilitada, y si `OIDC_DISABLE_LOCAL_AUTH` también está habilitado, no hay inicio de sesión por contraseña al que recurrir.
 
-!!! warning "Configura un grupo de propietario/admin antes del primer inicio de sesión"
-    Antes de que alguien inicie sesión a través de OIDC por primera vez, establece `OIDC_GROUP_OWNER` (o `OIDC_GROUP_ADMIN`) y asegúrate de que el primer usuario pertenezca a ese grupo en el proveedor. De lo contrario, la instancia no puede ser inicializada a través de OIDC en absoluto.
+:::caution[Configura un grupo de propietario/admin antes del primer inicio de sesión]
+Antes de que alguien inicie sesión a través de OIDC por primera vez, establece `OIDC_GROUP_OWNER` (o `OIDC_GROUP_ADMIN`) y asegúrate de que el primer usuario pertenezca a ese grupo en el proveedor. De lo contrario, la instancia no puede ser inicializada a través de OIDC en absoluto.
+:::
 
 ## Cuentas y Nombres de Usuario
 
@@ -161,7 +169,7 @@ Se agrega un sufijo numérico en caso de colisión. No hay forma de renombrar el
 
 Un inicio de sesión OIDC nunca se adjunta a una cuenta local existente que comparta su dirección de correo electrónico; esto es deliberado, ya que vincular cuentas por correo electrónico es un vector de toma de control de cuentas. Un usuario que ya tiene una cuenta local obtiene una segunda cuenta separada la primera vez que inicia sesión a través de OIDC, a menos que primero vincule el proveedor a su cuenta.
 
-Desde Gramps Web API 3.24, los usuarios pueden vincular identidades OIDC a su cuenta existente, y listar y desvincularlas, bajo [Configuración del Usuario > Métodos de inicio de sesión vinculados](../user-guide/settings.md#linked-sign-in-methods). La vinculación requiere un inicio de sesión reciente y se confirma con el propio token del usuario, por lo que también funciona cuando el frontend está en un origen diferente al de la API. Una identidad puede pertenecer a solo una cuenta; para vincular una que ya tiene su propia cuenta, un administrador primero debe eliminar esa cuenta (sus ediciones permanecen, pero el historial de revisiones ya no muestra su nombre). La última identidad vinculada solo se puede desvincular con la contraseña actual de la cuenta, y no en absoluto si `OIDC_DISABLE_LOCAL_AUTH` está configurado.
+Desde Gramps Web API 3.24, los usuarios pueden vincular identidades OIDC a su cuenta existente, y listar y desvincularlas, bajo [Configuración del Usuario > Métodos de inicio de sesión vinculados](../../user-guide/settings/#linked-sign-in-methods). La vinculación requiere un inicio de sesión reciente y se confirma con el propio token del usuario, por lo que también funciona cuando el frontend está en un origen diferente al de la API. Una identidad puede pertenecer a solo una cuenta; para vincular una que ya tiene su propia cuenta, un administrador primero debe eliminar esa cuenta (sus ediciones permanecen, pero el historial de revisiones ya no muestra su nombre). La última identidad vinculada solo se puede desvincular con la contraseña actual de la cuenta, y no en absoluto si `OIDC_DISABLE_LOCAL_AUTH` está configurado.
 
 Las direcciones de correo electrónico del proveedor solo se almacenan si el proveedor las marca como verificadas (o omite completamente el reclamo `email_verified`); de lo contrario, el inicio de sesión procede sin almacenar una dirección de correo electrónico. Dado que las direcciones de correo electrónico no tienen que ser únicas (desde Gramps Web API 3.22), se almacena una dirección incluso si otra cuenta ya la utiliza.
 
@@ -169,8 +177,9 @@ Las direcciones de correo electrónico del proveedor solo se almacenan si el pro
 
 Gramps Web admite el Cierre de Sesión Único (SSO logout) para proveedores OIDC. `GET /api/oidc/logout/` busca el `end_session_endpoint` del proveedor y lo devuelve como `logout_url` en la respuesta; es el frontend de Gramps Web el que navega el navegador allí para finalizar realmente la sesión en el proveedor de identidad. `logout_url` es `null` cuando el proveedor no tiene un `end_session_endpoint`.
 
-!!! warning "Los tokens no se revocan al cerrar sesión"
-    Cerrar sesión solo finaliza la sesión del navegador; actualmente no hay forma de revocar un token de Gramps Web que ya ha sido emitido. Los tokens permanecen válidos hasta que expiran (`JWT_ACCESS_TOKEN_EXPIRES`, por defecto 15 minutos para tokens de acceso), independientemente de si el usuario ha cerrado sesión en Gramps Web o en el proveedor de identidad.
+:::caution[Los tokens no se revocan al cerrar sesión]
+Cerrar sesión solo finaliza la sesión del navegador; actualmente no hay forma de revocar un token de Gramps Web que ya ha sido emitido. Los tokens permanecen válidos hasta que expiran (`JWT_ACCESS_TOKEN_EXPIRES`, por defecto 15 minutos para tokens de acceso), independientemente de si el usuario ha cerrado sesión en Gramps Web o en el proveedor de identidad.
+:::
 
 ## Solución de Problemas
 
@@ -214,8 +223,9 @@ Gramps Web decide si usar PKCE cuando comienza un inicio de sesión (consulta [P
     - Presente, pero el inicio de sesión aún falla en la devolución de llamada: el proveedor rechazó el verificador de código. La cookie de sesión puede haberse perdido entre la redirección y la devolución de llamada (consulta la rama 3 arriba), o el proveedor no soporta `S256`, en cuyo caso establece `OIDC_PKCE` en `False` si el proveedor no requiere PKCE.
     - Ausente: no se aplicaron las configuraciones anteriores. Verifica que la variable de entorno tenga el prefijo correcto y un valor en minúsculas (por ejemplo `GRAMPSWEB_OIDC_PKCE=true` en Docker; `True` no se lee como un booleano), reinicia el servidor y revisa la configuración nuevamente.
 
-!!! note
-    Con PKCE habilitado en el proveedor como *opcional*, o no habilitado en absoluto, los inicios de sesión funcionan ya sea que Gramps Web envíe un desafío o no. Solo los proveedores (o clientes) configurados para *requerir* PKCE hacen que esta configuración sea relevante.
+:::note
+Con PKCE habilitado en el proveedor como *opcional*, o no habilitado en absoluto, los inicios de sesión funcionan ya sea que Gramps Web envíe un desafío o no. Solo los proveedores (o clientes) configurados para *requerir* PKCE hacen que esta configuración sea relevante.
+:::
 
 ## Ejemplos de Configuraciones
 

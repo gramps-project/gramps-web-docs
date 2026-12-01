@@ -1,4 +1,6 @@
-# Mapa
+---
+title: Mapa
+---
 
 A página do Mapa exibe todos os lugares na sua árvore genealógica como marcadores interativos em um mapa geográfico. Ela é acessível a partir da barra lateral.
 
@@ -6,8 +8,9 @@ A página do Mapa exibe todos os lugares na sua árvore genealógica como marcad
 
 Apenas os lugares que têm coordenadas GPS armazenadas no banco de dados do Gramps são mostrados no mapa. Lugares sem coordenadas são omitidos silenciosamente. As coordenadas GPS podem ser definidas na página de detalhes do lugar (edite o lugar e preencha os campos de latitude e longitude).
 
-!!! dica
-    Se muitos dos seus lugares estiverem faltando no mapa, abra a página de detalhes de um lugar e verifique se a latitude e a longitude estão definidas. Você pode adicionar ou corrigir as coordenadas diretamente na visualização de edição do lugar.
+:::note
+Se muitos dos seus lugares estiverem faltando no mapa, abra a página de detalhes de um lugar e verifique se a latitude e a longitude estão definidas. Você pode adicionar ou corrigir as coordenadas diretamente na visualização de edição do lugar.
+:::
 
 Cada lugar com coordenadas é mostrado como um marcador. Clicar em um marcador abre um cartão de resumo mostrando o nome do lugar e seus eventos e pessoas vinculados. Clique no nome do lugar no cartão para abrir a página completa de detalhes do lugar.
 
@@ -51,8 +54,9 @@ Muda o mapa base para [OpenHistoricalMap](https://www.openhistoricalmap.org) (OH
 
 Quando a camada do Mapa Histórico está ativa, o controle deslizante de tempo também filtra os próprios blocos do mapa: OHM renderiza o mapa como ele aparecia no ano selecionado, então fronteiras históricas, nomes de lugares e características são mostrados em vez das modernas. Isso torna possível ver tanto a localização do seu ancestral quanto o contexto geográfico e político contemporâneo em uma única visualização.
 
-!!! nota
-    A cobertura do OpenHistoricalMap varia por região e período. Áreas ou épocas com contribuições escassas podem mostrar detalhes históricos limitados. Se você notar dados históricos ausentes ou imprecisos, considere [contribuir para o OpenHistoricalMap](https://www.openhistoricalmap.org) – é um projeto comunitário aberto que qualquer um pode editar.
+:::note
+A cobertura do OpenHistoricalMap varia por região e período. Áreas ou épocas com contribuições escassas podem mostrar detalhes históricos limitados. Se você notar dados históricos ausentes ou imprecisos, considere [contribuir para o OpenHistoricalMap](https://www.openhistoricalmap.org) – é um projeto comunitário aberto que qualquer um pode editar.
+:::
 
 ## Sobreposições de mapa personalizadas
 
@@ -81,7 +85,7 @@ Lugares podem ter arquivos de mapa anexados como objetos de mídia – por exemp
 
 Quando você seleciona um lugar no mapa, seus arquivos de mapa são desenhados sobre o mapa, usando as cores armazenadas no arquivo onde as tem. Isso também funciona para lugares sem coordenadas: o mapa então amplia para a área coberta pelos arquivos. Enquanto o lugar estiver selecionado, seus arquivos são listados no alternador de camadas sob "Seus mapas", onde você pode desligar cada um deles.
 
-Para adicionar um arquivo de mapa a um lugar, adicione-o à galeria do lugar como qualquer outro [arquivo de mídia](media.md).
+Para adicionar um arquivo de mapa a um lugar, adicione-o à galeria do lugar como qualquer outro [arquivo de mídia](../media/).
 
 ## Edifícios do Wikidata
 
@@ -95,5 +99,6 @@ Usuários que podem adicionar objetos veem um botão **Salvar como lugar** nos d
 
 Se um lugar na sua árvore estiver na mesma localização que o edifício, o botão lê **Abrir lugar salvo** em vez disso e mostra esse lugar.
 
-!!! info
-    O administrador do servidor pode remover a camada de edifícios do Wikidata com a opção `mapWikidata` da [configuração do frontend](../install_setup/frontend-config.md).
+:::note
+O administrador do servidor pode remover a camada de edifícios do Wikidata com a opção `mapWikidata` da [configuração do frontend](../../install_setup/frontend-config/).
+:::

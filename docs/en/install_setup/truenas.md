@@ -1,9 +1,12 @@
-# TrueNAS Setup
+---
+title: TrueNAS Setup
+---
 
 This guide explains how to set up Gramps Web on TrueNAS Community Edition 25.04.
 
-!!! warning
-    This guide is intended for TrueNAS Community Edition 25.04 or later, which introduced a new Docker Compose-based apps system. It does not apply to earlier versions of TrueNAS.
+:::caution
+This guide is intended for TrueNAS Community Edition 25.04 or later, which introduced a new Docker Compose-based apps system. It does not apply to earlier versions of TrueNAS.
+:::
 
 ## Prerequisites
 
@@ -42,9 +45,9 @@ This will take you to a the app configuration page.
 
 - **Timezone:** Set to your local timezone (e.g., `Europe/Berlin`)
 - **Redis password:** Set a password for Redis. This will only be used internally by the app.
-- **Disable telemetry:** please leave this box unchecked – see [here for details](telemetry.md).
-- **Secret key:** it is crucial that you set this to a strong, unique value. See [server configuration](configuration.md#existing-configuration-settings) for instructions how to generate a random key.
-- **Additional Environment Variables:** You will need to set all additional [configuration options](configuration.md) as environment variables prefixed by `GRAMPSWEB_`. Please check the [configuration documentation](configuration.md) in detail – for instance the fact that boolean values need to be set as `true` or `false` (all lowercase) in the case of environment variables, a common pitfall.
+- **Disable telemetry:** please leave this box unchecked – see [here for details](../telemetry/).
+- **Secret key:** it is crucial that you set this to a strong, unique value. See [server configuration](../configuration/#existing-configuration-settings) for instructions how to generate a random key.
+- **Additional Environment Variables:** You will need to set all additional [configuration options](../configuration/) as environment variables prefixed by `GRAMPSWEB_`. Please check the [configuration documentation](../configuration/) in detail – for instance the fact that boolean values need to be set as `true` or `false` (all lowercase) in the case of environment variables, a common pitfall.
 
 Please **at least** set the `GRAMPSWEB_BASE_URL` to the URL your Gramps Web instance will be accessible at – this is required for proper operation.
 

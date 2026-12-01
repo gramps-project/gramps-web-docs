@@ -1,4 +1,6 @@
-# Objets Consultés Récemment
+---
+title: Objets Consultés Récemment
+---
 
 **Historique** dans la barre latérale ouvre la page Objets Consultés Récemment, qui liste les derniers objets que vous avez ouverts dans Gramps Web, avec les objets les plus récemment consultés en haut. Jusqu'à 20 objets sont mémorisés.
 

@@ -1,6 +1,8 @@
-# Søg
+---
+title: Søg
+---
 
-Søgesiden er tilgængelig ved at klikke på forstørrelsesglasikonet i den øverste app-bar, eller ved at trykke på `s` [tastaturgenvej](shortcuts.md).
+Søgesiden er tilgængelig ved at klikke på forstørrelsesglasikonet i den øverste app-bar, eller ved at trykke på `s` [tastaturgenvej](../shortcuts/).
 
 ## Fuldtekst søgning
 
@@ -15,7 +17,7 @@ Hver resultat viser objekttypen, dens navn og nogle detaljer, for eksempel føds
 - `or` gælder for de ord, der står direkte ved siden af: `Meyer or Maier Berlin` betyder "(Meyer or Maier) og Berlin". Parentheser understøttes ikke.
 - **Anførselstegn** matcher en sætning, dvs. ord i denne rækkefølge: `"Johann Georg"`.
 - **Wildcard:** et afsluttende `*` matcher enhver afslutning, f.eks. `Mey*` matcher "Meyer", "Meyers", "Meyerhofer" osv. Dette fungerer også for sætninger: `"Johann Georg"*`.
-- **Det sidste ord er fuldført.** Hvis forespørgslen slutter med et bogstav eller ciffer, søges der, som om det sluttede med `*`, så `Anna Smi` finder allerede "Anna Smith". For at søge efter det sidste ord præcist, afslut forespørgslen med et mellemrum, eller sæt ordet i anførselstegn. Det samme gælder for søgefelterne i objektsvælgerne og [kortet](map.md#search).
+- **Det sidste ord er fuldført.** Hvis forespørgslen slutter med et bogstav eller ciffer, søges der, som om det sluttede med `*`, så `Anna Smi` finder allerede "Anna Smith". For at søge efter det sidste ord præcist, afslut forespørgslen med et mellemrum, eller sæt ordet i anførselstegn. Det samme gælder for søgefelterne i objektsvælgerne og [kortet](../map/#search).
 - `or` og `and` genkendes i enhver skrift. For at søge efter et af disse ord selv, sæt det i anførselstegn.
 - Ord kan ikke udelukkes; der er ingen "not".
 

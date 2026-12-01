@@ -1,16 +1,12 @@
 ---
-hide:
-  - navigation
+title: Cómo contribuir a Gramps Web
 ---
-
-
-# Cómo contribuir a Gramps Web
 
 ¡Gracias por considerar contribuir a Gramps Web! Dependiendo de tus habilidades e intereses, hay muchas maneras en las que puedes ayudar.
 
 ## Ayuda a traducir Gramps Web a tu idioma
 
-Gramps y Gramps Web soportan varias docenas de idiomas diferentes. Ayudar a traducir la aplicación no requiere habilidades de programación. Utilizamos la poderosa herramienta en línea Weblate para las traducciones. Por favor, consulta [aquí](../development/frontend/translation.md) para obtener instrucciones sobre cómo comenzar.
+Gramps y Gramps Web soportan varias docenas de idiomas diferentes. Ayudar a traducir la aplicación no requiere habilidades de programación. Utilizamos la poderosa herramienta en línea Weblate para las traducciones. Por favor, consulta [aquí](../../development/frontend/translation/) para obtener instrucciones sobre cómo comenzar.
 
 
 ## Ayuda a responder preguntas de otros usuarios
@@ -23,12 +19,12 @@ El sitio de documentación que estás viendo está alojado [en Github](https://g
 
 ## Contribuye al desarrollo del backend (Python)
 
-Si eres programador de Python, contribuye al desarrollo de la [API de Gramps Web](https://github.com/gramps-project/gramps-web-api/), que es el backend que impulsa Gramps Web. Consulta [Desarrollo del backend](../development/backend/index.md) para obtener instrucciones sobre cómo comenzar.
+Si eres programador de Python, contribuye al desarrollo de la [API de Gramps Web](https://github.com/gramps-project/gramps-web-api/), que es el backend que impulsa Gramps Web. Consulta [Desarrollo del backend](../../development/backend/) para obtener instrucciones sobre cómo comenzar.
 
 
 ## Contribuye al desarrollo del frontend (Javascript)
 
-Si eres programador web, contribuye al desarrollo del [frontend responsivo de Gramps Web](https://github.com/gramps-project/gramps-web/). Consulta [Desarrollo del frontend](../development/frontend/index.md) para obtener instrucciones sobre cómo comenzar.
+Si eres programador web, contribuye al desarrollo del [frontend responsivo de Gramps Web](https://github.com/gramps-project/gramps-web/). Consulta [Desarrollo del frontend](../../development/frontend/) para obtener instrucciones sobre cómo comenzar.
 
 ## Contribuye al complemento de sincronización (Python)
 

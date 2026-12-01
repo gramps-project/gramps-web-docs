@@ -1,6 +1,8 @@
-# Recherche
+---
+title: Recherche
+---
 
-La page de recherche est accessible en cliquant sur l'icône de la loupe dans la barre d'application en haut, ou en appuyant sur le raccourci clavier `s` [raccourci clavier](shortcuts.md).
+La page de recherche est accessible en cliquant sur l'icône de la loupe dans la barre d'application en haut, ou en appuyant sur le raccourci clavier `s` [raccourci clavier](../shortcuts/).
 
 ## Recherche en texte intégral
 
@@ -15,7 +17,7 @@ Chaque résultat affiche le type d'objet, son nom et quelques détails, par exem
 - `ou` s'applique aux mots directement à côté : `Meyer ou Maier Berlin` signifie "(Meyer ou Maier) et Berlin". Les parenthèses ne sont pas prises en charge.
 - **Guillemets** correspondent à une phrase, c'est-à-dire des mots dans cet ordre : `"Johann Georg"`.
 - **Caractère générique :** un `*` final correspond à n'importe quelle fin, par exemple `Mey*` correspond à "Meyer", "Meyers", "Meyerhofer", etc. Cela fonctionne également pour les phrases : `"Johann Georg"*`.
-- **Le dernier mot est complété.** Si la requête se termine par une lettre ou un chiffre, elle est recherchée comme si elle se terminait par `*`, donc `Anna Smi` trouve déjà "Anna Smith". Pour rechercher le dernier mot exactement, terminez la requête par un espace ou mettez le mot entre guillemets. Il en va de même pour les champs de recherche des sélecteurs d'objets et la [carte](map.md#search).
+- **Le dernier mot est complété.** Si la requête se termine par une lettre ou un chiffre, elle est recherchée comme si elle se terminait par `*`, donc `Anna Smi` trouve déjà "Anna Smith". Pour rechercher le dernier mot exactement, terminez la requête par un espace ou mettez le mot entre guillemets. Il en va de même pour les champs de recherche des sélecteurs d'objets et la [carte](../map/#search).
 - `ou` et `et` sont reconnus dans n'importe quelle casse. Pour rechercher l'un de ces mots lui-même, mettez-le entre guillemets.
 - Les mots ne peuvent pas être exclus ; il n'y a pas de "non".
 

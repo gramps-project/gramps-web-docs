@@ -1,4 +1,6 @@
-# Rapports
+---
+title: Rapports
+---
 
 Un rapport est un document formaté et téléchargeable généré à partir des données de votre arbre généalogique. Les rapports sont les mêmes plugins disponibles dans Gramps Desktop – consultez la [page Wiki de Gramps sur les Rapports](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) pour un aperçu complet. L'interface web exécute le même moteur de rapport sur le serveur et livre le fichier résultant à votre navigateur.
 
@@ -26,5 +28,6 @@ Cliquez sur un rapport pour ouvrir sa page d'options, qui affiche :
 
 Ajustez les options selon vos besoins, puis cliquez sur **Générer**. Le rapport est généré sur le serveur et le fichier résultant est téléchargé automatiquement dans votre navigateur.
 
-!!! astuce
-    La plupart des rapports sont par défaut basés sur la **personne principale de la base de données** – la personne principale définie dans la base de données Gramps, qui peut différer de votre réglage personnel de la personne principale dans le navigateur. Si le rapport concerne la mauvaise personne, changez l'option de personne dans les paramètres du rapport.
+:::note
+La plupart des rapports sont par défaut basés sur la **personne principale de la base de données** – la personne principale définie dans la base de données Gramps, qui peut différer de votre réglage personnel de la personne principale dans le navigateur. Si le rapport concerne la mauvaise personne, changez l'option de personne dans les paramètres du rapport.
+:::

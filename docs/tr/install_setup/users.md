@@ -1,4 +1,6 @@
-# Kullanıcı sistemi
+---
+title: Kullanıcı sistemi
+---
 
 Gramps Web, kamu erişimi için internete açılmak üzere tasarlanmamıştır, yalnızca kimlik doğrulaması yapılmış kullanıcılar tarafından erişilebilir. Kullanıcı hesapları, site sahibi tarafından komut satırı veya web arayüzü aracılığıyla veya kendi kendine kayıt olup sonrasında site sahibi tarafından onaylanarak oluşturulabilir.
 
@@ -15,13 +17,13 @@ Editör | 3 | Katkıda Bulunan + nesneleri düzenle ve sil
 Sahip | 4 | Editör + kullanıcıları yönet
 Yönetici | 5 | Sahip + çoklu ağaç kurulumunda diğer ağaçları düzenle
 
-Bir kaydın özel olup olmadığı, kayıt başına ayarlanır, bkz. [Özel kayıtlar](../user-guide/privacy.md). Varsayılan olarak hiçbir şey özel değildir, hatta yaşayan insanlar bile.
+Bir kaydın özel olup olmadığı, kayıt başına ayarlanır, bkz. [Özel kayıtlar](../../user-guide/privacy/). Varsayılan olarak hiçbir şey özel değildir, hatta yaşayan insanlar bile.
 
 \* "Katkıda Bulunan" rolünün şu anda yalnızca kısmen desteklendiğini unutmayın; örneğin, aile nesneleri eklenemez çünkü bunlar aile üyelerinin temel Gramps kişi nesnelerinin değiştirilmesini gerektirir. Mümkün olduğunca diğer rolleri kullanmanız önerilir.
 
 ## AI sohbetini kimlerin kullanabileceğini yapılandırma
 
-Eğer [AI sohbetini yapılandırdıysanız](chat.md), burada sohbet özelliğini kullanmasına izin verilen kullanıcı gruplarını seçmek için bir seçenek göreceksiniz.
+Eğer [AI sohbetini yapılandırdıysanız](../chat/), burada sohbet özelliğini kullanmasına izin verilen kullanıcı gruplarını seçmek için bir seçenek göreceksiniz.
 
 ## Kullanıcıları yönetme
 
@@ -34,7 +36,7 @@ Web uygulamasına ilk erişim için gereken sahip hesabı, boş bir kullanıcı 
 
 ### Komut satırında kullanıcıları yönetme
 
-[Eğer Docker Compose](deployment.md) kullanıyorsanız, temel komut şudur:
+[Eğer Docker Compose](../deployment/) kullanıyorsanız, temel komut şudur:
 
 ```bash
 docker compose run grampsweb python3 -m gramps_webapi user COMMAND [ARGS]

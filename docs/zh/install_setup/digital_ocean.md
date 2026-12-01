@@ -1,6 +1,8 @@
-# Gramps Web DigitalOcean 一键应用
+---
+title: Gramps Web DigitalOcean 一键应用
+---
 
-除了[自行设置 Gramps Web](deployment.md)之外，您还可以使用 [Gramps Web DigitalOcean 一键应用](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy)。Digital Ocean 托管 Gramps Web 的演示版本。
+除了[自行设置 Gramps Web](../deployment/)之外，您还可以使用 [Gramps Web DigitalOcean 一键应用](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy)。Digital Ocean 托管 Gramps Web 的演示版本。
 
 <a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="DigitalOcean 推荐徽章" /></a>
 
@@ -8,8 +10,9 @@
 
 可以说，目前这是部署您自己的自托管 Gramps Web 实例的最简单方式，而且无需使用您自己的硬件即可通过 SSL 保护实例。
 
-!!! info
-    请注意，您需要向 DigitalOcean 支付托管服务费用。Gramps 开源项目不提供付费支持。
+:::note
+请注意，您需要向 DigitalOcean 支付托管服务费用。Gramps 开源项目不提供付费支持。
+:::
 
 ## 第 1 步：创建 DigitalOcean 账户
 
@@ -40,7 +43,7 @@
 
 ## 稍后更改配置
 
-设置脚本会将基本 URL 和电子邮件设置作为[配置选项](configuration.md)存储在文件 `/root/letsencrypt.env` 中，并为选项添加 `GRAMPSWEB_` 前缀，例如：
+设置脚本会将基本 URL 和电子邮件设置作为[配置选项](../configuration/)存储在文件 `/root/letsencrypt.env` 中，并为选项添加 `GRAMPSWEB_` 前缀，例如：
 
 ```
 GRAMPSWEB_EMAIL_HOST=smtp.example.com

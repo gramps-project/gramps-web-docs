@@ -1,6 +1,8 @@
-# 1-Click App Gramps Web у DigitalOcean
+---
+title: 1-Click App Gramps Web у DigitalOcean
+---
 
-Замість [самостійного налаштування Gramps Web](deployment.md) ви також можете скористатися [1-Click App Gramps Web у DigitalOcean](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy). Digital Ocean розміщує демонстраційну версію Gramps Web.
+Замість [самостійного налаштування Gramps Web](../deployment/) ви також можете скористатися [1-Click App Gramps Web у DigitalOcean](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy). Digital Ocean розміщує демонстраційну версію Gramps Web.
 
 <a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="Реферальний значок DigitalOcean" /></a>
 
@@ -8,8 +10,9 @@
 
 Можна стверджувати, що наразі це найпростіший спосіб розгорнути власний екземпляр Gramps Web на власному хостингу, захищений за допомогою SSL, без використання власного обладнання.
 
-!!! info
-    Зверніть увагу, що ви платитимете DigitalOcean за послуги хостингу. Проєкт Gramps із відкритим кодом не надає платної підтримки.
+:::note
+Зверніть увагу, що ви платитимете DigitalOcean за послуги хостингу. Проєкт Gramps із відкритим кодом не надає платної підтримки.
+:::
 
 ## Крок 1: Створіть обліковий запис DigitalOcean
 
@@ -40,7 +43,7 @@
 
 ## Подальша зміна конфігурації
 
-Скрипт налаштування зберігає базову URL-адресу та параметри електронної пошти у файлі `/root/letsencrypt.env` як [параметри конфігурації](configuration.md) з префіксом `GRAMPSWEB_`, наприклад:
+Скрипт налаштування зберігає базову URL-адресу та параметри електронної пошти у файлі `/root/letsencrypt.env` як [параметри конфігурації](../configuration/) з префіксом `GRAMPSWEB_`, наприклад:
 
 ```
 GRAMPSWEB_EMAIL_HOST=smtp.example.com

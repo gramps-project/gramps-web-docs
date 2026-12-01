@@ -1,4 +1,6 @@
-# Árbol Genealógico
+---
+title: Árbol Genealógico
+---
 
 La página del Árbol Genealógico es accesible desde la barra lateral y muestra gráficos interactivos centrados en una persona seleccionada. Hay cinco tipos de gráficos disponibles a través de pestañas en la parte superior de la página.
 
@@ -28,8 +30,9 @@ Muestra el camino de relación entre dos personas. La persona seleccionada es un
 
 Cada pareja está unida por un pequeño nodo familiar entre los dos socios. Pasa el cursor sobre él, o haz clic o toca, para ver los detalles de la familia – como la fecha y lugar de matrimonio y los hijos – sin salir del gráfico. El botón **Abrir** en la vista previa lleva a la página de la familia. El nodo de una pareja que no está casada tiene un contorno discontinuo.
 
-!!! nota
-    La misma persona puede aparecer más de una vez en el gráfico – por ejemplo, cuando alguien ha estado casado varias veces y aparece en varias unidades familiares a lo largo del camino. Esto es intencional, no un error.
+:::note
+La misma persona puede aparecer más de una vez en el gráfico – por ejemplo, cuando alguien ha estado casado varias veces y aparece en varias unidades familiares a lo largo del camino. Esto es intencional, no un error.
+:::
 
 ### Gráfico de Ventilador
 
@@ -70,8 +73,8 @@ Las configuraciones de preferencias del gráfico se almacenan en el almacenamien
 
 ## Tipo de gráfico predeterminado
 
-El tipo de gráfico que se muestra cuando abres por primera vez la página del Árbol Genealógico se puede configurar en [Configuración del Usuario](settings.md). Tu predeterminado elegido se aplica en todos tus dispositivos.
+El tipo de gráfico que se muestra cuando abres por primera vez la página del Árbol Genealógico se puede configurar en [Configuración del Usuario](../settings/). Tu predeterminado elegido se aplica en todos tus dispositivos.
 
 ## Editando el árbol
 
-Los usuarios con el rol de Editor o superior pueden agregar y vincular personas directamente desde el Árbol de Ancestros. Consulta [Editando el árbol familiar](tree-edit.md) para más detalles.
+Los usuarios con el rol de Editor o superior pueden agregar y vincular personas directamente desde el Árbol de Ancestros. Consulta [Editando el árbol familiar](../tree-edit/) para más detalles.

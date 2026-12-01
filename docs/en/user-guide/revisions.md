@@ -1,4 +1,6 @@
-# Revision History
+---
+title: Revision History
+---
 
 The revision history view shows all edits that have been made to the family tree.
 
@@ -14,8 +16,9 @@ To see the history of one particular person, family, event, or other object, ope
 
 Click **Show more** to load older entries; for objects with a very long history, only the most recent revisions are shown. For objects last changed before the revision history was recorded, the tab only shows the time of the last change.
 
-!!! note
-    The Revisions tab is visible to members and above and requires Gramps Web API version 3.22 or later.
+:::note
+The Revisions tab is visible to members and above and requires Gramps Web API version 3.22 or later.
+:::
 
 ## Undoing a revision
 

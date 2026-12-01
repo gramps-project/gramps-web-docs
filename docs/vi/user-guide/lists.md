@@ -1,4 +1,6 @@
-# Danh sách
+---
+title: Danh sách
+---
 
 Mỗi loại đối tượng trong Gramps Web đều có chế độ xem danh sách: Người, Gia đình, Sự kiện, Địa điểm, Nguồn, Trích dẫn, Kho lưu trữ, Ghi chú và Phương tiện. Tất cả chúng đều hoạt động theo cùng một cách và chia sẻ các công cụ giống nhau để sắp xếp, lọc và chỉnh sửa hàng loạt.
 
@@ -26,7 +28,7 @@ Nhấp vào nút **lọc** để mở bảng điều khiển lọc. Nó cung c�
 
 - **Bộ lọc có sẵn** trong các phần có thể thu gọn tùy thuộc vào loại đối tượng. Đối với người, ví dụ, bạn có thể lọc theo tên, năm sinh, năm mất, các thuộc tính của người, số lượng mối quan hệ, thẻ, và liệu một đối tượng là riêng tư hay công khai. Gia đình có thể được lọc theo tên của cha, mẹ hoặc một đứa trẻ, nguồn theo tác giả, và địa điểm cũng như kho lưu trữ theo loại của chúng.
 - **Bộ lọc nâng cao** – một trình tạo điều kiện cho các bộ lọc mà các bộ lọc có sẵn không thể diễn đạt, được mô tả [dưới đây](#advanced-filter).
-- **GOQL** – một trường văn bản cho một biểu thức trong [Ngôn ngữ truy vấn đối tượng Gramps](goql.md), với định dạng cú pháp. Gõ biểu thức và nhấn Enter hoặc nhấp vào **Áp dụng**. Nếu biểu thức không hợp lệ, trường sẽ được đánh dấu là lỗi. Một biểu thức áp dụng trên các bộ lọc khác.
+- **GOQL** – một trường văn bản cho một biểu thức trong [Ngôn ngữ truy vấn đối tượng Gramps](../goql/), với định dạng cú pháp. Gõ biểu thức và nhấn Enter hoặc nhấp vào **Áp dụng**. Nếu biểu thức không hợp lệ, trường sẽ được đánh dấu là lỗi. Một biểu thức áp dụng trên các bộ lọc khác.
 
 Các bộ lọc đang hoạt động được hiển thị dưới dạng chip trong một hàng bên dưới thanh công cụ. Xóa một bộ lọc đơn lẻ bằng cách nhấp vào nút xóa của chip, hoặc sử dụng **Xóa tất cả bộ lọc** để xóa tất cả cùng một lúc.
 
@@ -44,8 +46,9 @@ Nhấp vào **Áp dụng** để lọc danh sách.
 
 Các bộ lọc có sẵn và biểu thức GOQL đang hoạt động khi bạn mở trình tạo xuất hiện ở đó dưới dạng các điều kiện. Một biểu thức GOQL cũng có thể được thêm như một điều kiện riêng, ví dụ để kết hợp nhiều biểu thức với **Bất kỳ điều kiện nào**. Nếu bộ lọc bạn xây dựng có thể được diễn đạt bằng các bộ lọc có sẵn, nó sẽ được hiển thị cùng với chúng sau khi áp dụng. Nếu không, nó sẽ được hiển thị như một chip **Bộ lọc nâng cao** đơn lẻ, và bảng điều khiển lọc cung cấp một nút **Chỉnh sửa** để mở lại trình tạo.
 
-!!! note
-    Các quy tắc tham chiếu đến các bộ lọc tùy chỉnh được lưu trong Gramps Desktop không có sẵn trong trình tạo. Các quy tắc được hiển thị bằng ngôn ngữ của bạn với Gramps Web API 3.24 hoặc mới hơn.
+:::note
+Các quy tắc tham chiếu đến các bộ lọc tùy chỉnh được lưu trong Gramps Desktop không có sẵn trong trình tạo. Các quy tắc được hiển thị bằng ngôn ngữ của bạn với Gramps Web API 3.24 hoặc mới hơn.
+:::
 
 #### Bộ lọc đã lưu
 
@@ -67,10 +70,11 @@ Người dùng có quyền chỉnh sửa sẽ thấy một nút **Chọn** bên 
 
 Chọn một hoặc nhiều đối tượng, chọn **Xóa**, và nhấp vào **Áp dụng**. Một hộp thoại xác nhận yêu cầu bạn xác nhận, cảnh báo rằng hành động này không thể hoàn tác.
 
-Xóa hơn mười đối tượng sẽ chạy như một tác vụ nền. Tiến trình của nó sẽ được hiển thị bên cạnh nút **Áp dụng** và trong [Thông báo](notifications.md), và danh sách sẽ được tải lại khi hoàn tất.
+Xóa hơn mười đối tượng sẽ chạy như một tác vụ nền. Tiến trình của nó sẽ được hiển thị bên cạnh nút **Áp dụng** và trong [Thông báo](../notifications/), và danh sách sẽ được tải lại khi hoàn tất.
 
-!!! tip
-    Các lần xóa được ghi lại trong [lịch sử sửa đổi](revisions.md) như bất kỳ thay đổi nào khác, vì vậy một lần xóa hàng loạt nhầm lẫn có thể được đảo ngược bằng cách hoàn tác giao dịch tương ứng.
+:::tip
+Các lần xóa được ghi lại trong [lịch sử sửa đổi](../revisions/) như bất kỳ thay đổi nào khác, vì vậy một lần xóa hàng loạt nhầm lẫn có thể được đảo ngược bằng cách hoàn tác giao dịch tương ứng.
+:::
 
 ### Thẻ và quyền riêng tư
 
@@ -78,9 +82,9 @@ Các hành động **Thêm Thẻ**, **Xóa Thẻ**, và **Riêng tư** thay đ�
 
 - **Thêm Thẻ** thêm một thẻ hiện có hoặc một thẻ mới mà bạn tạo trong hộp thoại.
 - **Xóa Thẻ** xóa một thẻ khỏi các đối tượng đã chọn có thẻ đó.
-- **Riêng tư** đánh dấu các đối tượng đã chọn là riêng tư hoặc công khai. Điều này chỉ thay đổi các đối tượng đó, không phải các phần của chúng hoặc các hồ sơ mà chúng liên kết đến – xem [Hồ sơ riêng tư](privacy.md).
+- **Riêng tư** đánh dấu các đối tượng đã chọn là riêng tư hoặc công khai. Điều này chỉ thay đổi các đối tượng đó, không phải các phần của chúng hoặc các hồ sơ mà chúng liên kết đến – xem [Hồ sơ riêng tư](../privacy/).
 
-Giống như việc xóa, chỉnh sửa hơn mười đối tượng sẽ chạy như một tác vụ nền. Các thay đổi được ghi lại trong [lịch sử sửa đổi](revisions.md) như một giao dịch, vì vậy chúng có thể được hoàn tác cùng nhau.
+Giống như việc xóa, chỉnh sửa hơn mười đối tượng sẽ chạy như một tác vụ nền. Các thay đổi được ghi lại trong [lịch sử sửa đổi](../revisions/) như một giao dịch, vì vậy chúng có thể được hoàn tác cùng nhau.
 
 ### Gộp
 

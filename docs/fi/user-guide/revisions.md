@@ -1,4 +1,6 @@
-# Muutoshistoria
+---
+title: Muutoshistoria
+---
 
 Muutoshistoriankatselu näyttää kaikki muokkaukset, jotka on tehty sukupuuhun.
 
@@ -14,8 +16,9 @@ Jos haluat nähdä yhden tietyn henkilön, perheen, tapahtuman tai muun objektin
 
 Klikkaa **Näytä lisää** ladataksesi vanhempia merkintöjä; erittäin pitkän historian omaaville objekteille näytetään vain uusimmat muokkaukset. Jos objekteja on viimeksi muutettu ennen kuin muutoshistoria tallennettiin, välilehti näyttää vain viimeisen muutoksen ajan.
 
-!!! huomautus
-    Muokkaukset-välilehti on näkyvissä jäsenille ja sitä korkeammille ja vaatii Gramps Web API -version 3.22 tai uudemman.
+:::note
+Muokkaukset-välilehti on näkyvissä jäsenille ja sitä korkeammille ja vaatii Gramps Web API -version 3.22 tai uudemman.
+:::
 
 ## Muutoksen peruuttaminen
 

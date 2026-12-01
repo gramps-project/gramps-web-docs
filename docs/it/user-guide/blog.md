@@ -1,4 +1,6 @@
-# Usa il blog integrato
+---
+title: Usa il blog integrato
+---
 
 Il blog è destinato a presentare storie sulla tua ricerca genealogica.
 
@@ -20,7 +22,7 @@ Salvando il modulo, vengono creati per te la fonte sottostante, la nota e l'etic
 
 ### Aggiungere un post manualmente
 
-Puoi anche creare un post costruendo tu stesso gli oggetti sottostanti. Questo è l'unico modo per farlo in Gramps Desktop ([synchronizzato](../administration/sync.md) con Gramps Web), e i passaggi sono gli stessi in entrambe le applicazioni:
+Puoi anche creare un post costruendo tu stesso gli oggetti sottostanti. Questo è l'unico modo per farlo in Gramps Desktop ([synchronizzato](../../administration/sync/) con Gramps Web), e i passaggi sono gli stessi in entrambe le applicazioni:
 
 - Aggiungi una nuova fonte. Il titolo della fonte sarà il titolo del tuo post del blog, l'autore della fonte sarà l'autore del post.
 - Facoltativamente, associa la fonte a un repository corrispondente al tuo blog di Gramps Web.

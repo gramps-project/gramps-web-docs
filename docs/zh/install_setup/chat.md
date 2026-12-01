@@ -1,7 +1,10 @@
-# 设置 AI 聊天
+---
+title: 设置 AI 聊天
+---
 
-!!! info
-    AI 聊天需要 Gramps Web API 版本 2.5.0 或更高版本。版本 3.6.0 引入了工具调用功能，以实现更智能的交互。
+:::note
+AI 聊天需要 Gramps Web API 版本 2.5.0 或更高版本。版本 3.6.0 引入了工具调用功能，以实现更智能的交互。
+:::
 
 Gramps Web API 支持使用大型语言模型 (LLM) 通过工具调用询问有关家谱数据库的问题。
 
@@ -16,7 +19,7 @@ AI 聊天不需要向量嵌入模型。Gramps Web API 3.24 之前的版本也使
 1. 安装所需的依赖项，
 2. 设置 LLM 提供者。
 
-这两个步骤将依次描述。最后，所有者或管理员必须在管理用户设置中 [配置哪些用户可以访问聊天功能](users.md#configuring-who-can-use-ai-chat)。
+这两个步骤将依次描述。最后，所有者或管理员必须在管理用户设置中 [配置哪些用户可以访问聊天功能](../users/#configuring-who-can-use-ai-chat)。
 
 ## 安装所需的依赖项
 
@@ -34,7 +37,7 @@ pip install gramps_webapi[ai]
 
 除了与 OpenAI 兼容的 API 外，Pydantic AI 的提供者特定模型前缀可用于 OpenAI、Anthropic、Google、Mistral、Groq、AWS Bedrock 和 Ollama。其他提供者，如 Cohere、Hugging Face 和 xAI，未被安装；Hugging Face 推理提供者仍然可以通过其与 OpenAI 兼容的端点使用（`LLM_BASE_URL` 设置为 `https://router.huggingface.co/v1`）。
 
-如果您的模型服务器不限制响应的长度，请将 `LLM_MAX_OUTPUT_TOKENS` 设置为模型每个响应可能生成的最大令牌数（请参见 [配置](configuration.md)）。
+如果您的模型服务器不限制响应的长度，请将 `LLM_MAX_OUTPUT_TOKENS` 设置为模型每个响应可能生成的最大令牌数（请参见 [配置](../configuration/)）。
 
 ### 通过 OpenAI API 使用托管 LLM
 
@@ -42,8 +45,9 @@ pip install gramps_webapi[ai]
 
 您还需要注册一个帐户，获取 API 密钥并将其存储在 `OPENAI_API_KEY` 环境变量中。
 
-!!! info
-    `LLM_MODEL` 是一个配置参数；如果您想通过环境变量设置它，请使用 `GRAMPSWEB_LLM_MODEL`（请参见 [配置](configuration.md)）。`OPENAI_API_KEY` 不是配置参数，而是 Pydantic AI 库直接使用的环境变量，因此不应添加前缀。
+:::note
+`LLM_MODEL` 是一个配置参数；如果您想通过环境变量设置它，请使用 `GRAMPSWEB_LLM_MODEL`（请参见 [配置](../configuration/)）。`OPENAI_API_KEY` 不是配置参数，而是 Pydantic AI 库直接使用的环境变量，因此不应添加前缀。
+:::
 
 ### 使用 Mistral AI
 
@@ -105,8 +109,9 @@ docker compose exec ollama ollama pull qwen2.5:7b
 
 要排查与 Ollama 的问题，您可以通过在 Ollama 服务环境中设置环境变量 `OLLAMA_DEBUG=1` 来启用调试日志。
 
-!!! info
-    如果您在 Gramps Web AI 聊天中使用 Ollama，请通过补充任何缺失的细节来支持社区。
+:::note
+如果您在 Gramps Web AI 聊天中使用 Ollama，请通过补充任何缺失的细节来支持社区。
+:::
 
 ### 使用其他提供者
 
@@ -120,6 +125,6 @@ docker compose exec ollama ollama pull qwen2.5:7b
 
 ### 让助手提议更改
 
-将 `LLM_ALLOW_WRITE_PROPOSALS` 设置为 `True`（Gramps Web API 3.26+）时，助手可以 [提议对树的更改](../user-guide/chat.md#letting-the-assistant-change-your-tree)，用户在审核后应用这些更改。助手本身从不写入数据库。提议仅提供给被允许添加、编辑和删除对象的用户，即编辑者及以上，并且被允许使用聊天功能。
+将 `LLM_ALLOW_WRITE_PROPOSALS` 设置为 `True`（Gramps Web API 3.26+）时，助手可以 [提议对树的更改](../../user-guide/chat/#letting-the-assistant-change-your-tree)，用户在审核后应用这些更改。助手本身从不写入数据库。提议仅提供给被允许添加、编辑和删除对象的用户，即编辑者及以上，并且被允许使用聊天功能。
 
 为模型写出正确的提议比回答问题更难，因此在为用户启用之前，请先用您的模型测试它。额外的工具也使每个请求到模型的大小有所增加。

@@ -1,11 +1,14 @@
-# Aloita uusi sukupuu
+---
+title: Aloita uusi sukupuu
+---
 
 Tällä sivulla käydään läpi ensimmäiset askeleet tyhjällä sukupuulla: itsesi lisääminen, vanhempiesi lisääminen ja tuloksen näkeminen sukupuu-kaaviossa. Tämä vie noin 15 minuuttia.
 
-Jos sinulla on jo sukupuu jossain muussa sukututkimusohjelmassa tai Gramps Desktopissa, sinun ei tarvitse syöttää sitä uudelleen käsin – katso sen sijaan [Tietojen tuonti](../administration/import.md).
+Jos sinulla on jo sukupuu jossain muussa sukututkimusohjelmassa tai Gramps Desktopissa, sinun ei tarvitse syöttää sitä uudelleen käsin – katso sen sijaan [Tietojen tuonti](../../administration/import/).
 
-!!! note
-    Henkilöiden lisääminen vaatii Editor-roolin tai korkeamman. Puun omistajalla on aina se. Katso [Käyttäjäjärjestelmä](../install_setup/users.md) kaikista rooleista.
+:::note
+Henkilöiden lisääminen vaatii Editor-roolin tai korkeamman. Puun omistajalla on aina se. Katso [Käyttäjäjärjestelmä](../../install_setup/users/) kaikista rooleista.
+:::
 
 ## 1. Luo paikka
 
@@ -15,7 +18,7 @@ Luo paikka, jossa synnyit:
 
 1. Napsauta **+** (Lisää) -painiketta ylävalikossa ja valitse **Paikka**.
 2. Syötä paikan **Nimi** ja valinnaisesti sen **Tyyppi** (kuten kaupunki tai kylä).
-3. Valinnaisesti napsauta **Valitse kartalta** asettaaksesi sen koordinaatit, jotta paikka näkyy [kartalla](map.md).
+3. Valinnaisesti napsauta **Valitse kartalta** asettaaksesi sen koordinaatit, jotta paikka näkyy [kartalla](../map/).
 4. Napsauta **Lisää**.
 
 Luo vanhempiesi syntymäpaikat samalla tavalla. Jos et vielä tiedä paikkaa, voit ohittaa sen – voit lisätä sen myöhemmin.
@@ -51,11 +54,11 @@ Samaan tapaan napsauta **+** mitä tahansa korttia kaaviossa lisätäksesi kysei
 
 ## 4. Katso tulos
 
-Kaavio näyttää nyt sinut vanhempiesi kanssa. Kokeile muita kaaviotyyppejä sivun yläosassa olevista välilehdistä – esimerkiksi Fan Chart – ja napsauta kenen tahansa henkilön korttia keskittääksesi kaavion heihin. Katso [Sukupuu](tree.md) kaikista kaavioista ja vaihtoehdoista.
+Kaavio näyttää nyt sinut vanhempiesi kanssa. Kokeile muita kaaviotyyppejä sivun yläosassa olevista välilehdistä – esimerkiksi Fan Chart – ja napsauta kenen tahansa henkilön korttia keskittääksesi kaavion heihin. Katso [Sukupuu](../tree/) kaikista kaavioista ja vaihtoehdoista.
 
 ## Seuraavat askeleet
 
-- **Ymmärrä rakenne.** Katso [Kuinka Gramps järjestää tietoa](data-model.md) siitä, miten ihmiset, perheet, tapahtumat, paikat ja lähteet liittyvät toisiinsa.
-- **Lisää lisää yksityiskohtia.** Avaa henkilön sivu – esimerkiksi **Henkilötiedot**-painikkeella kaavio työkalupalkissa – lisätäksesi lisää tapahtumia, muistiinpanoja, lähteitä ja muuta. Katso [Muokkaaminen puunäkymässä](tree-edit.md) siitä, mitä voidaan tehdä suoraan kaaviossa.
-- **Lisää valokuvia ja asiakirjoja.** Katso [Lisää mediasisältöjä](media.md).
-- **Kutsu perheesi.** Sukulaisilla on oltava oma tili puussasi; katso [Hallitse käyttäjiä](../administration/users.md) ja [Rekisteröinti](registration.md).
+- **Ymmärrä rakenne.** Katso [Kuinka Gramps järjestää tietoa](../data-model/) siitä, miten ihmiset, perheet, tapahtumat, paikat ja lähteet liittyvät toisiinsa.
+- **Lisää lisää yksityiskohtia.** Avaa henkilön sivu – esimerkiksi **Henkilötiedot**-painikkeella kaavio työkalupalkissa – lisätäksesi lisää tapahtumia, muistiinpanoja, lähteitä ja muuta. Katso [Muokkaaminen puunäkymässä](../tree-edit/) siitä, mitä voidaan tehdä suoraan kaaviossa.
+- **Lisää valokuvia ja asiakirjoja.** Katso [Lisää mediasisältöjä](../media/).
+- **Kutsu perheesi.** Sukulaisilla on oltava oma tili puussasi; katso [Hallitse käyttäjiä](../../administration/users/) ja [Rekisteröinti](../registration/).

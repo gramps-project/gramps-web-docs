@@ -1,4 +1,6 @@
-# 设置多个家谱的托管
+---
+title: 设置多个家谱的托管
+---
 
 默认情况下，Gramps Web 仅允许访问单个家谱数据库（“树”），该数据库在配置文件中指定。
 
@@ -28,7 +30,7 @@ python -m gramps_webapi --config /app/config/config.cfg tree list
 
 ## 创建新树
 
-要创建新树，建议向 `/trees/` 端点发送 POST 请求，而不是使用 Gramps CLI。这将使用 UUIDv4 作为树 ID，这增加了安全性，因为名称无法被猜测。新创建的树使用在 `NEW_DB_BACKEND` 配置选项中设置的数据库后端：SQLite（默认）或 SharedPostgreSQL。有关详细信息，请参见 [使用 PostgreSQL 数据库](postgres.md)。
+要创建新树，建议向 `/trees/` 端点发送 POST 请求，而不是使用 Gramps CLI。这将使用 UUIDv4 作为树 ID，这增加了安全性，因为名称无法被猜测。新创建的树使用在 `NEW_DB_BACKEND` 配置选项中设置的数据库后端：SQLite（默认）或 SharedPostgreSQL。有关详细信息，请参见 [使用 PostgreSQL 数据库](../postgres/)。
 
 ## 授权
 
@@ -56,4 +58,4 @@ python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 
 ## 自定义前端
 
-从登录页面访问的注册页面在多树设置中无法使用，因为注册需要指定树。因此，建议在 [前端配置](frontend-config.md) 中将 `hideRegisterLink` 设置为 `true`。
+从登录页面访问的注册页面在多树设置中无法使用，因为注册需要指定树。因此，建议在 [前端配置](../frontend-config/) 中将 `hideRegisterLink` 设置为 `true`。

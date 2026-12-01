@@ -1,4 +1,6 @@
-# Lists
+---
+title: Lists
+---
 
 Every object type in Gramps Web has a list view: People, Families, Events, Places, Sources, Citations, Repositories, Notes, and Media. They all work the same way and share the same tools for sorting, filtering, and editing in bulk.
 
@@ -26,7 +28,7 @@ Click the **filter** button to open the filter panel. It offers three ways to fi
 
 - **Ready-made filters** in collapsible sections that depend on the object type. For people, for instance, you can filter by name, birth year, death year, various person properties, the number of associations, tags, and whether an object is private or public. Families can be filtered by the name of the father, mother, or a child, sources by author, and places and repositories by their type.
 - **Advanced filter** – a condition builder for filters the ready-made ones can't express, described [below](#advanced-filter).
-- **GOQL** – a text field for an expression in the [Gramps Object Query Language](goql.md), with syntax highlighting. Type the expression and press Enter or click **Apply**. If the expression is invalid, the field is marked as an error. An expression applies on top of the other filters.
+- **GOQL** – a text field for an expression in the [Gramps Object Query Language](../goql/), with syntax highlighting. Type the expression and press Enter or click **Apply**. If the expression is invalid, the field is marked as an error. An expression applies on top of the other filters.
 
 Active filters are shown as chips in a row below the toolbar. Remove a single filter by clicking the chip's clear button, or use **Clear all filters** to remove them all at once.
 
@@ -44,8 +46,9 @@ Click **Apply** to filter the list.
 
 The ready-made filters and the GOQL expression that are active when you open the builder appear there as conditions. A GOQL expression can also be added as a condition of its own, for example to combine several expressions with **Any condition**. If the filter you build can be expressed with the ready-made filters, it is shown with them after applying. Otherwise, it is shown as a single **Advanced filter** chip, and the filter panel offers an **Edit** button to reopen the builder.
 
-!!! note
-    Rules that refer to custom filters saved in Gramps Desktop are not available in the builder. The rules are shown in your language with Gramps Web API 3.24 or newer.
+:::note
+Rules that refer to custom filters saved in Gramps Desktop are not available in the builder. The rules are shown in your language with Gramps Web API 3.24 or newer.
+:::
 
 #### Saved filters
 
@@ -67,10 +70,11 @@ The checkbox in the table header selects all objects on the current page. If mor
 
 Select one or more objects, choose **Delete**, and click **Apply**. A confirmation dialog asks you to confirm, warning that the action cannot be undone.
 
-Deleting more than ten objects runs as a background task. Its progress is shown next to the **Apply** button and in [Notifications](notifications.md), and the list reloads when it is done.
+Deleting more than ten objects runs as a background task. Its progress is shown next to the **Apply** button and in [Notifications](../notifications/), and the list reloads when it is done.
 
-!!! tip
-    Deletions are recorded in the [revision history](revisions.md) like any other change, so a mistaken bulk delete can be reversed by undoing the corresponding transaction.
+:::tip
+Deletions are recorded in the [revision history](../revisions/) like any other change, so a mistaken bulk delete can be reversed by undoing the corresponding transaction.
+:::
 
 ### Tags and privacy
 
@@ -78,9 +82,9 @@ The actions **Add Tag**, **Remove Tag**, and **Privacy** change all selected obj
 
 - **Add Tag** adds an existing tag or a new one you create in the dialog.
 - **Remove Tag** removes a tag from the selected objects that have it.
-- **Privacy** marks the selected objects as private or public. This only changes the objects themselves, not their parts or the records they link to – see [Private records](privacy.md).
+- **Privacy** marks the selected objects as private or public. This only changes the objects themselves, not their parts or the records they link to – see [Private records](../privacy/).
 
-As with deleting, editing more than ten objects runs as a background task. The changes are recorded in the [revision history](revisions.md) as one transaction, so they can be undone together.
+As with deleting, editing more than ten objects runs as a background task. The changes are recorded in the [revision history](../revisions/) as one transaction, so they can be undone together.
 
 ### Merge
 

@@ -1,13 +1,12 @@
 ---
-hide:
-  - navigation
+title: Nhận trợ giúp
 ---
 
 Nếu bạn gặp phải vấn đề hoặc cần trợ giúp với Gramps Web, vui lòng chọn một trong các tùy chọn sau.
 
-[Diễn đàn :material-forum:](https://gramps.discourse.group/c/gramps-web/){ .md-button }
-[Vấn đề backend :material-github:](https://github.com/gramps-project/gramps-web-api/issues){ .md-button }
-[Vấn đề frontend :material-github:](https://github.com/gramps-project/gramps-web/issues){ .md-button }
+<a class="gw-button" href="https://gramps.discourse.group/c/gramps-web/">Diễn đàn</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Vấn đề backend</a>
+<a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Vấn đề frontend</a>
 
 Xem bên dưới để biết hướng dẫn về nơi bạn nên bắt đầu.
 

@@ -1,6 +1,8 @@
-# Haku
+---
+title: Haku
+---
 
-Hakusivu on saatavilla napsauttamalla suurennuslasikuvaketta ylävalikkopalkissa tai painamalla `s` [näppäinoikoreittiä](shortcuts.md).
+Hakusivu on saatavilla napsauttamalla suurennuslasikuvaketta ylävalikkopalkissa tai painamalla `s` [näppäinoikoreittiä](../shortcuts/).
 
 ## Koko tekstin haku
 
@@ -15,7 +17,7 @@ Jokainen tulos näyttää objektityypin, sen nimen ja joitakin yksityiskohtia, e
 - `or` koskee suoraan vierekkäisiä sanoja: `Meyer or Maier Berlin` tarkoittaa "(Meyer tai Maier) ja Berlin". Sulkuja ei tueta.
 - **Lainausmerkit** vastaavat lausetta, eli sanoja tässä järjestyksessä: `"Johann Georg"`.
 - **Jokerimerkki:** perässä oleva `*` vastaa mitä tahansa loppua, esim. `Mey*` vastaa "Meyer", "Meyers", "Meyerhofer" jne. Tämä toimii myös lauseissa: `"Johann Georg"*`.
-- **Viimeinen sana on täydellinen.** Jos kysely päättyy kirjaimeen tai numeroon, sitä haetaan ikään kuin se päättyisi `*`, joten `Anna Smi` löytää jo "Anna Smith". Etsiäksesi viimeistä sanaa tarkasti, päätä kysely välilyönnillä tai laita sana lainausmerkkeihin. Sama pätee objektivalitsimien hakukenttiin ja [karttaan](map.md#search).
+- **Viimeinen sana on täydellinen.** Jos kysely päättyy kirjaimeen tai numeroon, sitä haetaan ikään kuin se päättyisi `*`, joten `Anna Smi` löytää jo "Anna Smith". Etsiäksesi viimeistä sanaa tarkasti, päätä kysely välilyönnillä tai laita sana lainausmerkkeihin. Sama pätee objektivalitsimien hakukenttiin ja [karttaan](../map/#search).
 - `or` ja `and` tunnistetaan kaikissa kirjainkoolla. Etsiäksesi yhtä näistä sanoista itsestään, laita se lainausmerkkeihin.
 - Sanoja ei voi sulkea pois; ei ole "not".
 

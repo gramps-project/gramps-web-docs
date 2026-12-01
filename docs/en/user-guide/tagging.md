@@ -1,3 +1,7 @@
+---
+title: Tag people in photos
+---
+
 Gramps Web allows tagging people in photographs, similar to Gramps Desktop, linking the person and the media object. This is simplified by automated face detection.
 
 A region of an image can be linked not only to a person, but also to a family, event, place, source or citation – for example a building in a photo, or a citation on a scanned page. An object can have several regions in the same image, for instance on an album page with more than one photo of the same person.

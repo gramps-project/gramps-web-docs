@@ -1,4 +1,6 @@
-# Trabalhando com correspondências de DNA
+---
+title: Trabalhando com correspondências de DNA
+---
 
 As correspondências de DNA são segmentos de DNA que concordam entre dois indivíduos, identificados pela presença de marcadores, os chamados SNPs (o acrônimo para polimorfismos de nucleotídeo único, pronunciado “snips”).
 
@@ -6,7 +8,7 @@ Para obter esses dados, você precisa de acesso a um teste de DNA que esteja car
 
 ## Inserindo dados de correspondência de DNA
 
-Para inserir dados de correspondência de DNA, você precisa de [permissões de edição](../install_setup/users.md), pois os dados são armazenados como uma nota no banco de dados do Gramps. A visualização de DNA, acessível a partir do menu principal, fornece uma maneira conveniente de inserir esses dados no formato correto.
+Para inserir dados de correspondência de DNA, você precisa de [permissões de edição](../../install_setup/users/), pois os dados são armazenados como uma nota no banco de dados do Gramps. A visualização de DNA, acessível a partir do menu principal, fornece uma maneira conveniente de inserir esses dados no formato correto.
 
 Para inserir uma nova correspondência, clique no botão + no canto inferior direito. Na caixa de diálogo que se abre, selecione os dois indivíduos. Observe que a “Primeira pessoa” e a “Segunda pessoa” são tratadas de maneira diferente: a correspondência é armazenada como uma associação da primeira para a segunda pessoa. Apenas a primeira pessoa será selecionável para a visualização de correspondência de DNA e o navegador de cromossomos. Normalmente, a primeira pessoa é aquela cujo teste de DNA você tem acesso e a segunda pessoa é um parente mais distante.
 
@@ -68,7 +70,7 @@ Para editar uma correspondência, abra sua página e clique no botão de ediçã
 
 ## Correspondências privadas
 
-As caixas de diálogo para adicionar e editar uma correspondência têm um interruptor **Privado**. Uma correspondência privada, incluindo seus segmentos, é ocultada de usuários que não podem visualizar registros privados. Correspondências privadas são marcadas com um cadeado para todos os outros. Veja [Registros privados](privacy.md) para mais informações sobre privacidade.
+As caixas de diálogo para adicionar e editar uma correspondência têm um interruptor **Privado**. Uma correspondência privada, incluindo seus segmentos, é ocultada de usuários que não podem visualizar registros privados. Correspondências privadas são marcadas com um cadeado para todos os outros. Veja [Registros privados](../privacy/) para mais informações sobre privacidade.
 
 ## Trabalhando com dados de correspondência no Gramps Desktop
 
@@ -76,5 +78,6 @@ Os dados de correspondência de DNA são armazenados como uma nota no banco de d
 [Addon do Mapa de Segmentos de DNA](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
 disponível para o Gramps Desktop. Sua página na wiki contém mais detalhes sobre como obter os dados, como interpretá-los e como inserir os dados no Gramps.
 
-!!! info
-    A Gramps Web API v2.8.0 introduziu algumas mudanças para aceitar uma gama mais ampla de dados brutos de correspondência de DNA, que ainda não estão disponíveis no Addon do Gramps Desktop. O Addon do Gramps Desktop será atualizado no futuro para suportar os mesmos formatos também.
+:::note
+A Gramps Web API v2.8.0 introduziu algumas mudanças para aceitar uma gama mais ampla de dados brutos de correspondência de DNA, que ainda não estão disponíveis no Addon do Gramps Desktop. O Addon do Gramps Desktop será atualizado no futuro para suportar os mesmos formatos também.
+:::

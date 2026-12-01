@@ -1,15 +1,18 @@
-# Using the AI Assistant
+---
+title: Using the AI Assistant
+---
 
 The **Assistant** view in Gramps Web (if enabled in your installation) gives access to an AI assistant that answers questions about your family tree.
 
-!!! warning
-    As with any AI assistant, answers can be wrong. Use the links in the answer to check the records it is based on.
+:::caution
+As with any AI assistant, answers can be wrong. Use the links in the answer to check the records it is based on.
+:::
 
 ## How it works
 
 The assistant doesn't know your tree in advance. To answer a question, a large language model looks up the records it needs, much as you would yourself:
 
-- it searches the tree with the [full-text search](search.md),
+- it searches the tree with the [full-text search](../search/),
 - it filters people, events, and families by criteria such as names, dates, places, or the number of children,
 - it finds ancestors, descendants, and other relatives of a person, with their relationship,
 - it reads complete records of people, families, events, places, and notes.
@@ -40,7 +43,7 @@ The images are only sent with the question they are attached to. Follow-up quest
 
 If the server administrator has enabled it, editors, owners, and administrators can ask the assistant to change the tree, for example "Add a baptism on 3 May 1802 in St. Mary's to Johann Meyer" or "Fix the birth year of Anna Smith, it should be 1871".
 
-The assistant never changes anything on its own. It answers with a **Proposed changes** card that lists every record it would add, edit, or delete, with the old values struck through and the new values highlighted. Nothing happens until you click **Apply**. The changes are then made in one step, which you can undo like any other edit, from the message that appears or in the [revision history](revisions.md).
+The assistant never changes anything on its own. It answers with a **Proposed changes** card that lists every record it would add, edit, or delete, with the old values struck through and the new values highlighted. Nothing happens until you click **Apply**. The changes are then made in one step, which you can undo like any other edit, from the message that appears or in the [revision history](../revisions/).
 
 Check a proposal carefully before applying it – in particular that the assistant picked the right person, and that it didn't add a new record (such as a place or source) that already exists in your tree under a slightly different name. If a proposal is not quite right, say what to change, and the assistant proposes again.
 
@@ -53,5 +56,6 @@ Once a proposal has been applied, older proposals in the same conversation can n
 - **Use your language.** You can ask in your own language and receive answers in the same language.
 - **Ask again differently** if an answer looks incomplete – for example by naming the place or time period you are interested in.
 
-!!! tip
-    Please share your experience about things that work and don't work with the community.
+:::tip
+Please share your experience about things that work and don't work with the community.
+:::

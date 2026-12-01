@@ -1,9 +1,12 @@
-# TrueNAS セットアップ
+---
+title: TrueNAS セットアップ
+---
 
 このガイドでは、TrueNAS Community Edition 25.04 に Gramps Web をセットアップする方法を説明します。
 
-!!! warning
-    このガイドは、Docker Compose ベースのアプリシステムを導入した TrueNAS Community Edition 25.04 以降を対象としています。以前のバージョンの TrueNAS には適用されません。
+:::caution
+このガイドは、Docker Compose ベースのアプリシステムを導入した TrueNAS Community Edition 25.04 以降を対象としています。以前のバージョンの TrueNAS には適用されません。
+:::
 
 ## 前提条件
 
@@ -40,9 +43,9 @@ TrueNAS Community Edition 25.04 では、以前の Helm チャートベースの
 
 - **Timezone:** あなたのローカルタイムゾーンに設定します（例: `Europe/Berlin`）
 - **Redis password:** Redis のパスワードを設定します。これはアプリ内部でのみ使用されます。
-- **Disable telemetry:** このボックスはチェックを外してください – 詳細は [こちら](telemetry.md) を参照してください。
-- **Secret key:** これは強力でユニークな値に設定することが重要です。ランダムキーを生成する方法については [server configuration](configuration.md#existing-configuration-settings) を参照してください。
-- **Additional Environment Variables:** すべての追加の [configuration options](configuration.md) を `GRAMPSWEB_` プレフィックス付きの環境変数として設定する必要があります。ブール値は環境変数の場合、`true` または `false`（すべて小文字）として設定する必要があることなど、[configuration documentation](configuration.md) を詳細に確認してください。これは一般的な落とし穴です。
+- **Disable telemetry:** このボックスはチェックを外してください – 詳細は [こちら](../telemetry/) を参照してください。
+- **Secret key:** これは強力でユニークな値に設定することが重要です。ランダムキーを生成する方法については [server configuration](../configuration/#existing-configuration-settings) を参照してください。
+- **Additional Environment Variables:** すべての追加の [configuration options](../configuration/) を `GRAMPSWEB_` プレフィックス付きの環境変数として設定する必要があります。ブール値は環境変数の場合、`true` または `false`（すべて小文字）として設定する必要があることなど、[configuration documentation](../configuration/) を詳細に確認してください。これは一般的な落とし穴です。
 
 少なくとも `GRAMPSWEB_BASE_URL` をあなたの Gramps Web インスタンスがアクセス可能な URL に設定してください – これは適切な動作に必要です。
 

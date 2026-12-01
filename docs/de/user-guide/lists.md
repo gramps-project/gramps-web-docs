@@ -1,4 +1,6 @@
-# Listen
+---
+title: Listen
+---
 
 Jeder Objekttyp in Gramps Web verfügt über eine Listenansicht: Personen, Familien, Ereignisse, Orte, Quellen, Zitate, Repositorien, Notizen und Medien. Sie funktionieren alle auf dieselbe Weise und verwenden dieselben Werkzeuge zum Sortieren, Filtern und Bearbeiten in großen Mengen.
 
@@ -26,7 +28,7 @@ Klicke auf die Schaltfläche **Filter**, um das Filterfenster zu öffnen. Es bie
 
 - **Vorgefertigte Filter** in aufklappbaren Abschnitten, die vom Objekttyp abhängen. Bei Personen kannst du beispielsweise nach Name, Geburtsjahr, Todesjahr, verschiedenen Personeneigenschaften, der Anzahl der Verknüpfungen, Etiketten und danach filtern, ob ein Objekt privat oder öffentlich ist. Familien können nach dem Namen des Vaters, der Mutter oder eines Kindes gefiltert werden, Quellen nach dem Autor sowie Orte und Repositorien nach ihrem Typ.
 - **Erweiterter Filter** – ein Bedingungsgenerator für Filter, die mit den vorgefertigten Filtern nicht ausgedrückt werden können, beschrieben [weiter unten](#erweiterter-filter).
-- **GOQL** – ein Textfeld für einen Ausdruck in der [Gramps Object Query Language](goql.md) mit Syntaxhervorhebung. Gib den Ausdruck ein und drücke die Eingabetaste oder klicke auf **Anwenden**. Wenn der Ausdruck ungültig ist, wird das Feld als fehlerhaft markiert. Ein Ausdruck wird zusätzlich zu den anderen Filtern angewendet.
+- **GOQL** – ein Textfeld für einen Ausdruck in der [Gramps Object Query Language](../goql/) mit Syntaxhervorhebung. Gib den Ausdruck ein und drücke die Eingabetaste oder klicke auf **Anwenden**. Wenn der Ausdruck ungültig ist, wird das Feld als fehlerhaft markiert. Ein Ausdruck wird zusätzlich zu den anderen Filtern angewendet.
 
 Aktive Filter werden als Chips in einer Zeile unter der Werkzeugleiste angezeigt. Entferne einen einzelnen Filter, indem du auf die Schaltfläche zum Löschen des Chips klickst, oder verwende **Alle Filter löschen**, um alle Filter gleichzeitig zu entfernen.
 
@@ -44,8 +46,9 @@ Klicke auf **Anwenden**, um die Liste zu filtern.
 
 Die vorgefertigten Filter und der GOQL-Ausdruck, die beim Öffnen des Generators aktiv sind, werden dort als Bedingungen angezeigt. Ein GOQL-Ausdruck kann auch als eigene Bedingung hinzugefügt werden, beispielsweise um mehrere Ausdrücke mit **Beliebige Bedingung** zu kombinieren. Wenn der von dir erstellte Filter mit den vorgefertigten Filtern ausgedrückt werden kann, wird er nach dem Anwenden zusammen mit diesen angezeigt. Andernfalls wird er als einzelner Chip **Erweiterter Filter** angezeigt, und das Filterfenster bietet eine Schaltfläche **Bearbeiten**, um den Generator erneut zu öffnen.
 
-!!! note
-    Regeln, die sich auf in Gramps Desktop gespeicherte benutzerdefinierte Filter beziehen, sind im Generator nicht verfügbar. Die Regeln werden mit Gramps Web API 3.24 oder neuer in deiner Sprache angezeigt.
+:::note
+Regeln, die sich auf in Gramps Desktop gespeicherte benutzerdefinierte Filter beziehen, sind im Generator nicht verfügbar. Die Regeln werden mit Gramps Web API 3.24 oder neuer in deiner Sprache angezeigt.
+:::
 
 #### Gespeicherte Filter
 
@@ -67,10 +70,11 @@ Das Kontrollkästchen in der Tabellenüberschrift wählt alle Objekte auf der ak
 
 Wähle ein oder mehrere Objekte aus, wähle **Löschen** und klicke auf **Anwenden**. Ein Bestätigungsdialog fordert dich zur Bestätigung auf und weist darauf hin, dass die Aktion nicht rückgängig gemacht werden kann.
 
-Das Löschen von mehr als zehn Objekten wird als Hintergrundaufgabe ausgeführt. Der Fortschritt wird neben der Schaltfläche **Anwenden** und in den [Benachrichtigungen](notifications.md) angezeigt. Nach Abschluss wird die Liste neu geladen.
+Das Löschen von mehr als zehn Objekten wird als Hintergrundaufgabe ausgeführt. Der Fortschritt wird neben der Schaltfläche **Anwenden** und in den [Benachrichtigungen](../notifications/) angezeigt. Nach Abschluss wird die Liste neu geladen.
 
-!!! tip
-    Löschvorgänge werden wie jede andere Änderung in der [Änderungshistorie](revisions.md) aufgezeichnet, sodass ein versehentliches Löschen in großen Mengen durch Rückgängigmachen der entsprechenden Transaktion rückgängig gemacht werden kann.
+:::tip
+Löschvorgänge werden wie jede andere Änderung in der [Änderungshistorie](../revisions/) aufgezeichnet, sodass ein versehentliches Löschen in großen Mengen durch Rückgängigmachen der entsprechenden Transaktion rückgängig gemacht werden kann.
+:::
 
 ### Etiketten und Privatsphäre
 
@@ -78,9 +82,9 @@ Die Aktionen **Etikett hinzufügen**, **Etikett entfernen** und **Privatsphäre*
 
 - **Etikett hinzufügen** fügt ein vorhandenes Etikett oder ein neues Etikett hinzu, das du im Dialog erstellst.
 - **Etikett entfernen** entfernt ein Etikett von den ausgewählten Objekten, die dieses Etikett besitzen.
-- **Privatsphäre** markiert die ausgewählten Objekte als privat oder öffentlich. Dies ändert nur die Objekte selbst, nicht ihre Bestandteile oder die Datensätze, auf die sie verweisen – siehe [Private Datensätze](privacy.md).
+- **Privatsphäre** markiert die ausgewählten Objekte als privat oder öffentlich. Dies ändert nur die Objekte selbst, nicht ihre Bestandteile oder die Datensätze, auf die sie verweisen – siehe [Private Datensätze](../privacy/).
 
-Wie beim Löschen wird die Bearbeitung von mehr als zehn Objekten als Hintergrundaufgabe ausgeführt. Die Änderungen werden als eine Transaktion in der [Änderungshistorie](revisions.md) aufgezeichnet, sodass sie gemeinsam rückgängig gemacht werden können.
+Wie beim Löschen wird die Bearbeitung von mehr als zehn Objekten als Hintergrundaufgabe ausgeführt. Die Änderungen werden als eine Transaktion in der [Änderungshistorie](../revisions/) aufgezeichnet, sodass sie gemeinsam rückgängig gemacht werden können.
 
 ### Zusammenführen
 

@@ -1,6 +1,8 @@
-# Medya dosyalarını içe aktar
+---
+title: Medya dosyalarını içe aktar
+---
 
-Eğer bir [ağaç içe aktardıysanız](import.md) ve ilgili medya dosyalarını yüklemeniz gerekiyorsa, **Medya Dosyalarını İçe Aktar** seçeneğini [İçe Aktarma sayfasında](import.md), aile ağacı içe aktarmasının altında kullanın. Eksik medya dosyalarını içeren bir ZIP dosyası bekler. Yükleme, ağaçta medya nesneleri bulunduğunda mümkündür, çünkü dosyalar mevcut medya nesneleriyle eşleştirilir – bir aile ağacı dosyası yalnızca kendi medya dosyalarına atıfta bulunur, bu yüzden önce onu içe aktarın.
+Eğer bir [ağaç içe aktardıysanız](../import/) ve ilgili medya dosyalarını yüklemeniz gerekiyorsa, **Medya Dosyalarını İçe Aktar** seçeneğini [İçe Aktarma sayfasında](../import/), aile ağacı içe aktarmasının altında kullanın. Eksik medya dosyalarını içeren bir ZIP dosyası bekler. Yükleme, ağaçta medya nesneleri bulunduğunda mümkündür, çünkü dosyalar mevcut medya nesneleriyle eşleştirilir – bir aile ağacı dosyası yalnızca kendi medya dosyalarına atıfta bulunur, bu yüzden önce onu içe aktarın.
 
 Dosyalar, ağacınızdaki medya nesneleriyle iki şekilde eşleştirilir:
 
@@ -9,11 +11,11 @@ Dosyalar, ağacınızdaki medya nesneleriyle iki şekilde eşleştirilir:
 
 Yüklemeden sonra, kaç medya nesnesi için bir dosya bulunduğunu belirten bir sonuç görüntülenir ve ZIP dosyasında dosyası olmayanları, Gramps ID'leri ve saklanan yolları ile listeler. Bu listeyi eksik dosyaları bulmak için kullanın, ardından sadece bunlarla birlikte başka bir ZIP dosyası yükleyin – sunucuda zaten bulunan dosyalar etkilenmez.
 
-Farklı klasörlerde aynı dosya adına sahip birkaç medya nesnesi varsa, dosya adına göre eşleştirme onlara çalışmaz. Ya ZIP dosyasındaki saklanan yollardan klasör yapısını yeniden oluşturun ya da her şeyi önce Gramps Desktop'a içe aktarın; bu, mevcut medya dosyalarını içe aktarılan bir ağaçla ilişkilendirmek için daha fazla seçeneğe sahiptir, ardından [Gramps Desktop'tan Gelirken](import.md#coming-from-gramps-desktop) açıklandığı gibi Gramps Web'e geçin.
+Farklı klasörlerde aynı dosya adına sahip birkaç medya nesnesi varsa, dosya adına göre eşleştirme onlara çalışmaz. Ya ZIP dosyasındaki saklanan yollardan klasör yapısını yeniden oluşturun ya da her şeyi önce Gramps Desktop'a içe aktarın; bu, mevcut medya dosyalarını içe aktarılan bir ağaçla ilişkilendirmek için daha fazla seçeneğe sahiptir, ardından [Gramps Desktop'tan Gelirken](../import/#coming-from-gramps-desktop) açıklandığı gibi Gramps Web'e geçin.
 
 ## Medya dosyası durumu
 
-[İdare ayarları](settings.md) bölümündeki **Veri** kısmı şunları gösterir:
+[İdare ayarları](../settings/) bölümündeki **Veri** kısmı şunları gösterir:
 
 - Ağaçtaki toplam medya nesnesi sayısı ve herhangi birinin checksum'unun eksik olup olmadığı
 - Sunucudan eksik olan ilişkili dosyası olan medya nesnelerinin sayısı

@@ -1,4 +1,6 @@
-# Cài đặt cho việc lưu trữ nhiều cây
+---
+title: Cài đặt cho việc lưu trữ nhiều cây
+---
 
 Theo mặc định, Gramps Web chỉ cho phép truy cập vào một cơ sở dữ liệu cây gia đình duy nhất (“cây”), được chỉ định trong tệp cấu hình.
 
@@ -28,7 +30,7 @@ Tên người dùng yêu cầu phải duy nhất trên *tất cả* các cây. �
 
 ## Tạo một cây mới
 
-Để tạo một cây mới, nên POST đến điểm cuối `/trees/` thay vì sử dụng Gramps CLI. Điều này sẽ sử dụng UUIDv4 làm ID cây, điều này dẫn đến bảo mật bổ sung vì tên không thể đoán được. Các cây mới tạo sử dụng backend cơ sở dữ liệu được đặt trong tùy chọn cấu hình `NEW_DB_BACKEND`: SQLite (mặc định) hoặc SharedPostgreSQL. Xem [Sử dụng cơ sở dữ liệu PostgreSQL](postgres.md) để biết chi tiết.
+Để tạo một cây mới, nên POST đến điểm cuối `/trees/` thay vì sử dụng Gramps CLI. Điều này sẽ sử dụng UUIDv4 làm ID cây, điều này dẫn đến bảo mật bổ sung vì tên không thể đoán được. Các cây mới tạo sử dụng backend cơ sở dữ liệu được đặt trong tùy chọn cấu hình `NEW_DB_BACKEND`: SQLite (mặc định) hoặc SharedPostgreSQL. Xem [Sử dụng cơ sở dữ liệu PostgreSQL](../postgres/) để biết chi tiết.
 
 ## Ủy quyền
 
@@ -56,4 +58,4 @@ python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 
 ## Tùy chỉnh giao diện frontend
 
-Trang đăng ký có thể truy cập từ trang đăng nhập không hoạt động trong cài đặt nhiều cây, vì một cây cần được chỉ định cho việc đăng ký. Do đó, nên đặt `hideRegisterLink` thành `true` trong [cấu hình frontend](frontend-config.md).
+Trang đăng ký có thể truy cập từ trang đăng nhập không hoạt động trong cài đặt nhiều cây, vì một cây cần được chỉ định cho việc đăng ký. Do đó, nên đặt `hideRegisterLink` thành `true` trong [cấu hình frontend](../frontend-config/).

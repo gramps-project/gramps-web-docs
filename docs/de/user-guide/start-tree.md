@@ -1,11 +1,14 @@
-# Einen neuen Stammbaum beginnen
+---
+title: Einen neuen Stammbaum beginnen
+---
 
 Diese Seite führt dich durch die ersten Schritte in einem leeren Stammbaum: dich selbst hinzufügen, deine Eltern hinzufügen und das Ergebnis im Stammbaumdiagramm ansehen. Das dauert ungefähr 15 Minuten.
 
-Wenn du bereits einen Stammbaum in einem anderen Genealogieprogramm oder in Gramps Desktop hast, musst du ihn nicht noch einmal von Hand eingeben – siehe stattdessen [Daten importieren](../administration/import.md).
+Wenn du bereits einen Stammbaum in einem anderen Genealogieprogramm oder in Gramps Desktop hast, musst du ihn nicht noch einmal von Hand eingeben – siehe stattdessen [Daten importieren](../../administration/import/).
 
-!!! note
-    Zum Hinzufügen von Personen benötigst du die Rolle „Editor“ oder eine höhere Rolle. Der Eigentümer eines Stammbaums verfügt immer über diese Berechtigung. Eine Übersicht über alle Rollen findest du unter [Benutzersystem](../install_setup/users.md).
+:::note
+Zum Hinzufügen von Personen benötigst du die Rolle „Editor“ oder eine höhere Rolle. Der Eigentümer eines Stammbaums verfügt immer über diese Berechtigung. Eine Übersicht über alle Rollen findest du unter [Benutzersystem](../../install_setup/users/).
+:::
 
 ## 1. Einen Ort erstellen
 
@@ -15,7 +18,7 @@ So erstellst du den Ort, an dem du geboren wurdest:
 
 1. Klicke in der oberen App-Leiste auf die Schaltfläche **+** (Hinzufügen) und wähle **Ort**.
 2. Gib den **Namen** des Ortes und optional den **Typ** (z. B. Stadt oder Dorf) ein.
-3. Klicke optional auf **Auf der Karte auswählen**, um die Koordinaten festzulegen, damit der Ort auf der [Karte](map.md) angezeigt wird.
+3. Klicke optional auf **Auf der Karte auswählen**, um die Koordinaten festzulegen, damit der Ort auf der [Karte](../map/) angezeigt wird.
 4. Klicke auf **Hinzufügen**.
 
 Erstelle die Geburtsorte deiner Eltern auf dieselbe Weise. Wenn du einen Ort noch nicht kennst, überspringe ihn – du kannst ihn später hinzufügen.
@@ -51,11 +54,11 @@ Klicke auf dieselbe Weise auf einer beliebigen Karte im Diagramm auf **+**, um d
 
 ## 4. Das Ergebnis ansehen
 
-Das Diagramm zeigt dich nun mit deinen Eltern. Probiere die anderen Diagrammtypen in den Registerkarten oben auf der Seite aus – zum Beispiel das Fächerdiagramm – und klicke auf die Karte einer beliebigen Person, um das Diagramm auf diese Person zu zentrieren. Unter [Stammbaum](tree.md) findest du alle Diagramme und Optionen.
+Das Diagramm zeigt dich nun mit deinen Eltern. Probiere die anderen Diagrammtypen in den Registerkarten oben auf der Seite aus – zum Beispiel das Fächerdiagramm – und klicke auf die Karte einer beliebigen Person, um das Diagramm auf diese Person zu zentrieren. Unter [Stammbaum](../tree/) findest du alle Diagramme und Optionen.
 
 ## Nächste Schritte
 
-- **Die Struktur verstehen.** Unter [Wie Gramps Daten organisiert](data-model.md) erfährst du, wie Personen, Familien, Ereignisse, Orte und Quellen zusammengehören.
-- **Weitere Details hinzufügen.** Öffne die Seite einer Person – zum Beispiel mit der Schaltfläche **Personendetails** in der Diagramm-Symbolleiste –, um weitere Ereignisse, Notizen, Quellen und mehr hinzuzufügen. Unter [Im Stammbaumdiagramm bearbeiten](tree-edit.md) erfährst du, was direkt im Diagramm möglich ist.
-- **Fotos und Dokumente hinzufügen.** Siehe [Mediendateien hinzufügen](media.md).
-- **Deine Familie einladen.** Verwandte benötigen ein eigenes Konto für deinen Stammbaum; siehe [Benutzer verwalten](../administration/users.md) und [Registrierung](registration.md).
+- **Die Struktur verstehen.** Unter [Wie Gramps Daten organisiert](../data-model/) erfährst du, wie Personen, Familien, Ereignisse, Orte und Quellen zusammengehören.
+- **Weitere Details hinzufügen.** Öffne die Seite einer Person – zum Beispiel mit der Schaltfläche **Personendetails** in der Diagramm-Symbolleiste –, um weitere Ereignisse, Notizen, Quellen und mehr hinzuzufügen. Unter [Im Stammbaumdiagramm bearbeiten](../tree-edit/) erfährst du, was direkt im Diagramm möglich ist.
+- **Fotos und Dokumente hinzufügen.** Siehe [Mediendateien hinzufügen](../media/).
+- **Deine Familie einladen.** Verwandte benötigen ein eigenes Konto für deinen Stammbaum; siehe [Benutzer verwalten](../../administration/users/) und [Registrierung](../registration/).

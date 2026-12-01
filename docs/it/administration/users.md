@@ -1,10 +1,12 @@
-# Gestisci Utenti
+---
+title: Gestisci Utenti
+---
 
 L'interfaccia di gestione degli utenti è accessibile tramite **Impostazioni > Gestisci Utenti** (l'icona dell'utente nella barra superiore dell'app). È disponibile solo per gli utenti con il ruolo di Proprietario o Amministratore.
 
 ## Ruoli utente
 
-Consulta il [Sistema utenti](../install_setup/users.md) per una descrizione completa dei ruoli utente disponibili e delle loro autorizzazioni. La principale differenza tra ospiti e membri è che gli ospiti non possono vedere i [record privati](../user-guide/privacy.md), quindi scegli il ruolo insieme a ciò che contrassegni come privato.
+Consulta il [Sistema utenti](../../install_setup/users/) per una descrizione completa dei ruoli utente disponibili e delle loro autorizzazioni. La principale differenza tra ospiti e membri è che gli ospiti non possono vedere i [record privati](../../user-guide/privacy/), quindi scegli il ruolo insieme a ciò che contrassegni come privato.
 
 ## Visualizza e filtra utenti
 
@@ -32,8 +34,9 @@ Gli indirizzi e-mail non devono essere unici (dalla versione 3.22 dell'API Web d
 
 Disabilitare un utente o cambiare la loro password termina tutte le loro sessioni entro 15 minuti.
 
-!!! nota
-    I proprietari non possono modificare, cambiare la password o eliminare utenti con un ruolo superiore, come l'amministratore del sito. Gli utenti con lo stesso ruolo, come due proprietari di un albero, possono gestirsi a vicenda.
+:::note
+I proprietari non possono modificare, cambiare la password o eliminare utenti con un ruolo superiore, come l'amministratore del sito. Gli utenti con lo stesso ruolo, come due proprietari di un albero, possono gestirsi a vicenda.
+:::
 
 ## Aggiungi un utente manualmente
 
@@ -43,12 +46,13 @@ Clicca sull'icona **aggiungi utente** (persona-aggiungi) sopra la tabella per cr
 
 Clicca sull'icona di eliminazione (cestino) in qualsiasi riga e conferma nella finestra di dialogo. Questa azione non può essere annullata.
 
-!!! nota
-    Per evitare che un albero rimanga senza nessuno che possa amministrarlo, non puoi abbassare il tuo ruolo sotto Proprietario o eliminare il tuo account se sei l'unico Proprietario o Amministratore dell'albero. Promuovi prima un altro utente a Proprietario. Un amministratore può comunque cambiare o rimuovere l'ultimo proprietario dell'albero di un altro utente, poiché può nominare un nuovo proprietario.
+:::note
+Per evitare che un albero rimanga senza nessuno che possa amministrarlo, non puoi abbassare il tuo ruolo sotto Proprietario o eliminare il tuo account se sei l'unico Proprietario o Amministratore dell'albero. Promuovi prima un altro utente a Proprietario. Un amministratore può comunque cambiare o rimuovere l'ultimo proprietario dell'albero di un altro utente, poiché può nominare un nuovo proprietario.
+:::
 
 ## Esporta e importa account utente
 
-Questi pulsanti sono utili quando si [migra a un'istanza Gramps Web diversa](export.md).
+Questi pulsanti sono utili quando si [migra a un'istanza Gramps Web diversa](../export/).
 
 - **Esporta dettagli utente** (icona download) – scarica un file JSON contenente tutti gli account utente (senza password, poiché le password sono memorizzate in forma crittografata).
 - **Importa account utente** (icona gruppo-aggiungi) – carica un file JSON precedentemente esportato per creare account utente in blocco. Tutti gli utenti importati dovranno impostare una nuova password tramite il link "Password dimenticata", poiché le password non possono essere trasferite.
@@ -57,8 +61,9 @@ Questi pulsanti sono utili quando si [migra a un'istanza Gramps Web diversa](exp
 
 In una configurazione multi-albero, il link di registrazione per i nuovi utenti è mostrato in cima alla pagina di gestione degli utenti. Puoi copiare questo link e condividerlo con le persone che desideri invitare a registrare un account sul tuo albero.
 
-!!! nota
-    In una configurazione a singolo albero c'è un link generico "Registrati" nella pagina di accesso; il link di registrazione per albero è necessario solo nelle installazioni multi-albero.
+:::note
+In una configurazione a singolo albero c'è un link generico "Registrati" nella pagina di accesso; il link di registrazione per albero è necessario solo nelle installazioni multi-albero.
+:::
 
 ## Permessi chat AI
 

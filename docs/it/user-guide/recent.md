@@ -1,4 +1,6 @@
-# Oggetti Recentemente Navigati
+---
+title: Oggetti Recentemente Navigati
+---
 
 **Cronologia** nella barra laterale apre la pagina Oggetti Recentemente Navigati, che elenca gli ultimi oggetti che hai aperto in Gramps Web, con i più recentemente visualizzati in cima. Fino a 20 oggetti vengono ricordati.
 

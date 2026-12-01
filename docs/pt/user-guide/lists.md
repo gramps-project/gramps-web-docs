@@ -1,4 +1,6 @@
-# Listas
+---
+title: Listas
+---
 
 Todo tipo de objeto no Gramps Web possui uma visualização em lista: Pessoas, Famílias, Eventos, Lugares, Fontes, Citações, Repositórios, Notas e Mídia. Todos funcionam da mesma forma e compartilham as mesmas ferramentas para ordenação, filtragem e edição em massa.
 
@@ -26,7 +28,7 @@ Clique no botão **filtrar** para abrir o painel de filtro. Ele oferece três ma
 
 - **Filtros prontos** em seções colapsáveis que dependem do tipo de objeto. Para pessoas, por exemplo, você pode filtrar por nome, ano de nascimento, ano de falecimento, várias propriedades da pessoa, o número de associações, tags e se um objeto é privado ou público. Famílias podem ser filtradas pelo nome do pai, mãe ou de uma criança, fontes pelo autor, e lugares e repositórios pelo seu tipo.
 - **Filtro avançado** – um construtor de condições para filtros que os prontos não conseguem expressar, descrito [abaixo](#filtro-avançado).
-- **GOQL** – um campo de texto para uma expressão na [Gramps Object Query Language](goql.md), com destaque de sintaxe. Digite a expressão e pressione Enter ou clique em **Aplicar**. Se a expressão for inválida, o campo é marcado como um erro. Uma expressão se aplica sobre os outros filtros.
+- **GOQL** – um campo de texto para uma expressão na [Gramps Object Query Language](../goql/), com destaque de sintaxe. Digite a expressão e pressione Enter ou clique em **Aplicar**. Se a expressão for inválida, o campo é marcado como um erro. Uma expressão se aplica sobre os outros filtros.
 
 Filtros ativos são mostrados como chips em uma linha abaixo da barra de ferramentas. Remova um único filtro clicando no botão de limpar do chip, ou use **Limpar todos os filtros** para removê-los todos de uma vez.
 
@@ -44,8 +46,9 @@ Clique em **Aplicar** para filtrar a lista.
 
 Os filtros prontos e a expressão GOQL que estão ativos quando você abre o construtor aparecem lá como condições. Uma expressão GOQL também pode ser adicionada como uma condição própria, por exemplo, para combinar várias expressões com **Qualquer condição**. Se o filtro que você constrói pode ser expresso com os filtros prontos, ele é mostrado com eles após a aplicação. Caso contrário, ele é mostrado como um único chip de **Filtro avançado**, e o painel de filtro oferece um botão **Editar** para reabrir o construtor.
 
-!!! nota
-    Regras que se referem a filtros personalizados salvos no Gramps Desktop não estão disponíveis no construtor. As regras são mostradas em seu idioma com a Gramps Web API 3.24 ou mais recente.
+:::note
+Regras que se referem a filtros personalizados salvos no Gramps Desktop não estão disponíveis no construtor. As regras são mostradas em seu idioma com a Gramps Web API 3.24 ou mais recente.
+:::
 
 #### Filtros salvos
 
@@ -67,10 +70,11 @@ A caixa de seleção no cabeçalho da tabela seleciona todos os objetos na pági
 
 Selecione um ou mais objetos, escolha **Excluir** e clique em **Aplicar**. Uma caixa de diálogo de confirmação pede que você confirme, alertando que a ação não pode ser desfeita.
 
-Excluir mais de dez objetos é executado como uma tarefa em segundo plano. Seu progresso é mostrado ao lado do botão **Aplicar** e em [Notificações](notifications.md), e a lista é recarregada quando estiver concluída.
+Excluir mais de dez objetos é executado como uma tarefa em segundo plano. Seu progresso é mostrado ao lado do botão **Aplicar** e em [Notificações](../notifications/), e a lista é recarregada quando estiver concluída.
 
-!!! dica
-    Exclusões são registradas no [histórico de revisões](revisions.md) como qualquer outra alteração, portanto, uma exclusão em massa equivocada pode ser revertida desfazendo a transação correspondente.
+:::note
+Exclusões são registradas no [histórico de revisões](../revisions/) como qualquer outra alteração, portanto, uma exclusão em massa equivocada pode ser revertida desfazendo a transação correspondente.
+:::
 
 ### Tags e privacidade
 
@@ -78,9 +82,9 @@ As ações **Adicionar Tag**, **Remover Tag** e **Privacidade** alteram todos os
 
 - **Adicionar Tag** adiciona uma tag existente ou uma nova que você cria no diálogo.
 - **Remover Tag** remove uma tag dos objetos selecionados que a possuem.
-- **Privacidade** marca os objetos selecionados como privados ou públicos. Isso altera apenas os próprios objetos, não suas partes ou os registros aos quais eles estão vinculados – veja [Registros privados](privacy.md).
+- **Privacidade** marca os objetos selecionados como privados ou públicos. Isso altera apenas os próprios objetos, não suas partes ou os registros aos quais eles estão vinculados – veja [Registros privados](../privacy/).
 
-Assim como na exclusão, editar mais de dez objetos é executado como uma tarefa em segundo plano. As alterações são registradas no [histórico de revisões](revisions.md) como uma única transação, para que possam ser desfeitas juntas.
+Assim como na exclusão, editar mais de dez objetos é executado como uma tarefa em segundo plano. As alterações são registradas no [histórico de revisões](../revisions/) como uma única transação, para que possam ser desfeitas juntas.
 
 ### Mesclar
 

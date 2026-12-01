@@ -1,10 +1,12 @@
-# Gerenciar Usuários
+---
+title: Gerenciar Usuários
+---
 
 A interface de gerenciamento de usuários é acessível via **Configurações > Gerenciar Usuários** (o ícone de usuário na barra superior do aplicativo). Está disponível apenas para usuários com o papel de Proprietário ou Administrador.
 
 ## Papéis de usuário
 
-Veja [Sistema de usuários](../install_setup/users.md) para uma descrição completa dos papéis de usuário disponíveis e suas permissões. A principal diferença entre convidados e membros é que os convidados não podem ver [registros privados](../user-guide/privacy.md), portanto, escolha o papel juntamente com o que você marca como privado.
+Veja [Sistema de usuários](../../install_setup/users/) para uma descrição completa dos papéis de usuário disponíveis e suas permissões. A principal diferença entre convidados e membros é que os convidados não podem ver [registros privados](../../user-guide/privacy/), portanto, escolha o papel juntamente com o que você marca como privado.
 
 ## Visualizar e filtrar usuários
 
@@ -32,8 +34,9 @@ Os endereços de e-mail não precisam ser exclusivos (desde a API Web do Gramps 
 
 Desabilitar um usuário ou alterar sua senha encerra todas as suas sessões em até 15 minutos.
 
-!!! nota
-    Proprietários não podem editar, alterar a senha ou excluir usuários com um papel mais alto, como o administrador do site. Usuários com o mesmo papel, como dois proprietários de uma árvore, podem gerenciar um ao outro.
+:::note
+Proprietários não podem editar, alterar a senha ou excluir usuários com um papel mais alto, como o administrador do site. Usuários com o mesmo papel, como dois proprietários de uma árvore, podem gerenciar um ao outro.
+:::
 
 ## Adicionar um usuário manualmente
 
@@ -43,12 +46,13 @@ Clique no ícone de **adicionar usuário** (pessoa-adicionar) acima da tabela pa
 
 Clique no ícone de excluir (lixeira) em qualquer linha e confirme no diálogo. Esta ação não pode ser desfeita.
 
-!!! nota
-    Para evitar que uma árvore fique sem ninguém que possa administrá-la, você não pode reduzir seu próprio papel abaixo de Proprietário ou excluir sua própria conta se você for o único Proprietário ou Administrador da árvore. Promova outro usuário a Proprietário primeiro. Um administrador ainda pode alterar ou remover o último proprietário da árvore de outro usuário, já que pode nomear um novo.
+:::note
+Para evitar que uma árvore fique sem ninguém que possa administrá-la, você não pode reduzir seu próprio papel abaixo de Proprietário ou excluir sua própria conta se você for o único Proprietário ou Administrador da árvore. Promova outro usuário a Proprietário primeiro. Um administrador ainda pode alterar ou remover o último proprietário da árvore de outro usuário, já que pode nomear um novo.
+:::
 
 ## Exportar e importar contas de usuário
 
-Esses botões são úteis ao [migrar para uma instância diferente do Gramps Web](export.md).
+Esses botões são úteis ao [migrar para uma instância diferente do Gramps Web](../export/).
 
 - **Exportar detalhes do usuário** (ícone de download) – baixa um arquivo JSON contendo todas as contas de usuário (sem senhas, uma vez que as senhas são armazenadas em forma criptografada).
 - **Importar contas de usuário** (ícone de grupo-adicionar) – faz o upload de um arquivo JSON exportado anteriormente para criar contas de usuário em massa. Todos os usuários importados precisarão definir uma nova senha através do link "Esqueceu a senha", uma vez que as senhas não podem ser transferidas.
@@ -57,8 +61,9 @@ Esses botões são úteis ao [migrar para uma instância diferente do Gramps Web
 
 Em uma configuração de múltiplas árvores, o link de registro para novos usuários é exibido no topo da página de gerenciar usuários. Você pode copiar este link e compartilhá-lo com pessoas que deseja convidar para registrar uma conta em sua árvore.
 
-!!! nota
-    Em uma configuração de árvore única, há um link genérico "Registrar" na página de login; o link de registro por árvore é necessário apenas em instalações de múltiplas árvores.
+:::note
+Em uma configuração de árvore única, há um link genérico "Registrar" na página de login; o link de registro por árvore é necessário apenas em instalações de múltiplas árvores.
+:::
 
 ## Permissões de chat de IA
 

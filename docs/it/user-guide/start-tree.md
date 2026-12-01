@@ -1,11 +1,14 @@
-# Inizia un nuovo albero
+---
+title: Inizia un nuovo albero
+---
 
 Questa pagina ti guida attraverso i primi passi in un albero genealogico vuoto: aggiungere te stesso, aggiungere i tuoi genitori e vedere il risultato nel grafico dell'albero genealogico. Ci vogliono circa 15 minuti.
 
-Se hai già un albero genealogico in un altro programma di genealogia o in Gramps Desktop, non è necessario reinserirlo a mano – consulta invece [Importa dati](../administration/import.md).
+Se hai già un albero genealogico in un altro programma di genealogia o in Gramps Desktop, non è necessario reinserirlo a mano – consulta invece [Importa dati](../../administration/import/).
 
-!!! nota
-    Aggiungere persone richiede il ruolo di Editor o superiore. Il proprietario di un albero lo ha sempre. Consulta [Sistema utenti](../install_setup/users.md) per tutti i ruoli.
+:::note
+Aggiungere persone richiede il ruolo di Editor o superiore. Il proprietario di un albero lo ha sempre. Consulta [Sistema utenti](../../install_setup/users/) per tutti i ruoli.
+:::
 
 ## 1. Crea un luogo
 
@@ -15,7 +18,7 @@ Per creare il luogo in cui sei nato:
 
 1. Fai clic sul pulsante **+** (Aggiungi) nella barra superiore dell'app e scegli **Luogo**.
 2. Inserisci il **Nome** del luogo e, facoltativamente, il suo **Tipo** (come città o villaggio).
-3. Facoltativamente, fai clic su **Seleziona sulla mappa** per impostare le sue coordinate, in modo che il luogo appaia sulla [mappa](map.md).
+3. Facoltativamente, fai clic su **Seleziona sulla mappa** per impostare le sue coordinate, in modo che il luogo appaia sulla [mappa](../map/).
 4. Fai clic su **Aggiungi**.
 
 Crea i luoghi di nascita dei tuoi genitori allo stesso modo. Se non conosci ancora un luogo, salta questo passaggio – puoi aggiungerlo in seguito.
@@ -51,11 +54,11 @@ Allo stesso modo, fai clic sul **+** su qualsiasi scheda nel grafico per aggiung
 
 ## 4. Vedi il risultato
 
-Il grafico ora ti mostra con i tuoi genitori. Prova gli altri tipi di grafico nelle schede in alto nella pagina – ad esempio il Grafico a Ventaglio – e fai clic sulla scheda di qualsiasi persona per centrare il grafico su di loro. Consulta [Albero Genealogico](tree.md) per tutti i grafici e le opzioni.
+Il grafico ora ti mostra con i tuoi genitori. Prova gli altri tipi di grafico nelle schede in alto nella pagina – ad esempio il Grafico a Ventaglio – e fai clic sulla scheda di qualsiasi persona per centrare il grafico su di loro. Consulta [Albero Genealogico](../tree/) per tutti i grafici e le opzioni.
 
 ## Prossimi passi
 
-- **Comprendere la struttura.** Consulta [Come Gramps organizza i dati](data-model.md) per capire come persone, famiglie, eventi, luoghi e fonti si integrano.
-- **Aggiungi ulteriori dettagli.** Apri la pagina di una persona – ad esempio con il pulsante **Dettagli Persona** nella barra degli strumenti del grafico – per aggiungere ulteriori eventi, note, fonti e altro. Consulta [Modifica nella vista ad albero](tree-edit.md) per cosa può essere fatto direttamente nel grafico.
-- **Aggiungi foto e documenti.** Consulta [Aggiungi file multimediali](media.md).
-- **Invita la tua famiglia.** I parenti hanno bisogno di un proprio account nel tuo albero; consulta [Gestisci utenti](../administration/users.md) e [Registrazione](registration.md).
+- **Comprendere la struttura.** Consulta [Come Gramps organizza i dati](../data-model/) per capire come persone, famiglie, eventi, luoghi e fonti si integrano.
+- **Aggiungi ulteriori dettagli.** Apri la pagina di una persona – ad esempio con il pulsante **Dettagli Persona** nella barra degli strumenti del grafico – per aggiungere ulteriori eventi, note, fonti e altro. Consulta [Modifica nella vista ad albero](../tree-edit/) per cosa può essere fatto direttamente nel grafico.
+- **Aggiungi foto e documenti.** Consulta [Aggiungi file multimediali](../media/).
+- **Invita la tua famiglia.** I parenti hanno bisogno di un proprio account nel tuo albero; consulta [Gestisci utenti](../../administration/users/) e [Registrazione](../registration/).

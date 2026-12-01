@@ -1,3 +1,7 @@
+---
+title: Inscription
+---
+
 Dans une installation à arbre unique, n'importe qui peut enregistrer un nouveau compte sur une instance Gramps Web, mais il devra être activé manuellement par un propriétaire de site avant de pouvoir être utilisé pour se connecter.
 
 Dans une installation à plusieurs arbres, les utilisateurs ont également besoin de l'ID de l'arbre pour s'inscrire ; en pratique, cela signifie qu'ils peuvent s'inscrire en utilisant un lien d'inscription partagé par le propriétaire de l'arbre.
@@ -24,6 +28,6 @@ Si l'e-mail de confirmation n'arrive pas (et que vous avez vérifié votre dossi
 
 ## 4. Activer le compte
 
-Après que l'adresse e-mail a été confirmée, le propriétaire de l'arbre recevra une notification par e-mail et pourra activer le nouveau compte utilisateur en se rendant dans la section "Administration des utilisateurs" de la page des paramètres (accessible via l'icône utilisateur dans la barre d'application en haut) et en changeant le rôle de l'utilisateur de "désactivé" à l'un des [autres rôles](../install_setup/users.md).
+Après que l'adresse e-mail a été confirmée, le propriétaire de l'arbre recevra une notification par e-mail et pourra activer le nouveau compte utilisateur en se rendant dans la section "Administration des utilisateurs" de la page des paramètres (accessible via l'icône utilisateur dans la barre d'application en haut) et en changeant le rôle de l'utilisateur de "désactivé" à l'un des [autres rôles](../../install_setup/users/).
 
 Notez que le nouvel utilisateur ne recevra *pas* de notification automatisée que son compte a été activé, il est donc conseillé à l'administrateur de les notifier personnellement.

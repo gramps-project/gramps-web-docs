@@ -1,4 +1,6 @@
-# External Search
+---
+title: External Search
+---
 
 Gramps Web allows you to search for people on external genealogy websites directly from a person's detail page.
 
@@ -28,4 +30,4 @@ You can add new external search websites with custom parameters.
 2. Click the "+ Add custom search engine" button.
 3. A section will appear with fields for "Name" and "Search URL". Enter the website name and the URL with searchable parameters, such as `https://example.com/search?name={{name_given}}_{{name_surname}}&place={{birth_place}}`.
 4. Click the "Add" button to include the new search engine in the list.
-5. The new search engine will be saved and can be customized later. 
+5. The new search engine will be saved and can be customized later.

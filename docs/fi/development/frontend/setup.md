@@ -1,4 +1,6 @@
-# Frontend-kehityksen asetukset
+---
+title: Frontend-kehityksen asetukset
+---
 
 Tämä sivu kuvaa vaiheet, jotka tarvitaan frontend-kehityksen aloittamiseen.
 
@@ -6,7 +8,7 @@ Tämä sivu kuvaa vaiheet, jotka tarvitaan frontend-kehityksen aloittamiseen.
 
 Suositeltu kehitysympäristö käyttää Visual Studio Codea devcontainerien kanssa. Tämä lähestymistapa luo esikonfiguroidun kehitysympäristön kaikilla tarvittavilla työkaluilla.
 
-Katso [Backend-kehityksen asetukset](../backend/setup.md#prerequisites) tarvittavista esivaatimuksista.
+Katso [Backend-kehityksen asetukset](../../backend/setup/#prerequisites) tarvittavista esivaatimuksista.
 
 ## Aloittaminen
 
@@ -19,7 +21,7 @@ Katso [Backend-kehityksen asetukset](../backend/setup.md#prerequisites) tarvitta
 
 Ajaaksesi frontend-kehityspalvelinta ja esikatsellaksesi muutosten vaikutusta selaimessa, voit käyttää dev-säiliössä määriteltyjä tehtäviä.
 
-Jotta tämä toimisi, sinun on ensin käynnistettävä [Gramps Web API -backendin](../backend/setup.md#tasks) instanssi. Helpoin tapa tehdä tämä on käyttää backendin dev-säiliötä ja [suorittaa "Serve Web API" -tehtävä](../backend/setup.md#tasks) erillisessä VS Code -ikkunassa.
+Jotta tämä toimisi, sinun on ensin käynnistettävä [Gramps Web API -backendin](../../backend/setup/#tasks) instanssi. Helpoin tapa tehdä tämä on käyttää backendin dev-säiliötä ja [suorittaa "Serve Web API" -tehtävä](../../backend/setup/#tasks) erillisessä VS Code -ikkunassa.
 
 Kun backend on käynnissä, voit ajaa frontend-kehityspalvelinta valitsemalla "Tehtävät: Suorita tehtävä" komentoikkunasta (Ctrl+Shift+P tai Cmd+Shift+P) ja valitsemalla sitten "Serve Gramps Web frontend".
 

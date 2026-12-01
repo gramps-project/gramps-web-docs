@@ -1,4 +1,6 @@
-# Utiliser le blog intégré
+---
+title: Utiliser le blog intégré
+---
 
 Le blog est destiné à présenter des histoires sur vos recherches en histoire familiale.
 
@@ -20,7 +22,7 @@ En enregistrant le formulaire, cela crée la source sous-jacente, la note et l'�
 
 ### Ajouter un article manuellement
 
-Vous pouvez également créer un article en construisant vous-même les objets sous-jacents. C'est le seul moyen de le faire dans Gramps Desktop ([synchronisé](../administration/sync.md) avec Gramps Web), et les étapes sont les mêmes dans les deux applications :
+Vous pouvez également créer un article en construisant vous-même les objets sous-jacents. C'est le seul moyen de le faire dans Gramps Desktop ([synchronisé](../../administration/sync/) avec Gramps Web), et les étapes sont les mêmes dans les deux applications :
 
 - Ajoutez une nouvelle source. Le titre de la source sera le titre de votre article de blog, l'auteur de la source sera l'auteur de l'article.
 - Optionnellement, associez la source à un dépôt correspondant à votre blog Gramps Web.

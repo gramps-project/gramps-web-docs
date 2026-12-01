@@ -1,9 +1,12 @@
-# TrueNAS Kurulumu
+---
+title: TrueNAS Kurulumu
+---
 
 Bu kılavuz, Gramps Web'in TrueNAS Community Edition 25.04 üzerinde nasıl kurulacağını açıklamaktadır.
 
-!!! warning
-    Bu kılavuz, yeni bir Docker Compose tabanlı uygulama sistemini tanıtan TrueNAS Community Edition 25.04 veya daha yeni sürümler için tasarlanmıştır. Daha eski TrueNAS sürümlerine uygulanmaz.
+:::caution
+Bu kılavuz, yeni bir Docker Compose tabanlı uygulama sistemini tanıtan TrueNAS Community Edition 25.04 veya daha yeni sürümler için tasarlanmıştır. Daha eski TrueNAS sürümlerine uygulanmaz.
+:::
 
 ## Gereksinimler
 
@@ -40,9 +43,9 @@ Bu, sizi uygulama yapılandırma sayfasına yönlendirecektir.
 
 - **Zaman Dilimi:** Yerel zaman diliminizi ayarlayın (örn. `Europe/Berlin`)
 - **Redis şifresi:** Redis için bir şifre belirleyin. Bu, yalnızca uygulama tarafından dahili olarak kullanılacaktır.
-- **Telemetriyi devre dışı bırak:** Lütfen bu kutunun işaretini kaldırın – detaylar için [buraya bakın](telemetry.md).
-- **Gizli anahtar:** Bunu güçlü, benzersiz bir değere ayarlamak çok önemlidir. Rastgele bir anahtar oluşturma talimatları için [sunucu yapılandırmasına](configuration.md#existing-configuration-settings) bakın.
-- **Ek Ortam Değişkenleri:** Tüm ek [yapılandırma seçeneklerini](configuration.md) `GRAMPSWEB_` ile başlayan ortam değişkenleri olarak ayarlamanız gerekecektir. Ortam değişkenleri için boolean değerlerin `true` veya `false` (tamamen küçük harf) olarak ayarlanması gerektiği gibi detayları kontrol etmek için [yapılandırma belgelerine](configuration.md) göz atın; bu yaygın bir tuzaktır.
+- **Telemetriyi devre dışı bırak:** Lütfen bu kutunun işaretini kaldırın – detaylar için [buraya bakın](../telemetry/).
+- **Gizli anahtar:** Bunu güçlü, benzersiz bir değere ayarlamak çok önemlidir. Rastgele bir anahtar oluşturma talimatları için [sunucu yapılandırmasına](../configuration/#existing-configuration-settings) bakın.
+- **Ek Ortam Değişkenleri:** Tüm ek [yapılandırma seçeneklerini](../configuration/) `GRAMPSWEB_` ile başlayan ortam değişkenleri olarak ayarlamanız gerekecektir. Ortam değişkenleri için boolean değerlerin `true` veya `false` (tamamen küçük harf) olarak ayarlanması gerektiği gibi detayları kontrol etmek için [yapılandırma belgelerine](../configuration/) göz atın; bu yaygın bir tuzaktır.
 
 Lütfen **en azından** `GRAMPSWEB_BASE_URL`'yi Gramps Web örneğinizin erişilebilir olacağı URL olarak ayarlayın – bu, düzgün çalışması için gereklidir.
 

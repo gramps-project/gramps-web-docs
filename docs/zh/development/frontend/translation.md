@@ -1,6 +1,5 @@
 ---
-hide:
-  - toc
+title: 翻译
 ---
 
 Gramps Web 利用社区为 Gramps Desktop 提供的超过 40 种语言的翻译。仅用于 Web 应用的额外字符串通过 Weblate 进行翻译。

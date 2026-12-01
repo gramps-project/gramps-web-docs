@@ -1,4 +1,6 @@
-# Налаштування адміністрації
+---
+title: Налаштування адміністрації
+---
 
 Сторінка **Налаштування > Адміністрація** доступна через іконку користувача у верхній панелі програми. Вона доступна лише для користувачів з роллю Власника або Адміністратора та надає інструменти для управління базою даних родинного дерева.
 
@@ -6,42 +8,42 @@
 
 ## Дані
 
-- [Квоти використання](import.md#usage-quotas){#usage-quotas} – поточне використання відносно лімітів для людей та зберігання медіа
-- [Імпорт даних](import.md){#import-data} – завантажити файл родинного дерева
-- [Статус медіафайлів](import-media.md#media-file-status){#media-file-status} – медіа об'єкти з відсутніми контрольними сумами або файлами
-- [Імпорт медіа архіву](import-media.md){#import-media-archive} – завантажити ZIP файл для заповнення відсутніх медіафайлів
+- <span id="usage-quotas"></span>[Квоти використання](../import/#usage-quotas) – поточне використання відносно лімітів для людей та зберігання медіа
+- <span id="import-data"></span>[Імпорт даних](../import/) – завантажити файл родинного дерева
+- <span id="media-file-status"></span>[Статус медіафайлів](../import-media/#media-file-status) – медіа об'єкти з відсутніми контрольними сумами або файлами
+- <span id="import-media-archive"></span>[Імпорт медіа архіву](../import-media/) – завантажити ZIP файл для заповнення відсутніх медіафайлів
 
 ## Індекс пошуку
 
-- [Управління індексом пошуку](search-index.md){#manage-search-index} – перевірити статус індексу та відновити його
+- <span id="manage-search-index"></span>[Управління індексом пошуку](../search-index/) – перевірити статус індексу та відновити його
 
 ## Налаштування дерева
 
-- [Назва родинного дерева](customization.md#family-tree-name){#family-tree-name} – перейменувати базу даних Gramps
-- [Інформація про дослідника](customization.md#researcher-information){#researcher-information} – контактні дані основного дослідника, вбудовані в експорти
+- <span id="family-tree-name"></span>[Назва родинного дерева](../customization/#family-tree-name) – перейменувати базу даних Gramps
+- <span id="researcher-information"></span>[Інформація про дослідника](../customization/#researcher-information) – контактні дані основного дослідника, вбудовані в експорти
 
 ## Налаштування
 
-- [Кольори теми](customization.md#theme-colors){#theme-colors} – основний та акцентний колір
-- [Назва програми](customization.md#app-title){#app-title} – назва, що відображається в браузері та верхній панелі програми
-- [Примітка на домашній сторінці](customization.md#home-page-note){#home-page-note} – примітка, що відображається на домашній сторінці
-- [Зображення на домашній сторінці](customization.md#home-page-image){#home-page-image} – зображення, що відображається на домашній сторінці
-- [Налаштування експорту/імпорту](customization.md#exportimport-settings){#exportimport-settings} – копіювати налаштування дерева у форматі JSON
+- <span id="theme-colors"></span>[Кольори теми](../customization/#theme-colors) – основний та акцентний колір
+- <span id="app-title"></span>[Назва програми](../customization/#app-title) – назва, що відображається в браузері та верхній панелі програми
+- <span id="home-page-note"></span>[Примітка на домашній сторінці](../customization/#home-page-note) – примітка, що відображається на домашній сторінці
+- <span id="home-page-image"></span>[Зображення на домашній сторінці](../customization/#home-page-image) – зображення, що відображається на домашній сторінці
+- <span id="exportimport-settings"></span>[Налаштування експорту/імпорту](../customization/#exportimport-settings) – копіювати налаштування дерева у форматі JSON
 
 ## Обробка родинного дерева
 
-- [Перевірити та відновити базу даних](check-repair.md#check-and-repair-database){#check-and-repair-database} – знайти та виправити невідповідності в базі даних
-- [Перевірити дані](check-repair.md#verify-the-data){#verify-the-data} – знайти неправдоподібні дані, такі як незвичайні віки
+- <span id="check-and-repair-database"></span>[Перевірити та відновити базу даних](../check-repair/#check-and-repair-database) – знайти та виправити невідповідності в базі даних
+- <span id="verify-the-data"></span>[Перевірити дані](../check-repair/#verify-the-data) – знайти неправдоподібні дані, такі як незвичайні віки
 
 ## Теги
 
-- [Управління тегами](../user-guide/tags.md#managing-tags){#manage-tags} – створювати, перейменовувати, змінювати колір та видаляти теги
+- <span id="manage-tags"></span>[Управління тегами](../../user-guide/tags/#managing-tags) – створювати, перейменовувати, змінювати колір та видаляти теги
 
 ## Резервні копії
 
-- [Збережені резервні копії](backups.md#stored-backups){#stored-backups} – резервні копії, що зберігаються на сервері
-- [Відновлення з резервної копії](backups.md#restore-from-backup){#restore-from-backup} – замінити дерево на резервну копію або файл Gramps XML
+- <span id="stored-backups"></span>[Збережені резервні копії](../backups/#stored-backups) – резервні копії, що зберігаються на сервері
+- <span id="restore-from-backup"></span>[Відновлення з резервної копії](../backups/#restore-from-backup) – замінити дерево на резервну копію або файл Gramps XML
 
 ## Зона небезпеки
 
-- [Видалити всі об'єкти](import.md#delete-all-objects){#delete-all-objects} – очистити дерево або видалити конкретні типи об'єктів
+- <span id="delete-all-objects"></span>[Видалити всі об'єкти](../import/#delete-all-objects) – очистити дерево або видалити конкретні типи об'єктів

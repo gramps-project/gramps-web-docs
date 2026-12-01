@@ -1,13 +1,16 @@
-# Filtern mit der Gramps-Objektabfragesprache
+---
+title: Filtern mit der Gramps-Objektabfragesprache
+---
 
-Die [Ansichten für Objektlisten](lists.md) (Personen, Familien, Ereignisse, ...) und die [Aufgabenliste](tasks.md) verfügen über ein Filterfeld für Ausdrücke in der [Gramps-Objektabfragesprache](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL).
+Die [Ansichten für Objektlisten](../lists/) (Personen, Familien, Ereignisse, ...) und die [Aufgabenliste](../tasks/) verfügen über ein Filterfeld für Ausdrücke in der [Gramps-Objektabfragesprache](https://github.com/DavidMStraub/gramps-object-query-language) (GOQL).
 
 Um sie zu verwenden, öffne das Filterfeld, gib einen Ausdruck in das Feld **GOQL** ein und drücke die Eingabetaste (oder klicke auf **Anwenden**). Die Liste wird anhand des Ausdrucks gefiltert, zusätzlich zu allen anderen aktiven Filtern. Wenn der Ausdruck ungültig ist, wird das Feld als fehlerhaft markiert.
 
 Der Ausdruck bezieht sich immer auf die Objekte der Liste, in der du dich befindest: In der Personenliste findet `surname == 'Smith'` die Personen mit dem Nachnamen Smith.
 
-!!! note
-    Das GOQL-Feld benötigt die Gramps Web API 3.24 oder neuer.
+:::note
+Das GOQL-Feld benötigt die Gramps Web API 3.24 oder neuer.
+:::
 
 ## Syntax
 

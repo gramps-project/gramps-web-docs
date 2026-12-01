@@ -1,16 +1,12 @@
 ---
-hide:
-  - navigation
+title: Come contribuire a Gramps Web
 ---
-
-
-# Come contribuire a Gramps Web
 
 Grazie per aver considerato di contribuire a Gramps Web! A seconda delle tue abilità e interessi, ci sono molti modi in cui puoi aiutare.
 
 ## Aiuta a tradurre Gramps Web nella tua lingua
 
-Gramps e Gramps Web supportano diverse dozzine di lingue diverse. Aiutare a tradurre l'app non richiede alcuna competenza di programmazione. Utilizziamo il potente strumento online Weblate per le traduzioni. Si prega di vedere [qui](../development/frontend/translation.md) per istruzioni su come iniziare.
+Gramps e Gramps Web supportano diverse dozzine di lingue diverse. Aiutare a tradurre l'app non richiede alcuna competenza di programmazione. Utilizziamo il potente strumento online Weblate per le traduzioni. Si prega di vedere [qui](../../development/frontend/translation/) per istruzioni su come iniziare.
 
 
 ## Aiuta a rispondere alle domande di altri utenti
@@ -23,12 +19,12 @@ Il sito di documentazione che stai visualizzando è ospitato [su Github](https:/
 
 ## Contribuisci allo sviluppo del backend (Python)
 
-Se sei un programmatore Python, contribuisci allo sviluppo della [Gramps Web API](https://github.com/gramps-project/gramps-web-api/), che è il backend che alimenta Gramps Web. Vedi [Sviluppo del backend](../development/backend/index.md) per istruzioni su come iniziare.
+Se sei un programmatore Python, contribuisci allo sviluppo della [Gramps Web API](https://github.com/gramps-project/gramps-web-api/), che è il backend che alimenta Gramps Web. Vedi [Sviluppo del backend](../../development/backend/) per istruzioni su come iniziare.
 
 
 ## Contribuisci allo sviluppo del frontend (Javascript)
 
-Se sei un programmatore web, contribuisci allo sviluppo del [frontend reattivo di Gramps Web](https://github.com/gramps-project/gramps-web/). Vedi [Sviluppo del frontend](../development/frontend/index.md) per istruzioni su come iniziare.
+Se sei un programmatore web, contribuisci allo sviluppo del [frontend reattivo di Gramps Web](https://github.com/gramps-project/gramps-web/). Vedi [Sviluppo del frontend](../../development/frontend/) per istruzioni su come iniziare.
 
 ## Contribuisci all'addon Sync (Python)
 

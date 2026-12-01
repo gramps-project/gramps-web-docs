@@ -1,7 +1,10 @@
-# Dòng thời gian
+---
+title: Dòng thời gian
+---
 
-!!! info
-    Chế độ xem Dòng thời gian yêu cầu một phiên bản Gramps Web API đủ mới. Nếu máy chủ của bạn cũ hơn, mục **Dòng thời gian** sẽ bị ẩn khỏi thanh bên.
+:::note
+Chế độ xem Dòng thời gian yêu cầu một phiên bản Gramps Web API đủ mới. Nếu máy chủ của bạn cũ hơn, mục **Dòng thời gian** sẽ bị ẩn khỏi thanh bên.
+:::
 
 **Dòng thời gian** là một mục trong thanh bên hiển thị tất cả các sự kiện trong cây gia đình của bạn được sắp xếp theo thứ tự thời gian trên một dòng thời gian ngang có thể phóng to.
 

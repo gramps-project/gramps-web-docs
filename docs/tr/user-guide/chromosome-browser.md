@@ -1,4 +1,6 @@
-# Kromozom Tarayıcı
+---
+title: Kromozom Tarayıcı
+---
 
 Kromozom tarayıcı, bir kişinin DNA eşleşmelerini görselleştirmek için kullanılan bir araçtır. Diğer kişilerle paylaşılan DNA segmentlerini kromozomlar üzerinde renkli çubuklar olarak gösterir.
 

@@ -1,4 +1,6 @@
-# Kort
+---
+title: Kort
+---
 
 Kort-siden viser alle steder i dit slægtstræ som interaktive markører på et geografisk kort. Den er tilgængelig fra sidepanelet.
 
@@ -6,8 +8,9 @@ Kort-siden viser alle steder i dit slægtstræ som interaktive markører på et 
 
 Kun steder, der har GPS-koordinater gemt i Gramps-databasen, vises på kortet. Steder uden koordinater udelades stille og roligt. GPS-koordinater kan indstilles på stedets detaljeside (rediger stedet og udfyld felterne for breddegrad og længdegrad).
 
-!!! tip
-    Hvis mange af dine steder mangler på kortet, skal du åbne en steddetaljeside og kontrollere, om breddegrad og længdegrad er indstillet. Du kan tilføje eller rette koordinater direkte fra stedets redigeringsvisning.
+:::tip
+Hvis mange af dine steder mangler på kortet, skal du åbne en steddetaljeside og kontrollere, om breddegrad og længdegrad er indstillet. Du kan tilføje eller rette koordinater direkte fra stedets redigeringsvisning.
+:::
 
 Hvert sted med koordinater vises som en markør. Klik på en markør for at åbne et resumékort, der viser stedets navn og dets tilknyttede begivenheder og personer. Klik på stedets navn i kortet for at åbne den fulde steddetaljeside.
 
@@ -51,8 +54,9 @@ Skifter basiskortet til [OpenHistoricalMap](https://www.openhistoricalmap.org) (
 
 Når det historiske kortlag er aktivt, filtrerer tidslinsefeltet også kortfliserne selv: OHM gengiver kortet, som det så ud i det valgte år, så historiske grænser, stednavne og funktioner vises i stedet for de moderne. Dette gør det muligt at se både din forfaders placering og den samtidige geografiske og politiske kontekst i en enkelt visning.
 
-!!! note
-    OpenHistoricalMap-dækning varierer efter region og periode. Områder eller epoker med sparsomme bidrag kan vise begrænset historisk detalje. Hvis du bemærker manglende eller unøjagtige historiske data, kan du overveje at [bidrage til OpenHistoricalMap](https://www.openhistoricalmap.org) – det er et åbent fællesskabsprojekt, som alle kan redigere.
+:::note
+OpenHistoricalMap-dækning varierer efter region og periode. Områder eller epoker med sparsomme bidrag kan vise begrænset historisk detalje. Hvis du bemærker manglende eller unøjagtige historiske data, kan du overveje at [bidrage til OpenHistoricalMap](https://www.openhistoricalmap.org) – det er et åbent fællesskabsprojekt, som alle kan redigere.
+:::
 
 ## Brugerdefinerede kortoverlejringer
 
@@ -81,7 +85,7 @@ Steder kan have kortfiler knyttet som medieobjekter – for eksempel grænserne 
 
 Når du vælger et sted på kortet, tegnes dets kortfiler oven på kortet ved hjælp af de farver, der er gemt i filen, hvor de har dem. Dette fungerer også for steder uden koordinater: kortet zoomer derefter til det område, der dækkes af filerne. Mens stedet er valgt, listes dets filer i lagvægteren under "Dine kort", hvor du kan slukke for hver af dem.
 
-For at tilføje en kortfil til et sted skal du tilføje den til stedets galleri som enhver anden [mediefil](media.md).
+For at tilføje en kortfil til et sted skal du tilføje den til stedets galleri som enhver anden [mediefil](../media/).
 
 ## Wikidata-bygninger
 
@@ -95,5 +99,6 @@ Brugere, der kan tilføje objekter, ser en **Gem som sted**-knap i bygningens de
 
 Hvis et sted i dit træ er på samme placering som bygningen, læser knappen **Åbn gemt sted** i stedet og viser det sted.
 
-!!! info
-    Serveradministratoren kan fjerne laget for Wikidata-bygninger med `mapWikidata`-muligheden i [frontend-konfigurationen](../install_setup/frontend-config.md).
+:::note
+Serveradministratoren kan fjerne laget for Wikidata-bygninger med `mapWikidata`-muligheden i [frontend-konfigurationen](../../install_setup/frontend-config/).
+:::

@@ -1,4 +1,6 @@
-# Telemetria
+---
+title: Telemetria
+---
 
 A partire dalla versione 3.2.0 dell'API Web di Gramps, Gramps Web invia per impostazione predefinita dati di telemetria completamente anonimizzati ogni 24 ore a un endpoint di analisi controllato dal team di Gramps Web. Questa pagina contiene informazioni sui dati di telemetria raccolti, su come vengono utilizzati e su come disabilitarli se desiderato.
 
@@ -45,4 +47,4 @@ Poiché i dati statistici sono utili per il team di Gramps Web e abbiamo garanti
 
 Tuttavia, Gramps Web mette gli utenti completamente sotto controllo, quindi ovviamente puoi scegliere di disabilitare la funzione se lo desideri.
 
-Per farlo, basta impostare l'opzione di configurazione `DISABLE_TELEMETRY` su `True` (ad esempio impostando la variabile d'ambiente `GRAMPSWEB_DISABLE_TELEMETRY` su `true` &ndash; consulta la [documentazione di configurazione](configuration.md) per dettagli).
+Per farlo, basta impostare l'opzione di configurazione `DISABLE_TELEMETRY` su `True` (ad esempio impostando la variabile d'ambiente `GRAMPSWEB_DISABLE_TELEMETRY` su `true` &ndash; consulta la [documentazione di configurazione](../configuration/) per dettagli).

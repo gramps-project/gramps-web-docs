@@ -1,13 +1,16 @@
-# Grampsオブジェクトクエリ言語を使用したフィルタリング
+---
+title: Grampsオブジェクトクエリ言語を使用したフィルタリング
+---
 
-[オブジェクトリストビュー](lists.md)（人物、家族、イベントなど）および[タスクリスト](tasks.md)には、[Grampsオブジェクトクエリ言語](https://github.com/DavidMStraub/gramps-object-query-language)（GOQL）の式用のフィルターフィールドがあります。
+[オブジェクトリストビュー](../lists/)（人物、家族、イベントなど）および[タスクリスト](../tasks/)には、[Grampsオブジェクトクエリ言語](https://github.com/DavidMStraub/gramps-object-query-language)（GOQL）の式用のフィルターフィールドがあります。
 
 使用するには、フィルターパネルを開き、**GOQL**フィールドに式を入力してEnterを押すか（または**適用**をクリックします）。リストは、他のアクティブなフィルターの上に式によってフィルタリングされます。式が無効な場合、フィールドはエラーとしてマークされます。
 
 式は常に、現在いるリストのオブジェクトに適用されます：人物リストでは、`surname == 'Smith'`は姓がSmithの人物を見つけます。
 
-!!! note
-    GOQLフィールドにはGramps Web API 3.24以降が必要です。
+:::note
+GOQLフィールドにはGramps Web API 3.24以降が必要です。
+:::
 
 ## 構文
 

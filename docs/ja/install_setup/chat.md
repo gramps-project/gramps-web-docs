@@ -1,7 +1,10 @@
-# AIチャットの設定
+---
+title: AIチャットの設定
+---
 
-!!! info
-    AIチャットにはGramps Web APIバージョン2.5.0以上が必要です。バージョン3.6.0では、よりインテリジェントな対話のためのツール呼び出し機能が導入されました。
+:::note
+AIチャットにはGramps Web APIバージョン2.5.0以上が必要です。バージョン3.6.0では、よりインテリジェントな対話のためのツール呼び出し機能が導入されました。
+:::
 
 Gramps Web APIは、ツール呼び出しを使用して系譜データベースに関する質問を行うための大規模言語モデル（LLM）をサポートしています。
 
@@ -16,7 +19,7 @@ Gramps Web APIでチャットエンドポイントを有効にするには、2�
 1. 必要な依存関係のインストール、
 2. LLMプロバイダーの設定。
 
-これらの2つのステップについては、以下で順に説明します。最後に、オーナーまたは管理者は[チャット機能にアクセスできるユーザーを設定する](users.md#configuring-who-can-use-ai-chat)必要があります。
+これらの2つのステップについては、以下で順に説明します。最後に、オーナーまたは管理者は[チャット機能にアクセスできるユーザーを設定する](../users/#configuring-who-can-use-ai-chat)必要があります。
 
 ## 必要な依存関係のインストール
 
@@ -34,7 +37,7 @@ LLMとの通信には、OpenAI互換APIをサポートするPydantic AIフレー
 
 OpenAI互換APIの他に、Pydantic AIのプロバイダー固有のモデルプレフィックスは、OpenAI、Anthropic、Google、Mistral、Groq、AWS Bedrock、Ollamaに使用できます。Cohere、Hugging Face、xAIなどの他のプロバイダーはインストールされていませんが、Hugging Face Inference ProvidersはOpenAI互換エンドポイント（`LLM_BASE_URL`を`https://router.huggingface.co/v1`に設定）を介して使用できます。
 
-モデルサーバーが応答の長さを制限していない場合は、`LLM_MAX_OUTPUT_TOKENS`をモデルが応答ごとに生成できる最大トークン数に設定してください（[設定](configuration.md)を参照）。
+モデルサーバーが応答の長さを制限していない場合は、`LLM_MAX_OUTPUT_TOKENS`をモデルが応答ごとに生成できる最大トークン数に設定してください（[設定](../configuration/)を参照）。
 
 ### OpenAI APIを介したホスティングされたLLMの使用
 
@@ -42,8 +45,9 @@ OpenAI APIを使用する場合、`LLM_BASE_URL`は設定しなくてもよく�
 
 また、アカウントにサインアップし、APIキーを取得して、`OPENAI_API_KEY`環境変数に保存する必要があります。
 
-!!! info
-    `LLM_MODEL`は設定パラメーターです。環境変数を介して設定したい場合は、`GRAMPSWEB_LLM_MODEL`を使用してください（[設定](configuration.md)を参照）。`OPENAI_API_KEY`は設定パラメーターではなく、Pydantic AIライブラリによって直接使用される環境変数であるため、プレフィックスを付けないでください。
+:::note
+`LLM_MODEL`は設定パラメーターです。環境変数を介して設定したい場合は、`GRAMPSWEB_LLM_MODEL`を使用してください（[設定](../configuration/)を参照）。`OPENAI_API_KEY`は設定パラメーターではなく、Pydantic AIライブラリによって直接使用される環境変数であるため、プレフィックスを付けないでください。
+:::
 
 ### Mistral AIの使用
 
@@ -105,8 +109,9 @@ docker compose exec ollama ollama pull qwen2.5:7b
 
 Ollamaに関する問題をトラブルシューティングするには、Ollamaサービスの環境で環境変数`OLLAMA_DEBUG=1`を設定してデバッグログを有効にできます。
 
-!!! info
-    Gramps Web AIチャットにOllamaを使用している場合は、コミュニティをサポートするために、欠けている詳細をこのドキュメントに追加してください。
+:::note
+Gramps Web AIチャットにOllamaを使用している場合は、コミュニティをサポートするために、欠けている詳細をこのドキュメントに追加してください。
+:::
 
 ### 他のプロバイダーの使用
 
@@ -120,6 +125,6 @@ Ollamaに関する問題をトラブルシューティングするには、Ollam
 
 ### アシスタントに変更を提案させる
 
-`LLM_ALLOW_WRITE_PROPOSALS`を`True`に設定すると（Gramps Web API 3.26以上）、アシスタントは[ツリーに変更を提案する](../user-guide/chat.md#letting-the-assistant-change-your-tree)ことができ、ユーザーはそれをレビューした後に適用します。アシスタント自体はデータベースに書き込むことはありません。提案は、オブジェクトを追加、編集、削除できるユーザー、すなわちエディター以上のユーザーにのみ提供され、チャットを使用できるユーザーに限ります。
+`LLM_ALLOW_WRITE_PROPOSALS`を`True`に設定すると（Gramps Web API 3.26以上）、アシスタントは[ツリーに変更を提案する](../../user-guide/chat/#letting-the-assistant-change-your-tree)ことができ、ユーザーはそれをレビューした後に適用します。アシスタント自体はデータベースに書き込むことはありません。提案は、オブジェクトを追加、編集、削除できるユーザー、すなわちエディター以上のユーザーにのみ提供され、チャットを使用できるユーザーに限ります。
 
 正しい提案を書くことは、質問に答えるよりもモデルにとって難しいため、ユーザーに対して有効にする前にモデルでテストしてください。追加のツールにより、モデルへの各リクエストも若干大きくなります。

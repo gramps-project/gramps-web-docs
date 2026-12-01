@@ -1,4 +1,6 @@
-# Usando o Gramps Web para genealogia de DNA
+---
+title: Usando o Gramps Web para genealogia de DNA
+---
 
 Existem três ramos da genealogia de DNA dependendo do tipo de DNA utilizado:
 
@@ -6,4 +8,4 @@ Existem três ramos da genealogia de DNA dependendo do tipo de DNA utilizado:
 - O cromossomo Y é passado apenas de pai para filho, portanto, pode ser usado para rastrear a linhagem paterna.
 - O DNA mitocondrial é passado de mãe para filha, portanto, pode ser usado para rastrear a linhagem materna.
 
-Atualmente, o Gramps Web fornece ferramentas para trabalhar com [matches de testes de DNA autossômico](dna-matches.md). Para obter esses dados, você precisa de acesso a um teste de DNA que esteja carregado em um banco de dados de correspondência que permita visualizar os dados de correspondência de segmentos de DNA (por exemplo, MyHeritage, Gedmatch, FamilytreeDNA). O Gramps Web não realiza a correspondência em si, pois apenas tem acesso aos dados que você carrega.
+Atualmente, o Gramps Web fornece ferramentas para trabalhar com [matches de testes de DNA autossômico](../dna-matches/). Para obter esses dados, você precisa de acesso a um teste de DNA que esteja carregado em um banco de dados de correspondência que permita visualizar os dados de correspondência de segmentos de DNA (por exemplo, MyHeritage, Gedmatch, FamilytreeDNA). O Gramps Web não realiza a correspondência em si, pois apenas tem acesso aos dados que você carrega.

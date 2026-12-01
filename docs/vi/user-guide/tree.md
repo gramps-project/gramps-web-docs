@@ -1,4 +1,6 @@
-# Cây Gia Đình
+---
+title: Cây Gia Đình
+---
 
 Trang Cây Gia Đình có thể truy cập từ thanh bên và hiển thị các biểu đồ tương tác tập trung vào một người được chọn. Năm loại biểu đồ có sẵn thông qua các tab ở đầu trang.
 
@@ -28,8 +30,9 @@ Hiển thị con đường mối quan hệ giữa hai người. Người đượ
 
 Mỗi cặp đôi được nối với nhau bằng một nút gia đình nhỏ giữa hai đối tác. Di chuột qua nó, hoặc nhấp hoặc chạm vào nó, để xem chi tiết về gia đình – chẳng hạn như ngày và địa điểm kết hôn và con cái – mà không rời khỏi biểu đồ. Nút **Mở** trong bản xem trước dẫn đến trang của gia đình. Nút của một cặp đôi chưa kết hôn có viền đứt nét.
 
-!!! note
-    Cùng một người có thể xuất hiện nhiều lần trong biểu đồ – ví dụ khi ai đó đã kết hôn nhiều lần và xuất hiện trong nhiều đơn vị gia đình dọc theo con đường. Điều này là có chủ ý, không phải là lỗi.
+:::note
+Cùng một người có thể xuất hiện nhiều lần trong biểu đồ – ví dụ khi ai đó đã kết hôn nhiều lần và xuất hiện trong nhiều đơn vị gia đình dọc theo con đường. Điều này là có chủ ý, không phải là lỗi.
+:::
 
 ### Biểu Đồ Quạt
 
@@ -70,8 +73,8 @@ Cài đặt tùy chọn biểu đồ được lưu trong bộ nhớ cục bộ c
 
 ## Loại biểu đồ mặc định
 
-Loại biểu đồ được hiển thị khi bạn lần đầu mở trang Cây Gia Đình có thể được cấu hình trong [Cài Đặt Người Dùng](settings.md). Mặc định bạn chọn sẽ áp dụng trên tất cả các thiết bị của bạn.
+Loại biểu đồ được hiển thị khi bạn lần đầu mở trang Cây Gia Đình có thể được cấu hình trong [Cài Đặt Người Dùng](../settings/). Mặc định bạn chọn sẽ áp dụng trên tất cả các thiết bị của bạn.
 
 ## Chỉnh sửa cây
 
-Người dùng có vai trò Biên tập viên hoặc cao hơn có thể thêm và liên kết người trực tiếp từ Cây Tổ Tiên. Xem [Chỉnh sửa cây gia đình](tree-edit.md) để biết chi tiết.
+Người dùng có vai trò Biên tập viên hoặc cao hơn có thể thêm và liên kết người trực tiếp từ Cây Tổ Tiên. Xem [Chỉnh sửa cây gia đình](../tree-edit/) để biết chi tiết.

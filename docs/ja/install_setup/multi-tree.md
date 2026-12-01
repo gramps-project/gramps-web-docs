@@ -1,4 +1,6 @@
-# 複数のツリーをホスティングするためのセットアップ
+---
+title: 複数のツリーをホスティングするためのセットアップ
+---
 
 デフォルトでは、Gramps Webは設定ファイルで指定された単一の家系図データベース（&ldquo;ツリー&rdquo;）へのアクセスのみを許可します。
 
@@ -28,7 +30,7 @@ python -m gramps_webapi --config /app/config/config.cfg tree list
 
 ## 新しいツリーを作成する
 
-新しいツリーを作成するには、Gramps CLIを使用するのではなく、`/trees/`エンドポイントにPOSTすることをお勧めします。これにより、ツリーIDとしてUUIDv4が使用され、名前が推測できないため、追加のセキュリティが提供されます。新しく作成されたツリーは、`NEW_DB_BACKEND`設定オプションで設定されたデータベースバックエンドを使用します：SQLite（デフォルト）またはSharedPostgreSQL。詳細については、[PostgreSQLデータベースの使用](postgres.md)を参照してください。
+新しいツリーを作成するには、Gramps CLIを使用するのではなく、`/trees/`エンドポイントにPOSTすることをお勧めします。これにより、ツリーIDとしてUUIDv4が使用され、名前が推測できないため、追加のセキュリティが提供されます。新しく作成されたツリーは、`NEW_DB_BACKEND`設定オプションで設定されたデータベースバックエンドを使用します：SQLite（デフォルト）またはSharedPostgreSQL。詳細については、[PostgreSQLデータベースの使用](../postgres/)を参照してください。
 
 ## 認証
 
@@ -56,4 +58,4 @@ python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 
 ## フロントエンドをカスタマイズする
 
-ログインページからアクセス可能な登録ページは、マルチツリーセットアップでは機能しません。登録にはツリーを指定する必要があるためです。したがって、[フロントエンド設定](frontend-config.md)で`hideRegisterLink`を`true`に設定することをお勧めします。
+ログインページからアクセス可能な登録ページは、マルチツリーセットアップでは機能しません。登録にはツリーを指定する必要があるためです。したがって、[フロントエンド設定](../frontend-config/)で`hideRegisterLink`を`true`に設定することをお勧めします。

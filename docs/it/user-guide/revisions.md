@@ -1,4 +1,6 @@
-# Cronologia delle revisioni
+---
+title: Cronologia delle revisioni
+---
 
 La visualizzazione della cronologia delle revisioni mostra tutte le modifiche apportate all'albero genealogico.
 
@@ -14,8 +16,9 @@ Per vedere la cronologia di una persona, famiglia, evento o altro oggetto partic
 
 Clicca su **Mostra di più** per caricare voci più vecchie; per oggetti con una cronologia molto lunga, vengono mostrate solo le revisioni più recenti. Per gli oggetti modificati l'ultima volta prima che la cronologia delle revisioni fosse registrata, la scheda mostra solo il momento dell'ultima modifica.
 
-!!! nota
-    La scheda Revisioni è visibile ai membri e superiori e richiede la versione 3.22 o successiva dell'API Web di Gramps.
+:::note
+La scheda Revisioni è visibile ai membri e superiori e richiede la versione 3.22 o successiva dell'API Web di Gramps.
+:::
 
 ## Annullare una revisione
 

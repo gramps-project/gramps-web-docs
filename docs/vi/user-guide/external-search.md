@@ -1,4 +1,6 @@
-# Tìm kiếm bên ngoài
+---
+title: Tìm kiếm bên ngoài
+---
 
 Gramps Web cho phép bạn tìm kiếm người trên các trang web genealogi bên ngoài trực tiếp từ trang chi tiết của một người.
 

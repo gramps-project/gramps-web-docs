@@ -1,10 +1,12 @@
-# Kullanıcıları Yönet
+---
+title: Kullanıcıları Yönet
+---
 
 Kullanıcı yönetim arayüzü **Ayarlar > Kullanıcıları Yönet** (üst uygulama çubuğundaki kullanıcı simgesi) üzerinden erişilebilir. Sadece Sahip veya Yöneticilik rolüne sahip kullanıcılara açıktır.
 
 ## Kullanıcı rolleri
 
-Mevcut kullanıcı rolleri ve izinleri hakkında tam bir açıklama için [Kullanıcı sistemi](../install_setup/users.md) sayfasına bakın. Misafirler ile üyeler arasındaki ana fark, misafirlerin [özel kayıtları](../user-guide/privacy.md) görememesidir, bu nedenle rolü, özel olarak işaretlediğiniz şeyle birlikte seçin.
+Mevcut kullanıcı rolleri ve izinleri hakkında tam bir açıklama için [Kullanıcı sistemi](../../install_setup/users/) sayfasına bakın. Misafirler ile üyeler arasındaki ana fark, misafirlerin [özel kayıtları](../../user-guide/privacy/) görememesidir, bu nedenle rolü, özel olarak işaretlediğiniz şeyle birlikte seçin.
 
 ## Kullanıcıları Görüntüle ve Filtrele
 
@@ -34,8 +36,9 @@ E-posta adreslerinin benzersiz olması gerekmez (Gramps Web API 3.22'den itibare
 
 Bir kullanıcıyı devre dışı bırakmak veya şifresini değiştirmek, tüm oturumlarını 15 dakika içinde sonlandırır.
 
-!!! not
-    Sahipler, daha yüksek bir role sahip kullanıcıları düzenleyemez, şifrelerini değiştiremez veya silemez, örneğin site yöneticisi. Aynı role sahip kullanıcılar, örneğin bir ağacın iki sahibi, birbirlerini yönetebilir.
+:::note
+Sahipler, daha yüksek bir role sahip kullanıcıları düzenleyemez, şifrelerini değiştiremez veya silemez, örneğin site yöneticisi. Aynı role sahip kullanıcılar, örneğin bir ağacın iki sahibi, birbirlerini yönetebilir.
+:::
 
 ## Kullanıcıyı Manuel Olarak Ekle
 
@@ -45,12 +48,13 @@ Tablonun üstündeki **kullanıcı ekle** (kişi ekle) simgesine tıklayarak yen
 
 Herhangi bir satırdaki sil (çöp kutusu) simgesine tıklayın ve onay penceresini onaylayın. Bu işlem geri alınamaz.
 
-!!! not
-    Bir ağacın yönetiminden kimsenin kalmamasını önlemek için, kendi rolünüzü Sahip'in altına düşüremez veya kendi hesabınızı silemezsiniz eğer ağacın tek Sahibi veya Yöneticisiyseniz. Öncelikle başka bir kullanıcıyı Sahip olarak terfi ettirin. Bir yönetici, başka bir kullanıcının ağacının son sahibini değiştirebilir veya kaldırabilir, çünkü yeni birini atayabilir.
+:::note
+Bir ağacın yönetiminden kimsenin kalmamasını önlemek için, kendi rolünüzü Sahip'in altına düşüremez veya kendi hesabınızı silemezsiniz eğer ağacın tek Sahibi veya Yöneticisiyseniz. Öncelikle başka bir kullanıcıyı Sahip olarak terfi ettirin. Bir yönetici, başka bir kullanıcının ağacının son sahibini değiştirebilir veya kaldırabilir, çünkü yeni birini atayabilir.
+:::
 
 ## Kullanıcı Hesaplarını Dışa Aktarma ve İçe Aktarma
 
-Bu butonlar, [farklı bir Gramps Web örneğine geçiş yaparken](export.md) kullanışlıdır.
+Bu butonlar, [farklı bir Gramps Web örneğine geçiş yaparken](../export/) kullanışlıdır.
 
 - **Kullanıcı detaylarını dışa aktar** (indirme simgesi) – tüm kullanıcı hesaplarını (şifreler olmadan, çünkü şifreler şifreli biçimde saklanır) içeren bir JSON dosyası indirir.
 - **Kullanıcı hesaplarını içe aktar** (grup ekle simgesi) – toplu olarak kullanıcı hesapları oluşturmak için daha önce dışa aktarılmış bir JSON dosyasını yükler. Tüm içe aktarılan kullanıcılar, şifreler aktarılmadığı için "Şifremi unuttum" bağlantısı aracılığıyla yeni bir şifre belirlemek zorundadır.
@@ -59,8 +63,9 @@ Bu butonlar, [farklı bir Gramps Web örneğine geçiş yaparken](export.md) kul
 
 Çoklu-ağaç kurulumunda, yeni kullanıcılar için kayıt bağlantısı kullanıcıları yönet sayfasının üst kısmında gösterilir. Bu bağlantıyı kopyalayabilir ve hesabını ağacınıza kaydetmek için davet etmek istediğiniz kişilerle paylaşabilirsiniz.
 
-!!! not
-    Tek ağaç kurulumunda, giriş sayfasında genel bir "Kayıt Ol" bağlantısı vardır; ağaç başına kayıt bağlantısı yalnızca çoklu-ağaç kurulumlarında gereklidir.
+:::note
+Tek ağaç kurulumunda, giriş sayfasında genel bir "Kayıt Ol" bağlantısı vardır; ağaç başına kayıt bağlantısı yalnızca çoklu-ağaç kurulumlarında gereklidir.
+:::
 
 ## AI sohbet izinleri
 

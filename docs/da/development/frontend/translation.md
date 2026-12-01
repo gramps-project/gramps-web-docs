@@ -1,6 +1,5 @@
 ---
-hide:
-  - toc
+title: Oversættelse
 ---
 
 Gramps Web udnytter oversættelserne af Gramps Desktop, som er leveret af fællesskabet på over 40 sprog. De ekstra strenge, der kun er nødvendige for Web-appen, oversættes via Weblate.

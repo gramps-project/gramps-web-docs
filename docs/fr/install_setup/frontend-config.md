@@ -1,4 +1,6 @@
-# Personnalisation du frontend
+---
+title: Personnalisation du frontend
+---
 
 Le frontend de Gramps Web est une application Javascript déployée sous forme d'un ensemble de fichiers HTML, CSS et Javascript statiques. Normalement, aucune configuration spéciale n'est nécessaire pour le frontend. Cependant, certains comportements peuvent être modifiés en définissant des options appropriées dans le fichier `config.js` à la racine de la distribution.
 
@@ -20,4 +22,4 @@ Clé | Type | Description
 `mapBaseStyleLight` | string | URL de style MapLibre pour la carte de base en thème clair (par défaut : `https://tiles.openfreemap.org/styles/liberty`)
 `mapBaseStyleDark` | string | URL de style MapLibre pour la carte de base en thème sombre (par défaut : `https://tiles.openfreemap.org/styles/dark`)
 `mapOhmStyle` | string | URL de style MapLibre pour le superposition OpenHistoricalMap (par défaut : `https://www.openhistoricalmap.org/map-styles/main/main.json`)
-`mapWikidata` | boolean | Si faux, supprime la couche [bâtiments Wikidata](../user-guide/map.md#wikidata-buildings) de la carte (par défaut : vrai)
+`mapWikidata` | boolean | Si faux, supprime la couche [bâtiments Wikidata](../../user-guide/map/#wikidata-buildings) de la carte (par défaut : vrai)

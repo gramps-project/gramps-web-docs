@@ -1,3 +1,7 @@
+---
+title: Manuaaliset kyselyt
+---
+
 Backend- ja frontend-kehityksessä voi olla hyödyllistä lähettää manuaalisia kyselyitä Gramps Web API:lle. HTTPien ja jq:n avulla tämä voidaan tehdä kätevästi, mukaan lukien JWT-todennus.
 
 ## Asennus

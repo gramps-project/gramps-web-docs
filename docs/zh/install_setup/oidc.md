@@ -1,9 +1,12 @@
-# OIDC 认证
+---
+title: OIDC 认证
+---
 
 Gramps Web 支持 OpenID Connect (OIDC) 认证，允许用户使用外部身份提供者登录。这包括内置的 Google 和 Microsoft 提供者，以及像 Keycloak、Authentik 和 Authelia 这样的自定义 OIDC 提供者。
 
-!!! warning "GitHub 作为 OIDC 提供者不再受支持"
-    如果您在早期版本中设置了 `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET`，请将其删除——它们现在被忽略，之前通过 GitHub 登录的用户无法再以这种方式登录。GitHub 是一个 OAuth 2.0 提供者，而不是 OpenID Connect 提供者，并且从未返回 Gramps Web 依赖于身份的声明，因此从未完全可靠。
+:::caution[GitHub 作为 OIDC 提供者不再受支持]
+如果您在早期版本中设置了 `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET`，请将其删除——它们现在被忽略，之前通过 GitHub 登录的用户无法再以这种方式登录。GitHub 是一个 OAuth 2.0 提供者，而不是 OpenID Connect 提供者，并且从未返回 Gramps Web 依赖于身份的声明，因此从未完全可靠。
+:::
 
 ## 概述
 
@@ -17,10 +20,11 @@ OIDC 认证允许您：
 
 ## 配置
 
-要启用 OIDC 认证，您需要在 Gramps Web 配置文件或环境变量中配置适当的设置。有关可用 OIDC 设置的完整列表，请参见 [服务器配置](configuration.md#settings-for-oidc-authentication) 页面。
+要启用 OIDC 认证，您需要在 Gramps Web 配置文件或环境变量中配置适当的设置。有关可用 OIDC 设置的完整列表，请参见 [服务器配置](../configuration/#settings-for-oidc-authentication) 页面。
 
-!!! info
-    使用环境变量时，请记得在每个设置名称前加上 `GRAMPSWEB_` 前缀（例如，`GRAMPSWEB_OIDC_ENABLED`）。有关详细信息，请参见 [配置文件与环境变量](configuration.md#configuration-file-vs-environment-variables)。
+:::note
+使用环境变量时，请记得在每个设置名称前加上 `GRAMPSWEB_` 前缀（例如，`GRAMPSWEB_OIDC_ENABLED`）。有关详细信息，请参见 [配置文件与环境变量](../configuration/#configuration-file-vs-environment-variables)。
+:::
 
 ### 内置提供者
 
@@ -31,8 +35,9 @@ Gramps Web 内置支持流行的身份提供者。要使用它们，您只需提
 
 您可以同时配置多个提供者。系统将根据配置值自动检测可用的提供者。
 
-!!! tip "Microsoft: 单租户部署"
-    内置的 Microsoft 提供者使用多租户的 `/common` 端点，并按设计接受来自任何 Microsoft 帐户的登录。如果您只想允许来自自己租户的用户，请使用 [自定义 OIDC 提供者](#custom-oidc-providers) 及您特定租户的发行者 URL，这样可以保持发行者验证处于活动状态，并将登录限制在该租户内。
+:::tip[Microsoft: 单租户部署]
+内置的 Microsoft 提供者使用多租户的 `/common` 端点，并按设计接受来自任何 Microsoft 帐户的登录。如果您只想允许来自自己租户的用户，请使用 [自定义 OIDC 提供者](#custom-oidc-providers) 及您特定租户的发行者 URL，这样可以保持发行者验证处于活动状态，并将登录限制在该租户内。
+:::
 
 ### 自定义 OIDC 提供者
 
@@ -59,7 +64,7 @@ Gramps Web 内置支持流行的身份提供者。要使用它们，您只需提
 - 如果 `OIDC_PKCE` 设置为 `False`，则不使用 PKCE，即使提供者支持它。
 - 如果 `OIDC_PKCE` 未设置，或设置但为空，则如果提供者的发现文档 (`/.well-known/openid-configuration`) 在 `code_challenge_methods_supported` 中列出了 `S256`，则使用 PKCE，否则不使用。
 
-对于大多数设置，您不需要设置任何内容。如果您的提供者要求 PKCE 但未在其发现文档中宣传 `S256`，请将 `OIDC_PKCE` 设置为 `True`；如果您的提供者宣传 `S256` 但处理不当，则设置为 `False`。作为环境变量，布尔值必须为小写（`GRAMPSWEB_OIDC_PKCE=true`），请参见 [配置](configuration.md)。
+对于大多数设置，您不需要设置任何内容。如果您的提供者要求 PKCE 但未在其发现文档中宣传 `S256`，请将 `OIDC_PKCE` 设置为 `True`；如果您的提供者宣传 `S256` 但处理不当，则设置为 `False`。作为环境变量，布尔值必须为小写（`GRAMPSWEB_OIDC_PKCE=true`），请参见 [配置](../configuration/)。
 
 对于内置提供者，相应的选项是 `OIDC_GOOGLE_PKCE` 和 `OIDC_MICROSOFT_PKCE`。
 
@@ -69,7 +74,7 @@ PKCE 代码验证器在用户的会话中保持在重定向到提供者和回调
 
 在多树服务器上，使用已链接到 Gramps Web 帐户的身份登录的用户将登录到该帐户的树，因此普通登录页面对他们有效。
 
-要使用 OIDC 身份创建一个 *新* 帐户，Gramps Web 需要知道它应该属于哪个树。因此，新用户必须从树的注册链接 (`/register/<tree_id>`，请参见 [注册链接](../administration/users.md#registration-link-multi-tree-setup-only)) 或树的登录页面 (`/login/<tree_id>`) 开始。两者都提供配置的提供者。通过普通登录页面使用未知身份登录会被拒绝，并显示指向注册链接的消息。这需要 Gramps Web API 3.25.3 和 Gramps Web 26.11.2 或更高版本。
+要使用 OIDC 身份创建一个 *新* 帐户，Gramps Web 需要知道它应该属于哪个树。因此，新用户必须从树的注册链接 (`/register/<tree_id>`，请参见 [注册链接](../../administration/users/#registration-link-multi-tree-setup-only)) 或树的登录页面 (`/login/<tree_id>`) 开始。两者都提供配置的提供者。通过普通登录页面使用未知身份登录会被拒绝，并显示指向注册链接的消息。这需要 Gramps Web API 3.25.3 和 Gramps Web 26.11.2 或更高版本。
 
 在后台，登录以以下方式开始：
 
@@ -81,8 +86,9 @@ GET /api/oidc/login/?provider=<id>&tree=<tree_id>
 
 一个 OIDC 身份绑定到一个 Gramps Web 帐户，而该帐户又属于一个树——针对不同树的登录会失败，而不是移动帐户。没有办法将提供者中的单一身份链接到多个树中的帐户；需要访问多个树的用户需要在提供者中拥有单独的身份（例如不同的用户名或帐户）。
 
-!!! warning
-    没有关联树的站点管理员帐户（请参见 [创建管理员帐户](../administration/owner.md)）无法通过 OIDC 创建，因为通过 OIDC 登录创建的帐户始终属于一个树。请使用本地用户名和密码创建此类帐户。
+:::caution
+没有关联树的站点管理员帐户（请参见 [创建管理员帐户](../../administration/owner/)）无法通过 OIDC 创建，因为通过 OIDC 登录创建的帐户始终属于一个树。请使用本地用户名和密码创建此类帐户。
+:::
 
 ### 原生应用
 
@@ -139,8 +145,9 @@ Gramps Web 可以自动将 OIDC 组或角色从您的身份提供者映射到 Gr
 - 如果角色声明存在但用户不属于任何映射的组，则其角色设置为禁用。这是一个故障关闭的默认值，而不是错误——Gramps Web 无法推断出它不识别的组的角色。
 - 如果令牌中完全缺少角色声明，则现有角色保持不变；新帐户仍默认为禁用。
 
-!!! warning "Google 不发送 groups 声明"
-    Google 的令牌从不包括 `groups` 声明，因此在启用角色映射时，Google 登录将落入上述 "声明缺失"：现有用户保留其角色，但新 Google 用户被创建为禁用状态，并需要手动批准。在仅为其他提供者启用角色映射之前，请记住这一点——它本身并不会禁用现有的 Google 用户。
+:::caution[Google 不发送 groups 声明]
+Google 的令牌从不包括 `groups` 声明，因此在启用角色映射时，Google 登录将落入上述 "声明缺失"：现有用户保留其角色，但新 Google 用户被创建为禁用状态，并需要手动批准。在仅为其他提供者启用角色映射之前，请记住这一点——它本身并不会禁用现有的 Google 用户。
+:::
 
 Microsoft Entra 仅在 ID 令牌中返回应用角色和组成员身份，而不是从用户信息端点返回。Gramps Web 将 ID 令牌的声明合并到用户信息响应中，以便 `OIDC_ROLE_CLAIM` 的工作方式与其他提供者相同；当两者都包含声明时，用户信息值优先。
 
@@ -148,8 +155,9 @@ Microsoft Entra 仅在 ID 令牌中返回应用角色和组成员身份，而不
 
 通过 OIDC 创建的新帐户默认处于禁用状态，除非角色映射为其分配了角色（见上文）。在全新的实例中，没有人可以批准禁用帐户，如果 `OIDC_DISABLE_LOCAL_AUTH` 也启用，则没有密码登录可以回退。
 
-!!! warning "在首次登录之前配置所有者/管理员组"
-    在任何人首次通过 OIDC 登录之前，请设置 `OIDC_GROUP_OWNER`（或 `OIDC_GROUP_ADMIN`），并确保第一个用户在提供者中属于该组。否则，实例根本无法通过 OIDC 引导。
+:::caution[在首次登录之前配置所有者/管理员组]
+在任何人首次通过 OIDC 登录之前，请设置 `OIDC_GROUP_OWNER`（或 `OIDC_GROUP_ADMIN`），并确保第一个用户在提供者中属于该组。否则，实例根本无法通过 OIDC 引导。
+:::
 
 ## 帐户和用户名
 
@@ -162,7 +170,7 @@ Microsoft Entra 仅在 ID 令牌中返回应用角色和组成员身份，而不
 
 OIDC 登录从不附加到恰好共享其电子邮件地址的现有本地帐户——这是故意的，因为通过电子邮件链接帐户是一个帐户接管向量。已经拥有本地帐户的用户在第一次通过 OIDC 登录时会获得第二个独立帐户，除非他们首先将提供者链接到他们的帐户。
 
-自 Gramps Web API 3.24 起，用户可以将 OIDC 身份链接到其现有帐户，并在 [用户设置 > 链接的登录方法](../user-guide/settings.md#linked-sign-in-methods) 下列出和取消链接。链接需要最近的登录，并通过用户自己的令牌确认，因此即使前端位于与 API 不同的来源上也能正常工作。一个身份只能属于一个帐户；要链接一个已经拥有自己帐户的身份，管理员首先需要删除该帐户（其编辑仍然保留，但修订历史不再显示其名称）。最后链接的身份只能使用帐户当前的密码取消链接，如果设置了 `OIDC_DISABLE_LOCAL_AUTH` 则根本无法取消链接。
+自 Gramps Web API 3.24 起，用户可以将 OIDC 身份链接到其现有帐户，并在 [用户设置 > 链接的登录方法](../../user-guide/settings/#linked-sign-in-methods) 下列出和取消链接。链接需要最近的登录，并通过用户自己的令牌确认，因此即使前端位于与 API 不同的来源上也能正常工作。一个身份只能属于一个帐户；要链接一个已经拥有自己帐户的身份，管理员首先需要删除该帐户（其编辑仍然保留，但修订历史不再显示其名称）。最后链接的身份只能使用帐户当前的密码取消链接，如果设置了 `OIDC_DISABLE_LOCAL_AUTH` 则根本无法取消链接。
 
 只有在提供者将其标记为已验证（或完全省略 `email_verified` 声明）时，电子邮件地址才会被存储；否则，登录将继续而不存储电子邮件地址。由于电子邮件地址不必唯一（自 Gramps Web API 3.22 起），即使另一个帐户已经使用它，地址也会被存储。
 
@@ -170,8 +178,9 @@ OIDC 登录从不附加到恰好共享其电子邮件地址的现有本地帐户
 
 Gramps Web 支持 OIDC 提供者的单点注销 (SSO 注销)。`GET /api/oidc/logout/` 查找提供者的 `end_session_endpoint` 并将其作为 `logout_url` 返回；实际结束身份提供者会话的是 Gramps Web 前端导航浏览器到该 URL。 当提供者没有 `end_session_endpoint` 时，`logout_url` 为 `null`。
 
-!!! warning "注销时令牌不会被撤销"
-    注销仅结束浏览器会话；目前没有办法撤销已经发出的 Gramps Web 令牌。令牌在过期之前保持有效（`JWT_ACCESS_TOKEN_EXPIRES`，默认访问令牌为 15 分钟），无论用户是否已经在 Gramps Web 或身份提供者处注销。
+:::caution[注销时令牌不会被撤销]
+注销仅结束浏览器会话；目前没有办法撤销已经发出的 Gramps Web 令牌。令牌在过期之前保持有效（`JWT_ACCESS_TOKEN_EXPIRES`，默认访问令牌为 15 分钟），无论用户是否已经在 Gramps Web 或身份提供者处注销。
+:::
 
 ## 故障排除
 
@@ -215,8 +224,9 @@ Gramps Web 在登录开始时决定是否使用 PKCE（见 [PKCE](#pkce)）。�
     - 存在，但登录在回调时仍然失败：提供者拒绝了代码验证器。重定向和回调之间可能丢失了会话 cookie（见上面的分支 3），或者提供者不支持 `S256`，在这种情况下，如果提供者不要求 PKCE，请将 `OIDC_PKCE` 设置为 `False`。
     - 缺失：上述设置未应用。检查环境变量是否具有正确的前缀和小写值（例如，在 Docker 中为 `GRAMPSWEB_OIDC_PKCE=true`；`True` 不会被读取为布尔值），重启服务器，并再次查看配置。
 
-!!! note
-    在提供者将 PKCE 启用为 *可选*，或根本未启用的情况下，无论 Gramps Web 是否发送挑战，登录都能正常工作。只有配置为 *要求* PKCE 的提供者（或客户端）才会使此设置变得重要。
+:::note
+在提供者将 PKCE 启用为 *可选*，或根本未启用的情况下，无论 Gramps Web 是否发送挑战，登录都能正常工作。只有配置为 *要求* PKCE 的提供者（或客户端）才会使此设置变得重要。
+:::
 
 ## 示例配置
 

@@ -1,6 +1,8 @@
-# Importa file multimediali
+---
+title: Importa file multimediali
+---
 
-Se hai [importato un albero genealogico](import.md) e hai bisogno di caricare i file multimediali corrispondenti, utilizza **Importa file multimediali** nella [pagina di importazione](import.md), sotto l'importazione dell'albero genealogico. Si aspetta un file ZIP contenente i file multimediali mancanti. Il caricamento è possibile solo una volta che l'albero contiene oggetti multimediali, poiché i file sono abbinati agli oggetti multimediali esistenti – un file di albero genealogico si riferisce solo ai suoi file multimediali, quindi importalo prima.
+Se hai [importato un albero genealogico](../import/) e hai bisogno di caricare i file multimediali corrispondenti, utilizza **Importa file multimediali** nella [pagina di importazione](../import/), sotto l'importazione dell'albero genealogico. Si aspetta un file ZIP contenente i file multimediali mancanti. Il caricamento è possibile solo una volta che l'albero contiene oggetti multimediali, poiché i file sono abbinati agli oggetti multimediali esistenti – un file di albero genealogico si riferisce solo ai suoi file multimediali, quindi importalo prima.
 
 I file sono abbinati agli oggetti multimediali nel tuo albero in uno dei due modi:
 
@@ -9,11 +11,11 @@ I file sono abbinati agli oggetti multimediali nel tuo albero in uno dei due mod
 
 Dopo il caricamento, il risultato indica per quanti oggetti multimediali è stato trovato un file e elenca quelli per i quali il file ZIP non conteneva alcun file, con il loro ID Gramps e percorso memorizzato. Usa questo elenco per trovare i file mancanti, quindi carica un altro file ZIP con solo questi – i file già presenti sul server non sono interessati.
 
-Se diversi oggetti multimediali hanno lo stesso nome file in cartelle diverse, l'abbinamento per nome file non funziona per loro. Ricrea la struttura delle cartelle dai percorsi memorizzati nel file ZIP, oppure importa tutto in Gramps Desktop prima, che ha più opzioni per associare file multimediali esistenti con un albero importato, e poi passa a Gramps Web come descritto in [Provenienza da Gramps Desktop](import.md#coming-from-gramps-desktop).
+Se diversi oggetti multimediali hanno lo stesso nome file in cartelle diverse, l'abbinamento per nome file non funziona per loro. Ricrea la struttura delle cartelle dai percorsi memorizzati nel file ZIP, oppure importa tutto in Gramps Desktop prima, che ha più opzioni per associare file multimediali esistenti con un albero importato, e poi passa a Gramps Web come descritto in [Provenienza da Gramps Desktop](../import/#coming-from-gramps-desktop).
 
 ## Stato del file multimediale
 
-La sezione **Dati** delle [Impostazioni di amministrazione](settings.md) mostra:
+La sezione **Dati** delle [Impostazioni di amministrazione](../settings/) mostra:
 
 - Il numero totale di oggetti multimediali nell'albero e se alcuni mancano di un checksum
 - Il numero di oggetti multimediali il cui file associato è mancante dal server

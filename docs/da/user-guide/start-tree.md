@@ -1,11 +1,14 @@
-# Start et nyt træ
+---
+title: Start et nyt træ
+---
 
 Denne side guider dig gennem de første skridt i et tomt familietræ: at tilføje dig selv, tilføje dine forældre og se resultatet i familietræets diagram. Det tager cirka 15 minutter.
 
-Hvis du allerede har et familietræ i et andet slægtsforskningsprogram eller i Gramps Desktop, behøver du ikke indtaste det igen manuelt – se i stedet [Importér data](../administration/import.md).
+Hvis du allerede har et familietræ i et andet slægtsforskningsprogram eller i Gramps Desktop, behøver du ikke indtaste det igen manuelt – se i stedet [Importér data](../../administration/import/).
 
-!!! note
-    At tilføje personer kræver Editor-rollen eller højere. Ejeren af et træ har altid denne rolle. Se [Bruger system](../install_setup/users.md) for alle roller.
+:::note
+At tilføje personer kræver Editor-rollen eller højere. Ejeren af et træ har altid denne rolle. Se [Bruger system](../../install_setup/users/) for alle roller.
+:::
 
 ## 1. Opret et sted
 
@@ -15,7 +18,7 @@ For at oprette det sted, hvor du blev født:
 
 1. Klik på **+** (Tilføj) knappen i den øverste app-bar og vælg **Sted**.
 2. Indtast **Navn** på stedet, og valgfrit dets **Type** (f.eks. by eller landsby).
-3. Valgfrit, klik på **Vælg på kort** for at indstille dets koordinater, så stedet vises på [kortet](map.md).
+3. Valgfrit, klik på **Vælg på kort** for at indstille dets koordinater, så stedet vises på [kortet](../map/).
 4. Klik på **Tilføj**.
 
 Opret fødestedet for dine forældre på samme måde. Hvis du ikke kender et sted endnu, kan du springe det over – du kan tilføje det senere.
@@ -51,11 +54,11 @@ På samme måde kan du klikke på **+** på ethvert kort i diagrammet for at til
 
 ## 4. Se resultatet
 
-Diagrammet viser nu dig med dine forældre. Prøv de andre diagramtyper i fanerne øverst på siden – for eksempel Fan-diagrammet – og klik på enhver persons kort for at centrere diagrammet om dem. Se [Familietræ](tree.md) for alle diagrammer og muligheder.
+Diagrammet viser nu dig med dine forældre. Prøv de andre diagramtyper i fanerne øverst på siden – for eksempel Fan-diagrammet – og klik på enhver persons kort for at centrere diagrammet om dem. Se [Familietræ](../tree/) for alle diagrammer og muligheder.
 
 ## Næste skridt
 
-- **Forstå strukturen.** Se [Hvordan Gramps organiserer data](data-model.md) for hvordan personer, familier, begivenheder, steder og kilder passer sammen.
-- **Tilføj flere detaljer.** Åbn en persons side – for eksempel med **Personoplysninger** knappen i diagramværktøjslinjen – for at tilføje yderligere begivenheder, noter, kilder og mere. Se [Redigering i trævisning](tree-edit.md) for hvad der kan gøres direkte i diagrammet.
-- **Tilføj fotos og dokumenter.** Se [Tilføj mediefiler](media.md).
-- **Inviter din familie.** Slægtninge har brug for deres egen konto på dit træ; se [Administrer brugere](../administration/users.md) og [Registrering](registration.md).
+- **Forstå strukturen.** Se [Hvordan Gramps organiserer data](../data-model/) for hvordan personer, familier, begivenheder, steder og kilder passer sammen.
+- **Tilføj flere detaljer.** Åbn en persons side – for eksempel med **Personoplysninger** knappen i diagramværktøjslinjen – for at tilføje yderligere begivenheder, noter, kilder og mere. Se [Redigering i trævisning](../tree-edit/) for hvad der kan gøres direkte i diagrammet.
+- **Tilføj fotos og dokumenter.** Se [Tilføj mediefiler](../media/).
+- **Inviter din familie.** Slægtninge har brug for deres egen konto på dit træ; se [Administrer brugere](../../administration/users/) og [Registrering](../registration/).

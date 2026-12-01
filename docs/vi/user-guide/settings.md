@@ -1,9 +1,12 @@
-# Cài đặt người dùng
+---
+title: Cài đặt người dùng
+---
 
 Cài đặt người dùng có thể truy cập thông qua biểu tượng người dùng ở thanh ứng dụng trên cùng, sau đó chọn **Cài đặt người dùng**. Trang này được tổ chức thành các phần có thể thu gọn. Các thay đổi có hiệu lực ngay lập tức trừ khi có ghi chú khác.
 
-!!! note
-    Các thay đổi trong Cài đặt người dùng chỉ ảnh hưởng đến tài khoản của bạn. Các cài đặt ảnh hưởng đến tất cả người dùng của cây được quản lý trong [Cài đặt quản trị](../administration/settings.md).
+:::note
+Các thay đổi trong Cài đặt người dùng chỉ ảnh hưởng đến tài khoản của bạn. Các cài đặt ảnh hưởng đến tất cả người dùng của cây được quản lý trong [Cài đặt quản trị](../../administration/settings/).
+:::
 
 ## Tài khoản
 
@@ -21,11 +24,11 @@ Nhập địa chỉ e-mail mới và nhấn **Gửi** để cập nhật địa 
 
 Nhập mật khẩu hiện tại của bạn và một mật khẩu mới, sau đó nhấn **Gửi**. Bạn sẽ vẫn đăng nhập trên thiết bị hiện tại, trong khi các phiên trên các thiết bị và trình duyệt khác sẽ kết thúc trong vòng 15 phút. Nếu bạn đã quên mật khẩu hiện tại, hãy sử dụng liên kết **Quên mật khẩu** trên trang đăng nhập.
 
-Phần này sẽ bị ẩn nếu máy chủ chỉ cho phép đăng nhập thông qua nhà cung cấp bên ngoài (xem [xác thực OIDC](../install_setup/oidc.md)).
+Phần này sẽ bị ẩn nếu máy chủ chỉ cho phép đăng nhập thông qua nhà cung cấp bên ngoài (xem [xác thực OIDC](../../install_setup/oidc/)).
 
 ### Các phương thức đăng nhập liên kết
 
-Nếu máy chủ của bạn cung cấp đăng nhập một lần (xem [xác thực OIDC](../install_setup/oidc.md)), bạn có thể liên kết một tài khoản từ nhà cung cấp, chẳng hạn như Google hoặc đăng nhập của tổ chức bạn, với tài khoản Gramps Web của bạn. Bạn có thể sau đó đăng nhập với nhà cung cấp đó và truy cập vào tài khoản hiện có của bạn, với vai trò và các chỉnh sửa của bạn. Phần này chỉ xuất hiện khi đăng nhập một lần được kích hoạt và máy chủ hỗ trợ liên kết (Gramps Web API 3.24 và các phiên bản sau).
+Nếu máy chủ của bạn cung cấp đăng nhập một lần (xem [xác thực OIDC](../../install_setup/oidc/)), bạn có thể liên kết một tài khoản từ nhà cung cấp, chẳng hạn như Google hoặc đăng nhập của tổ chức bạn, với tài khoản Gramps Web của bạn. Bạn có thể sau đó đăng nhập với nhà cung cấp đó và truy cập vào tài khoản hiện có của bạn, với vai trò và các chỉnh sửa của bạn. Phần này chỉ xuất hiện khi đăng nhập một lần được kích hoạt và máy chủ hỗ trợ liên kết (Gramps Web API 3.24 và các phiên bản sau).
 
 Để liên kết một tài khoản, nhấn **Liên kết với** và tên nhà cung cấp, đăng nhập tại nhà cung cấp, và bạn sẽ được đưa trở lại cài đặt của mình. Nếu bạn chưa đăng nhập gần đây, bạn sẽ được yêu cầu đăng nhập lại trước.
 
@@ -55,7 +58,7 @@ Cài đặt chủ đề được lưu trong bộ nhớ cục bộ của trình d
 
 #### Chế độ xem cây gia đình mặc định
 
-Đặt loại biểu đồ nào sẽ mở theo mặc định khi bạn điều hướng đến trang [Cây gia đình](tree.md). Các tùy chọn là Cây tổ tiên, Cây hậu duệ, Biểu đồ cát giờ, Biểu đồ quan hệ, và Biểu đồ quạt.
+Đặt loại biểu đồ nào sẽ mở theo mặc định khi bạn điều hướng đến trang [Cây gia đình](../tree/). Các tùy chọn là Cây tổ tiên, Cây hậu duệ, Biểu đồ cát giờ, Biểu đồ quan hệ, và Biểu đồ quạt.
 
 Tùy chọn này được lưu trong bộ nhớ cục bộ của trình duyệt.
 
@@ -67,5 +70,6 @@ Sao chép mã thông báo phiên hiện tại của bạn vào clipboard. Mã th
 
 Nhấn **Khởi chạy Swagger** để mở Swagger UI trong một tab mới với phiên của bạn đã sẵn có.
 
-!!! note
-    Mã thông báo phiên có thời gian sống ngắn. Sao chép nó ngay lập tức trước khi sử dụng trong Swagger, vì nó có thể hết hạn.
+:::note
+Mã thông báo phiên có thời gian sống ngắn. Sao chép nó ngay lập tức trước khi sử dụng trong Swagger, vì nó có thể hết hạn.
+:::

@@ -1,4 +1,6 @@
-# Bookmarks
+---
+title: Bookmarks
+---
 
 Bookmarks let you save links to frequently visited objects (people, families, places, sources, etc.) for quick access.
 
@@ -18,5 +20,6 @@ A typical use case is to bookmark the person or family you are currently researc
 
 Bookmarks are stored in the browser's local storage, scoped to the current tree. They are specific to the device and browser you are using and are not synced across devices or shared with other users.
 
-!!! note
-    Gramps Web bookmarks are independent of the bookmarks in Gramps Desktop. They are not stored in the Gramps database and will not appear in Gramps Desktop, and vice versa.
+:::note
+Gramps Web bookmarks are independent of the bookmarks in Gramps Desktop. They are not stored in the Gramps database and will not appear in Gramps Desktop, and vice versa.
+:::

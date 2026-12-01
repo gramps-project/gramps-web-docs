@@ -1,4 +1,6 @@
-# Limit CPU and memory usage
+---
+title: Limit CPU and memory usage
+---
 
 In the recommended docker-based setup, Gramps Web uses [Gunicorn](https://gunicorn.org/) to serve the
 backend and [Celery](https://docs.celeryq.dev) for background tasks. In both cases, several worker
@@ -39,10 +41,9 @@ services:
 See [the Gunicorn documentation](https://docs.gunicorn.org/en/stable/design.html#how-many-workers) to decide
 about the ideal number of workers.
 
-!!! info
-    The Docker image starts Gunicorn with the `--preload` option, so the workers share the memory of the loaded application and each additional worker needs less memory. If you override the Gunicorn command, keep `--preload` to benefit from this.
-
-
+:::note
+The Docker image starts Gunicorn with the `--preload` option, so the workers share the memory of the loaded application and each additional worker needs less memory. If you override the Gunicorn command, keep `--preload` to benefit from this.
+:::
 
 ## Limiting the number of Celery workers
 
@@ -56,6 +57,7 @@ To set the number of Celery workers, adapt the `concurrency` setting in the Dock
 See [the Celery documentation](https://docs.celeryq.dev/en/stable/userguide/workers.html#concurrency) to decide
 about the ideal number of workers.
 
-!!! info
-    If the `concurrency` flag is omitted (which was the case in the Gramps Web documentation until v2.5.0), it
-    defaults to the number of CPU cores available on the system, which might consume a substantial amount of memory.
+:::note
+If the `concurrency` flag is omitted (which was the case in the Gramps Web documentation until v2.5.0), it
+defaults to the number of CPU cores available on the system, which might consume a substantial amount of memory.
+:::

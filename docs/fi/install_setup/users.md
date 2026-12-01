@@ -1,4 +1,6 @@
-# Käyttäjäjärjestelmä
+---
+title: Käyttäjäjärjestelmä
+---
 
 Gramps Web ei ole tarkoitettu julkiseksi internet-käyttöön, vaan vain todennetuille käyttäjille. Käyttäjätilit voidaan luoda sivuston omistajan toimesta komentoriviltä tai verkkoliittymästä, tai itse rekisteröitymällä ja sen jälkeen sivuston omistajan hyväksynnällä.
 
@@ -15,13 +17,13 @@ Toimittaja | 3 | Myöntäjä + muokkaa ja poista objekteja
 Omistaja | 4 | Toimittaja + hallinnoi käyttäjiä
 Ylläpitäjä | 5 | Omistaja + muokkaa muita puita monipuu-asetuksessa
 
-Se, onko tietue yksityinen, määritetään tietueittain, katso [Yksityiset tietueet](../user-guide/privacy.md). Mikään ei ole oletusarvoisesti yksityistä, ei edes elävät ihmiset.
+Se, onko tietue yksityinen, määritetään tietueittain, katso [Yksityiset tietueet](../../user-guide/privacy/). Mikään ei ole oletusarvoisesti yksityistä, ei edes elävät ihmiset.
 
 \* Huomaa, että "Myöntäjä" rooli on tällä hetkellä vain osittain tuettu; esim. perheobjekteja ei voida lisätä, koska ne merkitsevät perheenjäsenten taustalla olevien Gramps-henkilöobjektien muokkaamista. Suositellaan käyttämään muita rooleja aina kun mahdollista.
 
 ## AI-chatin käyttöoikeuden määrittäminen
 
-Jos olet [määrittänyt AI-chatin](chat.md), näet täällä vaihtoehdon valita, mitkä käyttäjäryhmät saavat käyttää chat-ominaisuutta.
+Jos olet [määrittänyt AI-chatin](../chat/), näet täällä vaihtoehdon valita, mitkä käyttäjäryhmät saavat käyttää chat-ominaisuutta.
 
 ## Käyttäjien hallinta
 
@@ -34,7 +36,7 @@ Omistajatili, joka tarvitaan ensimmäiseen pääsyyn verkkosovellukseen, voidaan
 
 ### Käyttäjien hallinta komentorivillä
 
-Kun käytetään [Docker Composea](deployment.md), peruskäsky on
+Kun käytetään [Docker Composea](../deployment/), peruskäsky on
 
 ```bash
 docker compose run grampsweb python3 -m gramps_webapi user COMMAND [ARGS]

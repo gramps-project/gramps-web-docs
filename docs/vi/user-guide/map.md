@@ -1,4 +1,6 @@
-# Bản đồ
+---
+title: Bản đồ
+---
 
 Trang Bản đồ hiển thị tất cả các địa điểm trong cây gia đình của bạn dưới dạng các đánh dấu tương tác trên một bản đồ địa lý. Nó có thể truy cập từ thanh bên.
 
@@ -6,8 +8,9 @@ Trang Bản đồ hiển thị tất cả các địa điểm trong cây gia đ�
 
 Chỉ những địa điểm có tọa độ GPS được lưu trữ trong cơ sở dữ liệu Gramps mới được hiển thị trên bản đồ. Những địa điểm không có tọa độ sẽ bị bỏ qua một cách âm thầm. Tọa độ GPS có thể được thiết lập trên trang chi tiết địa điểm (chỉnh sửa địa điểm và điền vào các trường vĩ độ và kinh độ).
 
-!!! mẹo
-    Nếu nhiều địa điểm của bạn bị thiếu trên bản đồ, hãy mở trang chi tiết địa điểm và kiểm tra xem vĩ độ và kinh độ đã được thiết lập chưa. Bạn có thể thêm hoặc sửa tọa độ trực tiếp từ chế độ chỉnh sửa của địa điểm.
+:::note
+Nếu nhiều địa điểm của bạn bị thiếu trên bản đồ, hãy mở trang chi tiết địa điểm và kiểm tra xem vĩ độ và kinh độ đã được thiết lập chưa. Bạn có thể thêm hoặc sửa tọa độ trực tiếp từ chế độ chỉnh sửa của địa điểm.
+:::
 
 Mỗi địa điểm có tọa độ được hiển thị dưới dạng một đánh dấu. Nhấp vào một đánh dấu sẽ mở một thẻ tóm tắt hiển thị tên địa điểm và các sự kiện và người liên kết với nó. Nhấp vào tên địa điểm trong thẻ để mở trang chi tiết địa điểm đầy đủ.
 
@@ -81,7 +84,7 @@ Các địa điểm có thể có các tập tin bản đồ đính kèm dưới
 
 Khi bạn chọn một địa điểm trên bản đồ, các tập tin bản đồ của nó được vẽ trên bản đồ, sử dụng các màu sắc được lưu trữ trong tập tin nơi nó có. Điều này cũng hoạt động cho các địa điểm không có tọa độ: bản đồ sẽ phóng to đến khu vực được bao phủ bởi các tập tin. Khi địa điểm được chọn, các tập tin của nó được liệt kê trong công tắc lớp dưới "Bản đồ của bạn", nơi bạn có thể tắt từng tập tin.
 
-Để thêm một tập tin bản đồ vào một địa điểm, hãy thêm nó vào bộ sưu tập của địa điểm như bất kỳ [tập tin media nào khác](media.md).
+Để thêm một tập tin bản đồ vào một địa điểm, hãy thêm nó vào bộ sưu tập của địa điểm như bất kỳ [tập tin media nào khác](../media/).
 
 ## Công trình Wikidata
 
@@ -96,4 +99,4 @@ Người dùng có thể thêm đối tượng sẽ thấy nút **Lưu dưới d
 Nếu một địa điểm trong cây của bạn nằm ở cùng một vị trí với công trình, nút sẽ đọc **Mở địa điểm đã lưu** thay vào đó và hiển thị địa điểm đó.
 
 !!! thông tin
-    Quản trị viên máy chủ có thể xóa lớp công trình Wikidata với tùy chọn `mapWikidata` trong [cấu hình frontend](../install_setup/frontend-config.md).
+    Quản trị viên máy chủ có thể xóa lớp công trình Wikidata với tùy chọn `mapWikidata` trong [cấu hình frontend](../../install_setup/frontend-config/).

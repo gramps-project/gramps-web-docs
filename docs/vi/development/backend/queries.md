@@ -1,3 +1,7 @@
+---
+title: Truy vấn thủ công
+---
+
 Đối với phát triển backend và frontend, việc gửi các truy vấn thủ công đến Gramps Web API có thể rất hữu ích. Sử dụng HTTPie và jq, điều này có thể được thực hiện một cách thuận tiện bao gồm xác thực JWT.
 
 ## Cài đặt

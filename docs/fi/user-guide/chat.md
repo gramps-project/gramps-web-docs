@@ -1,15 +1,18 @@
-# Käyttäminen AI-avustajaa
+---
+title: Käyttäminen AI-avustajaa
+---
 
 **Avustaja**-näkymä Gramps Webissä (jos se on käytössä asennuksessasi) antaa pääsyn AI-avustajaan, joka vastaa kysymyksiin perhepuustasi.
 
-!!! warning
-    Kuten minkä tahansa AI-avustajan kanssa, vastaukset voivat olla vääriä. Käytä vastauksessa olevia linkkejä tarkistaaksesi, mihin tietueisiin ne perustuvat.
+:::caution
+Kuten minkä tahansa AI-avustajan kanssa, vastaukset voivat olla vääriä. Käytä vastauksessa olevia linkkejä tarkistaaksesi, mihin tietueisiin ne perustuvat.
+:::
 
 ## Kuinka se toimii
 
 Avustaja ei tunne puuta etukäteen. Vastatakseen kysymykseen suuri kielimalli etsii tarvitsemansa tietueet, aivan kuten sinä itse:
 
-- se etsii puusta [kokotekstihaku](search.md),
+- se etsii puusta [kokotekstihaku](../search/),
 - se suodattaa henkilöitä, tapahtumia ja perheitä kriteerien, kuten nimien, päivämäärien, paikkojen tai lasten määrän mukaan,
 - se löytää esi-isiä, jälkeläisiä ja muita sukulaisia henkilöstä, heidän suhteensa mukaan,
 - se lukee täydelliset tietueet henkilöistä, perheistä, tapahtumista, paikoista ja muistiinpanoista.
@@ -40,7 +43,7 @@ Kuvat lähetetään vain kysymyksen mukana, johon ne on liitetty. Seurantakysymy
 
 Jos palvelimen ylläpitäjä on mahdollistanut sen, toimittajat, omistajat ja ylläpitäjät voivat pyytää avustajaa muuttamaan puuta, esimerkiksi "Lisää kaste 3. toukokuuta 1802 St. Maryssä Johann Meyerille" tai "Korjaa Anna Smithin syntymävuosi, sen pitäisi olla 1871".
 
-Avustaja ei koskaan muuta mitään omatoimisesti. Se vastaa **Ehdotetut muutokset** -kortilla, joka listaa jokaisen tietueen, jonka se lisäisi, muokkaisi tai poistaisi, vanhat arvot yliviivattuina ja uudet arvot korostettuina. Mikään ei tapahdu ennen kuin napsautat **Hyväksy**. Muutokset tehdään sitten yhdellä kertaa, ja voit peruuttaa ne kuten minkä tahansa muun muokkauksen, viestistä, joka ilmestyy tai [muutoshistoriasta](revisions.md).
+Avustaja ei koskaan muuta mitään omatoimisesti. Se vastaa **Ehdotetut muutokset** -kortilla, joka listaa jokaisen tietueen, jonka se lisäisi, muokkaisi tai poistaisi, vanhat arvot yliviivattuina ja uudet arvot korostettuina. Mikään ei tapahdu ennen kuin napsautat **Hyväksy**. Muutokset tehdään sitten yhdellä kertaa, ja voit peruuttaa ne kuten minkä tahansa muun muokkauksen, viestistä, joka ilmestyy tai [muutoshistoriasta](../revisions/).
 
 Tarkista ehdotus huolellisesti ennen sen hyväksymistä – erityisesti, että avustaja valitsi oikean henkilön, ja että se ei lisännyt uutta tietuetta (kuten paikkaa tai lähdettä), joka jo olemassa puussasi hieman eri nimellä. Jos ehdotus ei ole aivan oikea, kerro mitä muuttaa, ja avustaja ehdottaa uudelleen.
 
@@ -53,5 +56,6 @@ Kun ehdotus on hyväksytty, aikaisempia ehdotuksia samassa keskustelussa ei voi 
 - **Käytä omaa kieltäsi.** Voit kysyä omalla kielelläsi ja saada vastauksia samalla kielellä.
 - **Kysy uudelleen eri tavalla** jos vastaus näyttää puutteelliselta – esimerkiksi nimeämällä paikka tai aikakausi, joka sinua kiinnostaa.
 
-!!! tip
-    Jaa kokemuksesi asioista, jotka toimivat ja eivät toimi, yhteisön kanssa.
+:::tip
+Jaa kokemuksesi asioista, jotka toimivat ja eivät toimi, yhteisön kanssa.
+:::

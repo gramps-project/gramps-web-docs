@@ -1,4 +1,6 @@
-# Gramps Web と Gramps Desktop の同期
+---
+title: Gramps Web と Gramps Desktop の同期
+---
 
 *Gramps Web Sync* は、デスクトップコンピュータ上の Gramps データベースと Gramps Web をメディアファイルを含めて同期するための Gramps のアドオンです。どちら側で行われた変更ももう一方に反映されるため、同じ家系図をローカルとウェブの両方で作業することができます。
 
@@ -8,7 +10,7 @@
 
 このアドオンは、Python 3.10 以降で動作する Gramps 6.0 を必要とします。Gramps Desktop で利用可能で、[通常の方法](https://www.gramps-project.org/wiki/index.php/5.2_Addons#Installing_Addons_in_Gramps)でインストールできます。このドキュメントはアドオンの最新バージョンについて説明しています。必要に応じて Gramps アドオンマネージャーを使用して更新してください。
 
-デスクトップとサーバーは同じバージョンの Gramps を実行する必要があります。バージョンは `MAJOR.MINOR.PATCH` の形式で、`MAJOR` と `MINOR` は一致しなければなりません。サーバーが実行している Gramps のバージョンを確認する方法については、[ヘルプを取得](../help/help.md)してください。
+デスクトップとサーバーは同じバージョンの Gramps を実行する必要があります。バージョンは `MAJOR.MINOR.PATCH` の形式で、`MAJOR` と `MINOR` は一致しなければなりません。サーバーが実行している Gramps のバージョンを確認する方法については、[ヘルプを取得](../../help/help/)してください。
 
 ### サーバー要件
 

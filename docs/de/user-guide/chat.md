@@ -1,15 +1,18 @@
-# Den KI-Assistenten verwenden
+---
+title: Den KI-Assistenten verwenden
+---
 
 Die Ansicht **Assistent** in Gramps Web (falls sie in deiner Installation aktiviert ist) bietet Zugriff auf einen KI-Assistenten, der Fragen zu deinem Stammbaum beantwortet.
 
-!!! warning
-    Wie bei jedem KI-Assistenten können Antworten falsch sein. Verwende die Links in der Antwort, um die Datensätze zu überprüfen, auf denen sie basiert.
+:::caution
+Wie bei jedem KI-Assistenten können Antworten falsch sein. Verwende die Links in der Antwort, um die Datensätze zu überprüfen, auf denen sie basiert.
+:::
 
 ## Funktionsweise
 
 Der Assistent kennt deinen Stammbaum nicht im Voraus. Um eine Frage zu beantworten, sucht ein großes Sprachmodell die benötigten Datensätze heraus, ähnlich wie du selbst:
 
-- es durchsucht den Stammbaum mit der [Volltextsuche](search.md),
+- es durchsucht den Stammbaum mit der [Volltextsuche](../search/),
 - es filtert Personen, Ereignisse und Familien nach Kriterien wie Namen, Daten, Orten oder der Anzahl der Kinder,
 - es findet Vorfahren, Nachkommen und andere Verwandte einer Person sowie deren Verwandtschaftsbeziehung,
 - es liest vollständige Datensätze von Personen, Familien, Ereignissen, Orten und Notizen.
@@ -40,7 +43,7 @@ Die Bilder werden nur zusammen mit der Frage gesendet, an die sie angehängt sin
 
 Wenn der Serveradministrator dies aktiviert hat, können Bearbeiter, Eigentümer und Administratoren den Assistenten auffordern, den Stammbaum zu ändern, beispielsweise mit „Füge für Johann Meyer eine Taufe am 3. Mai 1802 in St. Mary's hinzu“ oder „Korrigiere das Geburtsjahr von Anna Smith, es sollte 1871 sein“.
 
-Der Assistent nimmt niemals selbstständig Änderungen vor. Er antwortet mit einer Karte **Vorgeschlagene Änderungen**, in der jeder Datensatz aufgeführt ist, den er hinzufügen, bearbeiten oder löschen würde. Die alten Werte sind durchgestrichen und die neuen Werte hervorgehoben. Es geschieht nichts, bis du auf **Anwenden** klickst. Die Änderungen werden dann in einem Schritt vorgenommen. Du kannst sie wie jede andere Bearbeitung rückgängig machen – entweder über die daraufhin angezeigte Nachricht oder in der [Änderungshistorie](revisions.md).
+Der Assistent nimmt niemals selbstständig Änderungen vor. Er antwortet mit einer Karte **Vorgeschlagene Änderungen**, in der jeder Datensatz aufgeführt ist, den er hinzufügen, bearbeiten oder löschen würde. Die alten Werte sind durchgestrichen und die neuen Werte hervorgehoben. Es geschieht nichts, bis du auf **Anwenden** klickst. Die Änderungen werden dann in einem Schritt vorgenommen. Du kannst sie wie jede andere Bearbeitung rückgängig machen – entweder über die daraufhin angezeigte Nachricht oder in der [Änderungshistorie](../revisions/).
 
 Prüfe einen Vorschlag sorgfältig, bevor du ihn anwendest – insbesondere, ob der Assistent die richtige Person ausgewählt hat und ob er keinen neuen Datensatz (beispielsweise einen Ort oder eine Quelle) hinzugefügt hat, der bereits unter einem leicht abweichenden Namen in deinem Stammbaum existiert. Wenn ein Vorschlag nicht ganz richtig ist, teile dem Assistenten mit, was geändert werden soll, und er erstellt einen neuen Vorschlag.
 
@@ -53,5 +56,6 @@ Sobald ein Vorschlag angewendet wurde, können ältere Vorschläge in derselben 
 - **Verwende deine Sprache.** Du kannst in deiner eigenen Sprache fragen und erhältst die Antworten in derselben Sprache.
 - **Frage auf andere Weise erneut**, wenn eine Antwort unvollständig wirkt – beispielsweise indem du den Ort oder den Zeitraum nennst, für den du dich interessierst.
 
-!!! tip
-    Bitte teile deine Erfahrungen zu Dingen, die mit der Community funktionieren oder nicht funktionieren.
+:::tip
+Bitte teile deine Erfahrungen zu Dingen, die mit der Community funktionieren oder nicht funktionieren.
+:::

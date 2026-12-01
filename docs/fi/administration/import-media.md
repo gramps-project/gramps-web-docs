@@ -1,6 +1,8 @@
-# Tuo mediasisältöjä
+---
+title: Tuo mediasisältöjä
+---
 
-Jos olet [tuonut sukupuun](import.md) ja tarvitset vastaavien mediasisältöjen lataamista, käytä **Tuo mediasisältöjä** [Tuontisivulla](import.md), sukupuun tuonnin alapuolella. Se odottaa ZIP-tiedostoa, joka sisältää puuttuvat mediasisällöt. Lataus on mahdollista vain, kun puu sisältää mediasisältöjä, koska tiedostot yhdistetään olemassa oleviin mediasisältöihin – sukupuutiedosto viittaa vain sen mediasisältöihin, joten tuo se ensin.
+Jos olet [tuonut sukupuun](../import/) ja tarvitset vastaavien mediasisältöjen lataamista, käytä **Tuo mediasisältöjä** [Tuontisivulla](../import/), sukupuun tuonnin alapuolella. Se odottaa ZIP-tiedostoa, joka sisältää puuttuvat mediasisällöt. Lataus on mahdollista vain, kun puu sisältää mediasisältöjä, koska tiedostot yhdistetään olemassa oleviin mediasisältöihin – sukupuutiedosto viittaa vain sen mediasisältöihin, joten tuo se ensin.
 
 Tiedostot yhdistetään puusi mediasisältöihin yhdellä kahdesta tavalla:
 
@@ -9,11 +11,11 @@ Tiedostot yhdistetään puusi mediasisältöihin yhdellä kahdesta tavalla:
 
 Latauksen jälkeen tulos kertoo, kuinka monelle mediasisällölle tiedosto löytyi, ja listaa ne, joilta ZIP-tiedostosta puuttui tiedosto, niiden Gramps ID:n ja tallennetun polun kanssa. Käytä tätä luetteloa löytääksesi puuttuvat tiedostot, ja lataa sitten toinen ZIP-tiedosto, jossa on vain nämä – tiedostot, jotka ovat jo palvelimella, eivät vaikuta.
 
-Jos useilla mediasisällöillä on sama tiedostonimi eri kansioissa, tiedostonimen mukaan yhdistäminen ei toimi niille. Joko luo kansiorakenne uudelleen tallennetuista poluista ZIP-tiedostossa, tai tuo kaikki ensin Gramps Desktopiin, joka tarjoaa enemmän vaihtoehtoja yhdistää olemassa olevat mediasisällöt tuotuun puuhun, ja siirry sitten Gramps Webiin kuten on kuvattu [Gramps Desktopista tulemisessa](import.md#coming-from-gramps-desktop).
+Jos useilla mediasisällöillä on sama tiedostonimi eri kansioissa, tiedostonimen mukaan yhdistäminen ei toimi niille. Joko luo kansiorakenne uudelleen tallennetuista poluista ZIP-tiedostossa, tai tuo kaikki ensin Gramps Desktopiin, joka tarjoaa enemmän vaihtoehtoja yhdistää olemassa olevat mediasisällöt tuotuun puuhun, ja siirry sitten Gramps Webiin kuten on kuvattu [Gramps Desktopista tulemisessa](../import/#coming-from-gramps-desktop).
 
 ## Mediatiedoston tila
 
-**Tieto**-osiossa [Hallintasettings](settings.md) näkyy:
+**Tieto**-osiossa [Hallintasettings](../settings/) näkyy:
 
 - Mediasisältöjen kokonaismäärä puussa ja onko joiltakin puuttuu tarkistussumma
 - Mediasisältöjen määrä, joiden liitetty tiedosto puuttuu palvelimelta

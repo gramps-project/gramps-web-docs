@@ -1,9 +1,6 @@
 ---
-hide:
-  - toc
+title: Sviluppo del backend di Gramps Web
 ---
-
-# Sviluppo del backend di Gramps Web
 
 Il backend di Gramps Web è chiamato [Gramps Web API](https://github.com/gramps-project/gramps-web-api/). In effetti, è più di un semplice backend per un'app: fornisce un'API RESTful per leggere e modificare un database di Gramps.
 

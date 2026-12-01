@@ -1,4 +1,6 @@
-# Yer İmleri
+---
+title: Yer İmleri
+---
 
 Yer imleri, sıkça ziyaret edilen nesnelere (kişiler, aileler, yerler, kaynaklar vb.) hızlı erişim için bağlantılar kaydetmenizi sağlar.
 
@@ -18,5 +20,6 @@ Tipik bir kullanım senaryosu, şu anda araştırdığınız kişi veya aileyi y
 
 Yer imleri, tarayıcının yerel depolamasında, mevcut ağaçla sınırlı olarak saklanır. Kullandığınız cihaza ve tarayıcıya özgüdür ve cihazlar arasında senkronize edilmez veya diğer kullanıcılarla paylaşılmaz.
 
-!!! note
-    Gramps Web yer imleri, Gramps Masaüstü'ndeki yer imlerinden bağımsızdır. Gramps veritabanında saklanmazlar ve Gramps Masaüstü'nde görünmezler, ve tam tersi de geçerlidir.
+:::note
+Gramps Web yer imleri, Gramps Masaüstü'ndeki yer imlerinden bağımsızdır. Gramps veritabanında saklanmazlar ve Gramps Masaüstü'nde görünmezler, ve tam tersi de geçerlidir.
+:::

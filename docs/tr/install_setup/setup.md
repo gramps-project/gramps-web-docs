@@ -1,4 +1,6 @@
-# Gramps Web Kurulum / Ayar
+---
+title: Gramps Web Kurulum / Ayar
+---
 
 Bu bölüm, Gramps Web'in kurulumu ve ayarları ile başlamanın diğer seçeneklerini ele alır.
 
@@ -14,20 +16,21 @@ Eğer Gramps Web'i soybilimsel araştırma verileriniz için kullanmak istiyorsa
 
 Birinci seçenek size maksimum esneklik ve kontrol sağlarken, teknik olarak da zorlu olabilir.
 
-!!! ipucu
-    Gramps Web'in ana prensiplerinden biri, kullanıcıların kendi verileri üzerinde her zaman kontrol sahibi olmalarını sağlamaktır, bu nedenle bir örnekten diğerine veri taşımak basittir. Bir seçenek seçtikten sonra kilitlenmek konusunda endişelenmeyin!
+:::note
+Gramps Web'in ana prensiplerinden biri, kullanıcıların kendi verileri üzerinde her zaman kontrol sahibi olmalarını sağlamaktır, bu nedenle bir örnekten diğerine veri taşımak basittir. Bir seçenek seçtikten sonra kilitlenmek konusunda endişelenmeyin!
+:::
 
 ## Kendi Donanımınızda Barındırma
 
 Gramps Web'i kendi donanımınızda barındırmanın en pratik yolu Docker Compose kullanmaktır. Ayrıca, Gramps Web'i bodrumunuzdaki bir Raspberry Pi'de çalıştırabilmeniz için ARM mimarisi için Docker görüntüleri de sağlıyoruz.
 
-Kurulum talimatları için [Docker ile Dağıtım](deployment.md) sayfasına bakın.
+Kurulum talimatları için [Docker ile Dağıtım](../deployment/) sayfasına bakın.
 
 ## Bulutta Barındırma
 
-Gramps Web'i kurmak, diğer basit web uygulamalarına göre daha zorlayıcı olabilir ve sıradan "paylaşımlı barındırma" sağlayıcıları ile uyumlu değildir. Sanal bir sunucu için kaydolabilir ve Gramps Web'i [manuel](deployment.md) olarak kurabilirsiniz.
+Gramps Web'i kurmak, diğer basit web uygulamalarına göre daha zorlayıcı olabilir ve sıradan "paylaşımlı barındırma" sağlayıcıları ile uyumlu değildir. Sanal bir sunucu için kaydolabilir ve Gramps Web'i [manuel](../deployment/) olarak kurabilirsiniz.
 
-Daha basit bir seçenek, önceden kurulmuş bir bulut görüntüsü kullanmaktır. Bir örnek, [DigitalOcean 1-tıklama uygulamamızdır](digital_ocean.md).
+Daha basit bir seçenek, önceden kurulmuş bir bulut görüntüsü kullanmaktır. Bir örnek, [DigitalOcean 1-tıklama uygulamamızdır](../digital_ocean/).
 
 ## Barındırılan Bir Örnek İçin Kayıt Olma
 
@@ -37,4 +40,4 @@ Gramps Web için özel barındırma sağlayıcılarının bir listesi burada bul
 
 - Grampshub ([www.grampshub.com](https://www.grampshub.com)), Gramps Web'in ana katkı sağlayıcılarından biri tarafından sunulmaktadır.
 
-Eğer Gramps Web için barındırılan bir seçenek kullanıyorsanız, bu bölümün geri kalanını atlayabilir ve doğrudan [Yönetim](../administration/admin.md) bölümüne geçebilirsiniz.
+Eğer Gramps Web için barındırılan bir seçenek kullanıyorsanız, bu bölümün geri kalanını atlayabilir ve doğrudan [Yönetim](../../administration/admin/) bölümüne geçebilirsiniz.

@@ -1,18 +1,13 @@
 ---
-hide:
-  - toc
-  - navigation
+title: 機能
 ---
-
-# 機能
 
 Gramps Webは、共同系譜のためのウェブアプリです。オープンソースの系譜プログラムである[Gramps](https://gramps-project.org/)に基づいており、同じデータで動作します。自分のサーバーで実行することも、ホスティングプロバイダーを利用することもできます。
 
-[デモを試す](#demo){ .md-button .md-button--primary } [始める](../install_setup/setup.md){ .md-button }
+<a class="gw-button gw-button--primary" href="#demo">デモを試す</a> <a class="gw-button" href="../install_setup/setup/">始める</a>
 
-## 家系図を探る { .feature-group }
-
-![先祖の七世代を示すファンチャート](screenshots/fan.png){ align=right width="400"}
+## 家系図を探る
+<img src="/features/screenshots/fan.png" alt="先祖の七世代を示すファンチャート" width="400" class="align-right" />
 
 ### インタラクティブな家系図グラフ
 
@@ -24,19 +19,19 @@ Gramps Webは、共同系譜のためのウェブアプリです。オープン�
 
 ---
 
-![1940年代から1970年代の家族イベントのタイムライン](screenshots/timeline.png){ align=left width="400"}
+<img src="/features/screenshots/timeline.png" alt="1940年代から1970年代の家族イベントのタイムライン" width="400" class="align-left" />
 
 ### 年代順のタイムライン
 
 あなたの家系図にあるすべてのイベントを横向きのズーム可能なタイムラインに表示します。世紀をスクロールし、ズームした後、特定の人物に絞り込むことができます - またはその人物のすべての先祖や子孫、または特定の場所で起こったすべてのことに絞り込むことができます。
 
-[タイムライン](../user-guide/timeline.md)を参照してください。
+[タイムライン](../user-guide/timeline/)を参照してください。
 
 <div style="clear:both;"></div>
 
 ---
 
-![場所が選択されたロンドンの地図、写真とイベントを表示](screenshots/map.png){ align=right width="400"}
+<img src="/features/screenshots/map.png" alt="場所が選択されたロンドンの地図、写真とイベントを表示" width="400" class="align-right" />
 
 ### インタラクティブマップ
 
@@ -46,7 +41,7 @@ Gramps Webは、共同系譜のためのウェブアプリです。オープン�
 
 ---
 
-![1707年に設定された時間スライダーを持つOpenHistoricalMapレイヤーのロンドン](screenshots/ohm.png){ align=left width="400"}
+<img src="/features/screenshots/ohm.png" alt="1707年に設定された時間スライダーを持つOpenHistoricalMapレイヤーのロンドン" width="400" class="align-left" />
 
 ### 歴史的地図
 
@@ -58,33 +53,32 @@ Grampsにメディアオブジェクトとして保存された歴史的地図�
 
 ---
 
-![人物、イベント、メディアに対する「アルバート」の検索結果](screenshots/search.png){ align=right width="400"}
+<img src="/features/screenshots/search.png" alt="人物、イベント、メディアに対する「アルバート」の検索結果" width="400" class="align-right" />
 
 ### 何でも見つける
 
 フルテキスト検索エンジンは、テキストノートの内容を含むすべてのGrampsオブジェクトタイプをカバーし、ワイルドカードや論理演算子をサポートします。
 
-正確なクエリのために、オブジェクトリストビューは[Grampsオブジェクトクエリ言語](../user-guide/goql.md)に基づく高度なフィルターモードを提供し、テキスト、タグ、プライバシーによるクイックフィルターも利用できます。
+正確なクエリのために、オブジェクトリストビューは[Grampsオブジェクトクエリ言語](../user-guide/goql/)に基づく高度なフィルターモードを提供し、テキスト、タグ、プライバシーによるクイックフィルターも利用できます。
 
-任意の人物のページから、[外部検索](../user-guide/external-search.md)を開くと、FamilySearch、Ancestry、CompGenなどのサイトで事前に入力された検索が行われます - 自分のサイトを追加することもできます。
+任意の人物のページから、[外部検索](../user-guide/external-search/)を開くと、FamilySearch、Ancestry、CompGenなどのサイトで事前に入力された検索が行われます - 自分のサイトを追加することもできます。
 
 <div style="clear:both;"></div>
 
-## 構築と研究 { .feature-group }
-
-![家族のメンバーを追加するためのダイアログを持つ編集モードの先祖ツリー](screenshots/tree-edit.png){ align=left width="400"}
+## 構築と研究
+<img src="/features/screenshots/tree-edit.png" alt="家族のメンバーを追加するためのダイアログを持つ編集モードの先祖ツリー" width="400" class="align-left" />
 
 ### チャート内で直接家系図を構築
 
 ツリービューを編集モードに切り替え、チャートを離れずに家系図を成長させます。すべての人物カードには、父、母、子、または配偶者を追加するための**+**ボタンがあります - すでにデータベースにいる誰かをリンクするか、その場で新しい人物を作成することができます。各変更は即座に保存されます。
 
-[家系図の編集](../user-guide/tree-edit.md)を参照してください。
+[家系図の編集](../user-guide/tree-edit/)を参照してください。
 
 <div style="clear:both;"></div>
 
 ---
 
-![出生証明書を読み取り、新しい記録を提案するAIアシスタント](screenshots/chat.png){ align=right width="400"}
+<img src="/features/screenshots/chat.png" alt="出生証明書を読み取り、新しい記録を提案するAIアシスタント" width="400" class="align-right" />
 
 ### 統合されたAIアシスタント
 
@@ -92,25 +86,25 @@ Grampsにメディアオブジェクトとして保存された歴史的地図�
 
 アシスタントは単に検索するだけでなく、ツールのセットを使用してデータベースに直接クエリを実行し、人物、イベント、家族、場所をフィルタリングし、個人間の関係を計算します。回答を構築する際に使用しているツールを観察でき、長い質問はバックグラウンドタスクとして実行されるため、他のページに移動して戻ってくることができます。
 
-アシスタントはオプションであり、[サーバー管理者によって設定される必要があります](../install_setup/chat.md)が、AIモデルプロバイダーが必要です。
+アシスタントはオプションであり、[サーバー管理者によって設定される必要があります](../install_setup/chat/)が、AIモデルプロバイダーが必要です。
 
 <div style="clear:both;"></div>
 
 ---
 
-![11人のマッチの共有DNAセグメントを示す染色体ブラウザ](screenshots/dna.png){ align=left width="400"}
+<img src="/features/screenshots/dna.png" alt="11人のマッチの共有DNAセグメントを示す染色体ブラウザ" width="400" class="align-left" />
 
 ### DNAマッチ、染色体ブラウザ & Y-DNA
 
 DNAテストプロバイダーからDNAマッチデータをアップロードし、家系図と一緒に保存し、インタラクティブな染色体ブラウザでマッチを表示します。
 
-生のY染色体SNPデータは、個人の最も可能性の高い[Y-DNAハプログループ](../user-guide/y-dna.md)を特定し、推定タイミングを伴って人間のY染色体ツリーにおける父系の先祖を表示するために使用できます。分析は完全に自分のサーバー上で実行されるため、データは第三者に送信されることはありません。
+生のY染色体SNPデータは、個人の最も可能性の高い[Y-DNAハプログループ](../user-guide/y-dna/)を特定し、推定タイミングを伴って人間のY染色体ツリーにおける父系の先祖を表示するために使用できます。分析は完全に自分のサーバー上で実行されるため、データは第三者に送信されることはありません。
 
 <div style="clear:both;"></div>
 
 ---
 
-![2人がタグ付けされ、他の検出された顔がアウトライン表示された絵画](screenshots/tag.png){ align=right width="400"}
+<img src="/features/screenshots/tag.png" alt="2人がタグ付けされ、他の検出された顔がアウトライン表示された絵画" width="400" class="align-right" />
 
 ### 自動顔検出による写真の人物タグ付け
 
@@ -120,7 +114,7 @@ DNAテストプロバイダーからDNAマッチデータをアップロード�
 
 ---
 
-![ステータス、優先度、タグを持つ研究タスクのリスト](screenshots/tasks.png){ align=left width="400"}
+<img src="/features/screenshots/tasks.png" alt="ステータス、優先度、タグを持つ研究タスクのリスト" width="400" class="align-left" />
 
 ### 統合されたタスク管理アプリ
 
@@ -132,7 +126,7 @@ Gramps Webには、系譜研究を整理し計画するための統合された�
 
 ---
 
-![家族写真の人物を特定することに関するブログ投稿](screenshots/blog.png){ align=right width="400"}
+<img src="/features/screenshots/blog.png" alt="家族写真の人物を特定することに関するブログ投稿" width="400" class="align-right" />
 
 ### 系譜ブログが含まれています
 
@@ -140,45 +134,43 @@ Gramps Webには、系譜研究を整理し計画するための統合された�
 
 <div style="clear:both;"></div>
 
-## 一緒に作業する { .feature-group }
-
-![家系図の人物リスト](screenshots/list.png){ align=left width="400"}
+## 一緒に作業する
+<img src="/features/screenshots/list.png" alt="家系図の人物リスト" width="400" class="align-left" />
 
 ### プライバシーレベルとユーザーアクセス
 
-[レコードをプライベートとしてマークする](../user-guide/privacy.md)ことができ、個々の名前、イベントリンク、またはDNAマッチまで制御し、どのユーザーがプライベートレコードを表示できるかを制御します。プライベートレコードは最大のセキュリティのためにデータベース層でフィルタリングされます。さらに、ユーザーが追加および編集できる内容を制御することもできます。
+[レコードをプライベートとしてマークする](../user-guide/privacy/)ことができ、個々の名前、イベントリンク、またはDNAマッチまで制御し、どのユーザーがプライベートレコードを表示できるかを制御します。プライベートレコードは最大のセキュリティのためにデータベース層でフィルタリングされます。さらに、ユーザーが追加および編集できる内容を制御することもできます。
 
-ユーザーはパスワードでサインインするか、[OpenID Connect](../install_setup/oidc.md)を使用して外部アイデンティティプロバイダーを通じてサインインできます - GoogleやMicrosoftは標準で、Keycloak、Authentik、Autheliaなどのカスタムプロバイダーも利用可能です。
+ユーザーはパスワードでサインインするか、[OpenID Connect](../install_setup/oidc/)を使用して外部アイデンティティプロバイダーを通じてサインインできます - GoogleやMicrosoftは標準で、Keycloak、Authentik、Autheliaなどのカスタムプロバイダーも利用可能です。
 
 <div style="clear:both;"></div>
 
 ---
 
-![人物レコードの変更されたフィールドを示すリビジョン](screenshots/revisions.png){ align=right width="400"}
+<img src="/features/screenshots/revisions.png" alt="人物レコードの変更されたフィールドを示すリビジョン" width="400" class="align-right" />
 
 ### 完全なリビジョン履歴 - 元に戻す機能付き
 
 家系図のすべての編集が記録されます。トランザクションごとにグループ化された完全な履歴を閲覧し、個々の変更を詳しく見て、どのフィールドが追加、削除、または変更されたかを正確に確認し、間違いが判明した場合はトランザクションを元に戻すことができます。すべてのオブジェクトのページにも、誰がいつ変更したかを示すリビジョンタブがあります。
 
-[リビジョン履歴](../user-guide/revisions.md)を参照してください。
+[リビジョン履歴](../user-guide/revisions/)を参照してください。
 
 <div style="clear:both;"></div>
 
 ---
 
-![Gramps DesktopのツールメニューにあるGramps Web Syncエントリ](screenshots/sync.png){ align=left width="300"}
+<img src="/features/screenshots/sync.png" alt="Gramps DesktopのツールメニューにあるGramps Web Syncエントリ" width="300" class="align-left" />
 
 ### Gramps Desktopとの完全な統合
 
 Gramps Webは、[Gramps Desktop](https://gramps-project.org/)と同じデータモデルとデータベースを使用しています。すべての同じ[レコードタイプ](https://gramps-project.org/wiki/index.php/Gramps_Data_Model)：人物、家族、イベント、場所、リポジトリ、ソース、引用、メディアオブジェクト、ノートをブラウズおよび編集できます。
 
-[Gramps Web Syncアドオン](../administration/sync.md)を使用すると、データを双方向で同期できるため、Gramps DesktopとGramps Webで並行して作業を続けることができます。
+[Gramps Web Syncアドオン](../administration/sync/)を使用すると、データを双方向で同期できるため、Gramps DesktopとGramps Webで並行して作業を続けることができます。
 
 <div style="clear:both;"></div>
 
-## レポートとデータエクスポート { .feature-group }
-
-![PDFとして生成された先祖レポート](screenshots/report.png){ align=right width="400"}
+## レポートとデータエクスポート
+<img src="/features/screenshots/report.png" alt="PDFとして生成された先祖レポート" width="400" class="align-right" />
 
 ### 印刷可能なレポートを生成
 
@@ -188,7 +180,7 @@ Gramps WebはGramps Desktopと同じコアに基づいているため、ブラ�
 
 ---
 
-![利用可能なファイル形式のリストを持つエクスポートページ](screenshots/export.png){ align=left width="300"}
+<img src="/features/screenshots/export.png" alt="利用可能なファイル形式のリストを持つエクスポートページ" width="300" class="align-left" />
 
 ### ロックインなし - データのインポートとエクスポート
 
@@ -198,21 +190,20 @@ Gramps XMLやGEDCOMなど、さまざまな形式でデータをインポート�
 
 <div style="clear:both;"></div>
 
-## どこでも使用できる { .feature-group }
-
-![デスクトップと電話の同じ人物ページ](screenshots/mobile.png){ align=right width="400"}
+## どこでも使用できる
+<img src="/features/screenshots/mobile.png" alt="デスクトップと電話の同じ人物ページ" width="400" class="align-right" />
 
 ### すべてのデバイスで動作
 
 Gramps Webをウェブブラウザを搭載した任意のデバイスで使用できます：写真をアップロードしたり、レコードを作成または編集したり、次の家族の再会で親戚に家系図を見せたりできます。
 
-Gramps Webはプログレッシブウェブアプリです：ホームスクリーンやデスクトップにインストールすると、ネイティブアプリのように動作します。デスクトップでは、[キーボードショートカット](../user-guide/shortcuts.md)を使用して数回のキー入力でどこにでも移動できます - `?`を押すとすべてのショートカットが表示されます。
+Gramps Webはプログレッシブウェブアプリです：ホームスクリーンやデスクトップにインストールすると、ネイティブアプリのように動作します。デスクトップでは、[キーボードショートカット](../user-guide/shortcuts/)を使用して数回のキー入力でどこにでも移動できます - `?`を押すとすべてのショートカットが表示されます。
 
 <div style="clear:both;"></div>
 
 ---
 
-![言語選択メニュー](screenshots/lang.png){ align=left width="300"}
+<img src="/features/screenshots/lang.png" alt="言語選択メニュー" width="300" class="align-left" />
 
 ### 完全に国際化
 
@@ -242,7 +233,7 @@ Grampsコミュニティによって翻訳された50以上の言語のいずれ
 
 デモは2時間ごとにリセットされるため、行った変更は一時的です。
 
-[デモログインに移動](https://demo.grampsweb.org/){ .md-button .md-button--primary target="_blank"}
+<a class="gw-button gw-button--primary" href="https://demo.grampsweb.org/">デモログインに移動</a>
 
 ### 感謝
 

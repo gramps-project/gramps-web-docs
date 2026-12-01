@@ -1,5 +1,6 @@
-# Einrichtung zum Hosten mehrerer Stammbäume
-
+---
+title: Einrichtung zum Hosten mehrerer Stammbäume
+---
 
 Standardmäßig erlaubt Gramps Web nur den Zugriff auf eine einzelne Stammbaumdatenbank (&ldquo;Stammbaum&rdquo;), die in der Konfigurationsdatei angegeben wird.
 
@@ -29,7 +30,7 @@ Benutzernamen müssen über *alle* Stammbäume hinweg eindeutig sein. E-Mail-Adr
 
 ## Einen neuen Stammbaum erstellen
 
-Um einen neuen Stammbaum zu erstellen, wird empfohlen, einen POST an den Endpunkt `/trees/` zu senden, statt die Gramps-CLI zu verwenden. Dadurch wird eine UUIDv4 als Stammbaum-ID verwendet, was zusätzliche Sicherheit bietet, da der Name nicht erraten werden kann. Neu erstellte Stammbäume verwenden das in der Konfigurationsoption `NEW_DB_BACKEND` festgelegte Datenbank-Backend: SQLite (Standard) oder SharedPostgreSQL. Einzelheiten findest du unter [Eine PostgreSQL-Datenbank verwenden](postgres.md).
+Um einen neuen Stammbaum zu erstellen, wird empfohlen, einen POST an den Endpunkt `/trees/` zu senden, statt die Gramps-CLI zu verwenden. Dadurch wird eine UUIDv4 als Stammbaum-ID verwendet, was zusätzliche Sicherheit bietet, da der Name nicht erraten werden kann. Neu erstellte Stammbäume verwenden das in der Konfigurationsoption `NEW_DB_BACKEND` festgelegte Datenbank-Backend: SQLite (Standard) oder SharedPostgreSQL. Einzelheiten findest du unter [Eine PostgreSQL-Datenbank verwenden](../postgres/).
 
 
 ## Autorisieren
@@ -61,4 +62,4 @@ python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 
 ## Frontend anpassen
 
-Die über die Anmeldeseite zugängliche Registrierungsseite funktioniert in einer Einrichtung mit mehreren Stammbäumen nicht, da für die Registrierung ein Stammbaum angegeben werden muss. Daher empfiehlt es sich, `hideRegisterLink` in der [Frontend-Konfiguration](frontend-config.md) auf `true` zu setzen.
+Die über die Anmeldeseite zugängliche Registrierungsseite funktioniert in einer Einrichtung mit mehreren Stammbäumen nicht, da für die Registrierung ein Stammbaum angegeben werden muss. Daher empfiehlt es sich, `hideRegisterLink` in der [Frontend-Konfiguration](../frontend-config/) auf `true` zu setzen.

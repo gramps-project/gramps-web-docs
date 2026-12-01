@@ -1,4 +1,6 @@
-# Server Configuration
+---
+title: Server Configuration
+---
 
 Using the default Docker image, all necessary configuration can be made from the browser. However, depending on the deployment, it can be necessary to customize the server configuration.
 
@@ -9,7 +11,7 @@ This page lists all methods to change the configuration and all existing configu
 
 For the settings, you can either use a configuration file or environment variables.
 
-When you use the [Docker Compose based setup](deployment.md), you can include a configuration file by adding the following list item under the `volumes:` key in the `grampsweb:` block:
+When you use the [Docker Compose based setup](../deployment/), you can include a configuration file by adding the following list item under the `volumes:` key in the `grampsweb:` block:
 
 ```yaml
       - /path/to/config.cfg:/app/config/config.cfg
@@ -23,15 +25,17 @@ When using environment variables,
 
 Note that configuration options set via the environment take precedence over the ones in the configuration file. If both are present, the environment variable "wins".
 
-!!! warning "Unprefixed environment variables are deprecated"
-    For historical reasons, a handful of settings – `TREE`, `SECRET_KEY`, `USER_DB_URI`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `MEDIA_BASE_DIR`, `SEARCH_INDEX_DIR`, `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`, `DEFAULT_FROM_EMAIL`, `BASE_URL`, and `STATIC_PATH` – can still be set via an environment variable *without* the `GRAMPSWEB_` prefix. This is deprecated, logs a warning on startup, and will stop working in a future release. Always use the prefixed form, e.g. `GRAMPSWEB_TREE` instead of `TREE`.
+:::caution[Unprefixed environment variables are deprecated]
+For historical reasons, a handful of settings – `TREE`, `SECRET_KEY`, `USER_DB_URI`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `MEDIA_BASE_DIR`, `SEARCH_INDEX_DIR`, `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`, `DEFAULT_FROM_EMAIL`, `BASE_URL`, and `STATIC_PATH` – can still be set via an environment variable *without* the `GRAMPSWEB_` prefix. This is deprecated, logs a warning on startup, and will stop working in a future release. Always use the prefixed form, e.g. `GRAMPSWEB_TREE` instead of `TREE`.
 
-    Note that this only concerns environment variables. In a configuration file, the setting names are always used unprefixed.
+Note that this only concerns environment variables. In a configuration file, the setting names are always used unprefixed.
+:::
 
-!!! tip "Checking for deprecated options"
-    Deprecated configuration options that your server still relies on – such as unprefixed environment variables, `SEARCH_INDEX_DIR`, or `EMAIL_USE_TLS` – are logged as warnings on startup. Since Gramps Web API 3.22, they are also listed, together with their replacement and the version in which support will be removed, at the top of the **System Information** page (accessible via the user icon in the top app bar) when you are logged in as an administrator.
+:::tip[Checking for deprecated options]
+Deprecated configuration options that your server still relies on – such as unprefixed environment variables, `SEARCH_INDEX_DIR`, or `EMAIL_USE_TLS` – are logged as warnings on startup. Since Gramps Web API 3.22, they are also listed, together with their replacement and the version in which support will be removed, at the top of the **System Information** page (accessible via the user icon in the top app bar) when you are logged in as an administrator.
 
-    The e-mail settings and the base URL that the first-run wizard of older versions stored in the database are listed there as well. Set them in your configuration to the stored values; the warning disappears once they match.
+The e-mail settings and the base URL that the first-run wizard of older versions stored in the database are listed there as well. Set them in your configuration to the stored values; the warning disappears once they match.
+:::
 
 ## Existing configuration settings
 The following configuration options exist.
@@ -44,18 +48,19 @@ Key | Description
 `SECRET_KEY` | The secret key for flask. The secret must not be shared publicly. Changing it will invalidate all access tokens.
 `USER_DB_URI` | The database URL of the user database. Any URL compatible with SQLAlchemy is allowed.
 
-!!! info
-    You can generate a secure secret key e.g. with the command
+:::note
+You can generate a secure secret key e.g. with the command
 
-    ```
-    python3 -c "import secrets;print(secrets.token_urlsafe(32))"
-    ```
+```
+python3 -c "import secrets;print(secrets.token_urlsafe(32))"
+```
+:::
 
 ### Optional settings
 
 Key | Description
 ----|-------------
-`MEDIA_BASE_DIR` | Path to use as base directory for media files, overriding the media base directory set in Gramps. When using [S3](s3.md), must have the form `s3://<bucket_name>`
+`MEDIA_BASE_DIR` | Path to use as base directory for media files, overriding the media base directory set in Gramps. When using [S3](../s3/), must have the form `s3://<bucket_name>`
 `TREE_ID` | The directory name of the family tree database to use in single-tree mode (when `TREE` is not set to `*`). When set, the server identifies the tree by its directory name rather than its display name, which is more robust to renames. Required if you want to rename the tree via the API. The directory name can be found via `GET /api/trees/-` (the `id` field).
 `SEARCH_INDEX_DB_URI` | Database URL for the search index. Only `sqlite` or `postgresql` are allowed as backends. Defaults to `sqlite:///indexdir/search_index.db`, creating an SQLite file in the folder `indexdir` relative to the path where the script is run
 `SEARCH_INDEX_DIR` | **Deprecated** (use `SEARCH_INDEX_DB_URI` instead). Directory containing the search index. If set while `SEARCH_INDEX_DB_URI` is unset, the search index URL is derived as `sqlite:///<SEARCH_INDEX_DIR>/search_index.db`.
@@ -76,24 +81,24 @@ Key | Description
 `CELERY_CONFIG` | Settings for the Celery background task queue. See [Celery](https://docs.celeryq.dev/en/stable/userguide/configuration.html) for possible settings.
 `REPORT_DIR` | Temporary directory where the output of running Gramps reports will be stored
 `EXPORT_DIR` | Temporary directory where the output of exporting the Gramps database will be stored
-`BACKUP_DIR` | Directory where [backups](../administration/backups.md) are stored, in a subdirectory per tree (v3.24.0+). If unset (the default), backups can't be stored on the server, but can still be restored from an uploaded file. Use a persistent location, e.g. a Docker volume, and preferably one that is itself backed up or synchronized elsewhere.
+`BACKUP_DIR` | Directory where [backups](../../administration/backups/) are stored, in a subdirectory per tree (v3.24.0+). If unset (the default), backups can't be stored on the server, but can still be restored from an uploaded file. Use a persistent location, e.g. a Docker volume, and preferably one that is itself backed up or synchronized elsewhere.
 `BACKUP_KEEP` | Number of stored backups kept per tree; older ones are deleted when a new backup is created (v3.24.0+). Defaults to `5`
 `RATE_LIMIT_BACKUP` | Rate limit for creating backups, per tree (v3.24.0+). Defaults to `"10 per day"`
 `RATE_LIMIT_MEDIA_ARCHIVE` | Rate limit for creating media archives on the Export page. Defaults to `"1 per hour"`
 `REGISTRATION_DISABLED` | If `True`, disallow new user registration (default `False`). Since Gramps Web API 3.26, the login page then also hides its registration link.
 `PROXY_FIX_X_FOR` | Number of trusted reverse proxies in front of Gramps Web (v3.26.0+). Set to `1` behind a single reverse proxy so that rate limits apply per client rather than to all users together. Defaults to `0`. Only set it if the server is reachable exclusively through these proxies.
-`DISABLE_TELEMETRY` | If `True`, disable statistics telemetry (default `False`). See [telemetry](telemetry.md) for details.
+`DISABLE_TELEMETRY` | If `True`, disable statistics telemetry (default `False`). See [telemetry](../telemetry/) for details.
 `PILLOW_MAX_IMAGE_PIXELS` | Sets the PIL.Image.MAX_IMAGE_PIXELS parameter, which indicates the number of pixels that the processed image can contain. See [docs](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.MAX_IMAGE_PIXELS) for details.
 `MAX_THUMBNAIL_FILE_BYTES` | Sets a hard maximum file size for thumbnails. Defaults to `50 * 1024 * 1024` (50 MB). Raising it can greatly increase memory usage and may lead to out-of-memory crashes or data loss if large files are decompressed in memory.
 
 
-!!! info
-    When using environment variables for configuration, boolean options like `EMAIL_USE_SSL` must be either the string `true` or `false` (case sensitive!).
-
+:::note
+When using environment variables for configuration, boolean options like `EMAIL_USE_SSL` must be either the string `true` or `false` (case sensitive!).
+:::
 
 ### Settings for PostgreSQL databases
 
-These settings are required if your family trees are hosted in a [PostgreSQL database](postgres.md) using the SharedPostgreSQL addon.
+These settings are required if your family trees are hosted in a [PostgreSQL database](../postgres/) using the SharedPostgreSQL addon.
 
 Key | Description
 ----|-------------
@@ -103,7 +108,7 @@ Key | Description
 
 ### Settings relevant for hosting multiple trees
 
-The following settings are relevant when [hosting multiple trees](multi-tree.md).
+The following settings are relevant when [hosting multiple trees](../multi-tree/).
 
 
 Key | Description
@@ -116,7 +121,7 @@ Key | Description
 
 ### Settings for OIDC authentication
 
-These settings are needed if you want to use OpenID Connect (OIDC) authentication with external providers. For detailed setup instructions and examples, see [OIDC Authentication](oidc.md).
+These settings are needed if you want to use OpenID Connect (OIDC) authentication with external providers. For detailed setup instructions and examples, see [OIDC Authentication](../oidc/).
 
 Key | Description
 ----|-------------
@@ -128,10 +133,10 @@ Key | Description
 `OIDC_SCOPES` | OAuth scopes. Defaults to "openid email profile"
 `OIDC_USERNAME_CLAIM` | The claim to use for the username. Defaults to "preferred_username"
 `OIDC_OPENID_CONFIG_URL` | Optional: URL to the OpenID Connect configuration endpoint (if not using standard `/.well-known/openid-configuration`)
-`OIDC_PKCE` | Boolean, whether to use PKCE. If unset, PKCE is used when the provider's discovery document lists `S256`. See [PKCE](oidc.md#pkce)
+`OIDC_PKCE` | Boolean, whether to use PKCE. If unset, PKCE is used when the provider's discovery document lists `S256`. See [PKCE](../oidc/#pkce)
 `OIDC_DISABLE_LOCAL_AUTH` | Boolean, whether to disable local username/password authentication. Defaults to `False`
 `OIDC_AUTO_REDIRECT` | Boolean, whether to automatically redirect to OIDC when only one provider is configured. Defaults to `False`
-`OIDC_ALLOWED_REDIRECT_URIS` | List of `https` URIs at which native apps may receive the login result (v3.26.0+), set as a JSON list in an environment variable. Empty by default. Only needed if a native app's documentation asks for it. See [Native apps](oidc.md#native-apps)
+`OIDC_ALLOWED_REDIRECT_URIS` | List of `https` URIs at which native apps may receive the login result (v3.26.0+), set as a JSON list in an environment variable. Empty by default. Only needed if a native app's documentation asks for it. See [Native apps](../oidc/#native-apps)
 
 #### Built-in OIDC providers
 
@@ -143,8 +148,8 @@ Key | Description
 `OIDC_GOOGLE_CLIENT_SECRET` | Client secret for Google OAuth
 `OIDC_MICROSOFT_CLIENT_ID` | Client ID for Microsoft OAuth
 `OIDC_MICROSOFT_CLIENT_SECRET` | Client secret for Microsoft OAuth
-`OIDC_GOOGLE_PKCE` | Boolean, PKCE setting for Google, see [PKCE](oidc.md#pkce)
-`OIDC_MICROSOFT_PKCE` | Boolean, PKCE setting for Microsoft, see [PKCE](oidc.md#pkce)
+`OIDC_GOOGLE_PKCE` | Boolean, PKCE setting for Google, see [PKCE](../oidc/#pkce)
+`OIDC_MICROSOFT_PKCE` | Boolean, PKCE setting for Microsoft, see [PKCE](../oidc/#pkce)
 
 #### OIDC Role Mapping
 
@@ -162,10 +167,11 @@ Key | Description
 
 ### Settings only for AI features
 
-These settings are needed if you want to use AI chat. See [Setting up AI chat](chat.md) for details.
+These settings are needed if you want to use AI chat. See [Setting up AI chat](../chat/) for details.
 
-!!! note
-    The `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` and `VECTOR_EMBEDDING_API_KEY` settings for semantic search are ignored since Gramps Web API 3.25, which removed semantic search. AI chat only needs `LLM_MODEL`.
+:::note
+The `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` and `VECTOR_EMBEDDING_API_KEY` settings for semantic search are ignored since Gramps Web API 3.25, which removed semantic search. AI chat only needs `LLM_MODEL`.
+:::
 
 Key | Description
 ----|-------------
@@ -174,8 +180,8 @@ Key | Description
 `LLM_MAX_OUTPUT_TOKENS` | Maximum number of tokens the model may generate in a single response. Unset by default, leaving the limit to the model server. Useful for model servers without a limit of their own, where a response could otherwise go on indefinitely.
 `LLM_MAX_CONTEXT_LENGTH` | Character limit for the family tree context provided to the LLM. Defaults to 50000.
 `LLM_SYSTEM_PROMPT` | Custom system prompt for the LLM chat assistant (v3.6.0+). If unset, uses the default genealogy-optimized prompt.
-`LLM_VISION` | Boolean, whether users can attach images to their questions (v3.26.0+). Only enable it if the model accepts images. Defaults to `False`. See [Images in questions](chat.md#images-in-questions)
-`LLM_ALLOW_WRITE_PROPOSALS` | Boolean, whether the assistant can propose changes to the tree for users to review and apply (v3.26.0+). Defaults to `False`. See [Letting the assistant propose changes](chat.md#letting-the-assistant-propose-changes)
+`LLM_VISION` | Boolean, whether users can attach images to their questions (v3.26.0+). Only enable it if the model accepts images. Defaults to `False`. See [Images in questions](../chat/#images-in-questions)
+`LLM_ALLOW_WRITE_PROPOSALS` | Boolean, whether the assistant can propose changes to the tree for users to review and apply (v3.26.0+). Defaults to `False`. See [Letting the assistant propose changes](../chat/#letting-the-assistant-propose-changes)
 
 
 ## Example configuration file

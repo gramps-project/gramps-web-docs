@@ -1,4 +1,6 @@
-# Use the built-in task management
+---
+title: Use the built-in task management
+---
 
 Gramps Web contains a built-in genealogical task management tool. It is meant to enable researchers to plan and prioritize, but also document their tasks. This is why tasks are represented as sources in the Gramps database. After completing a task, the associated content can serve as a source documenting the research process.
 
@@ -25,7 +27,7 @@ By default, the task list is sorted by status – done tasks last – and within
 
 Click a task to open it. Users with edit permissions can also click the status icon of a task to change its status directly in the list, for example to mark it as done.
 
-The **filter** button above the list filters the tasks by title, status, priority, or tag, with a [GOQL](goql.md) expression, or with the [advanced filter](lists.md#advanced-filter). Ticking several statuses or priorities shows tasks with any of them, for example all open and blocked tasks.
+The **filter** button above the list filters the tasks by title, status, priority, or tag, with a [GOQL](../goql/) expression, or with the [advanced filter](../lists/#advanced-filter). Ticking several statuses or priorities shows tasks with any of them, for example all open and blocked tasks.
 
 ## Edit a task
 

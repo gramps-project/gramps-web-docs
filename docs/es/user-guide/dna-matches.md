@@ -1,4 +1,6 @@
-# Trabajando con coincidencias de ADN
+---
+title: Trabajando con coincidencias de ADN
+---
 
 Las coincidencias de ADN son segmentos de ADN que coinciden entre dos individuos, identificados por la presencia de marcadores, los llamados SNPs (el acrónimo de polimorfismos de un solo nucleótido, pronunciado “snips”).
 
@@ -6,7 +8,7 @@ Para obtener estos datos, necesitas acceso a una prueba de ADN que esté subida 
 
 ## Ingresando datos de coincidencias de ADN
 
-Para ingresar datos de coincidencias de ADN, necesitas [permisos de edición](../install_setup/users.md) ya que los datos se almacenan como una nota en la base de datos de Gramps. La vista de ADN, accesible desde el menú principal, proporciona una forma conveniente de ingresar estos datos en el formato correcto.
+Para ingresar datos de coincidencias de ADN, necesitas [permisos de edición](../../install_setup/users/) ya que los datos se almacenan como una nota en la base de datos de Gramps. La vista de ADN, accesible desde el menú principal, proporciona una forma conveniente de ingresar estos datos en el formato correcto.
 
 Para ingresar una nueva coincidencia, haz clic en el botón + en la esquina inferior derecha. En el diálogo que se abre, selecciona a los dos individuos. Ten en cuenta que la “Primera persona” y la “Segunda persona” se tratan de manera diferente: la coincidencia se almacena como una asociación de la primera a la segunda persona. Solo la primera persona será seleccionable para la vista de coincidencias de ADN y el navegador de cromosomas. Típicamente, la primera persona es aquella cuya prueba de ADN tienes acceso y la segunda persona es un pariente más distante.
 
@@ -68,7 +70,7 @@ Para editar una coincidencia, abre su página y haz clic en el botón de editar,
 
 ## Coincidencias privadas
 
-Los diálogos para agregar y editar una coincidencia tienen un interruptor de **Privado**. Una coincidencia privada, incluidos sus segmentos, está oculta para los usuarios que no pueden ver registros privados. Las coincidencias privadas están marcadas con un candado para todos los demás. Consulta [Registros privados](privacy.md) para más información sobre la privacidad.
+Los diálogos para agregar y editar una coincidencia tienen un interruptor de **Privado**. Una coincidencia privada, incluidos sus segmentos, está oculta para los usuarios que no pueden ver registros privados. Las coincidencias privadas están marcadas con un candado para todos los demás. Consulta [Registros privados](../privacy/) para más información sobre la privacidad.
 
 ## Trabajando con datos de coincidencias en Gramps Desktop
 
@@ -76,5 +78,6 @@ Los datos de coincidencias de ADN se almacenan como una nota en la base de datos
 [Complemento de Mapa de Segmentos de ADN](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
 disponible para Gramps Desktop. Su página de wiki contiene más detalles sobre cómo obtener los datos, cómo interpretarlos y cómo ingresar los datos en Gramps.
 
-!!! info
-    La API de Gramps Web v2.8.0 introdujo algunos cambios para aceptar una gama más amplia de datos de coincidencias de ADN en bruto, que aún no están disponibles en el Complemento de Gramps Desktop. El Complemento de Gramps Desktop se actualizará en el futuro para admitir los mismos formatos también.
+:::note
+La API de Gramps Web v2.8.0 introdujo algunos cambios para aceptar una gama más amplia de datos de coincidencias de ADN en bruto, que aún no están disponibles en el Complemento de Gramps Desktop. El Complemento de Gramps Desktop se actualizará en el futuro para admitir los mismos formatos también.
+:::

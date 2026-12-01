@@ -1,6 +1,8 @@
-# Controlla e verifica i dati
+---
+title: Controlla e verifica i dati
+---
 
-La sezione **Elaborazione dell'albero genealogico** delle [impostazioni di amministrazione](settings.md) contiene due strumenti che controllano l'albero genealogico: uno per problemi tecnici nel database e uno per dati implausibili.
+La sezione **Elaborazione dell'albero genealogico** delle [impostazioni di amministrazione](../settings/) contiene due strumenti che controllano l'albero genealogico: uno per problemi tecnici nel database e uno per dati implausibili.
 
 ## Controlla e Ripara il Database
 
@@ -21,5 +23,6 @@ Sotto **Opzioni** puoi regolare le soglie utilizzate dai test – età massima, 
 
 Clicca su **Verifica i Dati** per iniziare. Il controllo viene eseguito come un'attività in background, e i risultati vengono quindi elencati sotto **Risultati della Verifica dei Dati**. Niente viene cambiato da questo strumento: riporta solo ciò che trova.
 
-!!! nota
-    Un risultato non è prova di un errore. Vite lunghe e ampie differenze di età si verificano, quindi tratta i risultati come un elenco di cose da controllare piuttosto che un elenco di cose da correggere.
+:::note
+Un risultato non è prova di un errore. Vite lunghe e ampie differenze di età si verificano, quindi tratta i risultati come un elenco di cose da controllare piuttosto che un elenco di cose da correggere.
+:::

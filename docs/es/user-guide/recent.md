@@ -1,4 +1,6 @@
-# Objetos Navegados Recientemente
+---
+title: Objetos Navegados Recientemente
+---
 
 **Historial** en la barra lateral abre la página de Objetos Navegados Recientemente, que lista los últimos objetos que abriste en Gramps Web, con los más recientemente vistos en la parte superior. Se recuerdan hasta 20 objetos.
 

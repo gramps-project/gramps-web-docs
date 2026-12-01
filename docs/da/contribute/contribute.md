@@ -1,16 +1,12 @@
 ---
-hide:
-  - navigation
+title: Sådan bidrager du til Gramps Web
 ---
-
-
-# Sådan bidrager du til Gramps Web
 
 Tak fordi du overvejer at bidrage til Gramps Web! Afhængigt af dine færdigheder og interesser er der mange måder, du kan hjælpe på.
 
 ## Hjælp med at oversætte Gramps Web til dit sprog
 
-Gramps & Gramps Web understøtter flere dusin forskellige sprog. At hjælpe med at oversætte appen kræver ikke nogen programmeringsfærdigheder. Vi bruger det kraftfulde Weblate online værktøj til oversættelser. Se venligst [her](../development/frontend/translation.md) for instruktioner om, hvordan du kommer i gang.
+Gramps & Gramps Web understøtter flere dusin forskellige sprog. At hjælpe med at oversætte appen kræver ikke nogen programmeringsfærdigheder. Vi bruger det kraftfulde Weblate online værktøj til oversættelser. Se venligst [her](../../development/frontend/translation/) for instruktioner om, hvordan du kommer i gang.
 
 
 ## Hjælp med at besvare andre brugeres spørgsmål
@@ -23,12 +19,12 @@ Dokumentationssiden, du ser på, er hostet [på Github](https://github.com/gramp
 
 ## Bidrag til backend-udvikling (Python)
 
-Hvis du er Python-programmør, kan du bidrage til udviklingen af [Gramps Web API](https://github.com/gramps-project/gramps-web-api/), som er backend'en, der driver Gramps Web. Se [Backend-udvikling](../development/backend/index.md) for instruktioner om, hvordan du kommer i gang.
+Hvis du er Python-programmør, kan du bidrage til udviklingen af [Gramps Web API](https://github.com/gramps-project/gramps-web-api/), som er backend'en, der driver Gramps Web. Se [Backend-udvikling](../../development/backend/) for instruktioner om, hvordan du kommer i gang.
 
 
 ## Bidrag til frontend-udvikling (Javascript)
 
-Hvis du er webprogrammerer, kan du bidrage til udviklingen af [Gramps Web's responsive frontend](https://github.com/gramps-project/gramps-web/). Se [Frontend-udvikling](../development/frontend/index.md) for instruktioner om, hvordan du kommer i gang.
+Hvis du er webprogrammerer, kan du bidrage til udviklingen af [Gramps Web's responsive frontend](https://github.com/gramps-project/gramps-web/). Se [Frontend-udvikling](../../development/frontend/) for instruktioner om, hvordan du kommer i gang.
 
 ## Bidrag til Sync-udvidelsen (Python)
 

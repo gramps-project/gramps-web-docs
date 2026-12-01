@@ -1,4 +1,6 @@
-# Đánh dấu
+---
+title: Đánh dấu
+---
 
 Đánh dấu cho phép bạn lưu liên kết đến các đối tượng thường xuyên truy cập (người, gia đình, địa điểm, nguồn, v.v.) để truy cập nhanh.
 
@@ -18,5 +20,6 @@ Một trường hợp sử dụng điển hình là đánh dấu người hoặc
 
 Các đánh dấu được lưu trữ trong bộ nhớ cục bộ của trình duyệt, giới hạn cho cây hiện tại. Chúng cụ thể cho thiết bị và trình duyệt mà bạn đang sử dụng và không được đồng bộ giữa các thiết bị hoặc chia sẻ với người dùng khác.
 
-!!! note
-    Đánh dấu Gramps Web độc lập với các đánh dấu trong Gramps Desktop. Chúng không được lưu trong cơ sở dữ liệu Gramps và sẽ không xuất hiện trong Gramps Desktop, và ngược lại.
+:::note
+Đánh dấu Gramps Web độc lập với các đánh dấu trong Gramps Desktop. Chúng không được lưu trong cơ sở dữ liệu Gramps và sẽ không xuất hiện trong Gramps Desktop, và ngược lại.
+:::

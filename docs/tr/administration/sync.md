@@ -1,4 +1,6 @@
-# Gramps Web ve Gramps Masaüstünü Senkronize Et
+---
+title: Gramps Web ve Gramps Masaüstünü Senkronize Et
+---
 
 *Gramps Web Senkronizasyonu*, Gramps'ın masaüstü bilgisayarınızdaki Gramps veritabanını Gramps Web ile senkronize eden bir eklentidir; medya dosyalarını da içerir. Her iki tarafta yapılan değişiklikler diğer tarafa aktarılır, böylece aynı aile ağacı üzerinde hem yerel olarak hem de web üzerinde çalışabilirsiniz.
 
@@ -8,7 +10,7 @@ Herhangi bir senkronizasyon aracı gibi, bu bir yedekleme değildir: bir tarafta
 
 Eklenti, Python 3.10 veya daha yeni bir sürümde çalışan Gramps 6.0 gerektirir. Gramps Masaüstünde mevcuttur ve [alışıldık şekilde](https://www.gramps-project.org/wiki/index.php/5.2_Addons#Installing_Addons_in_Gramps) kurulabilir. Bu belgeler, eklentinin en son sürümünü tanımlar; gerekirse güncellemek için Gramps eklenti yöneticisini kullanın.
 
-Masaüstünüz ve sunucunuz aynı Gramps sürümünü çalıştırmalıdır. Sürüm `MAJOR.MINOR.PATCH` biçimindedir ve `MAJOR` ile `MINOR` eşleşmelidir. Sunucunuzun hangi Gramps sürümünü çalıştırdığını öğrenmek için [Yardım Alın](../help/help.md) bölümüne bakın.
+Masaüstünüz ve sunucunuz aynı Gramps sürümünü çalıştırmalıdır. Sürüm `MAJOR.MINOR.PATCH` biçimindedir ve `MAJOR` ile `MINOR` eşleşmelidir. Sunucunuzun hangi Gramps sürümünü çalıştırdığını öğrenmek için [Yardım Alın](../../help/help/) bölümüne bakın.
 
 ### Sunucu gereksinimleri
 

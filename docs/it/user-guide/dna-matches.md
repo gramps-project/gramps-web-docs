@@ -1,4 +1,6 @@
-# Lavorare con i match del DNA
+---
+title: Lavorare con i match del DNA
+---
 
 I match del DNA sono segmenti di DNA che concordano tra due individui, identificati dalla presenza di marcatori, i cosiddetti SNP (l'acronimo per polimorfismi a singolo nucleotide, pronunciato “snips”).
 
@@ -6,7 +8,7 @@ Per ottenere questi dati, è necessario avere accesso a un test del DNA caricato
 
 ## Inserimento dei dati di corrispondenza del DNA
 
-Per inserire i dati di corrispondenza del DNA, hai bisogno di [permessi di modifica](../install_setup/users.md) poiché i dati sono memorizzati come una nota nel database di Gramps. La vista DNA, accessibile dal menu principale, fornisce un modo conveniente per inserire questi dati nel formato corretto.
+Per inserire i dati di corrispondenza del DNA, hai bisogno di [permessi di modifica](../../install_setup/users/) poiché i dati sono memorizzati come una nota nel database di Gramps. La vista DNA, accessibile dal menu principale, fornisce un modo conveniente per inserire questi dati nel formato corretto.
 
 Per inserire un nuovo match, fai clic sul pulsante + nell'angolo in basso a destra. Nella finestra di dialogo che si apre, seleziona i due individui. Nota che la “Prima persona” e la “Seconda persona” vengono trattate in modo diverso: il match è memorizzato come un'associazione dalla prima alla seconda persona. Solo la prima persona sarà selezionabile per la vista di corrispondenza del DNA e il browser dei cromosomi. Tipicamente, la prima persona è quella di cui hai accesso al test del DNA e la seconda persona è un parente più lontano.
 
@@ -68,7 +70,7 @@ Per modificare un match, apri la sua pagina e fai clic sul pulsante di modifica,
 
 ## Match privati
 
-Le finestre di dialogo per aggiungere e modificare un match hanno un interruttore **Privato**. Un match privato, inclusi i suoi segmenti, è nascosto agli utenti che non possono visualizzare i record privati. I match privati sono contrassegnati con un lucchetto per tutti gli altri. Vedi [Record privati](privacy.md) per ulteriori informazioni sulla privacy.
+Le finestre di dialogo per aggiungere e modificare un match hanno un interruttore **Privato**. Un match privato, inclusi i suoi segmenti, è nascosto agli utenti che non possono visualizzare i record privati. I match privati sono contrassegnati con un lucchetto per tutti gli altri. Vedi [Record privati](../privacy/) per ulteriori informazioni sulla privacy.
 
 ## Lavorare con i dati di corrispondenza in Gramps Desktop
 
@@ -76,5 +78,6 @@ I dati di corrispondenza del DNA sono memorizzati come una nota nel database di 
 [DNA Segment Map Addon](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
 disponibile per Gramps Desktop. La sua pagina wiki contiene ulteriori dettagli su come ottenere i dati, come interpretarli e come inserire i dati in Gramps.
 
-!!! info
-    Gramps Web API v2.8.0 ha introdotto alcune modifiche per accettare un'ampia gamma di dati di corrispondenza del DNA grezzi, che non sono ancora disponibili nell'Addon di Gramps Desktop. L'Addon di Gramps Desktop sarà aggiornato in futuro per supportare gli stessi formati.
+:::note
+Gramps Web API v2.8.0 ha introdotto alcune modifiche per accettare un'ampia gamma di dati di corrispondenza del DNA grezzi, che non sono ancora disponibili nell'Addon di Gramps Desktop. L'Addon di Gramps Desktop sarà aggiornato in futuro per supportare gli stessi formati.
+:::

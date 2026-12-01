@@ -1,3 +1,7 @@
+---
+title: Fotoğraflarda kişileri etiketle
+---
+
 Gramps Web, Gramps Desktop'a benzer şekilde, fotoğraflardaki kişileri etiketlemeye olanak tanır ve kişiyi medya nesnesi ile ilişkilendirir. Bu işlem, otomatik yüz tespiti ile basitleştirilmiştir.
 
 Bir görüntünün bir bölgesi yalnızca bir kişi ile değil, aynı zamanda bir aile, etkinlik, yer, kaynak veya alıntı ile de ilişkilendirilebilir – örneğin bir fotoğraftaki bir bina veya taranmış bir sayfadaki bir alıntı. Bir nesne, aynı görüntüde birden fazla bölgeye sahip olabilir; örneğin, aynı kişinin birden fazla fotoğrafının bulunduğu bir albüm sayfasında.

@@ -1,4 +1,6 @@
-# Các Đối Tượng Gần Đây Đã Xem
+---
+title: Các Đối Tượng Gần Đây Đã Xem
+---
 
 **Lịch sử** trong thanh bên mở trang Các Đối Tượng Gần Đây Đã Xem, liệt kê các đối tượng cuối cùng bạn đã mở trong Gramps Web, với các đối tượng được xem gần đây nhất ở trên cùng. Lên đến 20 đối tượng được nhớ lại.
 

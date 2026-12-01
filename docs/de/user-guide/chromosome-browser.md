@@ -1,4 +1,6 @@
-# Chromosomen-Browser
+---
+title: Chromosomen-Browser
+---
 
 Der Chromosomen-Browser ist ein Werkzeug zur Visualisierung der DNA-Matches einer Person. Er zeigt die mit anderen Personen im Stammbaum geteilten DNA-Segmente als farbige Balken auf den Chromosomen an.
 

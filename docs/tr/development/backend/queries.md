@@ -1,3 +1,7 @@
+---
+title: Manuel sorgular
+---
+
 Arka uç ve ön uç geliştirme için, Gramps Web API'sine manuel sorgular göndermek faydalı olabilir. HTTPie ve jq kullanarak, bu JWT kimlik doğrulaması dahil olmak üzere rahat bir şekilde yapılabilir.
 
 ## Kurulum

@@ -1,4 +1,6 @@
-# Monien puiden isännöinnin asetukset
+---
+title: Monien puiden isännöinnin asetukset
+---
 
 Oletusarvoisesti Gramps Web sallii vain yhden perhepuun tietokannan (&ldquo;puu&rdquo;) käytön, joka on määritelty asetustiedostossa.
 
@@ -28,7 +30,7 @@ Käyttäjänimien on oltava ainutlaatuisia *kaikissa* puissa. Sähköpostiosoitt
 
 ## Luo uusi puu
 
-Uuden puun luomiseksi on suositeltavaa POSTATA `/trees/` -päätepisteeseen sen sijaan, että käyttäisit Gramps CLI:tä. Tämä käyttää UUIDv4:ää puun ID:nä, mikä lisää turvallisuutta, koska nimeä ei voi arvata. Uudelleen luodut puut käyttävät `NEW_DB_BACKEND` -asetuksessa määriteltyä tietokantataustaa: SQLite (oletusarvo) tai SharedPostgreSQL. Katso [PostgreSQL-tietokannan käyttö](postgres.md) lisätietoja varten.
+Uuden puun luomiseksi on suositeltavaa POSTATA `/trees/` -päätepisteeseen sen sijaan, että käyttäisit Gramps CLI:tä. Tämä käyttää UUIDv4:ää puun ID:nä, mikä lisää turvallisuutta, koska nimeä ei voi arvata. Uudelleen luodut puut käyttävät `NEW_DB_BACKEND` -asetuksessa määriteltyä tietokantataustaa: SQLite (oletusarvo) tai SharedPostgreSQL. Katso [PostgreSQL-tietokannan käyttö](../postgres/) lisätietoja varten.
 
 ## Valtuuta
 
@@ -56,4 +58,4 @@ python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 
 ## Mukauta etupäätä
 
-Rekisteröintisivu, joka on saatavilla kirjautumissivulta, ei toimi monipuu-asetuksessa, koska puu on määritettävä rekisteröintiä varten. On siis suositeltavaa asettaa `hideRegisterLink` arvoksi `true` [etupään asetuksissa](frontend-config.md).
+Rekisteröintisivu, joka on saatavilla kirjautumissivulta, ei toimi monipuu-asetuksessa, koska puu on määritettävä rekisteröintiä varten. On siis suositeltavaa asettaa `hideRegisterLink` arvoksi `true` [etupään asetuksissa](../frontend-config/).

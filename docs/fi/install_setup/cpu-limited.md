@@ -1,4 +1,6 @@
-# Rajoita CPU- ja muistinkäyttöä
+---
+title: Rajoita CPU- ja muistinkäyttöä
+---
 
 Suositellussa Docker-pohjaisessa asetuksessa Gramps Web käyttää [Gunicornia](https://gunicorn.org/) taustapalvelun tarjoamiseen ja [Celeryä](https://docs.celeryq.dev) taustatehtäviin. Molemmissa tapauksissa useita työntekijäprosesseja voidaan suorittaa rinnakkain, mikä tekee sovelluksesta käyttäjän näkökulmasta responsiivisemman. Kuitenkin työntekijöiden määrän lisääminen lisää myös käytetyn RAM-muistin määrää (jopa silloin, kun sovellus on käyttämättömänä) ja pyyntöjen käsittelyn salliminen rinnakkain voi johtaa korkeaan CPU-käyttöön (erityisesti silloin, kun monet käyttäjät käyttävät sovellusta samanaikaisesti). Sekä Gunicorn että Celery sallivat rinnakkaisten työntekijöiden määrän rajoittamisen.
 
@@ -30,8 +32,9 @@ services:
 Katso [Gunicornin dokumentaatio](https://docs.gunicorn.org/en/stable/design.html#how-many-workers) päättääksesi
 ihanteellisesta työntekijöiden määrästä.
 
-!!! info
-    Docker-kuva käynnistää Gunicornin `--preload`-vaihtoehdolla, joten työntekijät jakavat ladatun sovelluksen muistin ja jokainen lisätyöntekijä tarvitsee vähemmän muistia. Jos ohitat Gunicorn-komennon, pidä `--preload` saadaksesi tästä hyödyn.
+:::note
+Docker-kuva käynnistää Gunicornin `--preload`-vaihtoehdolla, joten työntekijät jakavat ladatun sovelluksen muistin ja jokainen lisätyöntekijä tarvitsee vähemmän muistia. Jos ohitat Gunicorn-komennon, pidä `--preload` saadaksesi tästä hyödyn.
+:::
 
 ## Celery-työntekijöiden määrän rajoittaminen
 
@@ -45,6 +48,7 @@ Aseta Celery-työntekijöiden määrä mukauttamalla `concurrency`-asetusta Dock
 Katso [Celeryn dokumentaatio](https://docs.celeryq.dev/en/stable/userguide/workers.html#concurrency) päättääksesi
 ihanteellisesta työntekijöiden määrästä.
 
-!!! info
-    Jos `concurrency`-lippua ei ole määritetty (mikä oli tilanne Gramps Web -dokumentaatiossa ennen v2.5.0), se
-    oletusarvoisesti vastaa järjestelmässä käytettävissä olevien CPU-ytimien määrää, mikä voi kuluttaa huomattavan määrän muistia.
+:::note
+Jos `concurrency`-lippua ei ole määritetty (mikä oli tilanne Gramps Web -dokumentaatiossa ennen v2.5.0), se
+oletusarvoisesti vastaa järjestelmässä käytettävissä olevien CPU-ytimien määrää, mikä voi kuluttaa huomattavan määrän muistia.
+:::

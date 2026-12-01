@@ -1,4 +1,6 @@
-# Etusivun mukauttaminen
+---
+title: Etusivun mukauttaminen
+---
 
 Gramps Web -etusivu on Javascript-sovellus, joka on julkaistu joukkona staattisia HTML-, CSS- ja Javascript-tiedostoja. Normaalisti etusivulle ei tarvitse tehdä erityistä konfigurointia. Kuitenkin, joitakin käyttäytymisiä voidaan muuttaa asettamalla sopivia vaihtoehtoja `config.js`-tiedostoon jakelun juureen.
 
@@ -20,4 +22,4 @@ Avain | Tyyppi | Kuvaus
 `mapBaseStyleLight` | string | MapLibre-tyylin URL peruskartalle vaaleassa teemassa (oletus: `https://tiles.openfreemap.org/styles/liberty`)
 `mapBaseStyleDark` | string | MapLibre-tyylin URL peruskartalle tummassa teemassa (oletus: `https://tiles.openfreemap.org/styles/dark`)
 `mapOhmStyle` | string | MapLibre-tyylin URL OpenHistoricalMap-peitteelle (oletus: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
-`mapWikidata` | boolean | Jos epätosi, poista [Wikidata-rakennukset](../user-guide/map.md#wikidata-buildings) -kerros kartalta (oletus: tosi)
+`mapWikidata` | boolean | Jos epätosi, poista [Wikidata-rakennukset](../../user-guide/map/#wikidata-buildings) -kerros kartalta (oletus: tosi)

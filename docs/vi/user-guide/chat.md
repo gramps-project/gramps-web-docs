@@ -1,15 +1,18 @@
-# Sử dụng Trợ lý AI
+---
+title: Sử dụng Trợ lý AI
+---
 
 Chế độ **Trợ lý** trong Gramps Web (nếu được kích hoạt trong cài đặt của bạn) cung cấp quyền truy cập vào một trợ lý AI có thể trả lời các câu hỏi về cây gia đình của bạn.
 
-!!! warning
-    Giống như bất kỳ trợ lý AI nào, các câu trả lời có thể sai. Sử dụng các liên kết trong câu trả lời để kiểm tra các hồ sơ mà nó dựa vào.
+:::caution
+Giống như bất kỳ trợ lý AI nào, các câu trả lời có thể sai. Sử dụng các liên kết trong câu trả lời để kiểm tra các hồ sơ mà nó dựa vào.
+:::
 
 ## Cách hoạt động
 
 Trợ lý không biết cây của bạn trước. Để trả lời một câu hỏi, một mô hình ngôn ngữ lớn sẽ tìm kiếm các hồ sơ cần thiết, giống như bạn tự làm:
 
-- nó tìm kiếm cây với [tìm kiếm toàn văn](search.md),
+- nó tìm kiếm cây với [tìm kiếm toàn văn](../search/),
 - nó lọc người, sự kiện và gia đình theo các tiêu chí như tên, ngày tháng, địa điểm hoặc số lượng trẻ em,
 - nó tìm tổ tiên, con cháu và các họ hàng khác của một người, cùng với mối quan hệ của họ,
 - nó đọc các hồ sơ đầy đủ của người, gia đình, sự kiện, địa điểm và ghi chú.
@@ -40,7 +43,7 @@ Các hình ảnh chỉ được gửi cùng với câu hỏi mà chúng được
 
 Nếu quản trị viên máy chủ đã kích hoạt, các biên tập viên, chủ sở hữu và quản trị viên có thể yêu cầu trợ lý thay đổi cây, chẳng hạn như "Thêm một lễ rửa tội vào ngày 3 tháng 5 năm 1802 tại St. Mary's cho Johann Meyer" hoặc "Sửa năm sinh của Anna Smith, nó nên là 1871".
 
-Trợ lý không bao giờ tự thay đổi bất cứ điều gì. Nó trả lời bằng một thẻ **Thay đổi đề xuất** liệt kê mọi hồ sơ mà nó sẽ thêm, chỉnh sửa hoặc xóa, với các giá trị cũ bị gạch chéo và các giá trị mới được làm nổi bật. Không có gì xảy ra cho đến khi bạn nhấp vào **Áp dụng**. Các thay đổi sau đó sẽ được thực hiện trong một bước, mà bạn có thể hoàn tác như bất kỳ chỉnh sửa nào khác, từ thông điệp xuất hiện hoặc trong [lịch sử sửa đổi](revisions.md).
+Trợ lý không bao giờ tự thay đổi bất cứ điều gì. Nó trả lời bằng một thẻ **Thay đổi đề xuất** liệt kê mọi hồ sơ mà nó sẽ thêm, chỉnh sửa hoặc xóa, với các giá trị cũ bị gạch chéo và các giá trị mới được làm nổi bật. Không có gì xảy ra cho đến khi bạn nhấp vào **Áp dụng**. Các thay đổi sau đó sẽ được thực hiện trong một bước, mà bạn có thể hoàn tác như bất kỳ chỉnh sửa nào khác, từ thông điệp xuất hiện hoặc trong [lịch sử sửa đổi](../revisions/).
 
 Kiểm tra một đề xuất cẩn thận trước khi áp dụng – đặc biệt là đảm bảo rằng trợ lý đã chọn đúng người, và rằng nó không thêm một hồ sơ mới (chẳng hạn như một địa điểm hoặc nguồn) đã tồn tại trong cây của bạn dưới một tên hơi khác. Nếu một đề xuất không hoàn toàn đúng, hãy nói rõ điều gì cần thay đổi, và trợ lý sẽ đề xuất lại.
 
@@ -53,5 +56,6 @@ Khi một đề xuất đã được áp dụng, các đề xuất cũ hơn tron
 - **Sử dụng ngôn ngữ của bạn.** Bạn có thể hỏi bằng ngôn ngữ của mình và nhận câu trả lời bằng cùng một ngôn ngữ.
 - **Hỏi lại theo cách khác** nếu một câu trả lời có vẻ không đầy đủ – chẳng hạn bằng cách nêu tên địa điểm hoặc thời gian mà bạn quan tâm.
 
-!!! tip
-    Vui lòng chia sẻ kinh nghiệm của bạn về những điều hoạt động và không hoạt động với cộng đồng.
+:::tip
+Vui lòng chia sẻ kinh nghiệm của bạn về những điều hoạt động và không hoạt động với cộng đồng.
+:::

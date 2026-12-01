@@ -1,9 +1,12 @@
-# Kullanıcı Ayarları
+---
+title: Kullanıcı Ayarları
+---
 
 Kullanıcı Ayarları, üst uygulama çubuğundaki kullanıcı simgesi aracılığıyla erişilebilir, ardından **Kullanıcı Ayarları**. Sayfa, katlanabilir bölümler halinde düzenlenmiştir. Değişiklikler, aksi belirtilmedikçe hemen etkili olur.
 
-!!! note
-    Kullanıcı Ayarları'ndaki değişiklikler yalnızca kendi hesabınızı etkiler. Tüm ağaç kullanıcılarını etkileyen ayarlar, [Yönetim Ayarları](../administration/settings.md) altında yönetilmektedir.
+:::note
+Kullanıcı Ayarları'ndaki değişiklikler yalnızca kendi hesabınızı etkiler. Tüm ağaç kullanıcılarını etkileyen ayarlar, [Yönetim Ayarları](../../administration/settings/) altında yönetilmektedir.
+:::
 
 ## Hesap
 
@@ -21,11 +24,11 @@ Yeni bir e-posta adresi girin ve hesabınıza bağlı adresi güncellemek için 
 
 Mevcut şifrenizi ve yeni bir şifre girin, ardından **Gönder** butonuna tıklayın. Mevcut cihazda oturumunuz açık kalır, diğer cihazlar ve tarayıcılardaki oturumlarınız 15 dakika içinde sona erer. Mevcut şifrenizi unuttuysanız, giriş sayfasındaki **Şifremi unuttum** bağlantısını kullanın.
 
-Bu bölüm, sunucunun yalnızca bir dış sağlayıcı aracılığıyla oturum açmaya izin vermesi durumunda gizlidir (bkz. [OIDC kimlik doğrulaması](../install_setup/oidc.md)).
+Bu bölüm, sunucunun yalnızca bir dış sağlayıcı aracılığıyla oturum açmaya izin vermesi durumunda gizlidir (bkz. [OIDC kimlik doğrulaması](../../install_setup/oidc/)).
 
 ### Bağlı oturum açma yöntemleri
 
-Sunucunuz tek oturum açma (bkz. [OIDC kimlik doğrulaması](../install_setup/oidc.md)) sunuyorsa, bir sağlayıcıdan (örneğin, Google veya kuruluşunuzun girişi) bir hesabı Gramps Web hesabınıza bağlayabilirsiniz. Daha sonra o sağlayıcı ile oturum açabilir ve mevcut hesabınıza, rolünüz ve düzenlemeleriniz ile ulaşabilirsiniz. Bu bölüm yalnızca tek oturum açma etkinleştirildiğinde ve sunucu bağlantıyı desteklediğinde görünür (Gramps Web API 3.24 ve sonrası).
+Sunucunuz tek oturum açma (bkz. [OIDC kimlik doğrulaması](../../install_setup/oidc/)) sunuyorsa, bir sağlayıcıdan (örneğin, Google veya kuruluşunuzun girişi) bir hesabı Gramps Web hesabınıza bağlayabilirsiniz. Daha sonra o sağlayıcı ile oturum açabilir ve mevcut hesabınıza, rolünüz ve düzenlemeleriniz ile ulaşabilirsiniz. Bu bölüm yalnızca tek oturum açma etkinleştirildiğinde ve sunucu bağlantıyı desteklediğinde görünür (Gramps Web API 3.24 ve sonrası).
 
 Bir hesabı bağlamak için **Bağla** ve sağlayıcının adını tıklayın, sağlayıcıda oturum açın ve ayarlarınıza geri yönlendirilirsiniz. Eğer yakın zamanda oturum açmadıysanız, önce tekrar oturum açmanız istenir.
 
@@ -55,7 +58,7 @@ Tema ayarı, tarayıcının yerel depolamasında saklanır.
 
 #### Varsayılan aile ağacı görünümü
 
-[Family Tree](tree.md) sayfasına gittiğinizde varsayılan olarak hangi grafik türünün açılacağını ayarlar. Seçenekler: Ata Ağacı, Soy Ağacı, Kum Saati Grafiği, İlişki Grafiği ve Fan Grafiği.
+[Family Tree](../tree/) sayfasına gittiğinizde varsayılan olarak hangi grafik türünün açılacağını ayarlar. Seçenekler: Ata Ağacı, Soy Ağacı, Kum Saati Grafiği, İlişki Grafiği ve Fan Grafiği.
 
 Bu tercih, tarayıcının yerel depolamasında saklanır.
 
@@ -67,5 +70,6 @@ Mevcut oturum jetonunuzu panoya kopyalar. Jeton, örneğin Gramps Web örneğini
 
 Oturumunuz zaten mevcut olan Swagger UI'yi yeni bir sekmede açmak için **Swagger'ı Başlat** butonuna tıklayın.
 
-!!! note
-    Oturum jetonu kısa ömürlüdür. Swagger'da kullanmadan önce hemen kopyalayın, çünkü süresi dolabilir.
+:::note
+Oturum jetonu kısa ömürlüdür. Swagger'da kullanmadan önce hemen kopyalayın, çünkü süresi dolabilir.
+:::

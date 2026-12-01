@@ -1,6 +1,8 @@
-# Registros privados
+---
+title: Registros privados
+---
 
-Cualquier registro en el árbol puede ser marcado como privado. Junto con los [roles de usuario](../install_setup/users.md#user-roles), esto decide quién ve qué.
+Cualquier registro en el árbol puede ser marcado como privado. Junto con los [roles de usuario](../../install_setup/users/#user-roles), esto decide quién ve qué.
 
 ## Quién puede ver qué
 
@@ -15,7 +17,7 @@ Gramps Web nunca está abierto al público: solo los usuarios con una cuenta pue
 
 Para los invitados, los registros privados no existen: se omiten de páginas, listas, resultados de búsqueda, gráficos, informes, exportaciones y respuestas del asistente de IA. Esto se aplica donde el servidor lee la base de datos, no ocultando cosas en la aplicación, por lo que un invitado no puede acceder a datos privados de ninguna otra manera.
 
-Las cuentas que aún no han sido aprobadas (después de la [autoregistración](registration.md)) no pueden iniciar sesión en absoluto.
+Las cuentas que aún no han sido aprobadas (después de la [autoregistración](../registration/)) no pueden iniciar sesión en absoluto.
 
 Así que si los familiares u otras personas con una cuenta de invitado no deben ver cierta información, márcala como privada. Si todos los usuarios de un árbol pueden ver todo, dales el rol de miembro (o superior) y no hay necesidad de marcar nada como privado.
 
@@ -25,13 +27,13 @@ Nada se hace privado automáticamente, ni siquiera las personas que aún están 
 
 Para hacer que las personas que probablemente están vivas sean privadas en Gramps Web:
 
-1. En la lista de personas, abre el [filtro avanzado](lists.md#advanced-filter) y añade la condición "Personas probablemente vivas" (deja la fecha vacía para hoy). Aplica el filtro.
+1. En la lista de personas, abre el [filtro avanzado](../lists/#advanced-filter) y añade la condición "Personas probablemente vivas" (deja la fecha vacía para hoy). Aplica el filtro.
 2. Haz clic en **Seleccionar**, marca la casilla en el encabezado y elige **Seleccionar todo**.
 3. Elige la acción **Privacidad** y marca los registros como privados.
 
 "Probablemente vivas" se estima a partir de las fechas de la persona y sus familiares. Las personas sin fechas utilizables se consideran vivas. Verifica el resultado y ten en cuenta que la estimación puede cambiar a medida que añades datos.
 
-Marcar a una persona como privada oculta a la persona, pero no sus eventos, notas, medios o familias – ver más abajo. Gramps Desktop tiene más herramientas para establecer la privacidad de muchos registros relacionados a la vez, que puedes usar con el [complemento de sincronización](../administration/sync.md).
+Marcar a una persona como privada oculta a la persona, pero no sus eventos, notas, medios o familias – ver más abajo. Gramps Desktop tiene más herramientas para establecer la privacidad de muchos registros relacionados a la vez, que puedes usar con el [complemento de sincronización](../../administration/sync/).
 
 Las personas que mueren más tarde tampoco se vuelven públicas automáticamente. Si deseas eso, depende de ti: muchos investigadores prefieren mantener la información recopilada privada durante algún tiempo.
 
@@ -55,7 +57,7 @@ Necesitas permisos de edición para cambiar la privacidad.
 - **Un evento de la página de una persona o familia**: el diálogo de edición del evento tiene un interruptor de privacidad para el evento en sí. Si el evento se comparte con otras personas, solo se vuelve editable después de **Editar para todos**, ya que es privado para todos ellos.
 - **El enlace de una persona a un evento**: en la página del evento, abre la fila del participante en modo de edición. El interruptor de privacidad allí se aplica solo al enlace de ese participante, por lo que el evento permanece visible para los otros participantes.
 - **Un objeto de medios en una galería**: en modo de edición, haz clic en el candado en la esquina de la ficha.
-- **Muchos registros a la vez**: selecciónalos en una lista y usa la acción **Privacidad**, consulta [Listas](lists.md#tags-and-privacy).
+- **Muchos registros a la vez**: selecciónalos en una lista y usa la acción **Privacidad**, consulta [Listas](../lists/#tags-and-privacy).
 
 Para verificar qué registros en una lista son privados, activa la columna **Privacidad** en el selector de columnas de la lista.
 
@@ -63,6 +65,6 @@ Para verificar qué registros en una lista son privados, activa la columna **Pri
 
 - Hacer un registro privado no hace que los registros a los que se vincula sean privados. Si una persona es privada, sus eventos, las familias a las que pertenece y las notas adjuntas a ellos siguen siendo visibles a menos que sean privadas por sí mismas. Usa el filtro avanzado o la columna **Privacidad** para verificar registros relacionados.
 - Hacer que una familia o evento sea privado lo oculta, pero no a las personas en él.
-- [Coincidencias de ADN y datos de Y-DNA](dna-matches.md#private-matches) tienen su propio interruptor **Privado** en sus diálogos.
+- [Coincidencias de ADN y datos de Y-DNA](../dna-matches/#private-matches) tienen su propio interruptor **Privado** en sus diálogos.
 - Las exportaciones y archivos de medios realizados por un usuario que no puede ver datos privados no contienen registros o archivos privados.
 - La privacidad es una característica de Gramps, por lo que los registros marcados como privados en Gramps Desktop son privados en Gramps Web también, y viceversa.

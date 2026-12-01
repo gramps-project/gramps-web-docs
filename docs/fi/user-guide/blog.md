@@ -1,4 +1,6 @@
-# Käytä sisäänrakennettua blogia
+---
+title: Käytä sisäänrakennettua blogia
+---
 
 Blogi on tarkoitettu perhehistorian tutkimustarinoiden esittämiseen.
 
@@ -20,7 +22,7 @@ Lomakkeen tallentaminen luo sinulle taustalla olevan lähteen, muistiinpanon ja 
 
 ### Kirjoituksen lisääminen manuaalisesti
 
-Voit myös luoda kirjoituksen rakentamalla taustalla olevat objektit itse. Tämä on ainoa tapa tehdä se Gramps Desktopissa ([synkronoitu](../administration/sync.md) Gramps Webin kanssa), ja vaiheet ovat samat molemmissa sovelluksissa:
+Voit myös luoda kirjoituksen rakentamalla taustalla olevat objektit itse. Tämä on ainoa tapa tehdä se Gramps Desktopissa ([synkronoitu](../../administration/sync/) Gramps Webin kanssa), ja vaiheet ovat samat molemmissa sovelluksissa:
 
 - Lisää uusi lähde. Lähteen otsikko on blogikirjoituksesi otsikko, lähteen kirjoittaja on kirjoituksen kirjoittaja.
 - Valinnaisesti, liitä lähde varastoon, joka vastaa Gramps Web -blogiasi.

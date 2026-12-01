@@ -1,4 +1,6 @@
-# 后端开发设置
+---
+title: 后端开发设置
+---
 
 本页面列出了开始开发 [Gramps Web API](https://github.com/gramps-project/gramps-web-api/) 的步骤，这是 Gramps Web 的后端（服务器组件）。
 
@@ -23,12 +25,13 @@
 
     `Successfully installed gramps-webapi-x.x.x.`
 
-    !!! info
-        在 Visual Studio Code 中重建容器：
+    :::note
+    在 Visual Studio Code 中重建容器：
 
-        - 如果在容器中，请使用“在容器中重建”调色板命令。
+    - 如果在容器中，请使用“在容器中重建”调色板命令。
 
-        - 如果在文件夹视图中（即不在容器中），请使用“重建并在容器中重新打开”调色板命令。
+    - 如果在文件夹视图中（即不在容器中），请使用“重建并在容器中重新打开”调色板命令。
+    :::
 
 ## 任务
 
@@ -36,9 +39,9 @@
 
 然而，如果您想：
 
-- 使用真实的 HTTP 请求尝试您的更改（请参见 [手动查询](queries.md)），
+- 使用真实的 HTTP 请求尝试您的更改（请参见 [手动查询](../queries/)），
 - 预览更改对整个 Gramps Web 应用程序的影响，或
-- 同时对前端进行更改（请参见 [前端开发设置](../frontend/setup.md)），
+- 同时对前端进行更改（请参见 [前端开发设置](../../frontend/setup/)），
 
 运行服务器是有用的。
 

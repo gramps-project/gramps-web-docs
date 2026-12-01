@@ -1,4 +1,6 @@
-# Brug den indbyggede blog
+---
+title: Brug den indbyggede blog
+---
 
 Bloggen er beregnet til at præsentere historier om din slægtshistorieforskning.
 
@@ -20,7 +22,7 @@ At gemme formularen opretter den underliggende kilde, note og `Blog` tag for dig
 
 ### Tilføjelse af et indlæg manuelt
 
-Du kan også oprette et indlæg ved at bygge de underliggende objekter selv. Dette er den eneste måde at gøre det på i Gramps Desktop ([synchroniseret](../administration/sync.md) med Gramps Web), og trinene er de samme i begge applikationer:
+Du kan også oprette et indlæg ved at bygge de underliggende objekter selv. Dette er den eneste måde at gøre det på i Gramps Desktop ([synchroniseret](../../administration/sync/) med Gramps Web), og trinene er de samme i begge applikationer:
 
 - Tilføj en ny kilde. Titlen på kilden vil være titlen på dit blogindlæg, forfatteren af kilden vil være forfatteren af indlægget.
 - Valgfrit, associer kilden med et repository, der svarer til din Gramps Web blog

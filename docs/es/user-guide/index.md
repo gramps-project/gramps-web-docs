@@ -1,14 +1,12 @@
 ---
-hide:
-  - toc
+title: Guía del Usuario
 ---
-
-# Guía del Usuario
 
 Esta sección documenta las características disponibles para los usuarios de Gramps Web.
 
-!!! note "¿No ves todas las funciones?"
-    Gramps Web utiliza un sistema de permisos basado en roles. Algunas funciones, como editar datos, gestionar etiquetas o ver registros privados, solo están disponibles para usuarios con permisos suficientes. Puedes verificar tu rol actual en [Configuración del Usuario](settings.md). Si necesitas más acceso, contacta a tu propietario del árbol o administrador. Consulta [Sistema de Usuarios](../install_setup/users.md) para una descripción de todos los roles.
+:::note[¿No ves todas las funciones?]
+Gramps Web utiliza un sistema de permisos basado en roles. Algunas funciones, como editar datos, gestionar etiquetas o ver registros privados, solo están disponibles para usuarios con permisos suficientes. Puedes verificar tu rol actual en [Configuración del Usuario](settings/). Si necesitas más acceso, contacta a tu propietario del árbol o administrador. Consulta [Sistema de Usuarios](../install_setup/users/) para una descripción de todos los roles.
+:::
 
 ## Navegando por la interfaz
 
@@ -32,8 +30,9 @@ La barra lateral (o menú hamburguesa en móvil) es la forma principal de movers
 - **Exportar** – exportar el árbol familiar
 - **Revisiones** – historial completo de transacciones (visible para miembros y superiores)
 
-!!! note
-    Las etiquetas ya no se gestionan desde la barra lateral; la gestión de etiquetas se ha trasladado a [Configuración de Administración](../administration/settings.md#tags) (solo Propietario/Administrador). Consulta [Etiquetas](tags.md) para ver cómo se utilizan las etiquetas.
+:::note
+Las etiquetas ya no se gestionan desde la barra lateral; la gestión de etiquetas se ha trasladado a [Configuración de Administración](../administration/settings/#tags) (solo Propietario/Administrador). Consulta [Etiquetas](tags/) para ver cómo se utilizan las etiquetas.
+:::
 
 ### Barra de aplicaciones superior
 
@@ -41,7 +40,7 @@ La barra en la parte superior de cada página contiene:
 
 - **Agregar** (icono de más, visible para colaboradores y superiores) – abre un menú para crear un nuevo objeto: Persona, Familia, Evento, Lugar, Fuente, Citación, Repositorio, Nota, Objeto Multimedia o Tarea
 - **Buscar** (lupa) – abre la página de búsqueda
-- **Campana** – abre las [notificaciones](notifications.md), incluidos cambios de otros usuarios y tareas en segundo plano finalizadas
+- **Campana** – abre las [notificaciones](notifications/), incluidos cambios de otros usuarios y tareas en segundo plano finalizadas
 - **Icono de usuario** – abre el menú de configuración: Configuración del Usuario, Administración (solo propietarios), Gestionar Usuarios (solo propietarios), Información del Sistema
 
 ## La página de inicio (panel de control)
@@ -56,15 +55,16 @@ El panel de control se muestra cuando inicias sesión por primera vez. Tiene dos
 
 **Columna derecha:**
 
-- **Publicaciones de blog recientes** – las últimas entradas del [blog](blog.md), si existen.
+- **Publicaciones de blog recientes** – las últimas entradas del [blog](blog/), si existen.
 - **Estadísticas** – un resumen de los conteos de objetos en el árbol (número de personas, familias, eventos, etc.).
 
 Mientras el árbol esté vacío, el panel de control oculta los paneles que no tendrían nada que mostrar y en su lugar muestra una tarjeta de **Comenzar** para usuarios con permisos de edición: primero ofrece crear una persona o importar un archivo de árbol familiar, y una vez que existan personas, conectarlas creando una familia. La tarjeta desaparece tan pronto como el árbol contiene una familia.
 
-Si el administrador del árbol ha configurado una **nota de página de inicio** y/o una **imagen de página de inicio**, estas se muestran de manera prominente sobre las columnas principales. La imagen aparece junto al texto de la nota cuando ambas están configuradas. Consulta [Configuración de Administración](../administration/customization.md) para saber cómo configurarlas.
+Si el administrador del árbol ha configurado una **nota de página de inicio** y/o una **imagen de página de inicio**, estas se muestran de manera prominente sobre las columnas principales. La imagen aparece junto al texto de la nota cuando ambas están configuradas. Consulta [Configuración de Administración](../administration/customization/) para saber cómo configurarlas.
 
-!!! tip
-    Si el árbol está vacío y tienes permisos de edición, el panel de control muestra un aviso de "Comenzar" con botones para agregar tu primera persona o importar un archivo de árbol familiar.
+:::tip
+Si el árbol está vacío y tienes permisos de edición, el panel de control muestra un aviso de "Comenzar" con botones para agregar tu primera persona o importar un archivo de árbol familiar.
+:::
 
 ## Instalando Gramps Web como una aplicación
 
@@ -79,5 +79,6 @@ Cómo la instalas depende de tu navegador:
 
 Nada cambia en cómo funciona Gramps Web, y no se almacenan datos de manera diferente; es la misma aplicación, solo presentada como una aplicación independiente.
 
-!!! note
-    Gramps Web aún necesita acceder a tu servidor para mostrar tus datos, por lo que una aplicación instalada no te permite navegar por tu árbol familiar sin conexión.
+:::note
+Gramps Web aún necesita acceder a tu servidor para mostrar tus datos, por lo que una aplicación instalada no te permite navegar por tu árbol familiar sin conexión.
+:::

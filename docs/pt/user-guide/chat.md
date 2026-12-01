@@ -1,15 +1,18 @@
-# Usando o Assistente de IA
+---
+title: Usando o Assistente de IA
+---
 
 A visualização **Assistente** no Gramps Web (se habilitada na sua instalação) dá acesso a um assistente de IA que responde perguntas sobre sua árvore genealógica.
 
-!!! warning
-    Assim como qualquer assistente de IA, as respostas podem estar erradas. Use os links na resposta para verificar os registros nos quais se baseia.
+:::caution
+Assim como qualquer assistente de IA, as respostas podem estar erradas. Use os links na resposta para verificar os registros nos quais se baseia.
+:::
 
 ## Como funciona
 
 O assistente não conhece sua árvore de antemão. Para responder a uma pergunta, um modelo de linguagem grande procura os registros necessários, assim como você faria:
 
-- ele pesquisa a árvore com a [pesquisa de texto completo](search.md),
+- ele pesquisa a árvore com a [pesquisa de texto completo](../search/),
 - ele filtra pessoas, eventos e famílias por critérios como nomes, datas, lugares ou o número de filhos,
 - ele encontra ancestrais, descendentes e outros parentes de uma pessoa, com seu relacionamento,
 - ele lê registros completos de pessoas, famílias, eventos, lugares e notas.
@@ -40,7 +43,7 @@ As imagens são enviadas apenas com a pergunta à qual estão anexadas. Pergunta
 
 Se o administrador do servidor habilitou, editores, proprietários e administradores podem pedir ao assistente para mudar a árvore, por exemplo, "Adicione um batismo em 3 de maio de 1802 em St. Mary's para Johann Meyer" ou "Corrija o ano de nascimento de Anna Smith, deve ser 1871".
 
-O assistente nunca muda nada por conta própria. Ele responde com um cartão de **Mudanças propostas** que lista cada registro que ele adicionaria, editária ou excluiria, com os valores antigos riscado e os novos valores destacados. Nada acontece até que você clique em **Aplicar**. As mudanças são então feitas em um único passo, que você pode desfazer como qualquer outra edição, a partir da mensagem que aparece ou na [história de revisões](revisions.md).
+O assistente nunca muda nada por conta própria. Ele responde com um cartão de **Mudanças propostas** que lista cada registro que ele adicionaria, editária ou excluiria, com os valores antigos riscado e os novos valores destacados. Nada acontece até que você clique em **Aplicar**. As mudanças são então feitas em um único passo, que você pode desfazer como qualquer outra edição, a partir da mensagem que aparece ou na [história de revisões](../revisions/).
 
 Verifique uma proposta cuidadosamente antes de aplicá-la – em particular, se o assistente escolheu a pessoa certa, e se ele não adicionou um novo registro (como um lugar ou fonte) que já existe na sua árvore sob um nome ligeiramente diferente. Se uma proposta não estiver exatamente certa, diga o que mudar, e o assistente proporá novamente.
 
@@ -53,5 +56,6 @@ Uma vez que uma proposta foi aplicada, propostas mais antigas na mesma conversa 
 - **Use seu idioma.** Você pode perguntar em seu próprio idioma e receber respostas no mesmo idioma.
 - **Pergunte novamente de forma diferente** se uma resposta parecer incompleta – por exemplo, nomeando o lugar ou período de tempo que você está interessado.
 
-!!! tip
-    Por favor, compartilhe sua experiência sobre o que funciona e o que não funciona com a comunidade.
+:::tip
+Por favor, compartilhe sua experiência sobre o que funciona e o que não funciona com a comunidade.
+:::

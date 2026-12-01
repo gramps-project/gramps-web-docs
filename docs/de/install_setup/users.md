@@ -1,4 +1,6 @@
-# Benutzersystem
+---
+title: Benutzersystem
+---
 
 Gramps Web ist nicht dafür vorgesehen, für den öffentlichen Zugriff im Internet verfügbar zu sein, sondern nur für authentifizierte Benutzer. Benutzerkonten können vom Eigentümer der Website über die Befehlszeile oder die Weboberfläche erstellt werden oder durch Selbstregistrierung und anschließende Genehmigung durch den Eigentümer der Website.
 
@@ -15,13 +17,13 @@ Bearbeiter | 3 | Beitragender + Objekte bearbeiten und löschen
 Eigentümer | 4 | Bearbeiter + Benutzer verwalten
 Administrator | 5 | Eigentümer + andere Stammbäume in einer Umgebung mit mehreren Stammbäumen bearbeiten
 
-Ob ein Datensatz privat ist, wird pro Datensatz festgelegt; siehe [Private Datensätze](../user-guide/privacy.md). Standardmäßig ist nichts privat, auch nicht lebende Personen.
+Ob ein Datensatz privat ist, wird pro Datensatz festgelegt; siehe [Private Datensätze](../../user-guide/privacy/). Standardmäßig ist nichts privat, auch nicht lebende Personen.
 
 \* Beachte, dass die Rolle „Beitragender“ derzeit nur teilweise unterstützt wird. Beispielsweise können Familienobjekte nicht hinzugefügt werden, da dies eine Änderung der zugrunde liegenden Gramps-Personenobjekte der Familienmitglieder voraussetzt. Es wird empfohlen, nach Möglichkeit die anderen Rollen zu verwenden.
 
 ## Konfigurieren, wer den KI-Chat verwenden darf
 
-Wenn du den [KI-Chat konfiguriert](chat.md) hast, wird hier eine Option angezeigt, mit der du auswählen kannst, welche Benutzergruppen die Chat-Funktion verwenden dürfen.
+Wenn du den [KI-Chat konfiguriert](../chat/) hast, wird hier eine Option angezeigt, mit der du auswählen kannst, welche Benutzergruppen die Chat-Funktion verwenden dürfen.
 
 ## Benutzer verwalten
 
@@ -34,7 +36,7 @@ Das Eigentümerkonto, das für den erstmaligen Zugriff auf die Webanwendung erfo
 
 ### Benutzer über die Befehlszeile verwalten
 
-Bei Verwendung von [Docker Compose](deployment.md) lautet der grundlegende Befehl
+Bei Verwendung von [Docker Compose](../deployment/) lautet der grundlegende Befehl
 
 ```bash
 docker compose run grampsweb python3 -m gramps_webapi user COMMAND [ARGS]

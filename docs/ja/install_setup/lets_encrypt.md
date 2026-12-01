@@ -1,4 +1,6 @@
-# Let's Encrypt と Docker Compose を使用した HTTPS の設定
+---
+title: Let's Encrypt と Docker Compose を使用した HTTPS の設定
+---
 
 公開インターネットに提供される場合、Gramps Web **は** HTTPS 暗号化を使用する必要があります。
 

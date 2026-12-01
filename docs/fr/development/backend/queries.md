@@ -1,3 +1,7 @@
+---
+title: Requêtes manuelles
+---
+
 Pour le développement backend et frontend, il peut être utile d'envoyer des requêtes manuelles à l'API Web Gramps. En utilisant HTTPie et jq, cela peut être fait facilement, y compris l'authentification JWT.
 
 ## Installation

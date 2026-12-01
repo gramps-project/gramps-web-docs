@@ -1,4 +1,6 @@
-# Sincronizar Gramps Web y Gramps Desktop
+---
+title: Sincronizar Gramps Web y Gramps Desktop
+---
 
 *Gramps Web Sync* es un complemento para Gramps que sincroniza la base de datos de Gramps en tu computadora de escritorio con Gramps Web, incluidos los archivos multimedia. Los cambios realizados en cualquiera de los lados se trasladan al otro, por lo que puedes trabajar localmente y en la web en el mismo árbol genealógico.
 
@@ -8,7 +10,7 @@ Como cualquier herramienta de sincronización, no es una copia de seguridad: si 
 
 El complemento requiere Gramps 6.0 ejecutándose en Python 3.10 o superior. Está disponible en Gramps Desktop y se puede instalar [de la manera habitual](https://www.gramps-project.org/wiki/index.php/5.2_Addons#Installing_Addons_in_Gramps). Esta documentación describe la última versión del complemento; usa el administrador de complementos de Gramps para actualizarlo si es necesario.
 
-Tu computadora de escritorio y tu servidor deben ejecutar la misma versión de Gramps. La versión tiene la forma `MAJOR.MINOR.PATCH`, y `MAJOR` y `MINOR` deben coincidir. Consulta [Obtener ayuda](../help/help.md) para saber qué versión de Gramps está ejecutando tu servidor.
+Tu computadora de escritorio y tu servidor deben ejecutar la misma versión de Gramps. La versión tiene la forma `MAJOR.MINOR.PATCH`, y `MAJOR` y `MINOR` deben coincidir. Consulta [Obtener ayuda](../../help/help/) para saber qué versión de Gramps está ejecutando tu servidor.
 
 ### Requisitos del servidor
 

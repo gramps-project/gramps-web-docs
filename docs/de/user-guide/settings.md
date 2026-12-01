@@ -1,9 +1,12 @@
-# Benutzereinstellungen
+---
+title: Benutzereinstellungen
+---
 
 Die Benutzereinstellungen sind über das Benutzersymbol in der oberen App-Leiste und anschließend über **Benutzereinstellungen** erreichbar. Die Seite ist in auf- und zuklappbare Abschnitte gegliedert. Änderungen werden sofort wirksam, sofern nicht anders angegeben.
 
-!!! note
-    Änderungen in den Benutzereinstellungen betreffen nur dein eigenes Konto. Einstellungen, die alle Benutzer des Stammbaums betreffen, werden in den [Administrationseinstellungen](../administration/settings.md) verwaltet.
+:::note
+Änderungen in den Benutzereinstellungen betreffen nur dein eigenes Konto. Einstellungen, die alle Benutzer des Stammbaums betreffen, werden in den [Administrationseinstellungen](../../administration/settings/) verwaltet.
+:::
 
 ## Konto
 
@@ -21,11 +24,11 @@ Gib eine neue E-Mail-Adresse ein und klicke auf **Absenden**, um die mit deinem 
 
 Gib dein aktuelles Passwort und ein neues Passwort ein und klicke anschließend auf **Absenden**. Du bleibst auf dem aktuellen Gerät angemeldet, während deine Sitzungen auf anderen Geräten und in anderen Browsern innerhalb von 15 Minuten beendet werden. Wenn du dein aktuelles Passwort vergessen hast, verwende stattdessen den Link **Passwort vergessen** auf der Anmeldeseite.
 
-Dieser Abschnitt ist ausgeblendet, wenn der Server die Anmeldung nur über einen externen Anbieter erlaubt (siehe [OIDC-Authentifizierung](../install_setup/oidc.md)).
+Dieser Abschnitt ist ausgeblendet, wenn der Server die Anmeldung nur über einen externen Anbieter erlaubt (siehe [OIDC-Authentifizierung](../../install_setup/oidc/)).
 
 ### Verknüpfte Anmeldemethoden
 
-Wenn dein Server Single Sign-on anbietet (siehe [OIDC-Authentifizierung](../install_setup/oidc.md)), kannst du ein Konto bei einem Anbieter, beispielsweise Google oder dem Anmeldesystem deiner Organisation, mit deinem Gramps-Web-Konto verknüpfen. Du kannst dich dann mit diesem Anbieter anmelden und gelangst zu deinem bestehenden Konto, einschließlich deiner Rolle und deiner Änderungen. Dieser Abschnitt wird nur angezeigt, wenn Single Sign-on aktiviert ist und der Server die Verknüpfung unterstützt (Gramps Web API 3.24 und höher).
+Wenn dein Server Single Sign-on anbietet (siehe [OIDC-Authentifizierung](../../install_setup/oidc/)), kannst du ein Konto bei einem Anbieter, beispielsweise Google oder dem Anmeldesystem deiner Organisation, mit deinem Gramps-Web-Konto verknüpfen. Du kannst dich dann mit diesem Anbieter anmelden und gelangst zu deinem bestehenden Konto, einschließlich deiner Rolle und deiner Änderungen. Dieser Abschnitt wird nur angezeigt, wenn Single Sign-on aktiviert ist und der Server die Verknüpfung unterstützt (Gramps Web API 3.24 und höher).
 
 Um ein Konto zu verknüpfen, klicke auf **Verknüpfen mit** und den Namen des Anbieters, melde dich beim Anbieter an und kehre anschließend zu deinen Einstellungen zurück. Wenn du dich nicht vor Kurzem angemeldet hast, wirst du zunächst aufgefordert, dich erneut anzumelden.
 
@@ -55,7 +58,7 @@ Die Design-Einstellung wird im lokalen Speicher des Browsers gespeichert.
 
 #### Standardansicht des Stammbaums
 
-Legt fest, welcher Diagrammtyp standardmäßig geöffnet wird, wenn du zur Seite [Stammbaum](tree.md) navigierst. Die Optionen sind Vorfahrenbaum, Nachkommenbaum, Sanduhrdiagramm, Beziehungsdiagramm und Fächerdiagramm.
+Legt fest, welcher Diagrammtyp standardmäßig geöffnet wird, wenn du zur Seite [Stammbaum](../tree/) navigierst. Die Optionen sind Vorfahrenbaum, Nachkommenbaum, Sanduhrdiagramm, Beziehungsdiagramm und Fächerdiagramm.
 
 Diese Einstellung wird im lokalen Speicher des Browsers gespeichert.
 
@@ -67,5 +70,6 @@ Kopiert dein aktuelles Sitzungstoken in die Zwischenablage. Das Token kann zur d
 
 Klicke auf **Swagger starten**, um die Swagger-Benutzeroberfläche in einem neuen Tab zu öffnen, wobei deine Sitzung bereits verfügbar ist.
 
-!!! note
-    Das Sitzungstoken ist nur kurzzeitig gültig. Kopiere es unmittelbar vor der Verwendung in Swagger, da es ablaufen kann.
+:::note
+Das Sitzungstoken ist nur kurzzeitig gültig. Kopiere es unmittelbar vor der Verwendung in Swagger, da es ablaufen kann.
+:::

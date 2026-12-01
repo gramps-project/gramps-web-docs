@@ -1,15 +1,18 @@
-# Utilisation de l'assistant IA
+---
+title: Utilisation de l'assistant IA
+---
 
 La vue **Assistant** dans Gramps Web (si activée dans votre installation) donne accès à un assistant IA qui répond aux questions sur votre arbre généalogique.
 
-!!! warning
-    Comme avec tout assistant IA, les réponses peuvent être incorrectes. Utilisez les liens dans la réponse pour vérifier les dossiers sur lesquels elles sont basées.
+:::caution
+Comme avec tout assistant IA, les réponses peuvent être incorrectes. Utilisez les liens dans la réponse pour vérifier les dossiers sur lesquels elles sont basées.
+:::
 
 ## Comment ça fonctionne
 
 L'assistant ne connaît pas votre arbre à l'avance. Pour répondre à une question, un modèle de langage large recherche les dossiers nécessaires, tout comme vous le feriez vous-même :
 
-- il recherche dans l'arbre avec la [recherche en texte intégral](search.md),
+- il recherche dans l'arbre avec la [recherche en texte intégral](../search/),
 - il filtre les personnes, événements et familles par des critères tels que les noms, dates, lieux ou le nombre d'enfants,
 - il trouve les ancêtres, descendants et autres parents d'une personne, avec leur relation,
 - il lit des dossiers complets de personnes, familles, événements, lieux et notes.
@@ -40,7 +43,7 @@ Les images ne sont envoyées qu'avec la question à laquelle elles sont jointes.
 
 Si l'administrateur du serveur l'a activé, les éditeurs, propriétaires et administrateurs peuvent demander à l'assistant de modifier l'arbre, par exemple "Ajouter un baptême le 3 mai 1802 à St. Mary's pour Johann Meyer" ou "Corriger l'année de naissance d'Anna Smith, elle devrait être 1871".
 
-L'assistant ne change jamais rien de son propre chef. Il répond avec une carte **Modifications proposées** qui liste chaque dossier qu'il ajouterait, modifierait ou supprimerait, avec les anciennes valeurs barrées et les nouvelles valeurs mises en évidence. Rien ne se passe tant que vous n'avez pas cliqué sur **Appliquer**. Les modifications sont alors effectuées en une seule étape, que vous pouvez annuler comme toute autre modification, à partir du message qui apparaît ou dans l'[historique des révisions](revisions.md).
+L'assistant ne change jamais rien de son propre chef. Il répond avec une carte **Modifications proposées** qui liste chaque dossier qu'il ajouterait, modifierait ou supprimerait, avec les anciennes valeurs barrées et les nouvelles valeurs mises en évidence. Rien ne se passe tant que vous n'avez pas cliqué sur **Appliquer**. Les modifications sont alors effectuées en une seule étape, que vous pouvez annuler comme toute autre modification, à partir du message qui apparaît ou dans l'[historique des révisions](../revisions/).
 
 Vérifiez attentivement une proposition avant de l'appliquer – en particulier que l'assistant a choisi la bonne personne, et qu'il n'a pas ajouté un nouveau dossier (tel qu'un lieu ou une source) qui existe déjà dans votre arbre sous un nom légèrement différent. Si une proposition n'est pas tout à fait correcte, indiquez ce qu'il faut changer, et l'assistant proposera à nouveau.
 
@@ -53,5 +56,6 @@ Une fois qu'une proposition a été appliquée, les propositions plus anciennes 
 - **Utilisez votre langue.** Vous pouvez poser des questions dans votre propre langue et recevoir des réponses dans la même langue.
 - **Demandez à nouveau différemment** si une réponse semble incomplète – par exemple en nommant le lieu ou la période de temps qui vous intéresse.
 
-!!! tip
-    Veuillez partager votre expérience sur ce qui fonctionne et ce qui ne fonctionne pas avec la communauté.
+:::tip
+Veuillez partager votre expérience sur ce qui fonctionne et ce qui ne fonctionne pas avec la communauté.
+:::

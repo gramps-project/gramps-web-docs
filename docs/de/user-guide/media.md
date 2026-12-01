@@ -1,3 +1,7 @@
+---
+title: Mediendateien hinzufügen
+---
+
 Es gibt zwei Möglichkeiten, eine neue Mediendatei (ein Bild, eine Audiodatei, ein Video oder eine andere Datei) hinzuzufügen. Außerdem können vorhandene Mediendateien beim Erstellen mit neuen Objekten verknüpft werden:
 
 ## Eine neue eigenständige Mediendatei hinzufügen
@@ -35,11 +39,11 @@ Wenn du eine Person zusammen mit ihren Geburts- und Sterbeereignissen erstellst,
 
 ## Medien durchsuchen
 
-Die Medienansicht zeigt die Medienobjekte als Galerie von Miniaturansichten oder als Liste an. Die Auswahl wird in deinem Browser gespeichert. Wie die anderen [Listenansichten](lists.md) kann sie sortiert (auch nach Datum) und gefiltert werden. Außerdem kannst du Medien auswählen und gesammelt löschen.
+Die Medienansicht zeigt die Medienobjekte als Galerie von Miniaturansichten oder als Liste an. Die Auswahl wird in deinem Browser gespeichert. Wie die anderen [Listenansichten](../lists/) kann sie sortiert (auch nach Datum) und gefiltert werden. Außerdem kannst du Medien auswählen und gesammelt löschen.
 
 Wenn du in der Galerie auf eine Kachel klickst, werden die Medien in der Lightbox geöffnet. Verwende die Pfeiltasten, wische oder klicke auf die Pfeilschaltflächen, um durch die gefilterten und sortierten Ergebnisse über mehrere Seiten hinweg zu blättern. Die Schaltfläche **Details** in der Lightbox öffnet die Seite des Medienobjekts. Wenn du in der Listenansicht auf eine Zeile klickst, wird die Seite des Medienobjekts direkt geöffnet.
 
-Videos werden mit einer Miniaturansicht und einer Wiedergabeschaltfläche angezeigt. Audio- und Videodateien können auf der Seite des Medienobjekts, in der Lightbox, in [Blogbeiträgen](blog.md) und beim Einbetten in Notizen abgespielt werden.
+Videos werden mit einer Miniaturansicht und einer Wiedergabeschaltfläche angezeigt. Audio- und Videodateien können auf der Seite des Medienobjekts, in der Lightbox, in [Blogbeiträgen](../blog/) und beim Einbetten in Notizen abgespielt werden.
 
 ## Texterkennung (OCR)
 
@@ -49,5 +53,6 @@ Klicke auf „Texterkennung“, wähle die Sprache des im Bild angezeigten Texte
 
 Wenn du über Bearbeitungsberechtigungen verfügst, klicke auf „Als Notiz speichern“, um eine neue Notiz (vom Typ „Transkript“) mit dem erkannten Text zu erstellen und sie mit dem Medienobjekt zu verknüpfen.
 
-!!! tip
-    Die Genauigkeit der OCR hängt stark von der Bildqualität und der ausgewählten Sprache ab. Wenn das Ergebnis falsch aussieht, versuche es mit einer anderen Sprache – bei historischen deutschen Dokumenten ist beispielsweise häufig die Frakturvariante statt einfachem Deutsch erforderlich.
+:::tip
+Die Genauigkeit der OCR hängt stark von der Bildqualität und der ausgewählten Sprache ab. Wenn das Ergebnis falsch aussieht, versuche es mit einer anderen Sprache – bei historischen deutschen Dokumenten ist beispielsweise häufig die Frakturvariante statt einfachem Deutsch erforderlich.
+:::

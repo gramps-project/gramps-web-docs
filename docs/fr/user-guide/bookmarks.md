@@ -1,4 +1,6 @@
-# Signets
+---
+title: Signets
+---
 
 Les signets vous permettent d'enregistrer des liens vers des objets fréquemment visités (personnes, familles, lieux, sources, etc.) pour un accès rapide.
 
@@ -18,5 +20,6 @@ Un cas d'utilisation typique est de mettre en signet la personne ou la famille q
 
 Les signets sont stockés dans le stockage local du navigateur, limités à l'arbre actuel. Ils sont spécifiques à l'appareil et au navigateur que vous utilisez et ne sont pas synchronisés entre les appareils ni partagés avec d'autres utilisateurs.
 
-!!! note
-    Les signets de Gramps Web sont indépendants des signets dans Gramps Desktop. Ils ne sont pas stockés dans la base de données de Gramps et n'apparaîtront pas dans Gramps Desktop, et vice versa.
+:::note
+Les signets de Gramps Web sont indépendants des signets dans Gramps Desktop. Ils ne sont pas stockés dans la base de données de Gramps et n'apparaîtront pas dans Gramps Desktop, et vice versa.
+:::

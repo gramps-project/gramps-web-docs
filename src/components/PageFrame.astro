@@ -1,0 +1,159 @@
+---
+// Page layout of design A: header, sidebar, content and table of contents
+// on one centred grid (--gw-page-width), instead of Starlight's full-width
+// frame with the sidebar fixed to the window edge. The mobile menu works as
+// in Starlight's own PageFrame (popover + focus trap), copied from there.
+import MobileMenuToggle from 'virtual:starlight/components/MobileMenuToggle'
+
+const { hasSidebar, sidebar } = Astro.locals.starlightRoute
+// a section with a single page needs no sidebar next to it (only the mobile menu)
+const singlePage = sidebar.length === 1 && sidebar[0].type === 'link'
+---
+
+<div class="page">
+  <header class="header"><div class="gw-header-inner"><slot name="header" /></div></header>
+  <div class:list={['gw-shell', { 'gw-has-sidebar': hasSidebar && !singlePage, 'gw-single': singlePage }]}>
+    {hasSidebar && (
+      <nav
+        class:list={['sidebar', 'print:hidden', { 'gw-single-page': singlePage }]}
+        aria-label={Astro.locals.t('sidebarNav.accessibleLabel')}
+      >
+        <MobileMenuToggle />
+        <script>
+          // Same as Starlight's PageFrame: popover on mobile, focus trap while open.
+          class StarlightSidebarPane extends HTMLElement {
+            constructor() {
+              super()
+              const desktopMediaQuery = matchMedia('(min-width: 50em)')
+              const resetPopoverAttribute = () => {
+                this.popover = desktopMediaQuery.matches ? null : 'auto'
+              }
+              resetPopoverAttribute()
+              desktopMediaQuery.addEventListener('change', () => resetPopoverAttribute())
+              this.addEventListener('toggle', ({ newState }) => this.trapFocus(newState === 'open'))
+            }
+            trapFocus(shouldTrap: boolean) {
+              document.querySelectorAll<HTMLElement>('.main-frame, .sl-skip-link').forEach((el) => {
+                el.toggleAttribute('inert', shouldTrap)
+              })
+            }
+          }
+          customElements.define('sl-sidebar-pane', StarlightSidebarPane)
+        </script>
+        <sl-sidebar-pane popover="" id="starlight__sidebar" class="sidebar-pane">
+          <div class="sidebar-content"><slot name="sidebar" /></div>
+        </sl-sidebar-pane>
+      </nav>
+    )}
+    <div class="main-frame"><slot /></div>
+  </div>
+</div>
+
+<style>
+  .page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  /* ---- header: full-width bar, content on the grid ---- */
+  .header {
+    z-index: var(--sl-z-index-navbar);
+    position: fixed;
+    inset-inline-start: 0;
+    inset-block-start: 0;
+    width: 100%;
+    height: var(--sl-nav-height);
+    border-bottom: 1px solid var(--sl-color-hairline-shade);
+    background-color: var(--sl-color-bg-nav);
+  }
+  .gw-header-inner {
+    height: 100%;
+    max-width: var(--gw-page-width);
+    margin-inline: auto;
+    padding: var(--sl-nav-pad-y) var(--gw-page-pad);
+    box-sizing: border-box;
+  }
+  :global([data-has-sidebar]) .gw-header-inner {
+    padding-inline-end: calc(var(--sl-nav-gap) + var(--gw-page-pad) + var(--sl-menu-button-size));
+  }
+
+  /* ---- mobile: sidebar is the full-screen menu (as in Starlight) ---- */
+  .sidebar-pane {
+    border: unset;
+    padding: unset;
+    height: unset;
+    color: unset;
+    position: fixed;
+    z-index: var(--sl-z-index-menu);
+    inset-block: var(--sl-nav-height) 0;
+    inset-inline-start: 0;
+    width: 100%;
+    background-color: var(--sl-color-black);
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+  }
+  .sidebar-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-height: max-content;
+    padding: 1rem var(--sl-sidebar-pad-x) 2rem;
+  }
+  .main-frame {
+    padding-top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height));
+    min-width: 0;
+  }
+
+  /* ---- desktop: one centred grid ---- */
+  @media (min-width: 50rem) {
+    .gw-header-inner,
+    :global([data-has-sidebar]) .gw-header-inner {
+      padding-block: 0;
+      padding-inline-end: var(--gw-page-pad);
+    }
+    .gw-shell {
+      width: 100%;
+      max-width: var(--gw-page-width);
+      margin-inline: auto;
+      padding-inline: var(--gw-page-pad);
+      box-sizing: border-box;
+    }
+    .gw-shell.gw-has-sidebar {
+      display: grid;
+      grid-template-columns: var(--gw-sidebar-width) minmax(0, 1fr);
+      column-gap: var(--gw-gap);
+    }
+    /* below 72rem the table of contents is a bar under the header (mobile-toc-height) */
+    .main-frame {
+      padding-top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height));
+    }
+    /* the nav stretches over the whole grid row, so the pane can stick in it */
+    .sidebar {
+      padding-top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height));
+    }
+    .sidebar-pane {
+      display: block;
+      position: sticky;
+      inset-block: auto;
+      top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height));
+      width: auto;
+      height: calc(100vh - var(--sl-nav-height) - var(--sl-mobile-toc-height));
+      background: transparent;
+      scrollbar-width: thin;
+    }
+    /* shift the scrolling pane, not its content, so nothing gets clipped:
+       the text of the entries lines up with the logo */
+    .sidebar-pane {
+      margin-inline-start: -0.625rem;
+    }
+    .sidebar-content {
+      padding: 2rem 0.5rem 3rem 0;
+    }
+    /* sections with one page: no menu, the table of contents takes its
+       column instead (see TwoColumnContent.astro) */
+    .gw-single-page {
+      display: none;
+    }
+  }
+</style>

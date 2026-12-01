@@ -1,3 +1,7 @@
+---
+title: Registrering
+---
+
 I en enkelt-træ installation kan enhver registrere en ny konto på en Gramps Web instans, men den skal aktiveres manuelt af en site-ejer, før den kan bruges til at logge ind.
 
 I en multi-træ installation kræver brugerne desuden træ-ID'et for at tilmelde sig; i praksis betyder det, at de kan tilmelde sig ved hjælp af et registreringslink delt af træejeren.
@@ -24,6 +28,6 @@ Hvis bekræftelses-e-mailen ikke ankommer (og du har tjekket din Spam-mappe), ka
 
 ## 4. Aktiver konto
 
-Efter e-mailadressen er blevet bekræftet, vil træejeren modtage en e-mailnotifikation og kan aktivere den nye brugerkonto ved at gå til sektionen "Brugeradministration" på indstillingssiden (tilgængelig via brugerikonet i den øverste app-bar) og ændre brugerrollen fra "deaktiveret" til en af de [andre roller](../install_setup/users.md).
+Efter e-mailadressen er blevet bekræftet, vil træejeren modtage en e-mailnotifikation og kan aktivere den nye brugerkonto ved at gå til sektionen "Brugeradministration" på indstillingssiden (tilgængelig via brugerikonet i den øverste app-bar) og ændre brugerrollen fra "deaktiveret" til en af de [andre roller](../../install_setup/users/).
 
 Bemærk, at den nye bruger *ikke* vil modtage en automatiseret notifikation om, at deres konto er blevet aktiveret, så det er tilrådeligt for administratoren at informere dem personligt.

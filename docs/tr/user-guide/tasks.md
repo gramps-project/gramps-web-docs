@@ -1,4 +1,6 @@
-# Yerleşik görev yönetimini kullanma
+---
+title: Yerleşik görev yönetimini kullanma
+---
 
 Gramps Web, yerleşik bir genealogik görev yönetim aracı içerir. Bu, araştırmacıların görevlerini planlamalarını ve önceliklendirmelerini sağlamak için tasarlanmıştır, aynı zamanda görevlerini belgelemelerine de olanak tanır. Bu nedenle görevler, Gramps veritabanında kaynaklar olarak temsil edilir. Bir görev tamamlandığında, ilişkili içerik araştırma sürecini belgeleyen bir kaynak olarak hizmet edebilir.
 
@@ -25,7 +27,7 @@ Varsayılan olarak, görev listesi duruma göre sıralanır – tamamlanan göre
 
 Bir görevi açmak için üzerine tıklayın. Düzenleme izinlerine sahip kullanıcılar, bir görevin durum simgesine tıklayarak durumunu doğrudan listede değiştirebilir, örneğin tamamlandığını işaretlemek için.
 
-Liste üzerindeki **filtre** butonu, görevleri başlık, durum, öncelik veya etiket ile filtreler, bir [GOQL](goql.md) ifadesi veya [gelişmiş filtre](lists.md#advanced-filter) ile. Birden fazla durum veya öncelik işaretlemek, bunlardan herhangi birine sahip görevleri gösterir, örneğin tüm açık ve engellenmiş görevler.
+Liste üzerindeki **filtre** butonu, görevleri başlık, durum, öncelik veya etiket ile filtreler, bir [GOQL](../goql/) ifadesi veya [gelişmiş filtre](../lists/#advanced-filter) ile. Birden fazla durum veya öncelik işaretlemek, bunlardan herhangi birine sahip görevleri gösterir, örneğin tüm açık ve engellenmiş görevler.
 
 ## Görevi düzenleme
 

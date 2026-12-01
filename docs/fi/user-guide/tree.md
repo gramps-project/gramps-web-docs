@@ -1,4 +1,6 @@
-# Sukupuu
+---
+title: Sukupuu
+---
 
 Sukupuu-sivu on saatavilla sivupalkista ja se näyttää interaktiivisia kaavioita valitun henkilön ympärillä. Viisi kaaviotyyppiä on saatavilla sivun yläreunassa olevien välilehtien kautta.
 
@@ -28,8 +30,9 @@ Näyttää sukulaisuussuhteen kahden henkilön välillä. Valittu henkilö on yk
 
 Jokainen pari on yhdistetty pienellä perhesolmulla kahden kumppanin väliin. Vie hiiri sen päälle tai napsauta tai napauta sitä nähdäksesi perheen tiedot – kuten avioliitto päivämäärä ja paikka sekä lapset – poistumatta kaaviosta. **Avaa** -painike esikatselussa vie perhesivulle. Avioliitossa olevien parien solmulla on katkoviiva.
 
-!!! huomautus
-    Sama henkilö voi esiintyä useammin kuin kerran kaaviossa – esimerkiksi kun joku on ollut naimisissa useita kertoja ja esiintyy useissa perhe-yksiköissä polulla. Tämä on tarkoituksellista, ei virhe.
+:::note
+Sama henkilö voi esiintyä useammin kuin kerran kaaviossa – esimerkiksi kun joku on ollut naimisissa useita kertoja ja esiintyy useissa perhe-yksiköissä polulla. Tämä on tarkoituksellista, ei virhe.
+:::
 
 ### Tuulikaarikaavio
 
@@ -70,8 +73,8 @@ Kaavioasetusten asetukset tallennetaan selaimen paikalliseen tallennustilaan, jo
 
 ## Oletuskaaviotyyppi
 
-Kaaviotyyppi, joka näytetään, kun avaat Sukupuu-sivun ensimmäisen kerran, voidaan määrittää [Käyttäjäasetuksissa](settings.md). Valitsemasi oletus koskee kaikkia laitteitasi.
+Kaaviotyyppi, joka näytetään, kun avaat Sukupuu-sivun ensimmäisen kerran, voidaan määrittää [Käyttäjäasetuksissa](../settings/). Valitsemasi oletus koskee kaikkia laitteitasi.
 
 ## Puun muokkaaminen
 
-Editor-roolin tai korkeamman tason käyttäjät voivat lisätä ja liittää henkilöitä suoraan esivanhempien puusta. Katso [Perheen puun muokkaaminen](tree-edit.md) lisätietoja varten.
+Editor-roolin tai korkeamman tason käyttäjät voivat lisätä ja liittää henkilöitä suoraan esivanhempien puusta. Katso [Perheen puun muokkaaminen](../tree-edit/) lisätietoja varten.

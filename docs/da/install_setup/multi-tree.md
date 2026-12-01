@@ -1,4 +1,6 @@
-# Opsætning til hosting af flere træer
+---
+title: Opsætning til hosting af flere træer
+---
 
 Som standard tillader Gramps Web kun adgang til en enkelt familietrædatabase (“tree”), der er angivet i konfigurationsfilen.
 
@@ -28,7 +30,7 @@ Brugernavne skal være unikke på tværs af *alle* træer. E-mailadresser behøv
 
 ## Opret et nyt træ
 
-For at oprette et nyt træ anbefales det at POSTe til `/trees/` endpointet i stedet for at bruge Gramps CLI. Dette vil bruge en UUIDv4 som træ ID, hvilket fører til øget sikkerhed, da navnet ikke kan gættes. Nyligt oprettede træer bruger den database backend, der er angivet i `NEW_DB_BACKEND` konfigurationsmuligheden: SQLite (standard) eller SharedPostgreSQL. Se [Brug af en PostgreSQL database](postgres.md) for detaljer.
+For at oprette et nyt træ anbefales det at POSTe til `/trees/` endpointet i stedet for at bruge Gramps CLI. Dette vil bruge en UUIDv4 som træ ID, hvilket fører til øget sikkerhed, da navnet ikke kan gættes. Nyligt oprettede træer bruger den database backend, der er angivet i `NEW_DB_BACKEND` konfigurationsmuligheden: SQLite (standard) eller SharedPostgreSQL. Se [Brug af en PostgreSQL database](../postgres/) for detaljer.
 
 ## Autoriser
 
@@ -56,4 +58,4 @@ python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 
 ## Tilpas frontend
 
-Registreringssiden, der er tilgængelig fra login-siden, fungerer ikke i en multi-træ opsætning, da et træ skal specificeres for registrering. Det er derfor tilrådeligt at sætte `hideRegisterLink` til `true` i [frontend konfigurationen](frontend-config.md).
+Registreringssiden, der er tilgængelig fra login-siden, fungerer ikke i en multi-træ opsætning, da et træ skal specificeres for registrering. Det er derfor tilrådeligt at sætte `hideRegisterLink` til `true` i [frontend konfigurationen](../frontend-config/).

@@ -1,3 +1,7 @@
+---
+title: Registrierung
+---
+
 In einer Installation mit einem einzelnen Stammbaum kann sich jede Person bei einer Gramps-Web-Instanz für ein neues Konto registrieren. Dieses muss jedoch von einem Seitenbesitzer manuell aktiviert werden, bevor es zum Anmelden verwendet werden kann.
 
 In einer Installation mit mehreren Stammbäumen benötigen Benutzer zusätzlich die Baum-ID zur Registrierung. In der Praxis bedeutet dies, dass sie sich über einen vom Besitzer des Stammbaums freigegebenen Registrierungslink registrieren können.
@@ -25,6 +29,6 @@ Wenn die Bestätigungs-E-Mail nicht eintrifft (und du deinen Spam-Ordner überpr
 
 ## 4. Konto aktivieren
 
-Nachdem die E-Mail-Adresse bestätigt wurde, erhält der Besitzer des Stammbaums eine E-Mail-Benachrichtigung und kann das neue Benutzerkonto aktivieren. Dazu muss er im Einstellungsbereich „Benutzerverwaltung“ auf der Einstellungsseite (erreichbar über das Benutzersymbol in der oberen App-Leiste) die Benutzerrolle von „deaktiviert“ in eine der [anderen Rollen](../install_setup/users.md) ändern.
+Nachdem die E-Mail-Adresse bestätigt wurde, erhält der Besitzer des Stammbaums eine E-Mail-Benachrichtigung und kann das neue Benutzerkonto aktivieren. Dazu muss er im Einstellungsbereich „Benutzerverwaltung“ auf der Einstellungsseite (erreichbar über das Benutzersymbol in der oberen App-Leiste) die Benutzerrolle von „deaktiviert“ in eine der [anderen Rollen](../../install_setup/users/) ändern.
 
 Beachte, dass der neue Benutzer keine automatische Benachrichtigung erhält, dass sein Konto aktiviert wurde. Daher ist es empfehlenswert, dass der Administrator ihn persönlich darüber informiert.

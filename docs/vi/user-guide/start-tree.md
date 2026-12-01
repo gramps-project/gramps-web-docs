@@ -1,11 +1,14 @@
-# Bắt đầu một cây gia đình mới
+---
+title: Bắt đầu một cây gia đình mới
+---
 
 Trang này hướng dẫn bạn qua những bước đầu tiên trong một cây gia đình trống: thêm bản thân bạn, thêm cha mẹ bạn, và xem kết quả trong biểu đồ cây gia đình. Nó mất khoảng 15 phút.
 
-Nếu bạn đã có một cây gia đình trong một chương trình phả hệ khác hoặc trong Gramps Desktop, bạn không cần phải nhập lại bằng tay – hãy xem [Nhập dữ liệu](../administration/import.md) thay vào đó.
+Nếu bạn đã có một cây gia đình trong một chương trình phả hệ khác hoặc trong Gramps Desktop, bạn không cần phải nhập lại bằng tay – hãy xem [Nhập dữ liệu](../../administration/import/) thay vào đó.
 
-!!! note
-    Việc thêm người yêu cầu vai trò Biên tập viên hoặc cao hơn. Chủ sở hữu của một cây luôn có vai trò này. Xem [Hệ thống người dùng](../install_setup/users.md) để biết tất cả các vai trò.
+:::note
+Việc thêm người yêu cầu vai trò Biên tập viên hoặc cao hơn. Chủ sở hữu của một cây luôn có vai trò này. Xem [Hệ thống người dùng](../../install_setup/users/) để biết tất cả các vai trò.
+:::
 
 ## 1. Tạo một địa điểm
 
@@ -15,7 +18,7 @@ Trong Gramps, một địa điểm được tạo ra một lần và sau đó đ
 
 1. Nhấp vào nút **+** (Thêm) ở thanh công cụ trên cùng và chọn **Địa điểm**.
 2. Nhập **Tên** của địa điểm, và tùy chọn loại **Loại** (chẳng hạn như thành phố hoặc làng).
-3. Tùy chọn, nhấp vào **Chọn trên bản đồ** để đặt tọa độ của nó, để địa điểm xuất hiện trên [bản đồ](map.md).
+3. Tùy chọn, nhấp vào **Chọn trên bản đồ** để đặt tọa độ của nó, để địa điểm xuất hiện trên [bản đồ](../map/).
 4. Nhấp vào **Thêm**.
 
 Tạo các địa điểm sinh của cha mẹ bạn theo cách tương tự. Nếu bạn chưa biết một địa điểm nào, hãy bỏ qua – bạn có thể thêm nó sau.
@@ -51,11 +54,11 @@ Theo cách tương tự, nhấp vào **+** trên bất kỳ thẻ nào trong bi�
 
 ## 4. Xem kết quả
 
-Biểu đồ bây giờ hiển thị bạn cùng với cha mẹ. Hãy thử các loại biểu đồ khác trong các tab ở đầu trang – chẳng hạn như Biểu đồ Fan – và nhấp vào thẻ của bất kỳ người nào để trung tâm biểu đồ vào họ. Xem [Cây gia đình](tree.md) để biết tất cả các biểu đồ và tùy chọn.
+Biểu đồ bây giờ hiển thị bạn cùng với cha mẹ. Hãy thử các loại biểu đồ khác trong các tab ở đầu trang – chẳng hạn như Biểu đồ Fan – và nhấp vào thẻ của bất kỳ người nào để trung tâm biểu đồ vào họ. Xem [Cây gia đình](../tree/) để biết tất cả các biểu đồ và tùy chọn.
 
 ## Các bước tiếp theo
 
-- **Hiểu cấu trúc.** Xem [Cách Gramps tổ chức dữ liệu](data-model.md) để biết cách mà mọi người, gia đình, sự kiện, địa điểm và nguồn tài liệu kết hợp với nhau.
-- **Thêm nhiều chi tiết hơn.** Mở trang của một người – chẳng hạn như với nút **Chi tiết Người** trong thanh công cụ biểu đồ – để thêm các sự kiện, ghi chú, nguồn tài liệu và nhiều hơn nữa. Xem [Chỉnh sửa trong chế độ xem cây](tree-edit.md) để biết những gì có thể được thực hiện trực tiếp trong biểu đồ.
-- **Thêm ảnh và tài liệu.** Xem [Thêm tệp phương tiện](media.md).
-- **Mời gia đình bạn.** Người thân cần có tài khoản riêng trên cây của bạn; xem [Quản lý người dùng](../administration/users.md) và [Đăng ký](registration.md).
+- **Hiểu cấu trúc.** Xem [Cách Gramps tổ chức dữ liệu](../data-model/) để biết cách mà mọi người, gia đình, sự kiện, địa điểm và nguồn tài liệu kết hợp với nhau.
+- **Thêm nhiều chi tiết hơn.** Mở trang của một người – chẳng hạn như với nút **Chi tiết Người** trong thanh công cụ biểu đồ – để thêm các sự kiện, ghi chú, nguồn tài liệu và nhiều hơn nữa. Xem [Chỉnh sửa trong chế độ xem cây](../tree-edit/) để biết những gì có thể được thực hiện trực tiếp trong biểu đồ.
+- **Thêm ảnh và tài liệu.** Xem [Thêm tệp phương tiện](../media/).
+- **Mời gia đình bạn.** Người thân cần có tài khoản riêng trên cây của bạn; xem [Quản lý người dùng](../../administration/users/) và [Đăng ký](../registration/).

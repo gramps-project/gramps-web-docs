@@ -6,7 +6,7 @@ Thanks for helping to improve the Gramps Web documentation! This guide will help
 
 The documentation pages are written in Markdown and stored in the `docs/en` directory. Each page on [grampsweb.org](https://www.grampsweb.org/) corresponds to a `.md` file in this directory.
 
-The navigation structure is defined in the `mkdocs.yml` file at the root of the repository. This file controls how the pages are organized and displayed in the sidebar.
+The site is built with [Astro Starlight](https://starlight.astro.build/). The navigation structure is defined in `src/config/topics.mjs`: each entry is one section in the bar at the top (such as "User Guide"), with the pages shown in the sidebar of that section.
 
 There is a automated translation service implemented, which will translate all new/changed files in `docs/en` to the other languages.
 
@@ -18,7 +18,19 @@ If you are proficient with git, you can clone the repository, make your changes 
 
 ## Adding new pages
 
-To add a new page to the documentation, create a new Markdown file in the `docs/en` directory and add it to the `mkdocs.yml` file under the appropriate section. Make sure to follow the existing structure and formatting. If you can, also add the translations for the navigation under `mkdocs.yml` .
+To add a new page to the documentation, create a new Markdown file in the `docs/en` directory, with the page title in the frontmatter:
+
+```markdown
+---
+title: Using the AI Assistant
+---
+
+The **Assistant** view in Gramps Web …
+```
+
+Then add it to `src/config/topics.mjs` under the appropriate section, by its path without `.md` (e.g. `user-guide/chat`). Make sure to follow the existing structure and formatting. If you add a new group to the navigation, please also add the translations of its label there, if you can.
+
+Link to other pages with relative URLs, e.g. `[full-text search](../search/)` from `docs/en/user-guide/chat.md`, so that the links also work in the translations. Images go in the `public` directory under the same path as the page that shows them, and are linked with an absolute path, e.g. `![Map](/features/screenshots/map.png)`. For notes and warnings, use [asides](https://starlight.astro.build/guides/authoring-content/#asides) (`:::note`, `:::tip`, `:::caution`, `:::danger`).
 
 ## Adding translations
 
@@ -39,7 +51,7 @@ The documentation currently supports:
 13. **Italiano** (it) - Italian
 14. **Українська** (uk) - Ukrainian
 
-The translations of the actual `.md files` are managed automatically using OpenAI GPT-4o-mini. The navigation (under `mkdocs.yml`) and `home.html` need to be translated manually.
+The translations of the actual `.md files` are managed automatically using OpenAI GPT-4o-mini. The navigation (`src/config/topics.mjs`) and the start page (`src/data/home.json`) need to be translated manually.
 
 ### Adding a new language
 
@@ -65,20 +77,15 @@ To add a new language to the documentation:
    }
    ```
 
-2. **Add the language to MkDocs** in `mkdocs.yml` and add the navigation translations:
+2. **Add the language to the site** in `src/config/locales.mjs`:
 
-   ```yaml
-   plugins:
-     - i18n:
-         languages:
-           - locale: es
-             name: Español
-             build: true
-             nav_translations:
-               Home: Inicio
-               Features: Características
-               # ... add all navigation translations
+   ```js
+   es: { label: 'Español', lang: 'es' },
    ```
+
+   and add the translations of the navigation labels in `src/config/topics.mjs` – `label` objects use
+   the language code (`es`), `translations` objects the `lang` value of the language (`es`, or e.g.
+   `zh-CN` for Chinese).
 
 3. **Extend github workflow in** `.github\workflows\translate.yml`:
 
@@ -116,19 +123,9 @@ To add a new language to the documentation:
              git commit -m "$(echo -e "$COMMIT_MSG")"
    ```
 
-4. **Add homepage translations** in `overrides/translations/home.yml`:
-
-   ```yaml
-   hero:
-     es:
-       title: "Gramps Web"
-       description: "..."
-       demo_button: "..."
-   learn_more:
-     es:
-       title: "..."
-       # ... add all homepage translations
-   ```
+4. **Add the start page**: add the translations of the start page under a new key in
+   `src/data/home.json`, and copy `docs/en/index.mdx` to `docs/es/index.mdx`, translating the
+   `tagline` and the button texts in its frontmatter and prefixing the button link with `/es`.
 
 5. **Run the translation**:
 
@@ -156,16 +153,20 @@ python translate.py --lang all
 
 If you are just editing or adding Markdown to a page, there may not be a need to preview your changes. However, if you are making significant changes or adding new pages, you can preview your changes locally by following these steps:
 
-1. Install the necessary dependencies:
+1. Install [Node.js](https://nodejs.org/) (version 22 or newer) and the necessary dependencies:
 
 ```bash
-python -m pip install -r requirements.txt
+npm install
 ```
 
-2. Run the MkDocs development server:
+2. Run the development server:
 
 ```bash
-python -m mkdocs serve -a localhost:8211
+npm run dev
 ```
 
-3. Open your web browser and go to [http://localhost:8211](http://localhost:8211) to see your changes live. The web server will automatically reload when you make changes to the Markdown files.
+3. Open your web browser and go to [http://localhost:4321](http://localhost:4321) to see your changes live. The web server will automatically reload when you make changes to the Markdown files.
+
+The search only works in a full build of the site (`npm run build`, then `npm run preview`).
+
+(`requirements.txt` is only needed for running `translate.py`.)

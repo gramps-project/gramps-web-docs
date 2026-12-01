@@ -1,4 +1,6 @@
-# Working with DNA matches
+---
+title: Working with DNA matches
+---
 
 DNA matches are segments of DNA that agree between two individuals, identified by the presence of markers, so-called SNPs (the acronym for single nucleotide polymorphisms, pronounced &ldquo;snips&rdquo;).
 
@@ -6,7 +8,7 @@ To obtain this data, you need access to a DNA test that is uploaded to a matchin
 
 ## Entering DNA match data
 
-To enter DNA match data, you need [edit permissions](../install_setup/users.md) as the data is stored as a note in the Gramps database. The DNA view, accessible from the main menu, provides a convenient way to enter this data in the right format.
+To enter DNA match data, you need [edit permissions](../../install_setup/users/) as the data is stored as a note in the Gramps database. The DNA view, accessible from the main menu, provides a convenient way to enter this data in the right format.
 
 To enter a new match, click on the + button in the lower right. In the dialog that opens, select the two individuals. Note that the &ldquo;First person&rdquo; and the &ldquo;Second person&rdquo; are treated differently: the match is stored as an association from the first to the second person. Only the first person will be selectable for the DNA match view and chromosome browser. Typically, the first person is the one whose DNA test you have access to and the second person is a more distant relative.
 
@@ -68,7 +70,7 @@ To edit a match, open its page and click the edit button, or press `e`. Note tha
 
 ## Private matches
 
-The dialogs for adding and editing a match have a **Private** switch. A private match, including its segments, is hidden from users who can't view private records. Private matches are marked with a lock for everybody else. See [Private records](privacy.md) for more about privacy.
+The dialogs for adding and editing a match have a **Private** switch. A private match, including its segments, is hidden from users who can't view private records. Private matches are marked with a lock for everybody else. See [Private records](../privacy/) for more about privacy.
 
 ## Working with match data in Gramps Desktop
 
@@ -76,5 +78,6 @@ The DNA match data is stored as a note in the Gramps database. The format is com
 [DNA Segment Map Addon](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
 available for Gramps Desktop. Its wiki page contains more details about how to obtain the data, how to interpret it, and how to enter the data in Gramps.
 
-!!! info
-    Gramps Web API v2.8.0 introduced some changes to the accept a broader range of raw DNA match data, which is not yet available in the Gramps Desktop Addon. The Gramps Desktop Addon will be updated in the future to support the same formats as well.
+:::note
+Gramps Web API v2.8.0 introduced some changes to the accept a broader range of raw DNA match data, which is not yet available in the Gramps Desktop Addon. The Gramps Desktop Addon will be updated in the future to support the same formats as well.
+:::

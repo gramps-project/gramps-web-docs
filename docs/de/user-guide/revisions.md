@@ -1,4 +1,6 @@
-# Revisionsverlauf
+---
+title: Revisionsverlauf
+---
 
 Die Ansicht des Revisionsverlaufs zeigt alle Bearbeitungen, die am Stammbaum vorgenommen wurden.
 
@@ -14,8 +16,9 @@ Um den Verlauf einer bestimmten Person, Familie, eines Ereignisses oder eines an
 
 Klicke auf **Mehr anzeigen**, um ältere Einträge zu laden. Bei Objekten mit einem sehr langen Verlauf werden nur die neuesten Revisionen angezeigt. Bei Objekten, die zuletzt geändert wurden, bevor der Revisionsverlauf aufgezeichnet wurde, zeigt der Tab nur den Zeitpunkt der letzten Änderung an.
 
-!!! note
-    Der Tab „Revisionen“ ist für Mitglieder und höhere Rollen sichtbar und erfordert Gramps Web API Version 3.22 oder höher.
+:::note
+Der Tab „Revisionen“ ist für Mitglieder und höhere Rollen sichtbar und erfordert Gramps Web API Version 3.22 oder höher.
+:::
 
 ## Rückgängigmachen einer Revision
 

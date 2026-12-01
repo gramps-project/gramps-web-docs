@@ -1,6 +1,8 @@
-# Verileri Kontrol Et ve Doğrula
+---
+title: Verileri Kontrol Et ve Doğrula
+---
 
-**Aile Ağacı İşleme** bölümü [Yönetim ayarları](settings.md) iki aracı içerir: biri veritabanındaki teknik problemleri kontrol eder, diğeri ise mantıksız verileri kontrol eder.
+**Aile Ağacı İşleme** bölümü [Yönetim ayarları](../settings/) iki aracı içerir: biri veritabanındaki teknik problemleri kontrol eder, diğeri ise mantıksız verileri kontrol eder.
 
 ## Veritabanını Kontrol Et ve Onar
 
@@ -21,5 +23,6 @@ Bu aracı, veritabanı tutarsızlıklarından kaynaklanabilecek beklenmedik hata
 
 Başlamak için **Verileri Doğrula** butonuna tıklayın. Kontrol, arka planda bir görev olarak çalışır ve bulgular daha sonra **Veri Doğrulama Sonuçları** altında listelenir. Bu araç tarafından hiçbir şey değiştirilmez: sadece bulduğu şeyleri rapor eder.
 
-!!! note
-    Bir bulgu, bir hatanın kanıtı değildir. Uzun yaşamlar ve büyük yaş farkları meydana gelebilir, bu nedenle sonuçları düzeltilecek şeyler listesi yerine kontrol edilecek şeyler listesi olarak değerlendirin.
+:::note
+Bir bulgu, bir hatanın kanıtı değildir. Uzun yaşamlar ve büyük yaş farkları meydana gelebilir, bu nedenle sonuçları düzeltilecek şeyler listesi yerine kontrol edilecek şeyler listesi olarak değerlendirin.
+:::

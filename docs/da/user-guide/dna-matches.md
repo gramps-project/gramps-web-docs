@@ -1,4 +1,6 @@
-# Arbejde med DNA-matcher
+---
+title: Arbejde med DNA-matcher
+---
 
 DNA-matcher er segmenter af DNA, der er ens mellem to individer, identificeret ved tilstedeværelsen af markører, såkaldte SNP'er (akronymet for single nucleotide polymorphisms, udtales "snips").
 
@@ -6,7 +8,7 @@ For at få adgang til disse data skal du have adgang til en DNA-test, der er upl
 
 ## Indtastning af DNA-matchdata
 
-For at indtaste DNA-matchdata skal du have [redigeringsrettigheder](../install_setup/users.md), da dataene gemmes som en note i Gramps-databasen. DNA-visningen, der er tilgængelig fra hovedmenuen, giver en praktisk måde at indtaste disse data i det rigtige format.
+For at indtaste DNA-matchdata skal du have [redigeringsrettigheder](../../install_setup/users/), da dataene gemmes som en note i Gramps-databasen. DNA-visningen, der er tilgængelig fra hovedmenuen, giver en praktisk måde at indtaste disse data i det rigtige format.
 
 For at indtaste et nyt match skal du klikke på + knappen i nederste højre hjørne. I den dialog, der åbner, skal du vælge de to individer. Bemærk, at "Første person" og "Anden person" behandles forskelligt: matchen gemmes som en association fra den første til den anden person. Kun den første person vil være vælgbar for DNA-matchvisningen og kromosombrowseren. Typisk er den første person den, hvis DNA-test du har adgang til, og den anden person er en mere fjern slægtning.
 
@@ -68,7 +70,7 @@ For at redigere en match skal du åbne dens side og klikke på redigeringsknappe
 
 ## Private matcher
 
-Dialogerne til at tilføje og redigere en match har en **Privat** switch. En privat match, inklusive dens segmenter, er skjult for brugere, der ikke kan se private optegnelser. Private matcher er markeret med en lås for alle andre. Se [Private optegnelser](privacy.md) for mere om privatliv.
+Dialogerne til at tilføje og redigere en match har en **Privat** switch. En privat match, inklusive dens segmenter, er skjult for brugere, der ikke kan se private optegnelser. Private matcher er markeret med en lås for alle andre. Se [Private optegnelser](../privacy/) for mere om privatliv.
 
 ## Arbejde med matchdata i Gramps Desktop
 
@@ -76,5 +78,6 @@ DNA-matchdata gemmes som en note i Gramps-databasen. Formatet er kompatibelt med
 [DNA Segment Map Addon](https://gramps-project.org/wiki/index.php/Addon:DNASegmentMapGramplet)
 tilgængelig for Gramps Desktop. Dens wiki-side indeholder flere detaljer om, hvordan man får dataene, hvordan man fortolker dem, og hvordan man indtaster dataene i Gramps.
 
-!!! info
-    Gramps Web API v2.8.0 introducerede nogle ændringer for at acceptere et bredere udvalg af rå DNA-matchdata, som endnu ikke er tilgængelige i Gramps Desktop Addon. Gramps Desktop Addon vil blive opdateret i fremtiden for at understøtte de samme formater.
+:::note
+Gramps Web API v2.8.0 introducerede nogle ændringer for at acceptere et bredere udvalg af rå DNA-matchdata, som endnu ikke er tilgængelige i Gramps Desktop Addon. Gramps Desktop Addon vil blive opdateret i fremtiden for at understøtte de samme formater.
+:::

@@ -1,15 +1,18 @@
-# AI Asistanını Kullanma
+---
+title: AI Asistanını Kullanma
+---
 
 Gramps Web'deki **Asistan** görünümü (kurulumunuzda etkinleştirildiyse), aile ağacınızla ilgili soruları yanıtlayan bir AI asistanına erişim sağlar.
 
-!!! uyarı
-    Her AI asistanında olduğu gibi, yanıtlar yanlış olabilir. Yanıtın dayandığı kayıtları kontrol etmek için bağlantıları kullanın.
+:::note
+Her AI asistanında olduğu gibi, yanıtlar yanlış olabilir. Yanıtın dayandığı kayıtları kontrol etmek için bağlantıları kullanın.
+:::
 
 ## Nasıl çalışır
 
 Asistan, ağacınızı önceden bilmez. Bir soruyu yanıtlamak için, büyük bir dil modeli ihtiyaç duyduğu kayıtları arar, tıpkı sizin kendinizin yapacağı gibi:
 
-- [tam metin araması](search.md) ile ağacı arar,
+- [tam metin araması](../search/) ile ağacı arar,
 - isimler, tarihler, yerler veya çocuk sayısı gibi kriterlere göre insanları, olayları ve aileleri filtreler,
 - bir kişinin atalarını, torunlarını ve diğer akrabalarını, aralarındaki ilişki ile birlikte bulur,
 - insanların, ailelerin, olayların, yerlerin ve notların tam kayıtlarını okur.
@@ -40,7 +43,7 @@ Görseller yalnızca ekli oldukları soruyla birlikte gönderilir. Takip sorular
 
 Eğer sunucu yöneticisi bunu etkinleştirdiyse, editörler, sahipler ve yöneticiler asistanın ağacı değiştirmesini isteyebilir, örneğin "Johann Meyer için 3 Mayıs 1802'de St. Mary's'te bir vaftiz ekle" veya "Anna Smith'in doğum yılını düzelt, 1871 olmalı" gibi.
 
-Asistan asla kendi başına bir şeyi değiştirmez. Eklemek, düzenlemek veya silmek istediği her kaydı listeleyen bir **Önerilen değişiklikler** kartı ile yanıt verir; eski değerler üstü çizili, yeni değerler ise vurgulanmış olarak gösterilir. **Uygula** butonuna tıklamadığınız sürece hiçbir şey gerçekleşmez. Değişiklikler, diğer düzenlemeler gibi geri alabileceğiniz bir mesajdan veya [revizyon geçmişinden](revisions.md) tek adımda yapılır.
+Asistan asla kendi başına bir şeyi değiştirmez. Eklemek, düzenlemek veya silmek istediği her kaydı listeleyen bir **Önerilen değişiklikler** kartı ile yanıt verir; eski değerler üstü çizili, yeni değerler ise vurgulanmış olarak gösterilir. **Uygula** butonuna tıklamadığınız sürece hiçbir şey gerçekleşmez. Değişiklikler, diğer düzenlemeler gibi geri alabileceğiniz bir mesajdan veya [revizyon geçmişinden](../revisions/) tek adımda yapılır.
 
 Bir öneriyi uygulamadan önce dikkatlice kontrol edin – özellikle asistanın doğru kişiyi seçtiğinden ve ağacınızda zaten var olan (bir yer veya kaynak gibi) yeni bir kayıt eklemediğinden emin olun, bu kayıt biraz farklı bir isimle mevcut olabilir. Eğer bir öneri tam doğru değilse, neyin değiştirilmesi gerektiğini belirtin ve asistan tekrar öneride bulunsun.
 
@@ -53,5 +56,6 @@ Bir öneri uygulandıktan sonra, aynı konuşmadaki daha eski öneriler artık u
 - **Kendi dilinizi kullanın.** Kendi dilinizde sorabilirsiniz ve aynı dilde yanıt alabilirsiniz.
 - **Farklı bir şekilde tekrar sorun** eğer bir yanıt eksik görünüyorsa – örneğin, ilgilendiğiniz yer veya zaman dilimini belirterek.
 
-!!! ipucu
-    Lütfen toplulukla işe yarayan ve işe yaramayan şeyler hakkında deneyimlerinizi paylaşın.
+:::note
+Lütfen toplulukla işe yarayan ve işe yaramayan şeyler hakkında deneyimlerinizi paylaşın.
+:::

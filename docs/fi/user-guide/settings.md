@@ -1,9 +1,12 @@
-# Käyttäjäasetukset
+---
+title: Käyttäjäasetukset
+---
 
 Käyttäjäasetukset ovat saatavilla käyttäjäkuvakkeen kautta sovelluksen yläreunassa, sitten **Käyttäjäasetukset**. Sivusto on järjestetty taitettaviin osioihin. Muutokset tulevat voimaan heti, ellei toisin mainita.
 
-!!! note
-    Muutokset käyttäjäasetuksissa vaikuttavat vain omaan tiliisi. Asetukset, jotka vaikuttavat kaikkiin puun käyttäjiin, hallitaan [Hallinta-asetuksissa](../administration/settings.md).
+:::note
+Muutokset käyttäjäasetuksissa vaikuttavat vain omaan tiliisi. Asetukset, jotka vaikuttavat kaikkiin puun käyttäjiin, hallitaan [Hallinta-asetuksissa](../../administration/settings/).
+:::
 
 ## Tili
 
@@ -21,11 +24,11 @@ Syötä uusi sähköpostiosoite ja napsauta **Lähetä** päivittääksesi tilis
 
 Syötä nykyinen salasanasi ja uusi salasana, sitten napsauta **Lähetä**. Pysyt kirjautuneena nykyisellä laitteella, kun taas istuntosi muilla laitteilla ja selaimilla päättyvät 15 minuutin sisällä. Jos olet unohtanut nykyisen salasanasi, käytä **Unohditko salasanan** -linkkiä kirjautumissivulla sen sijaan.
 
-Tämä osio on piilotettu, jos palvelin sallii kirjautumisen vain ulkoisen tarjoajan kautta (katso [OIDC-todennus](../install_setup/oidc.md)).
+Tämä osio on piilotettu, jos palvelin sallii kirjautumisen vain ulkoisen tarjoajan kautta (katso [OIDC-todennus](../../install_setup/oidc/)).
 
 ### Linkitetyt kirjautumistavat
 
-Jos palvelimesi tarjoaa kertakirjautumisen (katso [OIDC-todennus](../install_setup/oidc.md)), voit linkittää tilin tarjoajalta, kuten Googlelta tai organisaatiosi kirjautumiselta, Gramps Web -tiliisi. Voit sitten kirjautua sisään kyseisen tarjoajan kautta ja siirtyä olemassa olevaan tiliisi, roolisi ja muokkauksesi kanssa. Tämä osio näkyy vain, kun kertakirjautuminen on käytössä ja palvelin tukee linkittämistä (Gramps Web API 3.24 ja uudemmat).
+Jos palvelimesi tarjoaa kertakirjautumisen (katso [OIDC-todennus](../../install_setup/oidc/)), voit linkittää tilin tarjoajalta, kuten Googlelta tai organisaatiosi kirjautumiselta, Gramps Web -tiliisi. Voit sitten kirjautua sisään kyseisen tarjoajan kautta ja siirtyä olemassa olevaan tiliisi, roolisi ja muokkauksesi kanssa. Tämä osio näkyy vain, kun kertakirjautuminen on käytössä ja palvelin tukee linkittämistä (Gramps Web API 3.24 ja uudemmat).
 
 Linkittääksesi tilin, napsauta **Linkitä** ja tarjoajan nimeä, kirjaudu sisään tarjoajalla, ja sinut ohjataan takaisin asetuksiisi. Jos et ole kirjautunut sisään äskettäin, sinua pyydetään kirjautumaan sisään uudelleen ensin.
 
@@ -55,7 +58,7 @@ Teema-asetus tallennetaan selaimen paikalliseen tallennustilaan.
 
 #### Oletussukupuunäkymä
 
-Määrittää, mikä kaaviotyyppi avautuu oletuksena, kun navigoit [Sukupuu](tree.md) -sivulle. Vaihtoehtoja ovat Esivanhempien puu, Jälkeläisten puu, Hiekkakellokaavio, Suhdekaavio ja Tuulettimikaavio.
+Määrittää, mikä kaaviotyyppi avautuu oletuksena, kun navigoit [Sukupuu](../tree/) -sivulle. Vaihtoehtoja ovat Esivanhempien puu, Jälkeläisten puu, Hiekkakellokaavio, Suhdekaavio ja Tuulettimikaavio.
 
 Tämä mieltymys tallennetaan selaimen paikalliseen tallennustilaan.
 
@@ -67,5 +70,6 @@ Kopioi nykyinen istuntotunnuksesi leikepöydälle. Tunnusta voidaan käyttää s
 
 Napsauta **Avaa Swagger** avataksesi Swagger UI:n uudessa välilehdessä, jossa istuntosi on jo käytettävissä.
 
-!!! note
-    Istuntotunnus on lyhytaikainen. Kopioi se heti ennen kuin käytät sitä Swaggerissa, sillä se saattaa vanhentua.
+:::note
+Istuntotunnus on lyhytaikainen. Kopioi se heti ennen kuin käytät sitä Swaggerissa, sillä se saattaa vanhentua.
+:::

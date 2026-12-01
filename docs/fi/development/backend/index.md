@@ -1,9 +1,6 @@
 ---
-hide:
-  - toc
+title: Gramps Web -taustakehitys
 ---
-
-# Gramps Web -taustakehitys
 
 Gramps Webin taustaosa kutsutaan [Gramps Web API](https://github.com/gramps-project/gramps-web-api/). Itse asiassa se on enemmän kuin vain sovelluksen tausta: se tarjoaa RESTful-rajapinnan Gramps-tietokannan lukemiseen ja muokkaamiseen.
 

@@ -1,4 +1,6 @@
-# Thiết lập phát triển Backend
+---
+title: Thiết lập phát triển Backend
+---
 
 Trang này liệt kê các bước cần thiết để bắt đầu phát triển [Gramps Web API](https://github.com/gramps-project/gramps-web-api/), thành phần backend (máy chủ) của Gramps Web.
 
@@ -25,12 +27,13 @@ Bạn có thể sử dụng Linux, macOS hoặc Windows làm hệ điều hành 
 
     `Successfully installed gramps-webapi-x.x.x.`
 
-    !!! info
-        Để Xây dựng lại Container Trong Visual Studio Code:
+    :::note
+    Để Xây dựng lại Container Trong Visual Studio Code:
 
-        - Nếu đang ở trong container, sử dụng lệnh "Rebuild in container".
+    - Nếu đang ở trong container, sử dụng lệnh "Rebuild in container".
 
-        - Nếu đang ở chế độ xem thư mục (tức là không ở trong container) sử dụng lệnh "Rebuild and Reopen in Container".
+    - Nếu đang ở chế độ xem thư mục (tức là không ở trong container) sử dụng lệnh "Rebuild and Reopen in Container".
+    :::
 
 ## Nhiệm vụ
 
@@ -38,9 +41,9 @@ Nếu bạn chỉ đang sửa đổi mã backend, bạn không nhất thiết ph
 
 Tuy nhiên, việc chạy một máy chủ là hữu ích nếu bạn
 
-- muốn thử nghiệm các thay đổi của mình với các yêu cầu HTTP thực (xem [các truy vấn thủ công](queries.md)), 
+- muốn thử nghiệm các thay đổi của mình với các yêu cầu HTTP thực (xem [các truy vấn thủ công](../queries/)), 
 - muốn xem trước tác động của các thay đổi trên toàn bộ ứng dụng Gramps Web, hoặc
-- cũng muốn thực hiện các thay đổi đồng thời trên frontend (xem [thiết lập phát triển frontend](../frontend/setup.md)).
+- cũng muốn thực hiện các thay đổi đồng thời trên frontend (xem [thiết lập phát triển frontend](../../frontend/setup/)).
 
 Việc chạy máy chủ được đơn giản hóa trong dev container bằng các nhiệm vụ được định nghĩa trước. Bạn có thể chạy các nhiệm vụ này từ bảng lệnh (Ctrl+Shift+P hoặc Cmd+Shift+P) bằng cách chọn "Tasks: Run Task" và sau đó chọn một trong các tùy chọn sau:
 - "Serve Web API" - khởi động máy chủ phát triển Flask trên cổng 5555 với ghi nhật ký gỡ lỗi được bật

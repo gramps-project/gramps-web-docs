@@ -1,16 +1,20 @@
-# Tùy chỉnh cây
+---
+title: Tùy chỉnh cây
+---
 
-Chủ sở hữu và quản trị viên cây có thể điều chỉnh tên và giao diện của cây, cũng như trang chính của nó, cho tất cả người dùng. Các cài đặt này nằm trong phần **Cài đặt cây** và **Tùy chỉnh** của [Cài đặt quản trị](settings.md).
+Chủ sở hữu và quản trị viên cây có thể điều chỉnh tên và giao diện của cây, cũng như trang chính của nó, cho tất cả người dùng. Các cài đặt này nằm trong phần **Cài đặt cây** và **Tùy chỉnh** của [Cài đặt quản trị](../settings/).
 
 ## Tên cây gia đình
 
-!!! note
-    Việc đổi tên cây chỉ hoạt động trong một [cài đặt nhiều cây](../install_setup/multi-tree.md) hoặc khi `TREE_ID` được thiết lập rõ ràng trong [cấu hình máy chủ](../install_setup/configuration.md). Trong một cài đặt mặc định với một cây duy nhất mà không có `TREE_ID` được thiết lập, điều này sẽ gây ra lỗi.
+:::note
+Việc đổi tên cây chỉ hoạt động trong một [cài đặt nhiều cây](../../install_setup/multi-tree/) hoặc khi `TREE_ID` được thiết lập rõ ràng trong [cấu hình máy chủ](../../install_setup/configuration/). Trong một cài đặt mặc định với một cây duy nhất mà không có `TREE_ID` được thiết lập, điều này sẽ gây ra lỗi.
+:::
 
 Điều này cho phép thay đổi tên của cơ sở dữ liệu cây gia đình Gramps bên dưới. Nhập một tên mới và nhấp vào **Đổi tên** để áp dụng.
 
-!!! tip
-    Nếu bạn chỉ muốn thay đổi tên hiển thị trong thanh ứng dụng mà không đổi tên cơ sở dữ liệu, hãy sử dụng cài đặt [Tiêu đề ứng dụng](#app-title) thay thế.
+:::tip
+Nếu bạn chỉ muốn thay đổi tên hiển thị trong thanh ứng dụng mà không đổi tên cơ sở dữ liệu, hãy sử dụng cài đặt [Tiêu đề ứng dụng](#app-title) thay thế.
+:::
 
 ## Thông tin nhà nghiên cứu
 

@@ -1,6 +1,8 @@
-# Gramps Web DigitalOcean 1-Click -sovellus
+---
+title: Gramps Web DigitalOcean 1-Click -sovellus
+---
 
-Sen sijaan, että [määrittäisit Gramps Webin itse](deployment.md), voit myös käyttää [Gramps Web DigitalOcean 1-Click -sovellusta](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy). Digital Ocean isännöi Gramps Webin demoversiota.
+Sen sijaan, että [määrittäisit Gramps Webin itse](../deployment/), voit myös käyttää [Gramps Web DigitalOcean 1-Click -sovellusta](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy). Digital Ocean isännöi Gramps Webin demoversiota.
 
 <a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="DigitalOcean Referral Badge" /></a>
 
@@ -8,8 +10,9 @@ Osana määritysprosessia sinun on luotava tili DigitalOcean-palveluun ja valitt
 
 Tätä voidaan pitää tällä hetkellä yksinkertaisimpana tapana ottaa käyttöön oma, itse ylläpidetty Gramps Web -instanssi SSL-suojauksella ilman omien laitteistojen käyttöä.
 
-!!! info
-    Huomaa, että maksat DigitalOceanille isännöintipalveluista. Grampsin avoimen lähdekoodin projekti ei tarjoa maksullista tukea.
+:::note
+Huomaa, että maksat DigitalOceanille isännöintipalveluista. Grampsin avoimen lähdekoodin projekti ei tarjoa maksullista tukea.
+:::
 
 ## Vaihe 1: Luo DigitalOcean-tili
 
@@ -40,7 +43,7 @@ Gramps Web -instanssisi pitäisi nyt olla käytettävissä verkkotunnuksesi juur
 
 ## Määrityksen muuttaminen myöhemmin
 
-Asennuskomentosarja tallentaa perus-URL-osoitteen ja sähköpostiasetukset tiedostoon `/root/letsencrypt.env` [määritysasetuksina](configuration.md), joiden etuliitteenä on `GRAMPSWEB_`, esimerkiksi
+Asennuskomentosarja tallentaa perus-URL-osoitteen ja sähköpostiasetukset tiedostoon `/root/letsencrypt.env` [määritysasetuksina](../configuration/), joiden etuliitteenä on `GRAMPSWEB_`, esimerkiksi
 
 ```
 GRAMPSWEB_EMAIL_HOST=smtp.example.com

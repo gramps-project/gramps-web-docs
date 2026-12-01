@@ -1,4 +1,6 @@
-# Sử Dụng Phím Tắt
+---
+title: Sử Dụng Phím Tắt
+---
 
 Phím tắt cho phép bạn điều hướng nhanh chóng qua Gramps Web mà không cần sử dụng chuột, giúp tiết kiệm thời gian và số lần nhấp chuột.
 

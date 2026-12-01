@@ -1,14 +1,12 @@
 ---
-hide:
-  - toc
+title: User Guide
 ---
-
-# User Guide
 
 This section documents the features available to users of Gramps Web.
 
-!!! note "Not seeing all features?"
-    Gramps Web uses a role-based permission system. Some features – such as editing data, managing tags, or viewing private records – are only available to users with sufficient permissions. You can check your current role in [User Settings](settings.md). If you need more access, contact your tree owner or administrator. See [User system](../install_setup/users.md) for a description of all roles.
+:::note[Not seeing all features?]
+Gramps Web uses a role-based permission system. Some features – such as editing data, managing tags, or viewing private records – are only available to users with sufficient permissions. You can check your current role in [User Settings](settings/). If you need more access, contact your tree owner or administrator. See [User system](../install_setup/users/) for a description of all roles.
+:::
 
 ## Navigating the interface
 
@@ -32,8 +30,9 @@ The sidebar (or hamburger menu on mobile) is the primary way to move between sec
 - **Export** – export the family tree
 - **Revisions** – full transaction history (visible to members and above)
 
-!!! note
-    Tags are no longer managed from the sidebar – tag management has moved to [Administration Settings](../administration/settings.md#tags) (Owner/Administrator only). See [Tags](tags.md) for how tags are used.
+:::note
+Tags are no longer managed from the sidebar – tag management has moved to [Administration Settings](../administration/settings/#tags) (Owner/Administrator only). See [Tags](tags/) for how tags are used.
+:::
 
 ### Top app bar
 
@@ -41,7 +40,7 @@ The bar at the top of every page contains:
 
 - **Add** (plus icon, visible to contributors and above) – opens a menu to create a new object: Person, Family, Event, Place, Source, Citation, Repository, Note, Media Object, or Task
 - **Search** (magnifying glass) – opens the search page
-- **Bell** – opens the [notifications](notifications.md), including changes by other users and finished background tasks
+- **Bell** – opens the [notifications](notifications/), including changes by other users and finished background tasks
 - **User icon** – opens the settings menu: User Settings, Administration (owners only), Manage Users (owners only), System Info
 
 ## The home page (dashboard)
@@ -56,15 +55,16 @@ The dashboard is shown when you first log in. It has two columns:
 
 **Right column:**
 
-- **Recent blog posts** – the latest entries from the [blog](blog.md), if any exist.
+- **Recent blog posts** – the latest entries from the [blog](blog/), if any exist.
 - **Statistics** – a summary of object counts in the tree (number of people, families, events, etc.).
 
 While the tree is still empty, the dashboard hides the panels that would have nothing to show and instead displays a **Get started** card for users with edit permissions: it first offers to create a person or import a family tree file, and once people exist, to connect them by creating a family. The card disappears as soon as the tree contains a family.
 
-If the tree administrator has configured a **home page note** and/or a **home page image**, these are displayed prominently above the main columns. The image appears beside the note text when both are set. See [Administration Settings](../administration/customization.md) for how to configure these.
+If the tree administrator has configured a **home page note** and/or a **home page image**, these are displayed prominently above the main columns. The image appears beside the note text when both are set. See [Administration Settings](../administration/customization/) for how to configure these.
 
-!!! tip
-    If the tree is empty and you have edit permissions, the dashboard shows a "Get started" prompt with buttons to add your first person or import a family tree file.
+:::tip
+If the tree is empty and you have edit permissions, the dashboard shows a "Get started" prompt with buttons to add your first person or import a family tree file.
+:::
 
 ## Installing Gramps Web as an app
 
@@ -79,5 +79,6 @@ How you install it depends on your browser:
 
 Nothing changes about how Gramps Web works, and no data is stored differently – it is the same application, just presented as a standalone app.
 
-!!! note
-    Gramps Web still needs to reach your server to show your data, so an installed app does not let you browse your family tree offline.
+:::note
+Gramps Web still needs to reach your server to show your data, so an installed app does not let you browse your family tree offline.
+:::

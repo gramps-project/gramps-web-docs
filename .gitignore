@@ -9,3 +9,7 @@ site
 site/
 .env
 *.pyc
+# Astro / Starlight
+node_modules/
+dist/
+.astro/

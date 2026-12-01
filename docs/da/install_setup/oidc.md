@@ -1,9 +1,12 @@
-# OIDC Authentication
+---
+title: OIDC Authentication
+---
 
 Gramps Web understøtter OpenID Connect (OIDC) autentificering, hvilket giver brugerne mulighed for at logge ind ved hjælp af eksterne identitetsudbydere. Dette inkluderer de indbyggede udbydere Google og Microsoft samt brugerdefinerede OIDC-udbydere som Keycloak, Authentik og Authelia.
 
-!!! warning "GitHub som OIDC-udbyder understøttes ikke længere"
-    Hvis du har `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` indstillet fra en tidligere version, skal du fjerne dem – de ignoreres nu, og brugere, der tidligere loggede ind via GitHub, kan ikke længere logge ind på den måde. GitHub er en OAuth 2.0-udbyder, ikke en OpenID Connect-udbyder, og returnerede aldrig den påstand, som Gramps Web er afhængig af for identitet, så det var aldrig helt pålideligt.
+:::caution[GitHub som OIDC-udbyder understøttes ikke længere]
+Hvis du har `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` indstillet fra en tidligere version, skal du fjerne dem – de ignoreres nu, og brugere, der tidligere loggede ind via GitHub, kan ikke længere logge ind på den måde. GitHub er en OAuth 2.0-udbyder, ikke en OpenID Connect-udbyder, og returnerede aldrig den påstand, som Gramps Web er afhængig af for identitet, så det var aldrig helt pålideligt.
+:::
 
 ## Oversigt
 
@@ -17,10 +20,11 @@ OIDC autentificering giver dig mulighed for at:
 
 ## Konfiguration
 
-For at aktivere OIDC autentificering skal du konfigurere de relevante indstillinger i din Gramps Web konfigurationsfil eller miljøvariabler. Se siden [Server Configuration](configuration.md#settings-for-oidc-authentication) for en komplet liste over tilgængelige OIDC-indstillinger.
+For at aktivere OIDC autentificering skal du konfigurere de relevante indstillinger i din Gramps Web konfigurationsfil eller miljøvariabler. Se siden [Server Configuration](../configuration/#settings-for-oidc-authentication) for en komplet liste over tilgængelige OIDC-indstillinger.
 
-!!! info
-    Når du bruger miljøvariabler, skal du huske at præfikse hvert indstillingsnavn med `GRAMPSWEB_` (f.eks. `GRAMPSWEB_OIDC_ENABLED`). Se [Configuration file vs. environment variables](configuration.md#configuration-file-vs-environment-variables) for detaljer.
+:::note
+Når du bruger miljøvariabler, skal du huske at præfikse hvert indstillingsnavn med `GRAMPSWEB_` (f.eks. `GRAMPSWEB_OIDC_ENABLED`). Se [Configuration file vs. environment variables](../configuration/#configuration-file-vs-environment-variables) for detaljer.
+:::
 
 ### Indbyggede Udbydere
 
@@ -31,8 +35,9 @@ Gramps Web har indbygget support for populære identitetsudbydere. For at bruge 
 
 Du kan konfigurere flere udbydere samtidigt. Systemet vil automatisk registrere, hvilke udbydere der er tilgængelige baseret på konfigurationsværdierne.
 
-!!! tip "Microsoft: single-tenant implementeringer"
-    Den indbyggede Microsoft-udbyder bruger multi-tenant `/common` endpointet og accepterer logins fra enhver Microsoft-konto efter design. Hvis du kun vil tillade brugere fra din egen tenant, skal du i stedet bruge [den brugerdefinerede OIDC-udbyder](#custom-oidc-providers) med din tenant-specifikke issuer-URL, hvilket holder issuer-validering aktiv og begrænser logins til den tenant.
+:::tip[Microsoft: single-tenant implementeringer]
+Den indbyggede Microsoft-udbyder bruger multi-tenant `/common` endpointet og accepterer logins fra enhver Microsoft-konto efter design. Hvis du kun vil tillade brugere fra din egen tenant, skal du i stedet bruge [den brugerdefinerede OIDC-udbyder](#custom-oidc-providers) med din tenant-specifikke issuer-URL, hvilket holder issuer-validering aktiv og begrænser logins til den tenant.
+:::
 
 ### Brugerdefinerede OIDC Udbydere
 
@@ -59,7 +64,7 @@ Om PKCE bruges, afgøres ved login som følger:
 - Hvis `OIDC_PKCE` er sat til `False`, bruges PKCE ikke, selvom udbyderen understøtter det.
 - Hvis `OIDC_PKCE` ikke er sat, eller er sat men tom, bruges PKCE, hvis udbyderens discovery-dokument (`/.well-known/openid-configuration`) viser `S256` i `code_challenge_methods_supported`, og bruges ikke ellers.
 
-For de fleste opsætninger behøver du ikke at sætte noget. Sæt `OIDC_PKCE` til `True`, hvis din udbyder kræver PKCE, men ikke annoncerer `S256` i sit discovery-dokument, og til `False`, hvis din udbyder annoncerer `S256`, men håndterer det forkert. Som miljøvariabler skal booleans være små bogstaver (`GRAMPSWEB_OIDC_PKCE=true`), se [Configuration](configuration.md).
+For de fleste opsætninger behøver du ikke at sætte noget. Sæt `OIDC_PKCE` til `True`, hvis din udbyder kræver PKCE, men ikke annoncerer `S256` i sit discovery-dokument, og til `False`, hvis din udbyder annoncerer `S256`, men håndterer det forkert. Som miljøvariabler skal booleans være små bogstaver (`GRAMPSWEB_OIDC_PKCE=true`), se [Configuration](../configuration/).
 
 For de indbyggede udbydere er de tilsvarende indstillinger `OIDC_GOOGLE_PKCE` og `OIDC_MICROSOFT_PKCE`.
 
@@ -69,7 +74,7 @@ PKCE kodeverifikatoren opbevares i brugerens session mellem omdirigeringen til u
 
 På en multi-tree server logges en bruger, der logger ind med en identitet, der allerede er knyttet til en Gramps Web-konto, ind i den konto's træ, så den almindelige login-side fungerer for dem.
 
-For at oprette en *ny* konto med en OIDC-identitet skal Gramps Web vide, hvilket træ den skal tilhøre. Nye brugere skal derfor starte fra træets registreringslink (`/register/<tree_id>`, se [Registration link](../administration/users.md#registration-link-multi-tree-setup-only)), eller fra login-siden for træet (`/login/<tree_id>`). Begge tilbyder de konfigurerede udbydere. At logge ind med en ukendt identitet fra den almindelige login-side nægtes med en besked, der peger på registreringslinket. Dette kræver Gramps Web API 3.25.3 og Gramps Web 26.11.2 eller nyere.
+For at oprette en *ny* konto med en OIDC-identitet skal Gramps Web vide, hvilket træ den skal tilhøre. Nye brugere skal derfor starte fra træets registreringslink (`/register/<tree_id>`, se [Registration link](../../administration/users/#registration-link-multi-tree-setup-only)), eller fra login-siden for træet (`/login/<tree_id>`). Begge tilbyder de konfigurerede udbydere. At logge ind med en ukendt identitet fra den almindelige login-side nægtes med en besked, der peger på registreringslinket. Dette kræver Gramps Web API 3.25.3 og Gramps Web 26.11.2 eller nyere.
 
 Bag kulisserne starter login med:
 
@@ -81,8 +86,9 @@ hvor `tree` er valgfrit, medmindre en ny konto oprettes. At sende ID'en for et t
 
 En OIDC-identitet er bundet til præcist én Gramps Web-konto, som igen tilhører præcist ét træ – at logge ind mod et andet træ fejler i stedet for at flytte kontoen. Der er ingen måde at knytte en enkelt identitet hos udbyderen til konti i flere træer; brugere, der har brug for adgang til flere træer, har brug for separate identiteter hos udbyderen (f.eks. forskellige brugernavne eller konti).
 
-!!! warning
-    En site-administrator konto uden tilknyttet træ (se [creating an admin account](../administration/owner.md)) kan ikke oprettes via OIDC, da en konto oprettet ved en OIDC-login altid tilhører et træ. Opret sådanne konti med et lokalt brugernavn og adgangskode.
+:::caution
+En site-administrator konto uden tilknyttet træ (se [creating an admin account](../../administration/owner/)) kan ikke oprettes via OIDC, da en konto oprettet ved en OIDC-login altid tilhører et træ. Opret sådanne konti med et lokalt brugernavn og adgangskode.
+:::
 
 ### Native apps
 
@@ -139,8 +145,9 @@ Når rolle kortlægning er konfigureret, ved hver login:
 - Hvis rolle-påstanden er til stede, men brugeren tilhører ingen kortlagt gruppe, sættes deres rolle til deaktiveret. Dette er en fail-closed standard, ikke en fejl – Gramps Web kan ikke udlede en rolle for en gruppe, den ikke genkender.
 - Hvis rolle-påstanden er helt fraværende fra tokenet, forbliver den eksisterende rolle uændret; en ny konto standardiseres stadig til deaktiveret.
 
-!!! warning "Google sender ikke en grupper påstand"
-    Googles tokens inkluderer aldrig en `groups` påstand, så med rolle kortlægning aktiveret falder Google-logins ind under "påstand fraværende" ovenfor: eksisterende brugere beholder deres rolle, men nye Google-brugere oprettes deaktiveret og kræver manuel godkendelse. Husk dette, før du aktiverer rolle kortlægning kun for en anden udbyder – det deaktiverer ikke i sig selv eksisterende Google-brugere.
+:::caution[Google sender ikke en grupper påstand]
+Googles tokens inkluderer aldrig en `groups` påstand, så med rolle kortlægning aktiveret falder Google-logins ind under "påstand fraværende" ovenfor: eksisterende brugere beholder deres rolle, men nye Google-brugere oprettes deaktiveret og kræver manuel godkendelse. Husk dette, før du aktiverer rolle kortlægning kun for en anden udbyder – det deaktiverer ikke i sig selv eksisterende Google-brugere.
+:::
 
 Microsoft Entra returnerer app-roller og gruppe-medlemskaber kun i ID-tokenet, ikke fra userinfo-endpointet. Gramps Web fletter ID-tokenets påstande ind i userinfo-svaret, så `OIDC_ROLE_CLAIM` fungerer på samme måde som for andre udbydere; hvor begge indeholder en påstand, har userinfo-værdien forrang.
 
@@ -148,8 +155,9 @@ Microsoft Entra returnerer app-roller og gruppe-medlemskaber kun i ID-tokenet, i
 
 Nye konti oprettet gennem OIDC starter deaktiverede, medmindre rolle kortlægning tildeler dem en rolle (se ovenfor). På en helt ny instans kan ingen godkende en deaktiveret konto, og hvis `OIDC_DISABLE_LOCAL_AUTH` også er aktiveret, er der heller ikke nogen adgangskode-login at falde tilbage på.
 
-!!! warning "Konfigurer en ejer/admin gruppe før første login"
-    Før nogen logger ind via OIDC for første gang, skal du indstille `OIDC_GROUP_OWNER` (eller `OIDC_GROUP_ADMIN`) og sikre, at den første bruger tilhører den gruppe hos udbyderen. Ellers kan instansen slet ikke bootstrappes gennem OIDC.
+:::caution[Konfigurer en ejer/admin gruppe før første login]
+Før nogen logger ind via OIDC for første gang, skal du indstille `OIDC_GROUP_OWNER` (eller `OIDC_GROUP_ADMIN`) og sikre, at den første bruger tilhører den gruppe hos udbyderen. Ellers kan instansen slet ikke bootstrappes gennem OIDC.
+:::
 
 ## Konti og Brugernavne
 
@@ -162,7 +170,7 @@ Et numerisk suffiks tilføjes ved kollision. Der er ingen måde at omdøbe et OI
 
 Et OIDC-login knytter sig aldrig til en eksisterende lokal konto, der tilfældigvis deler sin e-mailadresse – dette er bevidst, da linking af konti via e-mail er en konto-overtagelsesvektor. En bruger, der allerede har en lokal konto, får en anden, separat konto første gang de logger ind via OIDC, medmindre de først knytter udbyderen til deres konto.
 
-Siden Gramps Web API 3.24 kan brugere knytte OIDC-identiteter til deres eksisterende konto og liste og unlinke dem under [User Settings > Linked sign-in methods](../user-guide/settings.md#linked-sign-in-methods). Linking kræver en nylig login og bekræftes med brugerens egen token, så det fungerer også, når frontend er på en anden oprindelse end API'et. En identitet kan kun tilhøre én konto; for at knytte en, der allerede har sin egen konto, skal en administrator først slette den konto (dens redigeringer forbliver, men revisionshistorikken viser ikke længere dens navn). Den sidst knyttede identitet kan kun unlinkes med kontoens nuværende adgangskode, og slet ikke hvis `OIDC_DISABLE_LOCAL_AUTH` er indstillet.
+Siden Gramps Web API 3.24 kan brugere knytte OIDC-identiteter til deres eksisterende konto og liste og unlinke dem under [User Settings > Linked sign-in methods](../../user-guide/settings/#linked-sign-in-methods). Linking kræver en nylig login og bekræftes med brugerens egen token, så det fungerer også, når frontend er på en anden oprindelse end API'et. En identitet kan kun tilhøre én konto; for at knytte en, der allerede har sin egen konto, skal en administrator først slette den konto (dens redigeringer forbliver, men revisionshistorikken viser ikke længere dens navn). Den sidst knyttede identitet kan kun unlinkes med kontoens nuværende adgangskode, og slet ikke hvis `OIDC_DISABLE_LOCAL_AUTH` er indstillet.
 
 E-mailadresser fra udbyderen gemmes kun, hvis udbyderen markerer dem som verificerede (eller udelader `email_verified` påstanden helt); ellers fortsætter login uden at gemme en e-mailadresse. Da e-mailadresser ikke skal være unikke (siden Gramps Web API 3.22), gemmes en adresse, selvom en anden konto allerede bruger den.
 
@@ -170,8 +178,9 @@ E-mailadresser fra udbyderen gemmes kun, hvis udbyderen markerer dem som verific
 
 Gramps Web understøtter Single Sign-Out (SSO logout) for OIDC-udbydere. `GET /api/oidc/logout/` slår op i udbyderens `end_session_endpoint` og returnerer det som `logout_url` i svaret; det er Gramps Web frontend, der navigerer browseren derhen for faktisk at afslutte sessionen hos identitetsudbyderen. `logout_url` er `null`, når udbyderen ikke har nogen `end_session_endpoint`.
 
-!!! warning "Tokens tilbagekaldes ikke ved logout"
-    At logge ud afslutter kun browser-sessionen; der er i øjeblikket ingen måde at tilbagekalde et Gramps Web-token, der allerede er blevet udstedt. Tokens forbliver gyldige, indtil de udløber (`JWT_ACCESS_TOKEN_EXPIRES`, standard 15 minutter for adgangstokens), uanset om brugeren siden har logget ud hos Gramps Web eller hos identitetsudbyderen.
+:::caution[Tokens tilbagekaldes ikke ved logout]
+At logge ud afslutter kun browser-sessionen; der er i øjeblikket ingen måde at tilbagekalde et Gramps Web-token, der allerede er blevet udstedt. Tokens forbliver gyldige, indtil de udløber (`JWT_ACCESS_TOKEN_EXPIRES`, standard 15 minutter for adgangstokens), uanset om brugeren siden har logget ud hos Gramps Web eller hos identitetsudbyderen.
+:::
 
 ## Fejlfinding
 
@@ -215,8 +224,9 @@ Gramps Web beslutter, om der skal bruges PKCE, når et login starter (se [PKCE](
     - Tilstede, men login fejler stadig ved callbacken: udbyderen afviste kodeverifikatoren. Session-cookien kan være gået tabt mellem omdirigeringen og callbacken (se gren 3 ovenfor), eller udbyderen understøtter ikke `S256`, i hvilket tilfælde du skal sætte `OIDC_PKCE` til `False`, hvis udbyderen ikke kræver PKCE.
     - Fraværende: de ovenstående indstillinger blev ikke anvendt. Tjek, at miljøvariablen har det rigtige præfiks og en lille værdi (for eksempel `GRAMPSWEB_OIDC_PKCE=true` i Docker; `True` læses ikke som en boolean), genstart serveren, og se på konfigurationen igen.
 
-!!! note
-    Med PKCE aktiveret hos udbyderen som *valgfrit*, eller slet ikke aktiveret, fungerer logins, uanset om Gramps Web sender en udfordring. Kun udbydere (eller klienter), der er konfigureret til *at kræve* PKCE, gør denne indstilling vigtig.
+:::note
+Med PKCE aktiveret hos udbyderen som *valgfrit*, eller slet ikke aktiveret, fungerer logins, uanset om Gramps Web sender en udfordring. Kun udbydere (eller klienter), der er konfigureret til *at kræve* PKCE, gør denne indstilling vigtig.
+:::
 
 ## Eksempel Konfigurationer
 

@@ -1,16 +1,12 @@
 ---
-hide:
-  - navigation
+title: Gramps Webへの貢献方法
 ---
-
-
-# Gramps Webへの貢献方法
 
 Gramps Webへの貢献を検討していただきありがとうございます！あなたのスキルや興味に応じて、助ける方法はたくさんあります。
 
 ## Gramps Webをあなたの言語に翻訳する手助け
 
-GrampsとGramps Webは数十の異なる言語をサポートしています。アプリの翻訳を手伝うためにプログラミングスキルは必要ありません。私たちは強力なWeblateオンラインツールを翻訳に使用しています。始めるための手順については[こちら](../development/frontend/translation.md)をご覧ください。
+GrampsとGramps Webは数十の異なる言語をサポートしています。アプリの翻訳を手伝うためにプログラミングスキルは必要ありません。私たちは強力なWeblateオンラインツールを翻訳に使用しています。始めるための手順については[こちら](../../development/frontend/translation/)をご覧ください。
 
 
 ## 他のユーザーの質問に答える手助け
@@ -23,12 +19,12 @@ GrampsとGramps Webは数十の異なる言語をサポートしています。�
 
 ## バックエンド開発に貢献する（Python）
 
-Pythonプログラマーであれば、Gramps Webを支えるバックエンドである[Gramps Web API](https://github.com/gramps-project/gramps-web-api/)の開発に貢献してください。始めるための手順については[バックエンド開発](../development/backend/index.md)をご覧ください。
+Pythonプログラマーであれば、Gramps Webを支えるバックエンドである[Gramps Web API](https://github.com/gramps-project/gramps-web-api/)の開発に貢献してください。始めるための手順については[バックエンド開発](../../development/backend/)をご覧ください。
 
 
 ## フロントエンド開発に貢献する（Javascript）
 
-ウェブプログラマーであれば、[Gramps Webのレスポンシブフロントエンド](https://github.com/gramps-project/gramps-web/)の開発に貢献してください。始めるための手順については[フロントエンド開発](../development/frontend/index.md)をご覧ください。
+ウェブプログラマーであれば、[Gramps Webのレスポンシブフロントエンド](https://github.com/gramps-project/gramps-web/)の開発に貢献してください。始めるための手順については[フロントエンド開発](../../development/frontend/)をご覧ください。
 
 ## Syncアドオンに貢献する（Python）
 

@@ -1,4 +1,6 @@
-# Arquitectura
+---
+title: Arquitectura
+---
 
 ## Componentes
 

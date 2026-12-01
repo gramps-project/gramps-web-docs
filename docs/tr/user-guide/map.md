@@ -1,4 +1,6 @@
-# Harita
+---
+title: Harita
+---
 
 Harita sayfası, aile ağacınızdaki tüm yerleri coğrafi harita üzerinde etkileşimli işaretçiler olarak gösterir. Kenar çubuğundan erişilebilir.
 
@@ -6,8 +8,9 @@ Harita sayfası, aile ağacınızdaki tüm yerleri coğrafi harita üzerinde etk
 
 Sadece Gramps veritabanında GPS koordinatları saklanan yerler haritada gösterilir. Koordinatları olmayan yerler sessizce atlanır. GPS koordinatları, yer detay sayfasında ayarlanabilir (yeri düzenleyin ve enlem ile boylam alanlarını doldurun).
 
-!!! ipucu
-    Haritanızda birçok yer eksikse, bir yer detay sayfasını açın ve enlem ile boylamın ayarlanıp ayarlanmadığını kontrol edin. Koordinatları, yerin düzenleme görünümünden doğrudan ekleyebilir veya düzeltebilirsiniz.
+:::note
+Haritanızda birçok yer eksikse, bir yer detay sayfasını açın ve enlem ile boylamın ayarlanıp ayarlanmadığını kontrol edin. Koordinatları, yerin düzenleme görünümünden doğrudan ekleyebilir veya düzeltebilirsiniz.
+:::
 
 Koordinatları olan her yer bir işaretçi olarak gösterilir. Bir işaretçiye tıkladığınızda, yerin adını ve bağlantılı olayları ile kişileri gösteren bir özet kartı açılır. Karttaki yer adına tıklayarak tam yer detay sayfasını açabilirsiniz.
 
@@ -51,8 +54,9 @@ Temel haritayı [OpenHistoricalMap](https://www.openhistoricalmap.org) (OHM) ile
 
 Tarihsel Harita katmanı aktif olduğunda, zaman kaydırıcı aynı zamanda harita karolarını da filtreler: OHM, haritanın seçilen yılda nasıl göründüğünü render eder, bu nedenle tarihsel sınırlar, yer adları ve özellikler modern olanların yerine gösterilir. Bu, hem atalarınızın konumunu hem de çağdaş coğrafi ve siyasi bağlamı tek bir görünümde görmenizi sağlar.
 
-!!! not
-    OpenHistoricalMap kapsamı bölge ve döneme göre değişir. Seyrek katkılara sahip alanlar veya dönemler sınırlı tarihsel detay gösterebilir. Eksik veya yanlış tarihsel veriler fark ederseniz, [OpenHistoricalMap'e katkıda bulunmayı](https://www.openhistoricalmap.org) düşünün – herkesin düzenleyebileceği açık bir topluluk projesidir.
+:::note
+OpenHistoricalMap kapsamı bölge ve döneme göre değişir. Seyrek katkılara sahip alanlar veya dönemler sınırlı tarihsel detay gösterebilir. Eksik veya yanlış tarihsel veriler fark ederseniz, [OpenHistoricalMap'e katkıda bulunmayı](https://www.openhistoricalmap.org) düşünün – herkesin düzenleyebileceği açık bir topluluk projesidir.
+:::
 
 ## Özel harita örtüleri
 
@@ -81,7 +85,7 @@ Yerler, medya nesneleri olarak harita dosyaları eklenebilir – örneğin bir p
 
 Haritada bir yeri seçtiğinizde, harita dosyaları haritanın üstünde çizilir ve dosyada varsa renkler kullanılır. Bu, koordinatları olmayan yerler için de çalışır: harita, dosyaların kapsadığı alana yakınlaştırılır. Yer seçili olduğu sürece, dosyaları "Kendi haritalarınız" altında katman değiştiricide listelenir ve her birini kapatabilirsiniz.
 
-Bir yerin harita dosyasını eklemek için, onu diğer [medya dosyaları](media.md) gibi yerin galerisine ekleyin.
+Bir yerin harita dosyasını eklemek için, onu diğer [medya dosyaları](../media/) gibi yerin galerisine ekleyin.
 
 ## Wikidata binaları
 
@@ -95,5 +99,6 @@ Nesne ekleyebilen kullanıcılar, binanın detaylarında **Yeri kaydet** butonun
 
 Eğer ağaçınızdaki bir yer, binanın bulunduğu aynı konumdaysa, buton **Kaydedilen yeri aç** olarak değişir ve o yeri gösterir.
 
-!!! bilgi
-    Sunucu yöneticisi, `mapWikidata` seçeneği ile [ön uç yapılandırması](../install_setup/frontend-config.md) aracılığıyla Wikidata binaları katmanını kaldırabilir.
+:::note
+Sunucu yöneticisi, `mapWikidata` seçeneği ile [ön uç yapılandırması](../../install_setup/frontend-config/) aracılığıyla Wikidata binaları katmanını kaldırabilir.
+:::

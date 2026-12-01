@@ -1,6 +1,5 @@
 ---
-hide:
-  - toc
+title: Çeviri
 ---
 
 Gramps Web, topluluk tarafından sağlanan Gramps Desktop'un 40'tan fazla dildeki çevirilerini kullanmaktadır. Sadece Web uygulaması için gerekli olan ek dizeler Weblate aracılığıyla çevrilmiştir.

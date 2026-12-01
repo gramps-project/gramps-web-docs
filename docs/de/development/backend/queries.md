@@ -1,3 +1,7 @@
+---
+title: Manuelle Abfragen
+---
+
 Für die Backend- und Frontend-Entwicklung kann es nützlich sein, manuelle Abfragen an die Gramps-Web-API zu senden. Mit HTTPie und jq ist dies bequem einschließlich JWT-Authentifizierung möglich.
 
 ## Installation

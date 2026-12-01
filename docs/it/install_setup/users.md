@@ -1,4 +1,6 @@
-# Sistema utenti
+---
+title: Sistema utenti
+---
 
 Gramps Web non è destinato ad essere esposto a Internet per accesso pubblico, ma solo da parte di utenti autenticati. Gli account utente possono essere creati dal proprietario del sito tramite la riga di comando o l'interfaccia web, oppure tramite auto-registrazione e successiva approvazione da parte del proprietario del sito.
 
@@ -15,13 +17,13 @@ Editore | 3 | Contributore + modifica ed elimina oggetti
 Proprietario | 4 | Editore + gestisci utenti
 Amministratore | 5 | Proprietario + modifica altri alberi in configurazione multi-albero
 
-Se un record è privato è impostato per record, vedere [Record privati](../user-guide/privacy.md). Niente è privato per impostazione predefinita, nemmeno le persone viventi.
+Se un record è privato è impostato per record, vedere [Record privati](../../user-guide/privacy/). Niente è privato per impostazione predefinita, nemmeno le persone viventi.
 
 \* Si noti che il ruolo di "Contributore" è attualmente supportato solo parzialmente; ad esempio, gli oggetti familiari non possono essere aggiunti poiché implicano una modifica degli oggetti persona di Gramps sottostanti dei membri della famiglia. Si raccomanda di utilizzare gli altri ruoli ogni volta che è possibile.
 
 ## Configurare chi può utilizzare la chat AI
 
-Se hai [configurato la chat AI](chat.md), vedrai un'opzione qui per scegliere quali gruppi di utenti sono autorizzati a utilizzare la funzione di chat.
+Se hai [configurato la chat AI](../chat/), vedrai un'opzione qui per scegliere quali gruppi di utenti sono autorizzati a utilizzare la funzione di chat.
 
 ## Gestione utenti
 
@@ -34,7 +36,7 @@ L'account proprietario necessario per accedere per la prima volta all'app web pu
 
 ### Gestione utenti dalla riga di comando
 
-Quando si utilizza [Docker Compose](deployment.md), il comando di base è
+Quando si utilizza [Docker Compose](../deployment/), il comando di base è
 
 ```bash
 docker compose run grampsweb python3 -m gramps_webapi user COMMAND [ARGS]

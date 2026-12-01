@@ -1,7 +1,10 @@
-# Tidslinje
+---
+title: Tidslinje
+---
 
-!!! info
-    Tidslinjevisningen kræver en tilstrækkeligt nyere Gramps Web API-version. Hvis din server er ældre, er **Tidslinje**-elementet skjult fra sidepanelet.
+:::note
+Tidslinjevisningen kræver en tilstrækkeligt nyere Gramps Web API-version. Hvis din server er ældre, er **Tidslinje**-elementet skjult fra sidepanelet.
+:::
 
 **Tidslinje** er et sidepanelelement, der viser alle begivenheder i dit slægtstræ lagt ud kronologisk på en vandret, zoombar tidslinje.
 

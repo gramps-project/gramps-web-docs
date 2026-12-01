@@ -1,6 +1,8 @@
-# Arama
+---
+title: Arama
+---
 
-Arama sayfasına, üst uygulama çubuğundaki büyüteç simgesine tıklayarak veya `s` [klavye kısayolu](shortcuts.md) ile erişebilirsiniz.
+Arama sayfasına, üst uygulama çubuğundaki büyüteç simgesine tıklayarak veya `s` [klavye kısayolu](../shortcuts/) ile erişebilirsiniz.
 
 ## Tam metin araması
 
@@ -15,7 +17,7 @@ Her sonuç, nesne türünü, adını ve bazı ayrıntıları gösterir; örneği
 - `or`, doğrudan yanındaki kelimelere uygulanır: `Meyer or Maier Berlin`, "(Meyer or Maier) ve Berlin" anlamına gelir. Parantezler desteklenmez.
 - **Tırnak işaretleri** bir ifadeyi eşleştirir, yani bu sıradaki kelimeleri: `"Johann Georg"`.
 - **Joker karakter:** sonuna eklenen `*`, herhangi bir sonu eşleştirir; örneğin `Mey*`, "Meyer", "Meyers", "Meyerhofer" vb. ile eşleşir. Bu, ifadeler için de geçerlidir: `"Johann Georg"*`.
-- **Son kelime tamamlanır.** Sorgu bir harf veya rakam ile bitiyorsa, `*` ile bitiyormuş gibi aranır; bu nedenle `Anna Smi` zaten "Anna Smith" bulur. Son kelimeyi tam olarak aramak için sorguyu bir boşlukla bitirin veya kelimeyi tırnak içine alın. Bu, nesne seçicilerin arama kutuları ve [harita](map.md#search) için de geçerlidir.
+- **Son kelime tamamlanır.** Sorgu bir harf veya rakam ile bitiyorsa, `*` ile bitiyormuş gibi aranır; bu nedenle `Anna Smi` zaten "Anna Smith" bulur. Son kelimeyi tam olarak aramak için sorguyu bir boşlukla bitirin veya kelimeyi tırnak içine alın. Bu, nesne seçicilerin arama kutuları ve [harita](../map/#search) için de geçerlidir.
 - `or` ve `and` her durumda tanınır. Bu kelimelerden birini aramak için, onu tırnak içine alın.
 - Kelimeler hariç tutulamaz; "değil" yoktur.
 

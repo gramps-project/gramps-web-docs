@@ -1,4 +1,6 @@
-# Familienbaum
+---
+title: Familienbaum
+---
 
 Die Seite „Familienbaum“ ist über die Seitenleiste erreichbar und zeigt interaktive Diagramme, die auf eine ausgewählte Person zentriert sind. Über Tabs am oberen Rand der Seite stehen fünf Diagrammtypen zur Verfügung.
 
@@ -28,8 +30,9 @@ Zeigt den Beziehungspfad zwischen zwei Personen. Die ausgewählte Person ist ein
 
 Jedes Paar ist durch einen kleinen Familienknoten zwischen den beiden Partnern verbunden. Bewege den Mauszeiger darüber oder klicke bzw. tippe darauf, um die Details der Familie zu sehen – etwa Heiratsdatum und -ort sowie die Kinder – ohne das Diagramm zu verlassen. Die Schaltfläche **Öffnen** in der Vorschau führt zur Seite der Familie. Der Knoten eines nicht verheirateten Paares hat eine gestrichelte Umrandung.
 
-!!! note
-    Dieselbe Person kann im Diagramm mehr als einmal erscheinen – beispielsweise wenn jemand mehrfach verheiratet war und entlang des Pfads in mehreren Familieneinheiten erscheint. Das ist beabsichtigt und kein Fehler.
+:::note
+Dieselbe Person kann im Diagramm mehr als einmal erscheinen – beispielsweise wenn jemand mehrfach verheiratet war und entlang des Pfads in mehreren Familieneinheiten erscheint. Das ist beabsichtigt und kein Fehler.
+:::
 
 ### Fächergrafik
 
@@ -70,8 +73,8 @@ Die Einstellungen für Diagramme werden im lokalen Speicher des Browsers gespeic
 
 ## Standarddiagrammtyp
 
-Der Diagrammtyp, der beim ersten Öffnen der Seite „Familienbaum“ angezeigt wird, kann in den [Benutzereinstellungen](settings.md) konfiguriert werden. Deine gewählte Standardeinstellung gilt auf allen deinen Geräten.
+Der Diagrammtyp, der beim ersten Öffnen der Seite „Familienbaum“ angezeigt wird, kann in den [Benutzereinstellungen](../settings/) konfiguriert werden. Deine gewählte Standardeinstellung gilt auf allen deinen Geräten.
 
 ## Bearbeiten des Stammbaums
 
-Benutzer mit der Rolle „Bearbeiter“ oder höher können Personen direkt über das Vorfahrendiagramm hinzufügen und verknüpfen. Einzelheiten findest du unter [Bearbeiten des Stammbaums](tree-edit.md).
+Benutzer mit der Rolle „Bearbeiter“ oder höher können Personen direkt über das Vorfahrendiagramm hinzufügen und verknüpfen. Einzelheiten findest du unter [Bearbeiten des Stammbaums](../tree-edit/).

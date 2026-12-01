@@ -1,4 +1,6 @@
-# Sử dụng quản lý tác vụ tích hợp sẵn
+---
+title: Sử dụng quản lý tác vụ tích hợp sẵn
+---
 
 Gramps Web chứa một công cụ quản lý tác vụ genealogi tích hợp sẵn. Nó được thiết kế để giúp các nhà nghiên cứu lập kế hoạch và ưu tiên, nhưng cũng để tài liệu hóa các tác vụ của họ. Đó là lý do tại sao các tác vụ được đại diện như các nguồn trong cơ sở dữ liệu Gramps. Sau khi hoàn thành một tác vụ, nội dung liên quan có thể phục vụ như một nguồn tài liệu hóa quá trình nghiên cứu.
 
@@ -25,7 +27,7 @@ Theo mặc định, danh sách tác vụ được sắp xếp theo trạng thái
 
 Nhấp vào một tác vụ để mở nó. Người dùng có quyền chỉnh sửa cũng có thể nhấp vào biểu tượng trạng thái của một tác vụ để thay đổi trạng thái của nó trực tiếp trong danh sách, ví dụ để đánh dấu nó là đã hoàn thành.
 
-Nút **lọc** ở trên danh sách lọc các tác vụ theo tiêu đề, trạng thái, ưu tiên, hoặc thẻ, với một biểu thức [GOQL](goql.md), hoặc với [bộ lọc nâng cao](lists.md#advanced-filter). Đánh dấu nhiều trạng thái hoặc ưu tiên sẽ hiển thị các tác vụ với bất kỳ trạng thái nào trong số đó, ví dụ tất cả các tác vụ mở và bị chặn.
+Nút **lọc** ở trên danh sách lọc các tác vụ theo tiêu đề, trạng thái, ưu tiên, hoặc thẻ, với một biểu thức [GOQL](../goql/), hoặc với [bộ lọc nâng cao](../lists/#advanced-filter). Đánh dấu nhiều trạng thái hoặc ưu tiên sẽ hiển thị các tác vụ với bất kỳ trạng thái nào trong số đó, ví dụ tất cả các tác vụ mở và bị chặn.
 
 ## Chỉnh sửa một tác vụ
 

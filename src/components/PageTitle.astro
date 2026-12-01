@@ -1,0 +1,24 @@
+---
+// Page title, with the publication date and author below the title of blog posts.
+import Default from '@astrojs/starlight/components/PageTitle.astro'
+
+const { entry, lang } = Astro.locals.starlightRoute
+const { date, author } = entry.data
+---
+
+<Default />
+{date && (
+  <p class="gw-post-date">
+    <time datetime={date.toISOString().slice(0, 10)}>
+      {new Intl.DateTimeFormat(lang, { dateStyle: 'long' }).format(date)}
+    </time>
+    {author && <span> · {author}</span>}
+  </p>
+)}
+
+<style>
+  .gw-post-date {
+    margin-top: 0.75rem;
+    color: var(--sl-color-gray-4);
+  }
+</style>

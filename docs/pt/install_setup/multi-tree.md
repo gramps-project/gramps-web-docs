@@ -1,4 +1,6 @@
-# Configuração para hospedar várias árvores
+---
+title: Configuração para hospedar várias árvores
+---
 
 Por padrão, o Gramps Web permite o acesso a um único banco de dados de árvore genealógica (“árvore”), especificado no arquivo de configuração.
 
@@ -28,7 +30,7 @@ Os nomes de usuário devem ser exclusivos em *todas* as árvores. Os endereços 
 
 ## Criar uma nova árvore
 
-Para criar uma nova árvore, é recomendado fazer um POST para o endpoint `/trees/` em vez de usar a CLI do Gramps. Isso usará um UUIDv4 como ID da árvore, o que leva a uma segurança adicional, pois o nome não pode ser adivinhado. Árvores recém-criadas usam o backend de banco de dados definido na opção de configuração `NEW_DB_BACKEND`: SQLite (o padrão) ou SharedPostgreSQL. Veja [Usando um banco de dados PostgreSQL](postgres.md) para mais detalhes.
+Para criar uma nova árvore, é recomendado fazer um POST para o endpoint `/trees/` em vez de usar a CLI do Gramps. Isso usará um UUIDv4 como ID da árvore, o que leva a uma segurança adicional, pois o nome não pode ser adivinhado. Árvores recém-criadas usam o backend de banco de dados definido na opção de configuração `NEW_DB_BACKEND`: SQLite (o padrão) ou SharedPostgreSQL. Veja [Usando um banco de dados PostgreSQL](../postgres/) para mais detalhes.
 
 ## Autorizar
 
@@ -56,4 +58,4 @@ python -m gramps_webapi --config /app/config/config.cfg user fill-tree TREE_ID
 
 ## Personalizar o frontend
 
-A página de registro acessível a partir da página de login não funciona em uma configuração de múltiplas árvores, uma vez que uma árvore precisa ser especificada para o registro. Assim, é aconselhável definir `hideRegisterLink` como `true` na [configuração do frontend](frontend-config.md).
+A página de registro acessível a partir da página de login não funciona em uma configuração de múltiplas árvores, uma vez que uma árvore precisa ser especificada para o registro. Assim, é aconselhável definir `hideRegisterLink` como `true` na [configuração do frontend](../frontend-config/).

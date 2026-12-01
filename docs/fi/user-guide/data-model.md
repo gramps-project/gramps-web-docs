@@ -1,4 +1,6 @@
-# Kuinka Gramps järjestää tietoja
+---
+title: Kuinka Gramps järjestää tietoja
+---
 
 Gramps Web tallentaa sukupuun ei kaaviona, vaan erillisinä objekteina – ihmisinä, perheinä, tapahtumina, paikkoina, lähteinä ja niin edelleen – jotka ovat toisiinsa linkitettyjä. Kun tiedät, miten nämä objektit liittyvät toisiinsa, tietojen syöttäminen muuttuu ennakoitavaksi: mitä tahansa, mihin haluat linkittää, on ensin oltava olemassa.
 
@@ -18,7 +20,7 @@ Gramps Web käyttää samaa tietomallia kuin Gramps Desktop, joten kaikki täll�
 | Huomautus | Vapaa teksti | Transkriptio, tutkimusmuistiinpanot |
 | Mediakohde | Tiedosto | Valokuva, skannattu todistus |
 
-Jokaisella objektityypillä on oma luettelo Gramps Webissä, katso [Luettelot](lists.md).
+Jokaisella objektityypillä on oma luettelo Gramps Webissä, katso [Luettelot](../lists/).
 
 ## Ihmiset ja perheet
 
@@ -30,7 +32,7 @@ Vanhempia ja lapsia ei linkitetä suoraan toisiinsa, vaan **perheen** kautta. Pe
 
 Henkilö voi olla lapsi yhdessä perheessä ja kumppani useissa. Jokaisella lapsella on suhde jokaiseen vanhempaan, kuten syntymä, adoptio tai lapsipuoli, ja jokaisella perheellä on suhteen tyyppi, kuten avioliitto tai rekisteröity parisuhde.
 
-Tämä on syy siihen, miksi "vanhempien lisääminen" henkilöön tarkoittaa, että henkilö lisätään lapsena perheeseen – mitä [puukaavio](tree-edit.md) tekee puolestasi yhdessä vaiheessa.
+Tämä on syy siihen, miksi "vanhempien lisääminen" henkilöön tarkoittaa, että henkilö lisätään lapsena perheeseen – mitä [puukaavio](../tree-edit/) tekee puolestasi yhdessä vaiheessa.
 
 ## Tapahtumat
 
@@ -49,30 +51,31 @@ Paikat, lähteet, viittaukset, arkistot, huomautukset ja mediakohteet ovat olema
 - **Paikat ovat pesäkkäin.** Paikka voi olla suuremman paikan sisällä – kylä maakunnassa, maakunta maassa – joten sinun ei tarvitse toistaa koko hierarkiaa jokaiselle kylälle.
 - **Lähteet ja viittaukset ovat erillisiä.** Lähde on seurakuntarekisteri kokonaisuudessaan; viittaus on tietty merkintä, joka tukee faktaa, sen sivun, päivämäärän ja luottamuksesi siihen. Monet viittaukset voivat osoittaa samaan lähteeseen.
 
-Jos olet vahingossa luonut saman paikan tai lähteen kahdesti, voit [yhdistää kaksoiskappaleet](lists.md#merge).
+Jos olet vahingossa luonut saman paikan tai lähteen kahdesti, voit [yhdistää kaksoiskappaleet](../lists/#merge).
 
 ## Objektin sivun muokkaaminen
 
 Lähteen, arkiston tai mediakohteen sivulla napsauta otsikkoa muokkaustilassa muuttaaksesi sitä (mediakohteen kohdalla sen kuvausta). Paina Enter, napsauta ✓ tai napsauta muualle tallentaaksesi; paina Escape tai napsauta ✕ peruuttaaksesi.
 
-Useimmat luettelot objektin sivulla säilyttävät antamasi järjestyksen, esimerkiksi tapahtumat, nimet, attribuutit, osoitteet, viittaukset tai perheen lapset. Muokkaustilassa valitse rivi ja siirrä se ylös- ja alaspainikkeilla tai vedä se uuteen sijaintiin: hiirellä paina riviä ja siirrä se; kosketusnäytöllä paina ja pidä riviä, kunnes se nousee. Paina Escape vetäessäsi peruuttaaksesi. Mediagalleriaa voidaan järjestää samalla tavalla, katso [Profiilikuvat](media.md#profile-pictures).
+Useimmat luettelot objektin sivulla säilyttävät antamasi järjestyksen, esimerkiksi tapahtumat, nimet, attribuutit, osoitteet, viittaukset tai perheen lapset. Muokkaustilassa valitse rivi ja siirrä se ylös- ja alaspainikkeilla tai vedä se uuteen sijaintiin: hiirellä paina riviä ja siirrä se; kosketusnäytöllä paina ja pidä riviä, kunnes se nousee. Paina Escape vetäessäsi peruuttaaksesi. Mediagalleriaa voidaan järjestää samalla tavalla, katso [Profiilikuvat](../media/#profile-pictures).
 
 ## Kotihenkilö
 
-Kotihenkilö on henkilö, josta sukupuun kaaviot alkavat ja oletuslähtökohta raporteille. Katso [Ensimmäinen kirjautuminen](first-login.md) siitä, miten se asetetaan.
+Kotihenkilö on henkilö, josta sukupuun kaaviot alkavat ja oletuslähtökohta raporteille. Katso [Ensimmäinen kirjautuminen](../first-login/) siitä, miten se asetetaan.
 
-!!! huomautus "Eri kuin Gramps Desktop"
-    Gramps Desktopissa Kotihenkilö tallennetaan sukupuun tietokantaan, joten se on sama kaikille, jotka avaavat kyseisen tietokannan. Gramps Web ei käytä sitä. Sen sijaan Kotihenkilö tallennetaan selaimeesi, erikseen jokaiselle puulle: sitä ei jaeta muiden käyttäjien kanssa, eikä se seuraa sinua toiseen selaimeen tai laitteeseen. Kun tulet puun Gramps Desktopista tai käytät Gramps Webiä toisella laitteella, sinun on asetettava se uudelleen.
+:::note[Eri kuin Gramps Desktop]
+Gramps Desktopissa Kotihenkilö tallennetaan sukupuun tietokantaan, joten se on sama kaikille, jotka avaavat kyseisen tietokannan. Gramps Web ei käytä sitä. Sen sijaan Kotihenkilö tallennetaan selaimeesi, erikseen jokaiselle puulle: sitä ei jaeta muiden käyttäjien kanssa, eikä se seuraa sinua toiseen selaimeen tai laitteeseen. Kun tulet puun Gramps Desktopista tai käytät Gramps Webiä toisella laitteella, sinun on asetettava se uudelleen.
+:::
 
 ## Suositeltu järjestys
 
 Kun syötät uutta perhettä käsin, tämä järjestys välttää hyppimistä lomakkeiden välillä:
 
 1. **Paikat ja lähteet.** Luo tarvitsemasi paikat ja, jos tallennat lähteitä, lähde, jota käytät.
-2. **Ihmiset.** Lisää ihmiset heidän syntymä- ja kuolinpäivillään ja -paikoillaan. Tämä on nopeinta sukupuun kaavion muokkaustilassa, joka luo perheet puolestasi – katso [Aloita uusi puu](start-tree.md) ja [Sukupuun muokkaaminen](tree-edit.md).
+2. **Ihmiset.** Lisää ihmiset heidän syntymä- ja kuolinpäivillään ja -paikoillaan. Tämä on nopeinta sukupuun kaavion muokkaustilassa, joka luo perheet puolestasi – katso [Aloita uusi puu](../start-tree/) ja [Sukupuun muokkaaminen](../tree-edit/).
 3. **Lisätapahtumat.** Avaa perhe (esimerkiksi henkilön Suhteet-välilehdeltä) lisätäksesi avioliiton, ja henkilön sivu lisätäksesi muita tapahtumia.
 4. **Viittaukset.** Henkilön, tapahtuman tai muun objektin Lähdeviittaukset-välilehdellä, jota lähde tukee, lisää uusi viittaus, valitse lähde ja syötä sivu.
-5. **Huomautukset ja media.** Liitä transkriptioita, valokuvia ja skannauksia – katso [Lisää mediakuvia](media.md).
+5. **Huomautukset ja media.** Liitä transkriptioita, valokuvia ja skannauksia – katso [Lisää mediakuvia](../media/).
 
 ## Päivämäärien syöttäminen
 
@@ -91,9 +94,10 @@ Aikavälin osalta kumpikin kahdesta päivämäärästä ("Alkaen" ja "Päättyen
 
 **Laatu** ja **Kalenteri** -kentät ovat kohdassa **Lisää vaihtoehtoja**, joka avautuu itsestään, kun päivämäärä käyttää kumpaakin niistä. Laatu tallentaa, miten päädyit päivämäärään: "Arvioitu" koulutetulle arvaukselle, "Laskettu" päivämäärälle, joka on johdettu muista tiedoista, kuten syntymävuosi, joka on laskettu kuolinikästä.
 
-!!! varoitus "Noin ja arvioidut päivämäärät kattavat 50 vuotta kumpaankin suuntaan"
-    Kun Gramps vertaa päivämääriä, se käsittelee "noin" -tyyppistä päivämäärää – ja mitä tahansa päivämäärää, jonka laatu on "Arvioitu" – aikavälinä, joka ulottuu 50 vuotta ennen ja 50 vuotta jälkeen annetun päivämäärän. Esimerkiksi, kun suodatat Ihmiset-luetteloa henkilöille, jotka ovat syntyneet välillä 1840 ja 1860, löydät myös henkilön, joka on syntynyt "noin 1880", koska tätä päivämäärää pidetään kattavan aikavälin 1830–1930. Samalla tavalla "ennen" ja "jälkeen" otetaan huomioon jopa 50 vuotta ennen tai jälkeen päivämäärän.
+:::note[Noin ja arvioidut päivämäärät kattavat 50 vuotta kumpaankin suuntaan]
+Kun Gramps vertaa päivämääriä, se käsittelee "noin" -tyyppistä päivämäärää – ja mitä tahansa päivämäärää, jonka laatu on "Arvioitu" – aikavälinä, joka ulottuu 50 vuotta ennen ja 50 vuotta jälkeen annetun päivämäärän. Esimerkiksi, kun suodatat Ihmiset-luetteloa henkilöille, jotka ovat syntyneet välillä 1840 ja 1860, löydät myös henkilön, joka on syntynyt "noin 1880", koska tätä päivämäärää pidetään kattavan aikavälin 1830–1930. Samalla tavalla "ennen" ja "jälkeen" otetaan huomioon jopa 50 vuotta ennen tai jälkeen päivämäärän.
 
-    Tämä voi johtaa yllättäviin tuloksiin, joten käytä "noin" ja "Arvioitu" vain silloin, kun et voi tarkentaa päivämäärää. Jos tiedät lyhyemmän aikavälin, Aikaväli, kuten "välillä 1878 ja 1882", on tarkempi.
+Tämä voi johtaa yllättäviin tuloksiin, joten käytä "noin" ja "Arvioitu" vain silloin, kun et voi tarkentaa päivämäärää. Jos tiedät lyhyemmän aikavälin, Aikaväli, kuten "välillä 1878 ja 1882", on tarkempi.
+:::
 
 Kalenteri antaa sinun syöttää päivämäärän alkuperäisessä asiakirjassa käytetyssä kalenterissa, kuten Julian kalenterissa, sen sijaan, että muuntasit sen itse.

@@ -1,4 +1,6 @@
-# Konto für den Baumbesitzer erstellen
+---
+title: Konto für den Baumbesitzer erstellen
+---
 
 Bevor du Gramps Web verwenden kannst, musst du ein Konto für den Baumbesitzer erstellen. Wenn für einen bestimmten Stammbaum kein Benutzerkonto vorhanden ist, wird ein Formular zum Erstellen eines Kontos angezeigt. Das Formular hängt davon ab, ob der Server für einen einzelnen Stammbaum oder für mehrere Stammbäume eingerichtet ist.
 

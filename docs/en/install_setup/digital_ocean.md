@@ -1,6 +1,8 @@
-# Gramps Web DigitalOcean 1-Click App
+---
+title: Gramps Web DigitalOcean 1-Click App
+---
 
-Instead of [setting up Gramps Web yourself](deployment.md), you can also use the [Gramps Web DigitalOcean 1-Click App](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy).  Digital Ocean hosts the Demo version of Gramps Web.
+Instead of [setting up Gramps Web yourself](../deployment/), you can also use the [Gramps Web DigitalOcean 1-Click App](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy).  Digital Ocean hosts the Demo version of Gramps Web.
 
 <a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="DigitalOcean Referral Badge" /></a>
 
@@ -8,8 +10,9 @@ As part of the setup procedure, you will have to sign up for an account with Dig
 
 Arguably, this is currently the simplest way to deploy your own, self-hosted Gramps Web instance, secured with SSL, without using your own hardware.
 
-!!! info
-    Note that you will be paying DigitalOcean for the hosting services. The Gramps open source project does not provide paid support.
+:::note
+Note that you will be paying DigitalOcean for the hosting services. The Gramps open source project does not provide paid support.
+:::
 
 ## Step 1: Create a DigitalOcean account
 
@@ -40,7 +43,7 @@ Your Gramps Web instance should now be accessible at the root of your domain, wi
 
 ## Changing the configuration later
 
-The setup script stores the base URL and the e-mail settings in the file `/root/letsencrypt.env` as [configuration options](configuration.md) prefixed with `GRAMPSWEB_`, e.g.
+The setup script stores the base URL and the e-mail settings in the file `/root/letsencrypt.env` as [configuration options](../configuration/) prefixed with `GRAMPSWEB_`, e.g.
 
 ```
 GRAMPSWEB_EMAIL_HOST=smtp.example.com
@@ -53,6 +56,3 @@ To add or change settings, edit this file on the droplet and apply the change wi
 ```bash
 cd /opt/grampsweb && docker compose up -d
 ```
-
-
-

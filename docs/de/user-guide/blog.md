@@ -1,4 +1,6 @@
-# Verwende den integrierten Blog
+---
+title: Verwende den integrierten Blog
+---
 
 Der Blog dient dazu, Geschichten über deine Familienforschung zu präsentieren.
 
@@ -20,7 +22,7 @@ Beim Speichern des Formulars werden die zugrunde liegende Quelle, Notiz und das 
 
 ### Einen Beitrag manuell hinzufügen
 
-Du kannst einen Beitrag auch erstellen, indem du die zugrunde liegenden Objekte selbst anlegst. Dies ist die einzige Möglichkeit, dies in Gramps Desktop zu tun ([synchronisiert](../administration/sync.md) mit Gramps Web), und die Schritte sind in beiden Anwendungen gleich:
+Du kannst einen Beitrag auch erstellen, indem du die zugrunde liegenden Objekte selbst anlegst. Dies ist die einzige Möglichkeit, dies in Gramps Desktop zu tun ([synchronisiert](../../administration/sync/) mit Gramps Web), und die Schritte sind in beiden Anwendungen gleich:
 
 - Füge eine neue Quelle hinzu. Der Titel der Quelle wird zum Titel deines Blogbeitrags, der Autor der Quelle zum Autor des Beitrags.
 - Verknüpfe die Quelle optional mit einem Archiv, das deinem Gramps-Web-Blog entspricht.

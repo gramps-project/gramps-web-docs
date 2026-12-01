@@ -1,6 +1,8 @@
-# Gramps Web DigitalOcean 1-Tık Uygulaması
+---
+title: Gramps Web DigitalOcean 1-Tık Uygulaması
+---
 
-[Gramps Web'i kendiniz kurmak](deployment.md) yerine [Gramps Web DigitalOcean 1-Tık Uygulaması](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy) uygulamasını da kullanabilirsiniz. Digital Ocean, Gramps Web'in Demo sürümünü barındırır.
+[Gramps Web'i kendiniz kurmak](../deployment/) yerine [Gramps Web DigitalOcean 1-Tık Uygulaması](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy) uygulamasını da kullanabilirsiniz. Digital Ocean, Gramps Web'in Demo sürümünü barındırır.
 
 <a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="DigitalOcean Referral Badge" /></a>
 
@@ -8,8 +10,9 @@ Kurulum prosedürünün bir parçası olarak DigitalOcean'da bir hesap oluşturm
 
 Bu yöntem, kendi donanımınızı kullanmadan, SSL ile güvence altına alınmış, kendi barındırdığınız Gramps Web örneğinizi dağıtmanın şu anda en basit yolu sayılabilir.
 
-!!! info
-    Barındırma hizmetleri için DigitalOcean'a ödeme yapacağınızı unutmayın. Gramps açık kaynak projesi ücretli destek sağlamaz.
+:::note
+Barındırma hizmetleri için DigitalOcean'a ödeme yapacağınızı unutmayın. Gramps açık kaynak projesi ücretli destek sağlamaz.
+:::
 
 ## 1. Adım: DigitalOcean hesabı oluşturma
 
@@ -40,7 +43,7 @@ Gramps Web örneğinize artık alan adınızın kökünden geçerli bir SSL sert
 
 ## Yapılandırmayı daha sonra değiştirme
 
-Kurulum betiği, temel URL'yi ve e-posta ayarlarını [yapılandırma seçenekleri](configuration.md) olarak `GRAMPSWEB_` ön ekiyle `/root/letsencrypt.env` dosyasında depolar; örneğin:
+Kurulum betiği, temel URL'yi ve e-posta ayarlarını [yapılandırma seçenekleri](../configuration/) olarak `GRAMPSWEB_` ön ekiyle `/root/letsencrypt.env` dosyasında depolar; örneğin:
 
 ```
 GRAMPSWEB_EMAIL_HOST=smtp.example.com

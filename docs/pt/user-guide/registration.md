@@ -1,3 +1,7 @@
+---
+title: Registro
+---
+
 Em uma instalação de árvore única, qualquer pessoa pode registrar uma nova conta em uma instância do Gramps Web, mas ela precisará ser ativada manualmente por um proprietário do site antes que possa ser usada para fazer login.
 
 Em uma instalação de múltiplas árvores, os usuários também precisam do ID da árvore para se inscrever; na prática, isso significa que eles podem se inscrever usando um link de registro compartilhado pelo proprietário da árvore.
@@ -24,6 +28,6 @@ Se o e-mail de confirmação não chegar (e você já verificou sua pasta de Spa
 
 ## 4. Ativar conta
 
-Após o endereço de e-mail ter sido confirmado, o proprietário da árvore receberá uma notificação por e-mail e poderá ativar a nova conta de usuário acessando a seção "Administração de usuários" na página de configurações (acessível através do ícone do usuário na barra superior do aplicativo) e mudando o papel do usuário de "desativado" para qualquer um dos [outros papéis](../install_setup/users.md).
+Após o endereço de e-mail ter sido confirmado, o proprietário da árvore receberá uma notificação por e-mail e poderá ativar a nova conta de usuário acessando a seção "Administração de usuários" na página de configurações (acessível através do ícone do usuário na barra superior do aplicativo) e mudando o papel do usuário de "desativado" para qualquer um dos [outros papéis](../../install_setup/users/).
 
 Note que o novo usuário *não* receberá uma notificação automatizada de que sua conta foi ativada, portanto, é aconselhável que o administrador o notifique pessoalmente.

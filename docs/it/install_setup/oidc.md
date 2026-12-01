@@ -1,9 +1,12 @@
-# Autenticazione OIDC
+---
+title: Autenticazione OIDC
+---
 
 Gramps Web supporta l'autenticazione OpenID Connect (OIDC), consentendo agli utenti di accedere utilizzando fornitori di identità esterni. Questo include i fornitori integrati Google e Microsoft, così come fornitori OIDC personalizzati come Keycloak, Authentik e Authelia.
 
-!!! warning "GitHub come fornitore OIDC non è più supportato"
-    Se hai impostato `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` da una versione precedente, rimuovili – ora vengono ignorati e gli utenti che in precedenza si sono autenticati tramite GitHub non possono più accedere in questo modo. GitHub è un fornitore OAuth 2.0, non un fornitore OpenID Connect, e non ha mai restituito il claim su cui Gramps Web fa affidamento per l'identità, quindi non è mai stato completamente affidabile.
+:::caution[GitHub come fornitore OIDC non è più supportato]
+Se hai impostato `OIDC_GITHUB_CLIENT_ID` / `OIDC_GITHUB_CLIENT_SECRET` da una versione precedente, rimuovili – ora vengono ignorati e gli utenti che in precedenza si sono autenticati tramite GitHub non possono più accedere in questo modo. GitHub è un fornitore OAuth 2.0, non un fornitore OpenID Connect, e non ha mai restituito il claim su cui Gramps Web fa affidamento per l'identità, quindi non è mai stato completamente affidabile.
+:::
 
 ## Panoramica
 
@@ -17,10 +20,11 @@ L'autenticazione OIDC ti consente di:
 
 ## Configurazione
 
-Per abilitare l'autenticazione OIDC, devi configurare le impostazioni appropriate nel file di configurazione di Gramps Web o nelle variabili di ambiente. Vedi la pagina [Configurazione del server](configuration.md#settings-for-oidc-authentication) per un elenco completo delle impostazioni OIDC disponibili.
+Per abilitare l'autenticazione OIDC, devi configurare le impostazioni appropriate nel file di configurazione di Gramps Web o nelle variabili di ambiente. Vedi la pagina [Configurazione del server](../configuration/#settings-for-oidc-authentication) per un elenco completo delle impostazioni OIDC disponibili.
 
-!!! info
-    Quando utilizzi le variabili di ambiente, ricorda di anteporre a ciascun nome di impostazione il prefisso `GRAMPSWEB_` (ad es., `GRAMPSWEB_OIDC_ENABLED`). Vedi [File di configurazione vs. variabili di ambiente](configuration.md#configuration-file-vs-environment-variables) per dettagli.
+:::note
+Quando utilizzi le variabili di ambiente, ricorda di anteporre a ciascun nome di impostazione il prefisso `GRAMPSWEB_` (ad es., `GRAMPSWEB_OIDC_ENABLED`). Vedi [File di configurazione vs. variabili di ambiente](../configuration/#configuration-file-vs-environment-variables) per dettagli.
+:::
 
 ### Fornitori Integrati
 
@@ -31,8 +35,9 @@ Gramps Web ha supporto integrato per fornitori di identità popolari. Per utiliz
 
 Puoi configurare più fornitori simultaneamente. Il sistema rileverà automaticamente quali fornitori sono disponibili in base ai valori di configurazione.
 
-!!! tip "Microsoft: distribuzioni single-tenant"
-    Il fornitore Microsoft integrato utilizza l'endpoint multi-tenant `/common` e accetta accessi da qualsiasi account Microsoft per design. Se desideri consentire solo agli utenti del tuo tenant, utilizza il [fornitore OIDC personalizzato](#custom-oidc-providers) con l'URL dell'emittente specifico del tuo tenant, che mantiene attiva la validazione dell'emittente e limita gli accessi a quel tenant.
+:::tip[Microsoft: distribuzioni single-tenant]
+Il fornitore Microsoft integrato utilizza l'endpoint multi-tenant `/common` e accetta accessi da qualsiasi account Microsoft per design. Se desideri consentire solo agli utenti del tuo tenant, utilizza il [fornitore OIDC personalizzato](#custom-oidc-providers) con l'URL dell'emittente specifico del tuo tenant, che mantiene attiva la validazione dell'emittente e limita gli accessi a quel tenant.
+:::
 
 ### Fornitori OIDC Personalizzati
 
@@ -59,7 +64,7 @@ Se PKCE viene utilizzato è deciso al momento dell'accesso come segue:
 - Se `OIDC_PKCE` è impostato su `False`, PKCE non viene utilizzato, anche se il fornitore lo supporta.
 - Se `OIDC_PKCE` non è impostato, o è impostato ma vuoto, PKCE viene utilizzato se il documento di scoperta del fornitore (`/.well-known/openid-configuration`) elenca `S256` in `code_challenge_methods_supported`, e non viene utilizzato altrimenti.
 
-Per la maggior parte delle configurazioni non è necessario impostare nulla. Imposta `OIDC_PKCE` su `True` se il tuo fornitore richiede PKCE ma non pubblicizza `S256` nel suo documento di scoperta, e su `False` se il tuo fornitore pubblicizza `S256` ma lo gestisce male. Come variabili di ambiente, i booleani devono essere in minuscolo (`GRAMPSWEB_OIDC_PKCE=true`), vedi [Configurazione](configuration.md).
+Per la maggior parte delle configurazioni non è necessario impostare nulla. Imposta `OIDC_PKCE` su `True` se il tuo fornitore richiede PKCE ma non pubblicizza `S256` nel suo documento di scoperta, e su `False` se il tuo fornitore pubblicizza `S256` ma lo gestisce male. Come variabili di ambiente, i booleani devono essere in minuscolo (`GRAMPSWEB_OIDC_PKCE=true`), vedi [Configurazione](../configuration/).
 
 Per i fornitori integrati, le opzioni corrispondenti sono `OIDC_GOOGLE_PKCE` e `OIDC_MICROSOFT_PKCE`.
 
@@ -69,7 +74,7 @@ Il verificatore del codice PKCE viene mantenuto nella sessione dell'utente tra i
 
 Su un server multi-tree, un utente che accede con un'identità già collegata a un account Gramps Web viene autenticato nell'albero di quell'account, quindi la pagina di accesso semplice funziona per loro.
 
-Per creare un *nuovo* account con un'identità OIDC, Gramps Web deve sapere a quale albero dovrebbe appartenere. Pertanto, i nuovi utenti devono iniziare dal link di registrazione dell'albero (`/register/<tree_id>`, vedi [Link di registrazione](../administration/users.md#registration-link-multi-tree-setup-only)), o dalla pagina di accesso dell'albero (`/login/<tree_id>`). Entrambi offrono i fornitori configurati. L'accesso con un'identità sconosciuta dalla pagina di accesso semplice viene rifiutato con un messaggio che punta al link di registrazione. Questo richiede Gramps Web API 3.25.3 e Gramps Web 26.11.2 o versioni successive.
+Per creare un *nuovo* account con un'identità OIDC, Gramps Web deve sapere a quale albero dovrebbe appartenere. Pertanto, i nuovi utenti devono iniziare dal link di registrazione dell'albero (`/register/<tree_id>`, vedi [Link di registrazione](../../administration/users/#registration-link-multi-tree-setup-only)), o dalla pagina di accesso dell'albero (`/login/<tree_id>`). Entrambi offrono i fornitori configurati. L'accesso con un'identità sconosciuta dalla pagina di accesso semplice viene rifiutato con un messaggio che punta al link di registrazione. Questo richiede Gramps Web API 3.25.3 e Gramps Web 26.11.2 o versioni successive.
 
 Dietro le quinte, l'accesso inizia con:
 
@@ -81,8 +86,9 @@ dove `tree` è facoltativo a meno che non venga creato un nuovo account. Passare
 
 Un'identità OIDC è legata esattamente a un account Gramps Web, che a sua volta appartiene esattamente a un albero – accedere a un albero diverso fallisce invece di spostare l'account. Non c'è modo di collegare una singola identità presso il fornitore a account in diversi alberi; gli utenti che necessitano di accesso a più alberi necessitano di identità separate presso il fornitore (ad es. nomi utente o account distinti).
 
-!!! warning
-    Un account di amministratore del sito senza albero associato (vedi [creazione di un account admin](../administration/owner.md)) non può essere creato tramite OIDC, poiché un account creato da un accesso OIDC appartiene sempre a un albero. Crea tali account con un nome utente e una password locali.
+:::caution
+Un account di amministratore del sito senza albero associato (vedi [creazione di un account admin](../../administration/owner/)) non può essere creato tramite OIDC, poiché un account creato da un accesso OIDC appartiene sempre a un albero. Crea tali account con un nome utente e una password locali.
+:::
 
 ### App Native
 
@@ -138,8 +144,9 @@ Una volta configurata la mappatura dei ruoli, ad ogni accesso:
 - Se il claim del ruolo è presente ma l'utente non appartiene a nessun gruppo mappato, il suo ruolo è impostato su disabilitato. Questo è un default fail-closed, non un bug – Gramps Web non può dedurre un ruolo per un gruppo che non riconosce.
 - Se il claim del ruolo è completamente assente dal token, il ruolo esistente rimane invariato; un nuovo account continua a essere disabilitato di default.
 
-!!! warning "Google non invia un claim di gruppi"
-    I token di Google non includono mai un claim `groups`, quindi con la mappatura dei ruoli abilitata, gli accessi Google rientrano sotto "claim assente" sopra: gli utenti esistenti mantengono il loro ruolo, ma i nuovi utenti Google vengono creati disabilitati e necessitano di approvazione manuale. Tieni presente questo prima di abilitare la mappatura dei ruoli solo per un altro fornitore – non disabilita, di per sé, gli utenti Google esistenti.
+:::caution[Google non invia un claim di gruppi]
+I token di Google non includono mai un claim `groups`, quindi con la mappatura dei ruoli abilitata, gli accessi Google rientrano sotto "claim assente" sopra: gli utenti esistenti mantengono il loro ruolo, ma i nuovi utenti Google vengono creati disabilitati e necessitano di approvazione manuale. Tieni presente questo prima di abilitare la mappatura dei ruoli solo per un altro fornitore – non disabilita, di per sé, gli utenti Google esistenti.
+:::
 
 Microsoft Entra restituisce ruoli di app e appartenenze a gruppi solo nel token ID, non dall'endpoint userinfo. Gramps Web unisce i claim del token ID nella risposta userinfo in modo che `OIDC_ROLE_CLAIM` funzioni allo stesso modo degli altri fornitori; dove entrambi contengono un claim, il valore userinfo ha la precedenza.
 
@@ -147,8 +154,9 @@ Microsoft Entra restituisce ruoli di app e appartenenze a gruppi solo nel token 
 
 I nuovi account creati tramite OIDC partono disabilitati a meno che la mappatura dei ruoli non assegni loro un ruolo (vedi sopra). Su un'istanza completamente nuova, nessuno può approvare un account disabilitato, e se `OIDC_DISABLE_LOCAL_AUTH` è anche abilitato, non c'è accesso con password su cui fare affidamento.
 
-!!! warning "Configura un gruppo owner/admin prima del primo accesso"
-    Prima che qualcuno acceda tramite OIDC per la prima volta, imposta `OIDC_GROUP_OWNER` (o `OIDC_GROUP_ADMIN`) e assicurati che il primo utente appartenga a quel gruppo presso il fornitore. Altrimenti, l'istanza non può essere bootstrap tramite OIDC.
+:::caution[Configura un gruppo owner/admin prima del primo accesso]
+Prima che qualcuno acceda tramite OIDC per la prima volta, imposta `OIDC_GROUP_OWNER` (o `OIDC_GROUP_ADMIN`) e assicurati che il primo utente appartenga a quel gruppo presso il fornitore. Altrimenti, l'istanza non può essere bootstrap tramite OIDC.
+:::
 
 ## Account e Nomi Utente
 
@@ -161,7 +169,7 @@ Un suffisso numerico viene aggiunto in caso di collisione. Non c'è modo di rino
 
 Un accesso OIDC non si attacca mai a un account locale esistente che condivide per caso il suo indirizzo e-mail – questo è deliberato, poiché collegare account tramite e-mail è un vettore di takeover dell'account. Un utente che ha già un account locale ottiene un secondo account separato la prima volta che accede tramite OIDC, a meno che non colleghi prima il fornitore al proprio account.
 
-Dalla versione 3.24 dell'API di Gramps Web, gli utenti possono collegare identità OIDC al proprio account esistente e elencarle e scollegarle, sotto [Impostazioni Utente > Metodi di accesso collegati](../user-guide/settings.md#linked-sign-in-methods). Il collegamento richiede un accesso recente ed è confermato con il token dell'utente stesso, quindi funziona anche quando il frontend si trova su un'origine diversa rispetto all'API. Un'identità può appartenere solo a un account; per collegarne una che ha già il proprio account, un amministratore deve prima eliminare quell'account (le sue modifiche rimangono, ma la cronologia delle revisioni non mostra più il suo nome). L'ultima identità collegata può essere scollegata solo con la password attuale dell'account e non affatto se `OIDC_DISABLE_LOCAL_AUTH` è impostato.
+Dalla versione 3.24 dell'API di Gramps Web, gli utenti possono collegare identità OIDC al proprio account esistente e elencarle e scollegarle, sotto [Impostazioni Utente > Metodi di accesso collegati](../../user-guide/settings/#linked-sign-in-methods). Il collegamento richiede un accesso recente ed è confermato con il token dell'utente stesso, quindi funziona anche quando il frontend si trova su un'origine diversa rispetto all'API. Un'identità può appartenere solo a un account; per collegarne una che ha già il proprio account, un amministratore deve prima eliminare quell'account (le sue modifiche rimangono, ma la cronologia delle revisioni non mostra più il suo nome). L'ultima identità collegata può essere scollegata solo con la password attuale dell'account e non affatto se `OIDC_DISABLE_LOCAL_AUTH` è impostato.
 
 Gli indirizzi e-mail del fornitore vengono memorizzati solo se il fornitore li contrassegna come verificati (o omette completamente il claim `email_verified`); altrimenti, l'accesso procede senza memorizzare un indirizzo e-mail. Poiché gli indirizzi e-mail non devono essere unici (dalla versione 3.22 dell'API di Gramps Web), un indirizzo viene memorizzato anche se un altro account lo utilizza già.
 
@@ -169,8 +177,9 @@ Gli indirizzi e-mail del fornitore vengono memorizzati solo se il fornitore li c
 
 Gramps Web supporta il Single Sign-Out (logout SSO) per i fornitori OIDC. `GET /api/oidc/logout/` cerca l'`end_session_endpoint` del fornitore e lo restituisce come `logout_url` nella risposta; è il frontend di Gramps Web che naviga il browser lì per terminare effettivamente la sessione presso il fornitore di identità. `logout_url` è `null` quando il fornitore non ha un `end_session_endpoint`.
 
-!!! warning "I token non vengono revocati al logout"
-    Disconnettersi termina solo la sessione del browser; attualmente non c'è modo di revocare un token di Gramps Web che è già stato emesso. I token rimangono validi fino alla loro scadenza (`JWT_ACCESS_TOKEN_EXPIRES`, predefinito 15 minuti per i token di accesso), indipendentemente dal fatto che l'utente si sia disconnesso nel frattempo da Gramps Web o dal fornitore di identità.
+:::caution[I token non vengono revocati al logout]
+Disconnettersi termina solo la sessione del browser; attualmente non c'è modo di revocare un token di Gramps Web che è già stato emesso. I token rimangono validi fino alla loro scadenza (`JWT_ACCESS_TOKEN_EXPIRES`, predefinito 15 minuti per i token di accesso), indipendentemente dal fatto che l'utente si sia disconnesso nel frattempo da Gramps Web o dal fornitore di identità.
+:::
 
 ## Risoluzione dei Problemi
 
@@ -214,8 +223,9 @@ Gramps Web decide se utilizzare PKCE quando inizia un accesso (vedi [PKCE](#pkce
     - Presente, ma l'accesso fallisce comunque al callback: il fornitore ha rifiutato il verificatore del codice. Il cookie di sessione potrebbe essere andato perso tra il reindirizzamento e il callback (vedi ramo 3 sopra), o il fornitore non supporta `S256`, nel qual caso imposta `OIDC_PKCE` su `False` se il fornitore non richiede PKCE.
     - Assente: le impostazioni sopra non sono state applicate. Controlla che la variabile di ambiente abbia il prefisso corretto e un valore in minuscolo (ad esempio `GRAMPSWEB_OIDC_PKCE=true` in Docker; `True` non viene letto come booleano), riavvia il server e guarda di nuovo la configurazione.
 
-!!! note
-    Con PKCE abilitato presso il fornitore come *opzionale*, o non abilitato affatto, gli accessi funzionano indipendentemente dal fatto che Gramps Web invii una sfida. Solo i fornitori (o i client) configurati per *richiedere* PKCE rendono questa impostazione rilevante.
+:::note
+Con PKCE abilitato presso il fornitore come *opzionale*, o non abilitato affatto, gli accessi funzionano indipendentemente dal fatto che Gramps Web invii una sfida. Solo i fornitori (o i client) configurati per *richiedere* PKCE rendono questa impostazione rilevante.
+:::
 
 ## Configurazioni di Esempio
 

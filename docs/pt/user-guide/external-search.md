@@ -1,4 +1,6 @@
-# Pesquisa Externa
+---
+title: Pesquisa Externa
+---
 
 Gramps Web permite que você pesquise pessoas em sites de genealogia externos diretamente da página de detalhes de uma pessoa.
 

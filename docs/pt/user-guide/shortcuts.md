@@ -1,4 +1,6 @@
-# Usando Atalhos de Teclado
+---
+title: Usando Atalhos de Teclado
+---
 
 Atalhos de teclado permitem que você navegue rapidamente pelo Gramps Web sem usar o mouse, economizando cliques e tempo.
 

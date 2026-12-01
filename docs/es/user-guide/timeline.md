@@ -1,7 +1,10 @@
-# Línea de tiempo
+---
+title: Línea de tiempo
+---
 
-!!! info
-    La vista de Línea de tiempo requiere una versión suficientemente reciente de la API de Gramps Web. Si tu servidor es más antiguo, el elemento **Línea de tiempo** está oculto en la barra lateral.
+:::note
+La vista de Línea de tiempo requiere una versión suficientemente reciente de la API de Gramps Web. Si tu servidor es más antiguo, el elemento **Línea de tiempo** está oculto en la barra lateral.
+:::
 
 **Línea de tiempo** es un elemento de la barra lateral que muestra todos los eventos en tu árbol genealógico dispuestos cronológicamente en una línea de tiempo horizontal y ampliable.
 

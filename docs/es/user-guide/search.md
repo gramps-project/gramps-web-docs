@@ -1,6 +1,8 @@
-# Búsqueda
+---
+title: Búsqueda
+---
 
-La página de búsqueda es accesible haciendo clic en el ícono de la lupa en la barra superior de la aplicación, o presionando la tecla `s` [atajo de teclado](shortcuts.md).
+La página de búsqueda es accesible haciendo clic en el ícono de la lupa en la barra superior de la aplicación, o presionando la tecla `s` [atajo de teclado](../shortcuts/).
 
 ## Búsqueda de texto completo
 
@@ -15,7 +17,7 @@ Cada resultado muestra el tipo de objeto, su nombre y algunos detalles, por ejem
 - `or` se aplica a las palabras directamente adyacentes: `Meyer or Maier Berlín` significa "(Meyer or Maier) y Berlín". No se admiten paréntesis.
 - **Comillas** coinciden con una frase, es decir, palabras en este orden: `"Johann Georg"`.
 - **Comodín:** un `*` al final coincide con cualquier final, por ejemplo, `Mey*` coincide con "Meyer", "Meyers", "Meyerhofer", etc. Esto también funciona para frases: `"Johann Georg"*`.
-- **La última palabra se completa.** Si la consulta termina en una letra o dígito, se busca como si terminara en `*`, por lo que `Anna Smi` ya encuentra "Anna Smith". Para buscar la última palabra exactamente, termina la consulta con un espacio o pon la palabra entre comillas. Lo mismo se aplica a los cuadros de búsqueda de los selectores de objetos y el [mapa](map.md#search).
+- **La última palabra se completa.** Si la consulta termina en una letra o dígito, se busca como si terminara en `*`, por lo que `Anna Smi` ya encuentra "Anna Smith". Para buscar la última palabra exactamente, termina la consulta con un espacio o pon la palabra entre comillas. Lo mismo se aplica a los cuadros de búsqueda de los selectores de objetos y el [mapa](../map/#search).
 - `or` y `and` se reconocen en cualquier caso. Para buscar una de estas palabras en sí, colócala entre comillas.
 - No se pueden excluir palabras; no hay "no".
 

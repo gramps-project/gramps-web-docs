@@ -1,4 +1,6 @@
-# Configurações de Administração
+---
+title: Configurações de Administração
+---
 
 A página **Configurações > Administração** é acessível através do ícone do usuário na barra superior do aplicativo. Ela está disponível apenas para usuários com a função de Proprietário ou Administrador e fornece ferramentas para gerenciar o banco de dados da árvore genealógica.
 
@@ -6,42 +8,42 @@ A página está organizada em seções colapsáveis. Clique no cabeçalho de uma
 
 ## Dados
 
-- [Cotas de uso](import.md#usage-quotas){#usage-quotas} – uso atual em relação aos limites para pessoas e armazenamento de mídia
-- [Importar dados](import.md){#import-data} – fazer upload de um arquivo de árvore genealógica
-- [Status do arquivo de mídia](import-media.md#media-file-status){#media-file-status} – objetos de mídia com somas de verificação ou arquivos ausentes
-- [Importar arquivo de mídia](import-media.md){#import-media-archive} – fazer upload de um arquivo ZIP para preencher arquivos de mídia ausentes
+- <span id="usage-quotas"></span>[Cotas de uso](../import/#usage-quotas) – uso atual em relação aos limites para pessoas e armazenamento de mídia
+- <span id="import-data"></span>[Importar dados](../import/) – fazer upload de um arquivo de árvore genealógica
+- <span id="media-file-status"></span>[Status do arquivo de mídia](../import-media/#media-file-status) – objetos de mídia com somas de verificação ou arquivos ausentes
+- <span id="import-media-archive"></span>[Importar arquivo de mídia](../import-media/) – fazer upload de um arquivo ZIP para preencher arquivos de mídia ausentes
 
 ## Índice de Pesquisa
 
-- [Gerenciar índice de pesquisa](search-index.md){#manage-search-index} – verificar o status do índice e reconstruí-lo
+- <span id="manage-search-index"></span>[Gerenciar índice de pesquisa](../search-index/) – verificar o status do índice e reconstruí-lo
 
 ## Configurações da Árvore
 
-- [Nome da Árvore Genealógica](customization.md#family-tree-name){#family-tree-name} – renomear o banco de dados Gramps subjacente
-- [Informações do Pesquisador](customization.md#researcher-information){#researcher-information} – detalhes de contato do pesquisador principal, incorporados nas exportações
+- <span id="family-tree-name"></span>[Nome da Árvore Genealógica](../customization/#family-tree-name) – renomear o banco de dados Gramps subjacente
+- <span id="researcher-information"></span>[Informações do Pesquisador](../customization/#researcher-information) – detalhes de contato do pesquisador principal, incorporados nas exportações
 
 ## Personalização
 
-- [Cores do tema](customization.md#theme-colors){#theme-colors} – cor primária e cor de destaque
-- [Título do aplicativo](customization.md#app-title){#app-title} – título exibido no navegador e na barra superior do aplicativo
-- [Nota da página inicial](customization.md#home-page-note){#home-page-note} – uma nota exibida na página inicial
-- [Imagem da página inicial](customization.md#home-page-image){#home-page-image} – uma imagem exibida na página inicial
-- [Configurações de Exportação/Importação](customization.md#exportimport-settings){#exportimport-settings} – copiar configurações da árvore como um arquivo JSON
+- <span id="theme-colors"></span>[Cores do tema](../customization/#theme-colors) – cor primária e cor de destaque
+- <span id="app-title"></span>[Título do aplicativo](../customization/#app-title) – título exibido no navegador e na barra superior do aplicativo
+- <span id="home-page-note"></span>[Nota da página inicial](../customization/#home-page-note) – uma nota exibida na página inicial
+- <span id="home-page-image"></span>[Imagem da página inicial](../customization/#home-page-image) – uma imagem exibida na página inicial
+- <span id="exportimport-settings"></span>[Configurações de Exportação/Importação](../customization/#exportimport-settings) – copiar configurações da árvore como um arquivo JSON
 
 ## Processamento da Árvore Genealógica
 
-- [Verificar e Reparar Banco de Dados](check-repair.md#check-and-repair-database){#check-and-repair-database} – encontrar e corrigir inconsistências no banco de dados
-- [Verificar os Dados](check-repair.md#verify-the-data){#verify-the-data} – encontrar dados implausíveis, como idades incomuns
+- <span id="check-and-repair-database"></span>[Verificar e Reparar Banco de Dados](../check-repair/#check-and-repair-database) – encontrar e corrigir inconsistências no banco de dados
+- <span id="verify-the-data"></span>[Verificar os Dados](../check-repair/#verify-the-data) – encontrar dados implausíveis, como idades incomuns
 
 ## Tags
 
-- [Gerenciar tags](../user-guide/tags.md#managing-tags){#manage-tags} – criar, renomear, mudar a cor e excluir tags
+- <span id="manage-tags"></span>[Gerenciar tags](../../user-guide/tags/#managing-tags) – criar, renomear, mudar a cor e excluir tags
 
 ## Backups
 
-- [Backups armazenados](backups.md#stored-backups){#stored-backups} – backups mantidos no servidor
-- [Restaurar de Backup](backups.md#restore-from-backup){#restore-from-backup} – substituir a árvore por um backup ou um arquivo XML do Gramps
+- <span id="stored-backups"></span>[Backups armazenados](../backups/#stored-backups) – backups mantidos no servidor
+- <span id="restore-from-backup"></span>[Restaurar de Backup](../backups/#restore-from-backup) – substituir a árvore por um backup ou um arquivo XML do Gramps
 
 ## Zona de Perigo
 
-- [Excluir todos os objetos](import.md#delete-all-objects){#delete-all-objects} – limpar a árvore ou remover tipos específicos de objetos
+- <span id="delete-all-objects"></span>[Excluir todos os objetos](../import/#delete-all-objects) – limpar a árvore ou remover tipos específicos de objetos

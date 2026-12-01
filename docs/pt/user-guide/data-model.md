@@ -1,4 +1,6 @@
-# Como o Gramps organiza os dados
+---
+title: Como o Gramps organiza os dados
+---
 
 O Gramps Web armazena uma árvore genealógica não como um gráfico, mas como objetos separados – pessoas, famílias, eventos, lugares, fontes, e assim por diante – que estão interligados. Uma vez que você entende como esses objetos se encaixam, inserir dados se torna previsível: qualquer coisa que você queira vincular deve existir primeiro.
 
@@ -18,7 +20,7 @@ O Gramps Web usa o mesmo modelo de dados que o Gramps Desktop, então tudo nesta
 | Nota | Texto livre | Uma transcrição, observações de pesquisa |
 | Objeto de mídia | Um arquivo | Uma foto, um certificado escaneado |
 
-Cada tipo de objeto tem sua própria lista no Gramps Web, veja [Listas](lists.md).
+Cada tipo de objeto tem sua própria lista no Gramps Web, veja [Listas](../lists/).
 
 ## Pessoas e famílias
 
@@ -30,7 +32,7 @@ Pais e filhos não estão vinculados diretamente entre si, mas através de uma *
 
 Uma pessoa pode ser uma criança em uma família e um parceiro em várias. Cada filho tem um relacionamento com cada um dos pais, como nascimento, adoção ou enteado, e cada família tem um tipo de relacionamento, como casados ou união civil.
 
-É por isso que "adicionar pais" a uma pessoa significa adicionar a pessoa como uma criança a uma família – o que o [gráfico da árvore](tree-edit.md) faz por você em um passo.
+É por isso que "adicionar pais" a uma pessoa significa adicionar a pessoa como uma criança a uma família – o que o [gráfico da árvore](../tree-edit/) faz por você em um passo.
 
 ## Eventos
 
@@ -49,30 +51,31 @@ Lugares, fontes, citações, repositórios, notas e objetos de mídia existem po
 - **Lugares são aninhados.** Um lugar pode ser contido por um maior – uma vila por um condado, o condado por um país – então você não precisa repetir toda a hierarquia para cada vila.
 - **Fontes e citações são separadas.** Uma fonte é o registro paroquial como um todo; uma citação é a entrada específica que apoia um fato, com sua página, data e sua confiança nela. Muitas citações podem apontar para a mesma fonte.
 
-Se você acidentalmente criou o mesmo lugar ou fonte duas vezes, você pode [mesclar os duplicados](lists.md#merge).
+Se você acidentalmente criou o mesmo lugar ou fonte duas vezes, você pode [mesclar os duplicados](../lists/#merge).
 
 ## Editando a página de um objeto
 
 Na página de uma fonte, repositório ou objeto de mídia, clique no título em modo de edição para alterá-lo (para um objeto de mídia, sua descrição). Pressione Enter, clique ✓ ou clique em outro lugar para salvar; pressione Escape ou clique ✕ para cancelar.
 
-A maioria das listas na página de um objeto mantém a ordem que você lhes dá, por exemplo, os eventos, nomes, atributos, endereços, citações ou os filhos de uma família. Em modo de edição, selecione uma linha e mova-a com os botões para cima e para baixo, ou arraste-a para sua nova posição: com o mouse, pressione a linha e mova-a; em uma tela sensível ao toque, pressione e segure a linha até que ela seja levantada. Pressione Escape enquanto arrasta para cancelar. Mídias na galeria podem ser reordenadas da mesma forma, veja [Fotos de perfil](media.md#profile-pictures).
+A maioria das listas na página de um objeto mantém a ordem que você lhes dá, por exemplo, os eventos, nomes, atributos, endereços, citações ou os filhos de uma família. Em modo de edição, selecione uma linha e mova-a com os botões para cima e para baixo, ou arraste-a para sua nova posição: com o mouse, pressione a linha e mova-a; em uma tela sensível ao toque, pressione e segure a linha até que ela seja levantada. Pressione Escape enquanto arrasta para cancelar. Mídias na galeria podem ser reordenadas da mesma forma, veja [Fotos de perfil](../media/#profile-pictures).
 
 ## A Pessoa Principal
 
-A Pessoa Principal é a pessoa a partir da qual os gráficos da árvore genealógica começam e o ponto de partida padrão para relatórios. Veja [Primeiro login](first-login.md) para saber como configurá-la.
+A Pessoa Principal é a pessoa a partir da qual os gráficos da árvore genealógica começam e o ponto de partida padrão para relatórios. Veja [Primeiro login](../first-login/) para saber como configurá-la.
 
-!!! note "Diferente do Gramps Desktop"
-    No Gramps Desktop, a Pessoa Principal é armazenada no banco de dados da árvore genealógica, então é a mesma para todos que abrem esse banco de dados. O Gramps Web não a utiliza. Em vez disso, a Pessoa Principal é armazenada em seu navegador, separadamente para cada árvore: não é compartilhada com outros usuários, e não a acompanha para outro navegador ou dispositivo. Após importar uma árvore do Gramps Desktop, ou quando você usa o Gramps Web em outro dispositivo, você precisa configurá-la novamente.
+:::note[Diferente do Gramps Desktop]
+No Gramps Desktop, a Pessoa Principal é armazenada no banco de dados da árvore genealógica, então é a mesma para todos que abrem esse banco de dados. O Gramps Web não a utiliza. Em vez disso, a Pessoa Principal é armazenada em seu navegador, separadamente para cada árvore: não é compartilhada com outros usuários, e não a acompanha para outro navegador ou dispositivo. Após importar uma árvore do Gramps Desktop, ou quando você usa o Gramps Web em outro dispositivo, você precisa configurá-la novamente.
+:::
 
 ## Uma ordem recomendada
 
 Ao inserir uma nova família manualmente, essa ordem evita saltos entre formulários:
 
 1. **Lugares e fontes.** Crie os lugares que você precisa e, se você registrar fontes, a fonte da qual você está trabalhando.
-2. **Pessoas.** Adicione as pessoas com suas datas e lugares de nascimento e morte. Isso é mais rápido no modo de edição do gráfico da Árvore Genealógica, que cria as famílias para você – veja [Começar uma nova árvore](start-tree.md) e [Editando a árvore genealógica](tree-edit.md).
+2. **Pessoas.** Adicione as pessoas com suas datas e lugares de nascimento e morte. Isso é mais rápido no modo de edição do gráfico da Árvore Genealógica, que cria as famílias para você – veja [Começar uma nova árvore](../start-tree/) e [Editando a árvore genealógica](../tree-edit/).
 3. **Eventos adicionais.** Abra uma família (por exemplo, a partir da aba Relacionamentos de uma pessoa) para adicionar o casamento, e a página de uma pessoa para adicionar outros eventos.
 4. **Citações.** Na aba Citações de Fonte da pessoa, evento ou outro objeto que uma fonte apoia, adicione uma nova citação, selecione a fonte e insira a página.
-5. **Notas e mídias.** Anexe transcrições, fotos e escaneamentos – veja [Adicionar arquivos de mídia](media.md).
+5. **Notas e mídias.** Anexe transcrições, fotos e escaneamentos – veja [Adicionar arquivos de mídia](../media/).
 
 ## Inserindo datas
 
@@ -90,9 +93,10 @@ Para um Período, qualquer uma das duas datas ("De" e "Para") pode ser deixada e
 
 Os campos **Qualidade** e **Calendário** estão sob **Mais opções**, que se abre automaticamente quando uma data usa qualquer um deles. A qualidade registra como você chegou a uma data: "Estimado" para uma suposição educada, "Calculado" para uma data derivada de outras informações, como um ano de nascimento calculado a partir de uma idade na morte.
 
-!!! warning "Datas sobre e estimadas abrangem 50 anos para cada lado"
-    Quando o Gramps compara datas, ele trata uma data do tipo "sobre" – e qualquer data com a qualidade "Estimado" – como uma faixa que vai de 50 anos antes a 50 anos depois da data dada. Por exemplo, filtrar a lista de Pessoas para pessoas nascidas entre 1840 e 1860 também encontra uma pessoa nascida "cerca de 1880", porque essa data é considerada abrangendo 1830 a 1930. Da mesma forma, "antes" e "depois" são considerados abrangendo até 50 anos antes ou depois da data.
+:::caution[Datas sobre e estimadas abrangem 50 anos para cada lado]
+Quando o Gramps compara datas, ele trata uma data do tipo "sobre" – e qualquer data com a qualidade "Estimado" – como uma faixa que vai de 50 anos antes a 50 anos depois da data dada. Por exemplo, filtrar a lista de Pessoas para pessoas nascidas entre 1840 e 1860 também encontra uma pessoa nascida "cerca de 1880", porque essa data é considerada abrangendo 1830 a 1930. Da mesma forma, "antes" e "depois" são considerados abrangendo até 50 anos antes ou depois da data.
 
-    Isso pode levar a resultados surpreendentes, então use "sobre" e "Estimado" apenas quando você não puder restringir a data. Se você souber um período mais curto, uma Faixa como "entre 1878 e 1882" é mais precisa.
+Isso pode levar a resultados surpreendentes, então use "sobre" e "Estimado" apenas quando você não puder restringir a data. Se você souber um período mais curto, uma Faixa como "entre 1878 e 1882" é mais precisa.
+:::
 
 O calendário permite que você insira uma data no calendário usado no registro original, como o calendário juliano, em vez de convertê-la você mesmo.

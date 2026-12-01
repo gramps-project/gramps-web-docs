@@ -1,4 +1,6 @@
-# Begræns CPU- og hukommelsesforbrug
+---
+title: Begræns CPU- og hukommelsesforbrug
+---
 
 I den anbefalede docker-baserede opsætning bruger Gramps Web [Gunicorn](https://gunicorn.org/) til at servere
 backend og [Celery](https://docs.celeryq.dev) til baggrundsopgaver. I begge tilfælde kan flere arbejdsprocesser køre parallelt, hvilket gør applikationen mere responsiv fra brugerens perspektiv. 
@@ -36,10 +38,9 @@ services:
 Se [Gunicorn-dokumentationen](https://docs.gunicorn.org/en/stable/design.html#how-many-workers) for at beslutte
 om det ideelle antal arbejdere.
 
-!!! info
-    Docker-billedet starter Gunicorn med `--preload` optionen, så arbejderne deler hukommelsen af den indlæste applikation, og hver ekstra arbejder har brug for mindre hukommelse. Hvis du overskriver Gunicorn-kommandoen, skal du beholde `--preload` for at drage fordel af dette.
-
-
+:::note
+Docker-billedet starter Gunicorn med `--preload` optionen, så arbejderne deler hukommelsen af den indlæste applikation, og hver ekstra arbejder har brug for mindre hukommelse. Hvis du overskriver Gunicorn-kommandoen, skal du beholde `--preload` for at drage fordel af dette.
+:::
 
 ## Begrænsning af antallet af Celery-arbejdere
 
@@ -53,6 +54,7 @@ For at sætte antallet af Celery-arbejdere, tilpas `concurrency` indstillingen i
 Se [Celery-dokumentationen](https://docs.celeryq.dev/en/stable/userguide/workers.html#concurrency) for at beslutte
 om det ideelle antal arbejdere.
 
-!!! info
-    Hvis `concurrency` flaget udelades (hvilket var tilfældet i Gramps Web-dokumentationen indtil v2.5.0), 
-    falder det tilbage til antallet af CPU-kerner tilgængelige på systemet, hvilket kan forbruge en betydelig mængde hukommelse.
+:::note
+Hvis `concurrency` flaget udelades (hvilket var tilfældet i Gramps Web-dokumentationen indtil v2.5.0), 
+falder det tilbage til antallet af CPU-kerner tilgængelige på systemet, hvilket kan forbruge en betydelig mængde hukommelse.
+:::

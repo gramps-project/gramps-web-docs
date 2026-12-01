@@ -1,11 +1,14 @@
-# Start a new tree
+---
+title: Start a new tree
+---
 
 This page walks you through the first steps in an empty family tree: adding yourself, adding your parents, and seeing the result in the family tree chart. It takes about 15 minutes.
 
-If you already have a family tree in another genealogy program or in Gramps Desktop, you don't need to enter it again by hand – see [Import data](../administration/import.md) instead.
+If you already have a family tree in another genealogy program or in Gramps Desktop, you don't need to enter it again by hand – see [Import data](../../administration/import/) instead.
 
-!!! note
-    Adding people requires the Editor role or higher. The owner of a tree always has it. See [User system](../install_setup/users.md) for all roles.
+:::note
+Adding people requires the Editor role or higher. The owner of a tree always has it. See [User system](../../install_setup/users/) for all roles.
+:::
 
 ## 1. Create a place
 
@@ -15,7 +18,7 @@ To create the place where you were born:
 
 1. Click the **+** (Add) button in the top app bar and choose **Place**.
 2. Enter the **Name** of the place, and optionally its **Type** (such as city or village).
-3. Optionally, click **Pick on map** to set its coordinates, so the place appears on the [map](map.md).
+3. Optionally, click **Pick on map** to set its coordinates, so the place appears on the [map](../map/).
 4. Click **Add**.
 
 Create the birth places of your parents in the same way. If you don't know a place yet, skip it – you can add it later.
@@ -51,11 +54,11 @@ In the same way, click the **+** on any card in the chart to add that person's p
 
 ## 4. See the result
 
-The chart now shows you with your parents. Try the other chart types in the tabs at the top of the page – for example the Fan Chart – and click any person's card to centre the chart on them. See [Family Tree](tree.md) for all charts and options.
+The chart now shows you with your parents. Try the other chart types in the tabs at the top of the page – for example the Fan Chart – and click any person's card to centre the chart on them. See [Family Tree](../tree/) for all charts and options.
 
 ## Next steps
 
-- **Understand the structure.** See [How Gramps organizes data](data-model.md) for how people, families, events, places, and sources fit together.
-- **Add more details.** Open a person's page – for example with the **Person Details** button in the chart toolbar – to add further events, notes, sources, and more. See [Editing in the tree view](tree-edit.md) for what can be done directly in the chart.
-- **Add photos and documents.** See [Add media files](media.md).
-- **Invite your family.** Relatives need their own account on your tree; see [Manage users](../administration/users.md) and [Registration](registration.md).
+- **Understand the structure.** See [How Gramps organizes data](../data-model/) for how people, families, events, places, and sources fit together.
+- **Add more details.** Open a person's page – for example with the **Person Details** button in the chart toolbar – to add further events, notes, sources, and more. See [Editing in the tree view](../tree-edit/) for what can be done directly in the chart.
+- **Add photos and documents.** See [Add media files](../media/).
+- **Invite your family.** Relatives need their own account on your tree; see [Manage users](../../administration/users/) and [Registration](../registration/).

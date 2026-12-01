@@ -1,6 +1,8 @@
-# App Gramps Web 1-Click di DigitalOcean
+---
+title: App Gramps Web 1-Click di DigitalOcean
+---
 
-Invece di [configurare Gramps Web autonomamente](deployment.md), puoi anche utilizzare l'[App Gramps Web 1-Click di DigitalOcean](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy). DigitalOcean ospita la versione demo di Gramps Web.
+Invece di [configurare Gramps Web autonomamente](../deployment/), puoi anche utilizzare l'[App Gramps Web 1-Click di DigitalOcean](https://marketplace.digitalocean.com/apps/gramps-web?refcode=b1d13ebe86ac&action=deploy). DigitalOcean ospita la versione demo di Gramps Web.
 
 <a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="Badge di referral di DigitalOcean" /></a>
 
@@ -8,8 +10,9 @@ Come parte della procedura di configurazione, dovrai creare un account con Digit
 
 A tutti gli effetti, questo è attualmente il modo più semplice per distribuire la tua istanza Gramps Web, ospitata autonomamente e protetta con SSL, senza utilizzare il tuo hardware.
 
-!!! info
-    Tieni presente che pagherai DigitalOcean per i servizi di hosting. Il progetto open source Gramps non fornisce supporto a pagamento.
+:::note
+Tieni presente che pagherai DigitalOcean per i servizi di hosting. Il progetto open source Gramps non fornisce supporto a pagamento.
+:::
 
 ## Passaggio 1: crea un account DigitalOcean
 
@@ -40,7 +43,7 @@ La tua istanza Gramps Web dovrebbe ora essere accessibile alla radice del tuo do
 
 ## Modificare la configurazione in un secondo momento
 
-Lo script di configurazione memorizza l'URL di base e le impostazioni e-mail nel file `/root/letsencrypt.env` come [opzioni di configurazione](configuration.md) precedute da `GRAMPSWEB_`, ad esempio
+Lo script di configurazione memorizza l'URL di base e le impostazioni e-mail nel file `/root/letsencrypt.env` come [opzioni di configurazione](../configuration/) precedute da `GRAMPSWEB_`, ad esempio
 
 ```
 GRAMPSWEB_EMAIL_HOST=smtp.example.com

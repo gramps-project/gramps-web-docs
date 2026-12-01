@@ -1,3 +1,7 @@
+---
+title: Personen auf Fotos markieren
+---
+
 Gramps Web ermöglicht das Etikettieren von Personen in Fotos, ähnlich wie Gramps Desktop, und verknüpft die Person mit dem Medienobjekt. Dies wird durch die automatische Gesichtserkennung vereinfacht.
 
 Eine Region eines Bildes kann nicht nur mit einer Person, sondern auch mit einer Familie, einem Ereignis, einem Ort, einer Quelle oder einem Beleg verknüpft werden – zum Beispiel ein Gebäude auf einem Foto oder ein Beleg auf einer gescannten Seite. Ein Objekt kann mehrere Regionen im selben Bild haben, beispielsweise auf einer Albumseite mit mehr als einem Foto derselben Person.

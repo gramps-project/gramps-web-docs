@@ -1,4 +1,6 @@
-# Cách Gramps tổ chức dữ liệu
+---
+title: Cách Gramps tổ chức dữ liệu
+---
 
 Gramps Web lưu trữ một cây gia đình không phải dưới dạng biểu đồ, mà là các đối tượng riêng biệt – người, gia đình, sự kiện, địa điểm, nguồn, và nhiều hơn nữa – được liên kết với nhau. Khi bạn biết cách các đối tượng này kết hợp với nhau, việc nhập dữ liệu trở nên dễ đoán: bất cứ thứ gì bạn muốn liên kết phải tồn tại trước.
 
@@ -18,7 +20,7 @@ Gramps Web sử dụng cùng một mô hình dữ liệu như Gramps Desktop, v�
 | Ghi chú | Văn bản tự do | Một bản sao, nhận xét nghiên cứu |
 | Đối tượng phương tiện | Một tệp tin | Một bức ảnh, một chứng chỉ quét |
 
-Mỗi loại đối tượng có danh sách riêng trong Gramps Web, xem [Danh sách](lists.md).
+Mỗi loại đối tượng có danh sách riêng trong Gramps Web, xem [Danh sách](../lists/).
 
 ## Người và gia đình
 
@@ -30,7 +32,7 @@ Bố mẹ và con cái không được liên kết trực tiếp với nhau, mà
 
 Một người có thể là một đứa trẻ trong một gia đình và là một đối tác trong nhiều gia đình. Mỗi đứa trẻ có một mối quan hệ với mỗi bậc phụ huynh, chẳng hạn như sinh, nhận nuôi, hoặc con riêng, và mỗi gia đình có một loại quan hệ, chẳng hạn như đã kết hôn hoặc liên minh dân sự.
 
-Đó là lý do tại sao "thêm bố mẹ" vào một người có nghĩa là thêm người đó như một đứa trẻ vào một gia đình – điều mà [biểu đồ cây](tree-edit.md) làm cho bạn trong một bước.
+Đó là lý do tại sao "thêm bố mẹ" vào một người có nghĩa là thêm người đó như một đứa trẻ vào một gia đình – điều mà [biểu đồ cây](../tree-edit/) làm cho bạn trong một bước.
 
 ## Sự kiện
 
@@ -49,30 +51,31 @@ Các địa điểm, nguồn, trích dẫn, kho lưu trữ, ghi chú, và đối
 - **Các địa điểm được lồng vào nhau.** Một địa điểm có thể được bao quanh bởi một địa điểm lớn hơn – một ngôi làng bởi một quận, quận bởi một quốc gia – vì vậy bạn không phải lặp lại toàn bộ cấu trúc cho mỗi ngôi làng.
 - **Các nguồn và trích dẫn là riêng biệt.** Một nguồn là sổ đăng ký giáo xứ như một tổng thể; một trích dẫn là mục cụ thể hỗ trợ một sự thật, với trang, ngày, và độ tin cậy của bạn về nó. Nhiều trích dẫn có thể chỉ đến cùng một nguồn.
 
-Nếu bạn đã vô tình tạo cùng một địa điểm hoặc nguồn hai lần, bạn có thể [hợp nhất các bản sao](lists.md#merge).
+Nếu bạn đã vô tình tạo cùng một địa điểm hoặc nguồn hai lần, bạn có thể [hợp nhất các bản sao](../lists/#merge).
 
 ## Chỉnh sửa trang của một đối tượng
 
 Trên trang của một nguồn, kho lưu trữ, hoặc đối tượng phương tiện, nhấp vào tiêu đề trong chế độ chỉnh sửa để thay đổi nó (đối với một đối tượng phương tiện, mô tả của nó). Nhấn Enter, nhấp ✓, hoặc nhấp vào nơi khác để lưu; nhấn Escape hoặc nhấp ✕ để hủy.
 
-Hầu hết các danh sách trên trang của một đối tượng giữ thứ tự mà bạn cung cấp cho chúng, ví dụ như các sự kiện, tên, thuộc tính, địa chỉ, trích dẫn, hoặc các con của một gia đình. Trong chế độ chỉnh sửa, chọn một hàng và di chuyển nó bằng các nút lên và xuống, hoặc kéo nó đến vị trí mới: với chuột, nhấn vào hàng và di chuyển nó; trên màn hình cảm ứng, nhấn và giữ hàng cho đến khi nó được nhấc lên. Nhấn Escape trong khi kéo để hủy. Các phương tiện trong thư viện có thể được sắp xếp lại theo cách tương tự, xem [Hình ảnh hồ sơ](media.md#profile-pictures).
+Hầu hết các danh sách trên trang của một đối tượng giữ thứ tự mà bạn cung cấp cho chúng, ví dụ như các sự kiện, tên, thuộc tính, địa chỉ, trích dẫn, hoặc các con của một gia đình. Trong chế độ chỉnh sửa, chọn một hàng và di chuyển nó bằng các nút lên và xuống, hoặc kéo nó đến vị trí mới: với chuột, nhấn vào hàng và di chuyển nó; trên màn hình cảm ứng, nhấn và giữ hàng cho đến khi nó được nhấc lên. Nhấn Escape trong khi kéo để hủy. Các phương tiện trong thư viện có thể được sắp xếp lại theo cách tương tự, xem [Hình ảnh hồ sơ](../media/#profile-pictures).
 
 ## Người chính trong gia đình
 
-Người chính trong gia đình là người mà các biểu đồ cây gia đình bắt đầu từ và là điểm bắt đầu mặc định cho các báo cáo. Xem [Đăng nhập lần đầu](first-login.md) để biết cách thiết lập nó.
+Người chính trong gia đình là người mà các biểu đồ cây gia đình bắt đầu từ và là điểm bắt đầu mặc định cho các báo cáo. Xem [Đăng nhập lần đầu](../first-login/) để biết cách thiết lập nó.
 
-!!! note "Khác với Gramps Desktop"
-    Trong Gramps Desktop, Người chính trong gia đình được lưu trữ trong cơ sở dữ liệu cây gia đình, vì vậy nó là giống nhau cho tất cả những ai mở cơ sở dữ liệu đó. Gramps Web không sử dụng nó. Thay vào đó, Người chính trong gia đình được lưu trữ trong trình duyệt của bạn, riêng biệt cho mỗi cây: nó không được chia sẻ với người dùng khác, và nó không theo bạn đến một trình duyệt hoặc thiết bị khác. Sau khi nhập một cây từ Gramps Desktop, hoặc khi bạn sử dụng Gramps Web trên một thiết bị khác, bạn phải thiết lập lại nó.
+:::note[Khác với Gramps Desktop]
+Trong Gramps Desktop, Người chính trong gia đình được lưu trữ trong cơ sở dữ liệu cây gia đình, vì vậy nó là giống nhau cho tất cả những ai mở cơ sở dữ liệu đó. Gramps Web không sử dụng nó. Thay vào đó, Người chính trong gia đình được lưu trữ trong trình duyệt của bạn, riêng biệt cho mỗi cây: nó không được chia sẻ với người dùng khác, và nó không theo bạn đến một trình duyệt hoặc thiết bị khác. Sau khi nhập một cây từ Gramps Desktop, hoặc khi bạn sử dụng Gramps Web trên một thiết bị khác, bạn phải thiết lập lại nó.
+:::
 
 ## Một thứ tự được khuyến nghị
 
 Khi nhập một gia đình mới bằng tay, thứ tự này tránh việc nhảy qua lại giữa các biểu mẫu:
 
 1. **Địa điểm và nguồn.** Tạo các địa điểm bạn cần và, nếu bạn ghi lại các nguồn, nguồn mà bạn đang làm việc từ.
-2. **Người.** Thêm những người với ngày sinh và ngày chết cùng địa điểm của họ. Điều này nhanh nhất trong chế độ chỉnh sửa của biểu đồ Cây Gia đình, điều này tạo ra các gia đình cho bạn – xem [Bắt đầu một cây mới](start-tree.md) và [Chỉnh sửa cây gia đình](tree-edit.md).
+2. **Người.** Thêm những người với ngày sinh và ngày chết cùng địa điểm của họ. Điều này nhanh nhất trong chế độ chỉnh sửa của biểu đồ Cây Gia đình, điều này tạo ra các gia đình cho bạn – xem [Bắt đầu một cây mới](../start-tree/) và [Chỉnh sửa cây gia đình](../tree-edit/).
 3. **Các sự kiện khác.** Mở một gia đình (ví dụ từ tab Quan hệ của một người) để thêm cuộc hôn nhân, và trang của một người để thêm các sự kiện khác.
 4. **Trích dẫn.** Trên tab Trích dẫn Nguồn của người, sự kiện, hoặc đối tượng khác mà một nguồn hỗ trợ, thêm một trích dẫn mới, chọn nguồn, và nhập trang.
-5. **Ghi chú và phương tiện.** Đính kèm các bản sao, ảnh, và bản quét – xem [Thêm tệp phương tiện](media.md).
+5. **Ghi chú và phương tiện.** Đính kèm các bản sao, ảnh, và bản quét – xem [Thêm tệp phương tiện](../media/).
 
 ## Nhập ngày tháng
 
@@ -91,9 +94,10 @@ Thay vì đoán một ngày chính xác, hãy mô tả những gì bạn thực 
 
 Các trường **Chất lượng** và **Lịch** nằm dưới **Tùy chọn khác**, điều này tự động mở ra khi một ngày sử dụng một trong hai trường đó. Chất lượng ghi lại cách bạn đến được một ngày: "Ước tính" cho một phỏng đoán có cơ sở, "Tính toán" cho một ngày được suy ra từ thông tin khác, chẳng hạn như năm sinh được tính toán từ độ tuổi khi chết.
 
-!!! warning "Ngày khoảng và ước tính bao gồm 50 năm cả hai chiều"
-    Khi Gramps so sánh các ngày, nó coi một ngày loại "khoảng" – và bất kỳ ngày nào với chất lượng "Ước tính" – là một khoảng thời gian kéo dài từ 50 năm trước đến 50 năm sau ngày đã cho. Ví dụ, lọc danh sách Người cho những người sinh ra giữa năm 1840 và 1860 cũng tìm thấy một người sinh ra "khoảng năm 1880", vì ngày đó được coi là bao gồm từ năm 1830 đến 1930. Tương tự, "trước" và "sau" được coi là kéo dài lên đến 50 năm trước hoặc sau ngày.
+:::caution[Ngày khoảng và ước tính bao gồm 50 năm cả hai chiều]
+Khi Gramps so sánh các ngày, nó coi một ngày loại "khoảng" – và bất kỳ ngày nào với chất lượng "Ước tính" – là một khoảng thời gian kéo dài từ 50 năm trước đến 50 năm sau ngày đã cho. Ví dụ, lọc danh sách Người cho những người sinh ra giữa năm 1840 và 1860 cũng tìm thấy một người sinh ra "khoảng năm 1880", vì ngày đó được coi là bao gồm từ năm 1830 đến 1930. Tương tự, "trước" và "sau" được coi là kéo dài lên đến 50 năm trước hoặc sau ngày.
 
-    Điều này có thể dẫn đến những kết quả bất ngờ, vì vậy hãy sử dụng "khoảng" và "Ước tính" chỉ khi bạn không thể thu hẹp ngày. Nếu bạn biết một khoảng thời gian ngắn hơn, một Khoảng như "giữa năm 1878 và 1882" sẽ chính xác hơn.
+Điều này có thể dẫn đến những kết quả bất ngờ, vì vậy hãy sử dụng "khoảng" và "Ước tính" chỉ khi bạn không thể thu hẹp ngày. Nếu bạn biết một khoảng thời gian ngắn hơn, một Khoảng như "giữa năm 1878 và 1882" sẽ chính xác hơn.
+:::
 
 Lịch cho phép bạn nhập một ngày trong lịch được sử dụng trong bản ghi gốc, chẳng hạn như lịch Julian, thay vì tự chuyển đổi nó.

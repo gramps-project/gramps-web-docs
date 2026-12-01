@@ -1,3 +1,7 @@
+---
+title: Ajouter des fichiers média
+---
+
 Il existe deux façons d'ajouter un nouveau fichier multimédia (une image, un fichier audio, un fichier vidéo ou tout autre fichier), et les fichiers multimédias existants peuvent être liés à de nouveaux objets au fur et à mesure de leur création :
 
 ## Ajouter un nouveau fichier multimédia autonome
@@ -35,11 +39,11 @@ Lorsque vous créez une personne avec ses événements de naissance et de décè
 
 ## Navigation dans les médias
 
-La vue multimédia affiche les objets multimédias sous forme de galerie de vignettes ou sous forme de liste ; le choix est mémorisé dans votre navigateur. Comme les autres [vues de liste](lists.md), elle peut être triée (y compris par date), filtrée et utilisée pour sélectionner et supprimer des médias en masse.
+La vue multimédia affiche les objets multimédias sous forme de galerie de vignettes ou sous forme de liste ; le choix est mémorisé dans votre navigateur. Comme les autres [vues de liste](../lists/), elle peut être triée (y compris par date), filtrée et utilisée pour sélectionner et supprimer des médias en masse.
 
 Cliquer sur une tuile dans la galerie ouvre le média dans la lightbox. Utilisez les touches fléchées, glissez ou cliquez sur les boutons fléchés pour naviguer à travers les résultats filtrés et triés, à travers les pages. Le bouton **Détails** dans la lightbox ouvre la page de l'objet multimédia. Cliquer sur une ligne dans la mise en page de la liste ouvre directement la page de l'objet multimédia.
 
-Les vidéos sont affichées avec une vignette et un bouton de lecture. Les fichiers audio et vidéo peuvent être lus sur la page de l'objet multimédia, dans la lightbox, dans des [articles de blog](blog.md) et lorsqu'ils sont intégrés dans des notes.
+Les vidéos sont affichées avec une vignette et un bouton de lecture. Les fichiers audio et vidéo peuvent être lus sur la page de l'objet multimédia, dans la lightbox, dans des [articles de blog](../blog/) et lorsqu'ils sont intégrés dans des notes.
 
 ## Reconnaissance de texte (OCR)
 
@@ -49,5 +53,6 @@ Cliquez sur "Reconnaissance de texte", choisissez la langue du texte affiché da
 
 Si votre utilisateur a des autorisations d'édition, cliquez sur "Enregistrer en tant que note" pour créer une nouvelle note (de type "Transcription") contenant le texte reconnu et le lier à l'objet multimédia.
 
-!!! astuce
-    La précision de l'OCR dépend fortement de la qualité de l'image et de la langue sélectionnée. Si le résultat semble incorrect, essayez une langue différente – par exemple, les documents historiques allemands nécessitent souvent la variante Fraktur plutôt que l'allemand standard.
+:::note
+La précision de l'OCR dépend fortement de la qualité de l'image et de la langue sélectionnée. Si le résultat semble incorrect, essayez une langue différente – par exemple, les documents historiques allemands nécessitent souvent la variante Fraktur plutôt que l'allemand standard.
+:::

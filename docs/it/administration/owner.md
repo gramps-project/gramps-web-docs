@@ -1,4 +1,6 @@
-# Crea un account per il proprietario dell'albero
+---
+title: Crea un account per il proprietario dell'albero
+---
 
 Prima di poter iniziare a utilizzare Gramps Web, è necessario creare un account per il proprietario dell'albero. Se non esiste alcun account utente per un determinato albero, verrà mostrato un modulo per creare un account. Il modulo dipende dalla configurazione del server, che può essere per un singolo albero o per più alberi.
 

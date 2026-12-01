@@ -1,4 +1,6 @@
-# Frontend-Entwicklungsumgebung
+---
+title: Frontend-Entwicklungsumgebung
+---
 
 Diese Seite beschreibt die erforderlichen Schritte, um mit der Frontend-Entwicklung zu beginnen.
 
@@ -6,7 +8,7 @@ Diese Seite beschreibt die erforderlichen Schritte, um mit der Frontend-Entwickl
 
 Für die empfohlene Entwicklungsumgebung wird Visual Studio Code mit Dev-Containern verwendet. Dieser Ansatz erstellt eine vorkonfigurierte Entwicklungsumgebung mit allen benötigten Tools.
 
-Weitere Informationen zu den erforderlichen Voraussetzungen findest du unter [Backend-Entwicklungsumgebung](../backend/setup.md#prerequisites).
+Weitere Informationen zu den erforderlichen Voraussetzungen findest du unter [Backend-Entwicklungsumgebung](../../backend/setup/#prerequisites).
 
 ## Erste Schritte
 
@@ -20,7 +22,7 @@ Weitere Informationen zu den erforderlichen Voraussetzungen findest du unter [Ba
 
 Um den Frontend-Entwicklungsserver auszuführen und die Auswirkungen deiner Änderungen im Browser anzuzeigen, kannst du die vordefinierten Aufgaben im Dev-Container verwenden.
 
-Damit dies funktioniert, musst du zunächst eine Instanz des [Gramps-Web-API-Backends](../backend/setup.md#tasks) starten. Am einfachsten geht das, indem du den Backend-Dev-Container verwendest und die Aufgabe [„Serve Web API“ ausführen](../backend/setup.md#tasks) in einem separaten VS-Code-Fenster startest.
+Damit dies funktioniert, musst du zunächst eine Instanz des [Gramps-Web-API-Backends](../../backend/setup/#tasks) starten. Am einfachsten geht das, indem du den Backend-Dev-Container verwendest und die Aufgabe [„Serve Web API“ ausführen](../../backend/setup/#tasks) in einem separaten VS-Code-Fenster startest.
 
 Sobald das Backend ausgeführt wird, kannst du den Frontend-Entwicklungsserver starten, indem du in der Befehlspalette (Strg+Umschalt+P oder Cmd+Umschalt+P) „Tasks: Run Task“ auswählst und anschließend „Serve Gramps Web frontend“ wählst.
 

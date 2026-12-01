@@ -1,18 +1,22 @@
-# Editing the Family Tree
+---
+title: Editing the Family Tree
+---
 
 The Ancestor Tree view offers a quick way to build and extend the structure of your family tree directly from the chart, without leaving the tree view.
 
-!!! note
-    Tree editing is available in the Ancestor Tree, Descendant Tree, Hourglass Graph, and Relationship Graph tabs. It is not available in the Fan Chart. Only users with the Editor role or above can use it.
+:::note
+Tree editing is available in the Ancestor Tree, Descendant Tree, Hourglass Graph, and Relationship Graph tabs. It is not available in the Fan Chart. Only users with the Editor role or above can use it.
+:::
 
 ## Entering and exiting edit mode
 
-Users with edit permissions see a floating pencil button (bottom right) on supported chart pages. Click it to enter edit mode – or press the `e` [keyboard shortcut](shortcuts.md). The app bar will show an edit mode indicator.
+Users with edit permissions see a floating pencil button (bottom right) on supported chart pages. Click it to enter edit mode – or press the `e` [keyboard shortcut](../shortcuts/). The app bar will show an edit mode indicator.
 
 Each change (adding or linking a person) is saved to the database immediately when confirmed in the dialog. To exit edit mode, click the close button in the app bar, or switch to a different chart tab.
 
-!!! note
-    Switching chart tabs automatically exits edit mode.
+:::note
+Switching chart tabs automatically exits edit mode.
+:::
 
 ## Adding a family member
 

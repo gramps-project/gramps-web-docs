@@ -1,18 +1,22 @@
-# Editando a Árvore Genealógica
+---
+title: Editando a Árvore Genealógica
+---
 
 A visualização da Árvore de Antepassados oferece uma maneira rápida de construir e expandir a estrutura da sua árvore genealógica diretamente do gráfico, sem sair da visualização da árvore.
 
-!!! note
-    A edição da árvore está disponível nas abas da Árvore de Antepassados, Árvore de Descendentes, Gráfico de Ampulheta e Gráfico de Relacionamento. Não está disponível no Gráfico de Fan. Apenas usuários com a função de Editor ou superior podem utilizá-la.
+:::note
+A edição da árvore está disponível nas abas da Árvore de Antepassados, Árvore de Descendentes, Gráfico de Ampulheta e Gráfico de Relacionamento. Não está disponível no Gráfico de Fan. Apenas usuários com a função de Editor ou superior podem utilizá-la.
+:::
 
 ## Entrando e saindo do modo de edição
 
-Usuários com permissões de edição veem um botão de lápis flutuante (canto inferior direito) nas páginas de gráficos suportadas. Clique nele para entrar no modo de edição – ou pressione o atalho de teclado `e` [atalho de teclado](shortcuts.md). A barra do aplicativo mostrará um indicador de modo de edição.
+Usuários com permissões de edição veem um botão de lápis flutuante (canto inferior direito) nas páginas de gráficos suportadas. Clique nele para entrar no modo de edição – ou pressione o atalho de teclado `e` [atalho de teclado](../shortcuts/). A barra do aplicativo mostrará um indicador de modo de edição.
 
 Cada alteração (adicionar ou vincular uma pessoa) é salva no banco de dados imediatamente quando confirmada na caixa de diálogo. Para sair do modo de edição, clique no botão de fechar na barra do aplicativo ou mude para uma aba de gráfico diferente.
 
-!!! note
-    Mudar de abas de gráfico sai automaticamente do modo de edição.
+:::note
+Mudar de abas de gráfico sai automaticamente do modo de edição.
+:::
 
 ## Adicionando um membro da família
 
