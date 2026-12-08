@@ -99,7 +99,7 @@
 <p>较旧的安装可能会使用 PostgreSQL 插件托管家谱树，该插件在每个数据库中存储一个树，目前已弃用。要确定树使用的是哪个插件，请查看 Gramps 数据库目录中该树子目录下的 <code>database.txt</code> 文件：对于已弃用的 PostgreSQL 插件，该文件包含 <code>postgresql</code>；对于 SharedPostgreSQL，则包含 <code>sharedpostgresql</code>。</p>
 <p>要在同一安装中将树从 PostgreSQL 插件迁移到 SharedPostgreSQL，同时保留您的用户账户和媒体文件：</p>
 <ol>
-<li>使用可以查看私有记录的账户，将您的家谱树<a href="../../administration/export/#将家谱树导出为-gramps-xml">导出</a>为 Gramps XML（<code>.gramps</code>）文件。</li>
+<li>使用可以查看私有记录的账户，将您的家谱树<a href="../../administration/export/#将家谱导出为-gramps-xml">导出</a>为 Gramps XML（<code>.gramps</code>）文件。</li>
 <li>按照<a href="#配置-gramps-web">配置 Gramps Web</a>中的说明更改配置。您可以继续使用现有的 <code>gramps-postgres</code> 容器。</li>
 <li><a href="../multi-tree/#创建新树">创建新树</a>，并记下其树 ID。</li>
 <li>按照<a href="../multi-tree/#迁移现有用户数据库">迁移现有用户数据库</a>中的说明，将现有用户账户分配给新树。</li>

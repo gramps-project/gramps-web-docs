@@ -2045,6 +2045,10 @@ For complete backups of the tree – including its settings and users – see [B
 
 When sharing genealogical data as Gramps XML is not an option, you can also export a GEDCOM file. Note that this is not suited as a backup of your Gramps Web tree.
 
+Choose **GEDCOM 7** if the other program can import it, and **GEDCOM** (version 5.5.1) otherwise – almost every genealogy program can. After a GEDCOM 7 export, the page lists data that could not be written to the file.
+
+The GEDCOM file references your media files but doesn't contain them. To pass them on as well, also create a [media archive](https://www.grampsweb.org/administration/export/#back-up-your-media-files).
+
 ## Back up your media files
 
 To back up your media files, you can create and download a ZIP archive of all media files on the Export page.
