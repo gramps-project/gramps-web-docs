@@ -34,6 +34,10 @@ Installing Gramps Web can be more challenging than other, simple web application
 
 A simpler option is to use a pre-installed cloud image. One example is our [DigitalOcean 1-click app](../digital_ocean/).
 
+The community-maintained [Weeny Cloud installation guide](https://weeny.cloud/recipes/gramps-web)
+covers installing Gramps Web with a background worker and persistent storage on a virtual server,
+creating an owner account, and migrating an existing tree.
+
 ## Sign up for a hosted instance
 
 A hosted Gramps Web is the easiest way to get started with Gramps Web, since no installation or configuration is required.
