@@ -78,7 +78,7 @@
 <a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Frontend-Probleme</a></p>
 <p>Weiter unten findest du Hinweise dazu, wohin du dich zuerst wenden solltest.</p>
 <h2 id="fragen-stellen">Fragen stellen</h2>
-<p>Das offizielle Gramps-Discourse-Forum verfügt über eine <a href="https://gramps.discourse.group/c/gramps-web/">separate Kategorie für Gramps Web</a>. Bitte nutze sie, um Fragen zu Gramps Web zu stellen, zum Beispiel:</p>
+<p>Das offizielle Gramps-Discourse-Forum hat eine <a href="https://gramps.discourse.group/c/gramps-web/">eigene Kategorie für Gramps Web</a>. Bitte nutze sie, um Fragen zu Gramps Web zu stellen, zum Beispiel</p>
 <ul>
 <li>Fragen zur Verwendung von Gramps Web</li>
 <li>Fragen zur Konfiguration von Gramps Web</li>
@@ -87,24 +87,25 @@
 <li>…</li>
 </ul>
 <h2 id="einen-ki-assistenten-fragen">Einen KI-Assistenten fragen</h2>
+<p>Wenn der <a href="../../user-guide/chat/">KI-Assistent</a> in deinem Gramps Web aktiviert ist, kannst du ihn direkt fragen, wie du etwas in Gramps Web erledigst: Er liest diese Dokumentation, um solche Fragen zu beantworten (Gramps Web API 3.27+).</p>
 <p>Allgemeine KI-Assistenten wie ChatGPT oder Claude wissen oft nur wenig über Gramps Web.
 Für bessere Antworten gib dem Assistenten zusammen mit deiner Frage den Link <a href="https://www.grampsweb.org/llms.txt">https://www.grampsweb.org/llms.txt</a>: Er enthält eine Liste aller Seiten dieser Dokumentation, sodass der Assistent die benötigten Seiten lesen kann.
 Die Antworten können trotzdem falsch sein, überprüfe sie daher anhand der Dokumentation.</p>
 <h2 id="probleme-melden">Probleme melden</h2>
-<p>Wenn du auf ein Problem stößt, bei dem es sich deiner Ansicht nach um einen Fehler in Gramps Web handelt, melde es bitte über GitHub.</p>
-<p>Für den in Gramps Web verwendeten Code gibt es zwei separate GitHub-Repositorys: eines für die Benutzeroberfläche („Frontend“) und eines für den Servercode („Backend“):</p>
+<p>Wenn du auf ein Problem stößt, bei dem es sich deiner Meinung nach um einen Fehler in Gramps Web handelt, melde es bitte über GitHub.</p>
+<p>Für den in Gramps Web verwendeten Code gibt es zwei separate GitHub-Repositories: eines für die Benutzeroberfläche (“Frontend”) und eines für den Servercode (“Backend”):</p>
 <ul>
 <li><a href="https://github.com/gramps-project/gramps-web/issues">Frontend-Probleme</a></li>
 <li><a href="https://github.com/gramps-project/gramps-web-api/issues">Backend-Probleme</a></li>
 </ul>
-<p>Wenn du nicht sicher bist, wo du ein Problem melden solltest, mach dir keine Sorgen und wähle einfach eines der beiden Repositorys – die Maintainer können das Problem bei Bedarf übertragen.</p>
-<p>Füge deinem Bericht in jedem Fall immer die folgenden Informationen hinzu:</p>
+<p>Wenn du dir unsicher bist, wo du ein Problem melden sollst, mach dir keine Sorgen und wähle einfach eines der beiden – die Maintainer können das Problem bei Bedarf verschieben.</p>
+<p>Füge deinem Bericht in beiden Fällen immer die folgenden Informationen hinzu:</p>
 <ul>
-<li>Details zu deiner Einrichtung (z. B. eine docker-compose-Datei mit unkenntlich gemachten vertraulichen Werten oder die Information, ob du eine gehostete Version wie Grampshub oder ein vorkonfiguriertes Image wie DigitalOcean verwendest)</li>
-<li>Versionsinformationen. Um diese abzurufen, gehe in Gramps Web auf der Einstellungsseite zum Tab „Systeminformationen“ und kopiere die Werte aus dem Feld. Sie sollten ungefähr so aussehen:</li>
+<li>Details zu deiner Einrichtung (z. B. eine docker-compose-Datei mit geschwärzten vertraulichen Werten oder die Information, ob du eine gehostete Version wie Grampshub oder ein vorkonfiguriertes Image wie DigitalOcean verwendest)</li>
+<li>Versionsinformationen. Um sie abzurufen, gehe in Gramps Web auf der Einstellungsseite zum Tab „Systeminformationen“ und kopiere die Werte aus dem Feld. Sie sollten ungefähr so aussehen:</li>
 </ul>
 <div class="expressive-code"><link rel="stylesheet" href="/_astro/ec.37f5r.css"><script type="module" src="/_astro/ec.0vx5m.js"></script><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="plaintext"><code><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">Gramps 5.1.6</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">Gramps Web API 1.5.1</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">Gramps.js 24.1.0</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">locale: en</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">multi-tree: false</span></div></div><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">task queue: true</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="Gramps 5.1.6Gramps Web API 1.5.1Gramps.js 24.1.0locale: enmulti-tree: falsetask queue: true"><div></div></button></div></figure></div>
 <h2 id="verbesserungen-vorschlagen">Verbesserungen vorschlagen</h2>
-<p>Für allgemeine Ideen und Diskussionen über zukünftige Verbesserungen kannst du gerne eine Diskussion im <a href="https://gramps.discourse.group/c/gramps-web/">Forum</a> eröffnen. Du kannst auch die Problemseiten überprüfen (siehe Links oben), um herauszufinden, ob eine bestimmte Funktion bereits geplant ist oder daran gearbeitet wird.</p>
-<p>Für konkrete Verbesserungen mit begrenztem Umfang kannst du gerne direkt ein Problem mit einem Funktionswunsch im entsprechenden GitHub-Repository für das Frontend oder Backend eröffnen.</p>
+<p>Für allgemeine Ideen und Diskussionen über zukünftige Verbesserungen kannst du gerne eine Diskussion im <a href="https://gramps.discourse.group/c/gramps-web/">Forum</a> eröffnen. Du kannst auch die Problemseiten prüfen (siehe Links oben), um festzustellen, ob eine bestimmte Funktion bereits geplant ist oder daran gearbeitet wird.</p>
+<p>Für konkrete Verbesserungen mit begrenztem Umfang kannst du gerne direkt ein Problem mit einem Funktionswunsch im entsprechenden Frontend- oder Backend-GitHub-Repository eröffnen.</p>
 </div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k><a href="https://github.com/gramps-project/gramps-web-docs/edit/main/docs/en/help/help.md" class="sl-flex print:hidden" data-astro-cid-qlekgd3o><svg data-astro-cid-qlekgd3o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.2em;" data-astro-cid-hkc32dio><path d="M22 7.24a1 1 0 0 0-.29-.71l-4.24-4.24a1 1 0 0 0-1.1-.22 1 1 0 0 0-.32.22l-2.83 2.83L2.29 16.05a1 1 0 0 0-.29.71V21a1 1 0 0 0 1 1h4.24a1 1 0 0 0 .76-.29l10.87-10.93L21.71 8c.1-.1.17-.2.22-.33a1 1 0 0 0 0-.24v-.14l.07-.05ZM6.83 20H4v-2.83l9.93-9.93 2.83 2.83L6.83 20ZM18.17 8.66l-2.83-2.83 1.42-1.41 2.82 2.82-1.41 1.42Z"/></svg>Seite bearbeiten</a></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3></div></footer></div></div></main></div></div></div></div></div></body></html>

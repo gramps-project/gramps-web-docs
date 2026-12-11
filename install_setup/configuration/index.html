@@ -453,6 +453,14 @@
 <td>Maximum number of tokens the model may generate in a single response. Unset by default, leaving the limit to the model server. Useful for model servers without a limit of their own, where a response could otherwise go on indefinitely.</td>
 </tr>
 <tr>
+<td><code>LLM_MAX_REQUESTS</code></td>
+<td>Maximum number of requests to the model for a single question. Defaults to 15. See <a href="../chat/#limits-per-question">Limits per question</a></td>
+</tr>
+<tr>
+<td><code>LLM_MAX_TOKENS</code></td>
+<td>Maximum number of tokens, input and output together, that all requests for a single question may use. Defaults to 200000. See <a href="../chat/#limits-per-question">Limits per question</a></td>
+</tr>
+<tr>
 <td><code>LLM_MAX_CONTEXT_LENGTH</code></td>
 <td>Character limit for the family tree context provided to the LLM. Defaults to 50000.</td>
 </tr>
@@ -467,6 +475,10 @@
 <tr>
 <td><code>LLM_ALLOW_WRITE_PROPOSALS</code></td>
 <td>Boolean, whether the assistant can propose changes to the tree for users to review and apply (v3.26.0+). Defaults to <code>False</code>. See <a href="../chat/#letting-the-assistant-propose-changes">Letting the assistant propose changes</a></td>
+</tr>
+<tr>
+<td><code>LLM_DOCS_URL</code></td>
+<td>URL of the documentation index that the assistant reads to answer questions about Gramps Web itself (v3.27.0+). Defaults to <code>https://www.grampsweb.org/llms.txt</code>. Set it to an empty string to turn the documentation tool off. See <a href="../chat/#questions-about-gramps-web">Questions about Gramps Web</a></td>
 </tr>
 </tbody>
 </table>

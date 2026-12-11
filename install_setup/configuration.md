@@ -180,10 +180,13 @@ Key | Description
 `LLM_BASE_URL` | Base URL for the OpenAI-compatible chat API. Defaults to `None`, which uses the OpenAI API.
 `LLM_MODEL` | The model to use for the OpenAI-compatible chat API. If unset (the default), chat is disabled. As of v3.6.0, the AI assistant uses Pydantic AI with tool calling capabilities.
 `LLM_MAX_OUTPUT_TOKENS` | Maximum number of tokens the model may generate in a single response. Unset by default, leaving the limit to the model server. Useful for model servers without a limit of their own, where a response could otherwise go on indefinitely.
+`LLM_MAX_REQUESTS` | Maximum number of requests to the model for a single question. Defaults to 15. See [Limits per question](https://www.grampsweb.org/install_setup/chat/#limits-per-question)
+`LLM_MAX_TOKENS` | Maximum number of tokens, input and output together, that all requests for a single question may use. Defaults to 200000. See [Limits per question](https://www.grampsweb.org/install_setup/chat/#limits-per-question)
 `LLM_MAX_CONTEXT_LENGTH` | Character limit for the family tree context provided to the LLM. Defaults to 50000.
 `LLM_SYSTEM_PROMPT` | Custom system prompt for the LLM chat assistant (v3.6.0+). If unset, uses the default genealogy-optimized prompt.
 `LLM_VISION` | Boolean, whether users can attach images to their questions (v3.26.0+). Only enable it if the model accepts images. Defaults to `False`. See [Images in questions](https://www.grampsweb.org/install_setup/chat/#images-in-questions)
 `LLM_ALLOW_WRITE_PROPOSALS` | Boolean, whether the assistant can propose changes to the tree for users to review and apply (v3.26.0+). Defaults to `False`. See [Letting the assistant propose changes](https://www.grampsweb.org/install_setup/chat/#letting-the-assistant-propose-changes)
+`LLM_DOCS_URL` | URL of the documentation index that the assistant reads to answer questions about Gramps Web itself (v3.27.0+). Defaults to `https://www.grampsweb.org/llms.txt`. Set it to an empty string to turn the documentation tool off. See [Questions about Gramps Web](https://www.grampsweb.org/install_setup/chat/#questions-about-gramps-web)
 
 
 ## Example configuration file

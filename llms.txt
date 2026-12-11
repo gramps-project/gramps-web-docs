@@ -85,7 +85,7 @@ For everyone using a family tree in the web interface. Adding data needs the Con
 - [Recently Browsed Objects](https://www.grampsweb.org/user-guide/recent.md): How to return to recently viewed objects with the History page of Gramps Web.
 - [Revision History](https://www.grampsweb.org/user-guide/revisions.md): How to view the history of all changes to your family tree in Gramps Web and undo them.
 - [Filter using the Gramps Object Query Language](https://www.grampsweb.org/user-guide/goql.md): How to filter lists in Gramps Web with the Gramps Object Query Language (GOQL): syntax, fields and examples.
-- [Using the AI Assistant](https://www.grampsweb.org/user-guide/chat.md): How to ask the AI assistant of Gramps Web questions about your family tree and let it propose changes.
+- [Using the AI Assistant](https://www.grampsweb.org/user-guide/chat.md): How to ask the AI assistant of Gramps Web questions about your family tree or about Gramps Web, and let it propose changes.
 - [External Search](https://www.grampsweb.org/user-guide/external-search.md): How to search for a person on external genealogy websites from Gramps Web, and how to add your own search engines.
 - [User Settings](https://www.grampsweb.org/user-guide/settings.md): How to change your own account, password, sign-in methods, language, theme and family tree preferences in Gramps Web, and get an API token.
 - [Using Keyboard Shortcuts](https://www.grampsweb.org/user-guide/shortcuts.md): How to navigate Gramps Web with keyboard shortcuts.

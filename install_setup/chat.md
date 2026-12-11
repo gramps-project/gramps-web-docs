@@ -12,7 +12,7 @@ Gramps Web API supports asking questions about the genealogical database using l
 
 ## How it works
 
-The AI assistant uses specialized tools to query your genealogy data directly. These tools allow the assistant to search the database with the full-text search, filter people/events/families/places by specific criteria, calculate relationships between individuals, and retrieve complete records, including notes. The assistant then answers based on the records it has looked up and links to them in its answer. It answers only from the tree, not from general knowledge: if the tree does not record something, the assistant says so. Links to objects that do not exist or that are private for the user are replaced by their text.
+The AI assistant uses specialized tools to query your genealogy data directly. These tools allow the assistant to search the database with the full-text search, filter people/events/families/places by specific criteria, calculate relationships between individuals, and retrieve complete records, including notes. The assistant then answers based on the records it has looked up and links to them in its answer. It answers questions about the tree only from the tree, not from general knowledge: if the tree does not record something, the assistant says so. Questions about Gramps Web itself are answered from [the documentation](https://www.grampsweb.org/install_setup/chat/#questions-about-gramps-web). Links to objects that do not exist or that are private for the user are replaced by their text.
 
 AI chat does not need a vector embedding model. Versions of Gramps Web API before 3.24 also used *semantic search* (retrieval-augmented generation, RAG), which compared the meaning of a question to an index of numerical vectors computed for all objects in the database. Semantic search was removed in Gramps Web API 3.25; the `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` and `VECTOR_EMBEDDING_API_KEY` settings are ignored and can be removed from your configuration.
 
@@ -121,6 +121,18 @@ If you are using Ollama for Gramps Web AI chat, please support the community by 
 ### Using other providers
 
 Please feel free to submit documentation for other providers and share your experience with the community!
+
+## Limits per question
+
+To answer a question, the assistant usually sends several requests to the model, one after each lookup. `LLM_MAX_REQUESTS` (default 15) limits the number of these requests per question, and `LLM_MAX_TOKENS` (default 200,000) the number of tokens they use together.
+When a question reaches one of the limits, the assistant stops looking things up and answers from what it has found so far (Gramps Web API 3.27+; earlier versions answered with an error).
+The server log then contains a warning mentioning both settings. If this happens often with questions your users consider ordinary, raise the limits – each request costs time and, with hosted models, money.
+
+## Questions about Gramps Web
+
+Since Gramps Web API 3.27, the assistant can also answer questions about Gramps Web itself, such as "How do I merge two people?", by reading this documentation. It only reads the pages listed in the index at `LLM_DOCS_URL`, by default [https://www.grampsweb.org/llms.txt](https://www.grampsweb.org/llms.txt), and caches each page for 24 hours.
+This means that the server makes requests to www.grampsweb.org. Only the addresses of documentation pages are requested; no data from your tree or from the question is sent.
+If your server cannot reach the internet, or you don't want it to, set `LLM_DOCS_URL` to an empty string to turn this off.
 
 ## Optional features
 

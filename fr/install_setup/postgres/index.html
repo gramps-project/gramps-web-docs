@@ -99,7 +99,7 @@
 <p>Les anciennes installations peuvent héberger leur arbre généalogique avec l’extension PostgreSQL, qui stocke un seul arbre par base de données et est obsolète. Pour savoir quelle extension un arbre utilise, consultez le fichier <code>database.txt</code> dans le sous-répertoire de l’arbre situé dans le répertoire de la base de données Gramps : il contient <code>postgresql</code> pour l’extension PostgreSQL obsolète et <code>sharedpostgresql</code> pour SharedPostgreSQL.</p>
 <p>Pour déplacer un arbre de l’extension PostgreSQL vers SharedPostgreSQL au sein de la même installation, tout en conservant vos comptes utilisateurs et vos fichiers multimédias :</p>
 <ol>
-<li><a href="../../administration/export/#exporter-larbre-généalogique-au-format-xml-gramps">Exportez votre arbre généalogique</a> au format XML Gramps (fichier <code>.gramps</code>), en utilisant un compte pouvant consulter les données privées.</li>
+<li><a href="../../administration/export/#exporter-larbre-généalogique-au-format-gramps-xml">Exportez votre arbre généalogique</a> au format XML Gramps (fichier <code>.gramps</code>), en utilisant un compte pouvant consulter les données privées.</li>
 <li>Modifiez votre configuration comme décrit dans <a href="#configurer-gramps-web">Configurer Gramps Web</a>. Vous pouvez continuer à utiliser votre conteneur <code>gramps-postgres</code> existant.</li>
 <li><a href="../multi-tree/#créer-un-nouvel-arbre">Créez un nouvel arbre</a> et notez son identifiant.</li>
 <li>Attribuez vos comptes utilisateurs existants au nouvel arbre, comme décrit dans <a href="../multi-tree/#migrer-la-base-de-données-utilisateur-existante">Migrer une base de données des utilisateurs existante</a>.</li>

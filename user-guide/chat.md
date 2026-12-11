@@ -2,9 +2,9 @@
 
 URL: https://www.grampsweb.org/user-guide/chat/
 
-> How to ask the AI assistant of Gramps Web questions about your family tree and let it propose changes.
+> How to ask the AI assistant of Gramps Web questions about your family tree or about Gramps Web, and let it propose changes.
 
-The **Assistant** view in Gramps Web (if enabled in your installation) gives access to an AI assistant that answers questions about your family tree.
+The **Assistant** view in Gramps Web (if enabled in your installation) gives access to an AI assistant that answers questions about your family tree – and about how to use Gramps Web.
 
 :::caution
 As with any AI assistant, answers can be wrong. Use the links in the answer to check the records it is based on.
@@ -21,7 +21,7 @@ The assistant doesn't know your tree in advance. To answer a question, a large l
 
 It then answers based on the records it has found, with links to them. While it is working, the tools it is using are shown, so you can follow along. Questions that take longer run in the background – you can navigate away and come back.
 
-The assistant answers only from your tree, not from the general knowledge of the language model – even about well-known people. If the tree does not record something, it says so, mentioning related information it found, for example in a note. It only sees what you are allowed to see: links to private records are shown as plain text for users who can't view them.
+The assistant answers questions about your family only from your tree, not from the general knowledge of the language model – even about well-known people. If the tree does not record something, it says so, mentioning related information it found, for example in a note. It only sees what you are allowed to see: links to private records are shown as plain text for users who can't view them.
 
 Follow-up questions keep the context of earlier questions in the same conversation, so you can ask "And when did he die?" after asking about a person.
 
@@ -34,6 +34,10 @@ Follow-up questions keep the context of earlier questions in the same conversati
 - **Notes**: "What do the notes say about the farm of the Meyer family?"
 
 Questions that need the whole tree at once, such as "What is the most common first name?", work less well, since the assistant only sees a limited number of records per lookup.
+
+## Questions about Gramps Web
+
+You can also ask how to do something in Gramps Web, for example "How do I merge two people?" or "How can I make a person private?". For such questions, the assistant reads this documentation instead of your tree, and links the page its answer is based on. It also tells you if a feature needs a role you don't have or has to be enabled by the server administrator. This works unless the server administrator has turned it off.
 
 ## Asking about images
 

@@ -24,6 +24,8 @@ The official Gramps Discourse forum has a [separate category for Gramps Web](htt
 
 ## Asking an AI assistant
 
+If the [AI assistant](https://www.grampsweb.org/user-guide/chat/) is enabled in your Gramps Web, you can ask it directly how to do something in Gramps Web: it reads this documentation to answer such questions (Gramps Web API 3.27+).
+
 General AI assistants such as ChatGPT or Claude often know little about Gramps Web.
 For better answers, give the assistant the link [https://www.grampsweb.org/llms.txt](https://www.grampsweb.org/llms.txt) together with your question: it lists all pages of this documentation, so the assistant can read the ones it needs.
 The answers can still be wrong, so check them against the documentation.

@@ -798,10 +798,13 @@ Key | Description
 `LLM_BASE_URL` | Base URL for the OpenAI-compatible chat API. Defaults to `None`, which uses the OpenAI API.
 `LLM_MODEL` | The model to use for the OpenAI-compatible chat API. If unset (the default), chat is disabled. As of v3.6.0, the AI assistant uses Pydantic AI with tool calling capabilities.
 `LLM_MAX_OUTPUT_TOKENS` | Maximum number of tokens the model may generate in a single response. Unset by default, leaving the limit to the model server. Useful for model servers without a limit of their own, where a response could otherwise go on indefinitely.
+`LLM_MAX_REQUESTS` | Maximum number of requests to the model for a single question. Defaults to 15. See [Limits per question](https://www.grampsweb.org/install_setup/chat/#limits-per-question)
+`LLM_MAX_TOKENS` | Maximum number of tokens, input and output together, that all requests for a single question may use. Defaults to 200000. See [Limits per question](https://www.grampsweb.org/install_setup/chat/#limits-per-question)
 `LLM_MAX_CONTEXT_LENGTH` | Character limit for the family tree context provided to the LLM. Defaults to 50000.
 `LLM_SYSTEM_PROMPT` | Custom system prompt for the LLM chat assistant (v3.6.0+). If unset, uses the default genealogy-optimized prompt.
 `LLM_VISION` | Boolean, whether users can attach images to their questions (v3.26.0+). Only enable it if the model accepts images. Defaults to `False`. See [Images in questions](https://www.grampsweb.org/install_setup/chat/#images-in-questions)
 `LLM_ALLOW_WRITE_PROPOSALS` | Boolean, whether the assistant can propose changes to the tree for users to review and apply (v3.26.0+). Defaults to `False`. See [Letting the assistant propose changes](https://www.grampsweb.org/install_setup/chat/#letting-the-assistant-propose-changes)
+`LLM_DOCS_URL` | URL of the documentation index that the assistant reads to answer questions about Gramps Web itself (v3.27.0+). Defaults to `https://www.grampsweb.org/llms.txt`. Set it to an empty string to turn the documentation tool off. See [Questions about Gramps Web](https://www.grampsweb.org/install_setup/chat/#questions-about-gramps-web)
 
 
 ## Example configuration file
@@ -1166,7 +1169,7 @@ Gramps Web API supports asking questions about the genealogical database using l
 
 ## How it works
 
-The AI assistant uses specialized tools to query your genealogy data directly. These tools allow the assistant to search the database with the full-text search, filter people/events/families/places by specific criteria, calculate relationships between individuals, and retrieve complete records, including notes. The assistant then answers based on the records it has looked up and links to them in its answer. It answers only from the tree, not from general knowledge: if the tree does not record something, the assistant says so. Links to objects that do not exist or that are private for the user are replaced by their text.
+The AI assistant uses specialized tools to query your genealogy data directly. These tools allow the assistant to search the database with the full-text search, filter people/events/families/places by specific criteria, calculate relationships between individuals, and retrieve complete records, including notes. The assistant then answers based on the records it has looked up and links to them in its answer. It answers questions about the tree only from the tree, not from general knowledge: if the tree does not record something, the assistant says so. Questions about Gramps Web itself are answered from [the documentation](https://www.grampsweb.org/install_setup/chat/#questions-about-gramps-web). Links to objects that do not exist or that are private for the user are replaced by their text.
 
 AI chat does not need a vector embedding model. Versions of Gramps Web API before 3.24 also used *semantic search* (retrieval-augmented generation, RAG), which compared the meaning of a question to an index of numerical vectors computed for all objects in the database. Semantic search was removed in Gramps Web API 3.25; the `VECTOR_EMBEDDING_MODEL`, `VECTOR_EMBEDDING_BASE_URL` and `VECTOR_EMBEDDING_API_KEY` settings are ignored and can be removed from your configuration.
 
@@ -1275,6 +1278,18 @@ If you are using Ollama for Gramps Web AI chat, please support the community by 
 ### Using other providers
 
 Please feel free to submit documentation for other providers and share your experience with the community!
+
+## Limits per question
+
+To answer a question, the assistant usually sends several requests to the model, one after each lookup. `LLM_MAX_REQUESTS` (default 15) limits the number of these requests per question, and `LLM_MAX_TOKENS` (default 200,000) the number of tokens they use together.
+When a question reaches one of the limits, the assistant stops looking things up and answers from what it has found so far (Gramps Web API 3.27+; earlier versions answered with an error).
+The server log then contains a warning mentioning both settings. If this happens often with questions your users consider ordinary, raise the limits – each request costs time and, with hosted models, money.
+
+## Questions about Gramps Web
+
+Since Gramps Web API 3.27, the assistant can also answer questions about Gramps Web itself, such as "How do I merge two people?", by reading this documentation. It only reads the pages listed in the index at `LLM_DOCS_URL`, by default [https://www.grampsweb.org/llms.txt](https://www.grampsweb.org/llms.txt), and caches each page for 24 hours.
+This means that the server makes requests to www.grampsweb.org. Only the addresses of documentation pages are requested; no data from your tree or from the question is sent.
+If your server cannot reach the internet, or you don't want it to, set `LLM_DOCS_URL` to an empty string to turn this off.
 
 ## Optional features
 
@@ -2045,7 +2060,7 @@ For complete backups of the tree – including its settings and users – see [B
 
 When sharing genealogical data as Gramps XML is not an option, you can also export a GEDCOM file. Note that this is not suited as a backup of your Gramps Web tree.
 
-Choose **GEDCOM 7** if the other program can import it, and **GEDCOM** (version 5.5.1) otherwise – almost every genealogy program can. After a GEDCOM 7 export, the page lists data that could not be written to the file.
+Choose **GEDCOM 7** if the other program can import it, and **GEDCOM 5.5.1** otherwise – almost every genealogy program can. After a GEDCOM 7 export, the page lists data that could not be written to the file.
 
 The GEDCOM file references your media files but doesn't contain them. To pass them on as well, also create a [media archive](https://www.grampsweb.org/administration/export/#back-up-your-media-files).
 
@@ -4067,9 +4082,9 @@ For the full language reference, see the [GOQL documentation](https://github.com
 
 URL: https://www.grampsweb.org/user-guide/chat/
 
-> How to ask the AI assistant of Gramps Web questions about your family tree and let it propose changes.
+> How to ask the AI assistant of Gramps Web questions about your family tree or about Gramps Web, and let it propose changes.
 
-The **Assistant** view in Gramps Web (if enabled in your installation) gives access to an AI assistant that answers questions about your family tree.
+The **Assistant** view in Gramps Web (if enabled in your installation) gives access to an AI assistant that answers questions about your family tree – and about how to use Gramps Web.
 
 :::caution
 As with any AI assistant, answers can be wrong. Use the links in the answer to check the records it is based on.
@@ -4086,7 +4101,7 @@ The assistant doesn't know your tree in advance. To answer a question, a large l
 
 It then answers based on the records it has found, with links to them. While it is working, the tools it is using are shown, so you can follow along. Questions that take longer run in the background – you can navigate away and come back.
 
-The assistant answers only from your tree, not from the general knowledge of the language model – even about well-known people. If the tree does not record something, it says so, mentioning related information it found, for example in a note. It only sees what you are allowed to see: links to private records are shown as plain text for users who can't view them.
+The assistant answers questions about your family only from your tree, not from the general knowledge of the language model – even about well-known people. If the tree does not record something, it says so, mentioning related information it found, for example in a note. It only sees what you are allowed to see: links to private records are shown as plain text for users who can't view them.
 
 Follow-up questions keep the context of earlier questions in the same conversation, so you can ask "And when did he die?" after asking about a person.
 
@@ -4099,6 +4114,10 @@ Follow-up questions keep the context of earlier questions in the same conversati
 - **Notes**: "What do the notes say about the farm of the Meyer family?"
 
 Questions that need the whole tree at once, such as "What is the most common first name?", work less well, since the assistant only sees a limited number of records per lookup.
+
+## Questions about Gramps Web
+
+You can also ask how to do something in Gramps Web, for example "How do I merge two people?" or "How can I make a person private?". For such questions, the assistant reads this documentation instead of your tree, and links the page its answer is based on. It also tells you if a feature needs a role you don't have or has to be enabled by the server administrator. This works unless the server administrator has turned it off.
 
 ## Asking about images
 
@@ -4593,6 +4612,8 @@ The official Gramps Discourse forum has a [separate category for Gramps Web](htt
 - ...
 
 ## Asking an AI assistant
+
+If the [AI assistant](https://www.grampsweb.org/user-guide/chat/) is enabled in your Gramps Web, you can ask it directly how to do something in Gramps Web: it reads this documentation to answer such questions (Gramps Web API 3.27+).
 
 General AI assistants such as ChatGPT or Claude often know little about Gramps Web.
 For better answers, give the assistant the link [https://www.grampsweb.org/llms.txt](https://www.grampsweb.org/llms.txt) together with your question: it lists all pages of this documentation, so the assistant can read the ones it needs.
