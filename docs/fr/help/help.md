@@ -9,11 +9,11 @@ Si vous rencontrez des problèmes ou avez besoin d’aide avec Gramps Web, veuil
 <a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Problèmes du backend</a>
 <a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Problèmes du frontend</a>
 
-Vous trouverez ci-dessous quelques indications sur la première destination à choisir.
+Vous trouverez ci-dessous quelques indications sur la première destination à privilégier.
 
 ## Poser des questions
 
-Le forum officiel Gramps Discourse comporte une [catégorie distincte pour Gramps Web](https://gramps.discourse.group/c/gramps-web/). Veuillez l’utiliser pour poser toutes vos questions concernant Gramps Web, par exemple :
+Le forum officiel Gramps Discourse dispose d’une [catégorie dédiée à Gramps Web](https://gramps.discourse.group/c/gramps-web/). Veuillez l’utiliser pour poser toutes vos questions sur Gramps Web, par exemple :
 
 - Questions sur l’utilisation de Gramps Web
 - Questions sur la configuration de Gramps Web
@@ -23,26 +23,28 @@ Le forum officiel Gramps Discourse comporte une [catégorie distincte pour Gramp
 
 ## Interroger un assistant IA
 
-Les assistants IA généralistes tels que ChatGPT ou Claude connaissent souvent peu Gramps Web.
-Pour obtenir de meilleures réponses, donnez à l’assistant le lien [https://www.grampsweb.org/llms.txt](https://www.grampsweb.org/llms.txt) ainsi que votre question : il répertorie toutes les pages de cette documentation, afin que l’assistant puisse consulter celles dont il a besoin.
-Les réponses peuvent néanmoins être erronées ; vérifiez-les donc par rapport à la documentation.
+Si l’[assistant IA](../../user-guide/chat/) est activé dans votre Gramps Web, vous pouvez lui demander directement comment effectuer une action dans Gramps Web : il lit cette documentation pour répondre à ce type de questions (Gramps Web API 3.27+).
+
+Les assistants IA généraux tels que ChatGPT ou Claude connaissent souvent peu Gramps Web.
+Pour obtenir de meilleures réponses, donnez à l’assistant le lien [https://www.grampsweb.org/llms.txt](https://www.grampsweb.org/llms.txt) ainsi que votre question : il répertorie toutes les pages de cette documentation afin que l’assistant puisse consulter celles dont il a besoin.
+Les réponses peuvent néanmoins être incorrectes ; vérifiez-les donc à l’aide de la documentation.
 
 ## Signaler des problèmes
 
-Si vous rencontrez un problème que vous pensez être un bug de Gramps Web, veuillez le signaler via GitHub.
+Si vous rencontrez un problème que vous pensez être un bug dans Gramps Web, veuillez le signaler via GitHub.
 
-Il existe deux dépôts GitHub distincts pour le code utilisé par Gramps Web : l’un pour l’interface utilisateur (&ldquo;frontend&rdquo;) et l’autre pour le code serveur (&ldquo;backend&rdquo;) :
+Il existe deux dépôts GitHub distincts pour le code utilisé par Gramps Web : l’un pour l’interface utilisateur (&ldquo;frontend&rdquo;) et l’autre pour le code du serveur (&ldquo;backend&rdquo;) :
 
 - [Problèmes du frontend](https://github.com/gramps-project/gramps-web/issues)
 - [Problèmes du backend](https://github.com/gramps-project/gramps-web-api/issues)
 
 
-Si vous ne savez pas où créer un ticket, ne vous inquiétez pas : choisissez simplement l’un des deux &ndash; les mainteneurs pourront transférer le ticket si nécessaire.
+Si vous ne savez pas où signaler un problème, ne vous inquiétez pas et choisissez simplement l’un des deux &ndash; les responsables de la maintenance pourront transférer le problème si nécessaire.
 
 Dans tous les cas, veuillez toujours inclure les informations suivantes dans votre rapport :
 
-- Détails concernant votre configuration (par exemple, un fichier docker-compose dont les valeurs sensibles ont été masquées, ou indiquez si vous utilisez une version hébergée, telle que Grampshub, ou une image préconfigurée, telle que DigitalOcean)
-- Informations de version. Pour les obtenir, accédez à l’onglet « System information » de la page Settings dans Gramps Web et copiez-collez les valeurs affichées dans la zone, qui devraient ressembler à ceci :
+- Des détails sur votre configuration (par exemple, un fichier docker-compose dont les valeurs sensibles ont été masquées, ou indiquez si vous utilisez une version hébergée, telle que Grampshub, ou une image préconfigurée, telle que DigitalOcean)
+- Les informations de version. Pour les obtenir, accédez à l’onglet « System information » de la page Settings dans Gramps Web et copiez-collez les valeurs affichées dans l’encadré, qui devraient ressembler à ceci :
 
 ```
 Gramps 5.1.6
@@ -55,6 +57,6 @@ task queue: true
 
 ## Suggérer des améliorations
 
-Pour les idées générales et les discussions sur les améliorations futures, n’hésitez pas à ouvrir une discussion sur le [forum](https://gramps.discourse.group/c/gramps-web/). Vous pouvez également consulter les pages des tickets (voir les liens ci-dessus) pour vérifier si une fonctionnalité particulière est déjà prévue ou en cours de développement.
+Pour les idées générales et les discussions sur les améliorations futures, n’hésitez pas à ouvrir une discussion sur le [forum](https://gramps.discourse.group/c/gramps-web/). Vous pouvez également consulter les pages des problèmes (voir les liens ci-dessus) pour vérifier si une fonctionnalité particulière est déjà prévue ou en cours de développement.
 
-Pour les améliorations spécifiques de portée limitée, n’hésitez pas à ouvrir directement un ticket de demande de fonctionnalité dans le dépôt Github approprié, frontend ou backend.
+Pour les améliorations spécifiques à la portée limitée, n’hésitez pas à ouvrir directement une demande de fonctionnalité dans le dépôt Github frontend ou backend approprié.

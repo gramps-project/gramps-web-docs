@@ -1,48 +1,50 @@
 ---
 title: Yardım Alın
-description: Gramps Web hakkında soruların nerede sorulacağı, yapay zekâ asistanlarından nasıl daha iyi yanıtlar alınacağı, sorunların nasıl bildirileceği ve yeni özelliklerin nasıl önerileceği.
+description: Gramps Web hakkında soru sorulabilecek yerler, yapay zekâ asistanlarından daha iyi yanıtlar alma, sorunları bildirme ve yeni özellikler önerme hakkında bilgiler.
 ---
 
-Gramps Web ile ilgili sorunlarla karşılaşırsanız veya yardıma ihtiyaç duyarsanız lütfen aşağıdaki seçeneklerden birini tercih edin.
+Gramps Web'i kullanırken sorunlarla karşılaşırsanız veya yardıma ihtiyacınız olursa aşağıdaki seçeneklerden birini tercih edebilirsiniz.
 
 <a class="gw-button" href="https://gramps.discourse.group/c/gramps-web/">Forum</a>
 <a class="gw-button" href="https://github.com/gramps-project/gramps-web-api/issues">Backend sorunları</a>
 <a class="gw-button" href="https://github.com/gramps-project/gramps-web/issues">Frontend sorunları</a>
 
-Öncelikle nereye başvurmanız gerektiğine ilişkin bazı yönergeleri aşağıda bulabilirsiniz.
+İlk olarak nereye başvurmanız gerektiğine ilişkin bazı önerileri aşağıda bulabilirsiniz.
 
 ## Soru sorma
 
-Resmî Gramps Discourse forumunda [Gramps Web için ayrı bir kategori](https://gramps.discourse.group/c/gramps-web/) bulunmaktadır. Gramps Web hakkında sahip olduğunuz soruları sormak için bu kategoriyi kullanın; örneğin:
+Resmî Gramps Discourse forumunda [Gramps Web için ayrı bir kategori](https://gramps.discourse.group/c/gramps-web/) bulunmaktadır. Gramps Web hakkında sahip olduğunuz soruları, örneğin aşağıdaki konuları sormak için lütfen bu kategoriyi kullanın:
 
-- Gramps Web kullanımıyla ilgili sorular
-- Gramps Web yapılandırmasıyla ilgili sorular
-- Gramps Web dağıtımıyla ilgili sorun giderme
-- Gramps Web ile ilgili iyileştirme fikirleri
+- Gramps Web'in kullanımıyla ilgili sorular
+- Gramps Web'in yapılandırılmasıyla ilgili sorular
+- Gramps Web dağıtımında sorun giderme
+- Gramps Web'de yapılabilecek iyileştirmelerle ilgili fikirler
 - ...
 
-## Yapay zekâ asistanına sorma
+## Yapay zekâ asistanına soru sorma
 
-ChatGPT veya Claude gibi genel yapay zekâ asistanları genellikle Gramps Web hakkında çok az bilgiye sahiptir.
-Daha iyi yanıtlar almak için sorunuzla birlikte asistana [https://www.grampsweb.org/llms.txt](https://www.grampsweb.org/llms.txt) bağlantısını verin: Bu bağlantı, bu belgelerdeki tüm sayfaları listeler; böylece asistan ihtiyaç duyduğu sayfaları okuyabilir.
-Yanıtlar yine de hatalı olabilir; bu nedenle yanıtları belgelerle karşılaştırarak kontrol edin.
+Gramps Web'inizde [yapay zekâ asistanı](../../user-guide/chat/) etkinse, Gramps Web'de bir işlemin nasıl yapılacağını doğrudan ona sorabilirsiniz: Bu tür soruları yanıtlamak için bu belgeleri okur (Gramps Web API 3.27+).
+
+ChatGPT veya Claude gibi genel yapay zekâ asistanları Gramps Web hakkında çoğu zaman çok az bilgiye sahiptir.
+Daha iyi yanıtlar almak için sorunuzla birlikte asistana [https://www.grampsweb.org/llms.txt](https://www.grampsweb.org/llms.txt) bağlantısını verin: Bu bağlantı, asistanın ihtiyaç duyduğu sayfaları okuyabilmesi için bu belgelerdeki tüm sayfaları listeler.
+Yanıtlar yine de yanlış olabilir; bu nedenle yanıtları belgelerle karşılaştırarak kontrol edin.
 
 ## Sorun bildirme
 
-Gramps Web'de bir hata olduğuna inandığınız bir sorunla karşılaşırsanız lütfen bunu GitHub üzerinden bildirin.
+Gramps Web'de bir hata olduğunu düşündüğünüz bir sorunla karşılaşırsanız lütfen sorunu GitHub üzerinden bildirin.
 
-Gramps Web'de kullanılan kod için iki ayrı GitHub deposu bulunmaktadır: biri kullanıcı arayüzü (&ldquo;frontend&rdquo;), diğeri sunucu kodu (&ldquo;backend&rdquo;) içindir:
+Gramps Web'de kullanılan kod için biri kullanıcı arayüzüne (&ldquo;frontend&rdquo;), diğeri sunucu koduna (&ldquo;backend&rdquo;) ait olmak üzere iki ayrı GitHub deposu vardır:
 
 - [Frontend sorunları](https://github.com/gramps-project/gramps-web/issues)
 - [Backend sorunları](https://github.com/gramps-project/gramps-web-api/issues)
 
 
-Bir sorunun nereye gönderileceğinden emin değilseniz endişelenmeyin; iki seçenekten birini seçmeniz yeterlidir &ndash; gerektiğinde bakımcılar sorunu doğru yere aktarabilir.
+Sorunu nereye bildirmeniz gerektiğinden emin değilseniz endişelenmeyin; iki depodan herhangi birini seçmeniz yeterlidir &ndash; gerekirse bakımcılar sorunu ilgili depoya aktarabilir.
 
-Her iki durumda da lütfen bildiriminize her zaman aşağıdaki bilgileri ekleyin:
+Her iki durumda da lütfen bildiriminize aşağıdaki bilgileri mutlaka ekleyin:
 
 - Kurulumunuzla ilgili ayrıntılar (ör. hassas değerleri çıkarılmış bir docker-compose dosyası veya Grampshub gibi barındırılan bir sürümü ya da DigitalOcean gibi önceden yapılandırılmış bir imajı kullanıp kullanmadığınız)
-- Sürüm bilgileri. Bu bilgileri almak için Gramps Web'de Ayarlar sayfasındaki "Sistem bilgileri" sekmesine gidin ve kutudaki değerleri kopyalayıp yapıştırın. Değerler aşağıdakine benzer görünmelidir:
+- Sürüm bilgileri. Bu bilgileri almak için Gramps Web'de Ayarlar sayfasındaki "Sistem bilgileri" sekmesine gidin ve aşağıdakine benzer olması gereken kutudaki değerleri kopyalayıp yapıştırın:
 
 ```
 Gramps 5.1.6
@@ -55,6 +57,6 @@ task queue: true
 
 ## İyileştirme önerme
 
-Gelecekteki iyileştirmelerle ilgili genel fikir ve tartışmalar için [forumda](https://gramps.discourse.group/c/gramps-web/) bir tartışma başlatabilirsiniz. Ayrıca belirli bir özelliğin zaten planlanıp planlanmadığını veya üzerinde çalışılıp çalışılmadığını görmek için sorun sayfalarını (yukarıdaki bağlantılara bakın) incelemek isteyebilirsiniz.
+Gelecekte yapılabilecek iyileştirmelerle ilgili genel fikir ve tartışmalar için [forumda](https://gramps.discourse.group/c/gramps-web/) bir tartışma başlatabilirsiniz. Belirli bir özelliğin zaten planlanıp planlanmadığını veya üzerinde çalışılıp çalışılmadığını görmek için sorun sayfalarını da (yukarıdaki bağlantılara bakın) kontrol etmek isteyebilirsiniz.
 
-Kapsamı sınırlı, belirli iyileştirmeler için uygun frontend veya backend Github deposunda doğrudan bir özellik isteği sorunu açabilirsiniz.
+Kapsamı sınırlı belirli iyileştirmeler için uygun frontend veya backend GitHub deposunda bir özellik isteğiyle doğrudan sorun oluşturabilirsiniz.
