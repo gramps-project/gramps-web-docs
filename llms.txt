@@ -121,4 +121,5 @@ Where to get help with Gramps Web.
 
 Blog posts: news about past releases. They may be outdated – the documentation pages above describe the current version.
 
+- [Gramps Web 26.12.0: easier invitations, clearer edit history](https://www.grampsweb.org/blog/2026/12/12/gramps-web-26-12-0.md) (2026-12-12): Gramps Web 26.12.0 simplifies inviting relatives, makes other contributors' edits easier to review, and shows more of the citations and notes in your tree.
 - [November 2026: a fresh look, an AI assistant that edits your tree, and more](https://www.grampsweb.org/blog/2026/11/18/gramps-web-november-2026.md) (2026-11-18): A refreshed look, an AI assistant that can edit your tree, easier editing, and a server that needs a third of the memory.

@@ -44,6 +44,8 @@ Events that concern a couple, such as a marriage, belong to the family rather th
 
 This affects editing. The event itself – its type, date, place, and description – is the same for everybody linked to it, so editing a shared event from one person's page changes it for all of them. The edit dialog therefore lists the other participants first, and the fields only become editable after **Edit for everyone**. What belongs to one person's link to the event – the role, and citations, notes, and attributes that only apply to that person – is edited on the event's page, in the **Participants** tab in edit mode. There you can also add and remove participants. For example, a godparent's role and the note "signed with a mark" belong to the godparent's link to the baptism, not to the baptism itself.
 
+The same applies to other parts of a record. Names, attributes, addresses, the link between a child and its family, and the link to a media object can have their own citations and notes – for example, a citation for a name that is only found in one source. Add them in the edit dialog of the row; for a media link, with the pencil on its tile in the gallery.
+
 ## Shared objects: places and sources
 
 Places, sources, citations, repositories, notes, and media objects exist in their own right, and any number of other objects can refer to the same one. This has a few consequences:

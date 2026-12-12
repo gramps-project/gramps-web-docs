@@ -16,11 +16,14 @@ The form has fields for:
 
 - **Title** – the title of the post (required)
 - **Author** – who wrote it
+- **Date** – the date of the post, which determines its position in the blog. Editing a post later doesn't change it.
 - **Content** – a rich-text editor for the post itself
 - **Media** – one or more media objects. The first one becomes the preview picture shown above the text; all of them appear as a gallery below it.
 - **Tags** and a **private** switch, as for any other object
 
 Saving the form creates the underlying source, note, and `Blog` tag for you, as described [below](https://www.grampsweb.org/user-guide/blog/#relation-between-blog-and-sources).
+
+To edit or delete a post, open it in edit mode. Deleting a post deletes its source, but keeps the note with its text.
 
 ### Adding a post manually
 
@@ -31,6 +34,7 @@ You can also create a post by building the underlying objects yourself. This is 
 - Add a new note to the source. Write your blog post and copy the text into the note.
 - Optionally, add one or more media files to your source. The first media file will be taken as the post preview picture shown above the text. All media files will be shown below the text as a gallery.
 - Add the label `Blog` to the source (create it if it doesn't exist)
+- Optionally, add an attribute `Date` to the source with the date of the post, such as `2026-12-24`. Without it, the date of the last change to the source is used.
 
 ## Relation between blog and sources
 

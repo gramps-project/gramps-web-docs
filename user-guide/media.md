@@ -28,6 +28,8 @@ In the detail view of any object, click the blue edit button in the bottom right
 
 A dialog will open that offers the same fields as described in the previous section. Click "save" to upload the file, add a new media object, and link it to the viewed object.
 
+The forms for new objects in the + menu of the top app bar can upload a new media file as well. Contributors, who can add but not edit objects, can only select existing media there.
+
 ## Profile pictures
 
 The first image in a person's gallery is used as their profile picture. In edit mode, it is marked with a "Profile picture" badge. To use a different image, move it to the first position with the arrow buttons on the gallery thumbnails, or drag it there: with the mouse, press the thumbnail and move it; on a touch screen, press and hold it until it is picked up.

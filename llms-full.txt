@@ -2186,6 +2186,10 @@ Click the edit (pencil) icon on any row to open the edit dialog. You can change 
 
 This is the primary way to **enable a newly self-registered user**: change their role from *disabled* to any active role (e.g. Member or Editor).
 
+The edit dialog can also link the account to the person in the tree who uses it (Gramps Web API 3.27 or later). If the user hasn't chosen a [Home Person](https://www.grampsweb.org/user-guide/first-login/) on a device, the linked person is used. Users can see the link in their settings, but not change it. In a multi-tree setup, only users of your own tree can be linked.
+
+If the link in a welcome e-mail (see [below](https://www.grampsweb.org/administration/users/#add-a-user-manually)) has expired, **Send welcome e-mail** in the edit dialog sends a new one.
+
 E-mail addresses do not have to be unique (since Gramps Web API 3.22), so several accounts can share the same address.
 
 Disabling a user, or changing their password, ends all of their sessions within 15 minutes.
@@ -2197,6 +2201,12 @@ Owners cannot edit, change the password of, or delete users with a higher role, 
 ## Add a user manually
 
 Click the **add user** (person-add) icon above the table to create a new user account directly without requiring self-registration. Fill in the username, full name, e-mail address, password, and role in the dialog and click **Save**.
+
+If the server can [send e-mails](https://www.grampsweb.org/install_setup/configuration/) and runs Gramps Web API 3.27 or later, you can instead leave the password to the user: with **Send welcome e-mail** ticked, the user gets an e-mail with a link to choose it.
+
+## Merge two users
+
+If someone has two accounts – for example one from self-registration and one from single sign-on – a site administrator can merge them with **Merge into…** in the edit dialog of the account to remove (Gramps Web API 3.26 or later). That account is deleted, and its sign-in methods and edit history move to the account you keep.
 
 ## Delete a user
 
@@ -2688,6 +2698,8 @@ The Home Person for a user of a Gramps Web website does not have to be the same 
 
 To select a person as Home Person, start typing a Given or Family Name in the text field and a drop-down list with matches will appear.
 
+If the tree owner has [linked your account to a person](https://www.grampsweb.org/administration/users/#edit-a-user) in the tree, that person is your Home Person until you choose a different one.
+
 If the tree is still empty, there is nobody to choose yet. In this case, the home page shows a **Get started** card that guides editors through the first steps: first adding a person (or importing a family tree file), then connecting people by adding a family. The first person you create in an empty tree automatically becomes your Home Person. See [Start a new tree](https://www.grampsweb.org/user-guide/start-tree/) for a step-by-step walkthrough.
 
 The language and Home Person settings are stored in the browser's local storage, so they will persist on a given device. The Home Person is stored separately for each tree.
@@ -2804,6 +2816,8 @@ A birth, death, or marriage is not a field of a person, but an **event** of its 
 Events that concern a couple, such as a marriage, belong to the family rather than to either partner. An event can also be shared by several people – for example a census record listing a whole household – instead of being entered once per person.
 
 This affects editing. The event itself – its type, date, place, and description – is the same for everybody linked to it, so editing a shared event from one person's page changes it for all of them. The edit dialog therefore lists the other participants first, and the fields only become editable after **Edit for everyone**. What belongs to one person's link to the event – the role, and citations, notes, and attributes that only apply to that person – is edited on the event's page, in the **Participants** tab in edit mode. There you can also add and remove participants. For example, a godparent's role and the note "signed with a mark" belong to the godparent's link to the baptism, not to the baptism itself.
+
+The same applies to other parts of a record. Names, attributes, addresses, the link between a child and its family, and the link to a media object can have their own citations and notes – for example, a citation for a name that is only found in one source. Add them in the edit dialog of the row; for a media link, with the pencil on its tile in the gallery.
 
 ## Shared objects: places and sources
 
@@ -3147,6 +3161,8 @@ The external results are also useful when adding coordinates to a place: you can
 
 Selecting a person – from the map's search box, or with the **Open in map** button on a person's detail page – shows the places connected to that person's events – including the events of their families, such as marriages – joined by lines in chronological order. Small arrows along each line indicate the direction of travel, so you can follow a person's life from birth through to death across the map.
 
+**Ancestors** in the person's card adds the events of all of their ancestors.
+
 Places on a place detail page have an **Open in map** button as well, which opens the map centred on that place.
 
 ## Time slider
@@ -3252,6 +3268,8 @@ In the detail view of any object, click the blue edit button in the bottom right
 
 A dialog will open that offers the same fields as described in the previous section. Click "save" to upload the file, add a new media object, and link it to the viewed object.
 
+The forms for new objects in the + menu of the top app bar can upload a new media file as well. Contributors, who can add but not edit objects, can only select existing media there.
+
 ## Profile pictures
 
 The first image in a person's gallery is used as their profile picture. In edit mode, it is marked with a "Profile picture" badge. To use a different image, move it to the first position with the arrow buttons on the gallery thumbnails, or drag it there: with the mouse, press the thumbnail and move it; on a touch screen, press and hold it until it is picked up.
@@ -3343,11 +3361,14 @@ The form has fields for:
 
 - **Title** – the title of the post (required)
 - **Author** – who wrote it
+- **Date** – the date of the post, which determines its position in the blog. Editing a post later doesn't change it.
 - **Content** – a rich-text editor for the post itself
 - **Media** – one or more media objects. The first one becomes the preview picture shown above the text; all of them appear as a gallery below it.
 - **Tags** and a **private** switch, as for any other object
 
 Saving the form creates the underlying source, note, and `Blog` tag for you, as described [below](https://www.grampsweb.org/user-guide/blog/#relation-between-blog-and-sources).
+
+To edit or delete a post, open it in edit mode. Deleting a post deletes its source, but keeps the note with its text.
 
 ### Adding a post manually
 
@@ -3358,6 +3379,7 @@ You can also create a post by building the underlying objects yourself. This is 
 - Add a new note to the source. Write your blog post and copy the text into the note.
 - Optionally, add one or more media files to your source. The first media file will be taken as the post preview picture shown above the text. All media files will be shown below the text as a gallery.
 - Add the label `Blog` to the source (create it if it doesn't exist)
+- Optionally, add an attribute `Date` to the source with the date of the post, such as `2026-12-24`. Without it, the date of the last change to the source is used.
 
 ## Relation between blog and sources
 
@@ -3864,9 +3886,11 @@ The revision history view shows all edits that have been made to the family tree
 
 The list view shows the edits grouped by "transactions". A transaction is a group of one or more additions, deletions, or changes to Gramps objects. For instance, adding a new family with two existing persons as father and mother generates a transaction with one added family object and two modified person objects (because they contain the link to the new family object).
 
+The list can be filtered by date and by user. The user filter only appears once at least two users have made changes, and requires Gramps Web API 3.27 or later.
+
 Clicking on a transaction opens the transaction detail view. It contains the list of individual additions, deletions, and updates by Gramps object.
 
-Selecting an individual change opens a view of the raw JSON representation of the Gramps object with additions and deletions highlighted in green and red, respectively. A button above the diff takes you straight to the object's own page.
+Selecting an individual change shows the changed fields. **JSON** below them shows the raw JSON representation of the object, with additions and deletions highlighted in green and red. A button above the changes takes you straight to the object's own page.
 
 ## Revisions of a single object
 

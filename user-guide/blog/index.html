@@ -80,11 +80,13 @@
 <ul>
 <li><strong>Title</strong> – the title of the post (required)</li>
 <li><strong>Author</strong> – who wrote it</li>
+<li><strong>Date</strong> – the date of the post, which determines its position in the blog. Editing a post later doesn’t change it.</li>
 <li><strong>Content</strong> – a rich-text editor for the post itself</li>
 <li><strong>Media</strong> – one or more media objects. The first one becomes the preview picture shown above the text; all of them appear as a gallery below it.</li>
 <li><strong>Tags</strong> and a <strong>private</strong> switch, as for any other object</li>
 </ul>
 <p>Saving the form creates the underlying source, note, and <code>Blog</code> tag for you, as described <a href="#relation-between-blog-and-sources">below</a>.</p>
+<p>To edit or delete a post, open it in edit mode. Deleting a post deletes its source, but keeps the note with its text.</p>
 <h3 id="adding-a-post-manually">Adding a post manually</h3>
 <p>You can also create a post by building the underlying objects yourself. This is the only way to do it in Gramps Desktop (<a href="../../administration/sync/">synchronized</a> with Gramps Web), and the steps are the same in both applications:</p>
 <ul>
@@ -93,6 +95,7 @@
 <li>Add a new note to the source. Write your blog post and copy the text into the note.</li>
 <li>Optionally, add one or more media files to your source. The first media file will be taken as the post preview picture shown above the text. All media files will be shown below the text as a gallery.</li>
 <li>Add the label <code>Blog</code> to the source (create it if it doesn’t exist)</li>
+<li>Optionally, add an attribute <code>Date</code> to the source with the date of the post, such as <code>2026-12-24</code>. Without it, the date of the last change to the source is used.</li>
 </ul>
 <h2 id="relation-between-blog-and-sources">Relation between blog and sources</h2>
 <p>Since blog posts are just sources, all blog articles also appear on the list of sources and show up as sources in searches. In the source view, there is a button “show in blog” that will take you to the blog view for that blog post. The URL of the blog post also contains the Gramps ID of the corresponding source, so an article at <code>yourdomain.com/blog/S0123</code> corresponds to the source at <code>yourdomain.com/source/S0123</code>.</p>
