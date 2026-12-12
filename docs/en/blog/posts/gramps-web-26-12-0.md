@@ -12,7 +12,7 @@ This post covers the changes in Gramps Web 26.12.0 and Gramps Web API 3.27.
 ## Inviting relatives
 
 When a relative is ready to look at your tree, having to register and then wait for approval can be enough to put them off.
-The [request for e-mail invitations](https://github.com/gramps-project/gramps-web/issues/842) described the repeated back-and-forth needed just to get someone signed in.
+The request for e-mail invitations described the repeated back-and-forth needed just to get someone signed in.
 
 You can now create their account, choose their role, and send a [welcome e-mail](../../../../../administration/users/#add-a-user-manually) from the same dialog.
 They follow the link, choose a password, and can sign in whenever it suits them, with access already approved.
@@ -29,7 +29,7 @@ For relatives who ended up with separate accounts for password and single sign-o
 
 ![Revision page of an edit by Anna Miller to a birth event: a citation was added, the date changed from 1852-01-23 to 1853-01-23, the description was rewritten and the place changed from Eureka to Great Falls](/blog/gramps-web-26-12-0/revision.png)
 
-One [feature request](https://github.com/gramps-project/gramps-web/issues/1717) came from someone helping a less experienced family member edit their tree.
+One feature request came from someone helping a less experienced family member edit their tree.
 When a mistake happened, working out what had changed meant opening revisions one by one, returning to the list after each, and deciphering raw JSON.
 
 The existing [revision history](../../../../../user-guide/revisions/) has several improvements for this:
