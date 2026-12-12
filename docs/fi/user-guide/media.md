@@ -1,23 +1,23 @@
 ---
 title: Mediatiedostojen lisääminen
-description: Kuinka voit lisätä valokuvia, asiakirjoja ja muita mediatiedostoja Gramps Webiin ja linkittää ne henkilöihin ja muihin kohteisiin, mukaan lukien tekstintunnistus (OCR).
+description: Kuinka lisätä valokuvia, asiakirjoja ja muita mediatiedostoja Gramps Webiin ja linkittää ne henkilöihin ja muihin kohteisiin, mukaan lukien tekstintunnistus (OCR).
 ---
 
 Uuden mediatiedoston (kuvan, äänitiedoston, videotiedoston tai minkä tahansa muun tiedoston) voi lisätä kahdella tavalla, ja olemassa olevia mediatiedostoja voi linkittää uusiin kohteisiin niiden luonnin yhteydessä:
 
 ## Uuden itsenäisen mediatiedoston lisääminen
 
-Voit lisätä itsenäisen mediatiedoston napsauttamalla sovelluksen yläpalkissa olevaa +-kuvaketta ja valitsemalla "Mediaobjekti".
+Lisää itsenäinen mediatiedosto napsauttamalla yläpalkin +-kuvaketta ja valitsemalla "Mediaobjekti".
 
-Napsauta "valitse tiedosto" valitaksesi tiedoston tietokoneeltasi. Mobiililaitteella tämän painikkeen napsauttaminen antaa sinulle mahdollisuuden ottaa valokuva suoraan laitteesi kameralla.
+Napsauta "valitse tiedosto" valitaksesi tiedoston tietokoneeltasi. Mobiililaitteella tätä painiketta napsauttamalla voit ottaa valokuvan suoraan laitteen kameralla.
 
-Halutessasi
+Voit halutessasi
 
-- anna mediatiedostolle kuvaus kohdan "otsikko" alle
-- anna päivämäärä
-- määritä mediatiedosto yksityiseksi (jolloin se näkyy vain käyttäjille, joilla on riittävät käyttöoikeudet)
+- kirjoittaa mediatiedoston kuvauksen kohtaan "otsikko"
+- antaa päivämäärän
+- määrittää mediatiedoston yksityiseksi (jolloin se näkyy vain käyttäjille, joilla on riittävät käyttöoikeudet)
 
-Napsauta "lisää" ladataksesi tiedoston ja luodaksesi mediaobjektin.
+Lataa tiedosto ja luo mediaobjekti napsauttamalla "lisää".
 
 ## Uuden mediatiedoston lisääminen ja linkittäminen toiseen kohteeseen
 
@@ -25,24 +25,26 @@ Seuraaviin Grampsin kohdetyyppeihin voi liittää mediaobjekteja: henkilöt, per
 
 Napsauta minkä tahansa kohteen tietonäkymässä oikeassa alakulmassa olevaa sinistä muokkauspainiketta (jos et näe sitä, käyttäjälläsi ei ole muokkausoikeuksia). Napsauta "galleria"-välilehteä ja sitten sinistä +-painiketta.
 
-Näyttöön avautuu valintaikkuna, joka tarjoaa samat kentät kuin edellisessä osiossa. Napsauta "tallenna" ladataksesi tiedoston, lisätäksesi uuden mediaobjektin ja linkittääksesi sen tarkasteltavaan kohteeseen.
+Avautuvassa valintaikkunassa on samat kentät kuin edellisessä osiossa. Lataa tiedosto, lisää uusi mediaobjekti ja linkitä se tarkasteltavaan kohteeseen napsauttamalla "tallenna".
+
+Yläpalkin +-valikon uusien kohteiden lomakkeilla voi myös ladata uuden mediatiedoston. Osallistujat, jotka voivat lisätä mutta eivät muokata kohteita, voivat valita siellä vain olemassa olevia mediatiedostoja.
 
 ## Profiilikuvat
 
-Henkilön gallerian ensimmäistä kuvaa käytetään hänen profiilikuvanaan. Muokkaustilassa sen yhteydessä näkyy "Profiilikuva"-merkintä. Jos haluat käyttää jotakin toista kuvaa, siirrä se ensimmäiseksi galleriassa olevien pikkukuvien nuolipainikkeilla tai vedä se sinne: paina hiirellä pikkukuvaa ja siirrä sitä; kosketusnäytöllä paina sitä pitkään, kunnes voit siirtää sitä.
-Jos henkilöllä ei vielä ole mediaa, muokkaustilassa näkyy sen sijaan **Lisää profiilikuva** -paikkamerkki. Napsauta sitä ladataksesi uuden mediatiedoston tai valitaksesi olemassa olevan.
+Henkilön gallerian ensimmäistä kuvaa käytetään hänen profiilikuvanaan. Muokkaustilassa sen kohdalla näkyy "Profiilikuva"-merkintä. Jos haluat käyttää muuta kuvaa, siirrä se ensimmäiseksi galleriassa pikkukuvien nuolipainikkeilla tai vetämällä: paina pikkukuvaa hiirellä ja siirrä sitä; kosketusnäytöllä paina sitä pitkään, kunnes voit siirtää sitä.
+Jos henkilöllä ei vielä ole mediatiedostoja, muokkaustilassa näkyy sen sijaan **Lisää profiilikuva** -paikkamerkki. Lataa uusi mediatiedosto tai valitse olemassa oleva napsauttamalla sitä.
 
 ## Olemassa olevien mediatiedostojen linkittäminen kohdetta luotaessa
 
-Kun luot uuden henkilön, perheen, tapahtuman, paikan, lähteen tai viitteen, lomakkeessa on "Media"-osio. Siinä voit valita yhden tai useamman olemassa olevan mediaobjektin, jotka linkitetään uuteen kohteeseen, kun tallennat sen.
+Kun luot uuden henkilön, perheen, tapahtuman, paikan, lähteen tai viitteen, lomakkeessa on "Media"-osio. Siellä voit valita yhden tai useamman olemassa olevan mediaobjektin, jotka linkitetään uuteen kohteeseen, kun tallennat sen.
 
 Kun luot henkilön yhdessä hänen syntymä- ja kuolintapahtumiensa kanssa, valitut mediaobjektit linkitetään vain henkilöön, eivät tapahtumiin.
 
-## Median selaaminen
+## Mediatiedostojen selaaminen
 
-Medianäkymässä mediaobjektit näytetään pikkukuvagalleriana tai luettelona; valinta tallennetaan selaimeesi. Kuten muutkin [luettelonäkymät](../lists/), näkymää voi lajitella (myös päivämäärän mukaan), suodattaa sekä käyttää median valitsemiseen ja poistamiseen kerralla.
+Medianäkymässä mediaobjektit näytetään pikkukuvagalleriana tai luettelona; valintasi tallennetaan selaimeesi. Kuten muissa [luettelonäkymissä](../lists/), niitä voi lajitella (myös päivämäärän mukaan), suodattaa sekä käyttää median valitsemiseen ja poistamiseen joukkona.
 
-Kun napsautat gallerian ruutua, media avautuu lightbox-näkymään. Voit siirtyä suodatettujen ja lajiteltujen tulosten välillä ja sivulta toiselle nuolinäppäimillä, pyyhkäisemällä tai napsauttamalla nuolipainikkeita. Lightbox-näkymän **Tiedot**-painike avaa mediaobjektin sivun. Luettelonäkymässä rivin napsauttaminen avaa mediaobjektin sivun suoraan.
+Galleriassa olevan ruudun napsauttaminen avaa median lightbox-näkymään. Käytä nuolinäppäimiä, pyyhkäise tai napsauta nuolipainikkeita selataksesi suodatettuja ja lajiteltuja tuloksia sivujen yli. Lightbox-näkymän **Tiedot**-painike avaa mediaobjektin sivun. Luettelonäkymässä olevan rivin napsauttaminen avaa mediaobjektin sivun suoraan.
 
 Videot näytetään pikkukuvan ja toistopainikkeen kanssa. Ääni- ja videotiedostoja voi toistaa mediaobjektin sivulla, lightbox-näkymässä, [blogikirjoituksissa](../blog/) ja muistiinpanoihin upotettuina.
 
@@ -50,10 +52,10 @@ Videot näytetään pikkukuvan ja toistopainikkeen kanssa. Ääni- ja videotiedo
 
 Jos palvelimen ylläpitäjä on ottanut OCR-tuen käyttöön, mediaobjektin tietonäkymässä kuvan alapuolelle ilmestyy "Tekstintunnistus"-painike.
 
-Napsauta "Tekstintunnistus", valitse kuvassa näkyvän tekstin kieli ja napsauta sitten "Suorita". Kuva käsitellään [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) -ohjelmalla, ja tunnistettu teksti näytetään alapuolella.
+Napsauta "Tekstintunnistus", valitse kuvassa näkyvän tekstin kieli ja napsauta sitten "Suorita". Kuva käsitellään [Tesseract OCR:llä](https://github.com/tesseract-ocr/tesseract), ja tunnistettu teksti näytetään alapuolella.
 
-Jos käyttäjälläsi on muokkausoikeudet, luo uusi muistiinpano napsauttamalla "Tallenna muistiinpanona". Muistiinpanon tyyppi on "Litterointi", ja se sisältää tunnistetun tekstin sekä linkin mediaobjektiin.
+Jos käyttäjälläsi on muokkausoikeudet, luo uusi muistiinpano (tyyppiä "Litterointi"), joka sisältää tunnistetun tekstin ja linkittyy mediaobjektiin, napsauttamalla "Tallenna muistiinpanoksi".
 
 :::tip
-OCR-tarkkuus riippuu suuresti kuvan laadusta ja valitusta kielestä. Jos tulos näyttää virheelliseltä, kokeile toista kieltä – esimerkiksi historialliset saksankieliset asiakirjat vaativat usein Fraktur-muunnelman tavallisen saksan sijaan.
+OCR:n tarkkuus riippuu suuresti kuvan laadusta ja valitusta kielestä. Jos tulos näyttää virheelliseltä, kokeile toista kieltä – esimerkiksi saksankieliset historialliset asiakirjat vaativat usein Fraktur-muunnelman tavallisen saksan sijaan.
 :::
