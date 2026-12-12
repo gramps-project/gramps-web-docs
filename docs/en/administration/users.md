@@ -31,6 +31,10 @@ Click the edit (pencil) icon on any row to open the edit dialog. You can change 
 
 This is the primary way to **enable a newly self-registered user**: change their role from *disabled* to any active role (e.g. Member or Editor).
 
+The edit dialog can also link the account to the person in the tree who uses it (Gramps Web API 3.27 or later). If the user hasn't chosen a [Home Person](../../user-guide/first-login/) on a device, the linked person is used. Users can see the link in their settings, but not change it. In a multi-tree setup, only users of your own tree can be linked.
+
+If the link in a welcome e-mail (see [below](#add-a-user-manually)) has expired, **Send welcome e-mail** in the edit dialog sends a new one.
+
 E-mail addresses do not have to be unique (since Gramps Web API 3.22), so several accounts can share the same address.
 
 Disabling a user, or changing their password, ends all of their sessions within 15 minutes.
@@ -42,6 +46,12 @@ Owners cannot edit, change the password of, or delete users with a higher role, 
 ## Add a user manually
 
 Click the **add user** (person-add) icon above the table to create a new user account directly without requiring self-registration. Fill in the username, full name, e-mail address, password, and role in the dialog and click **Save**.
+
+If the server can [send e-mails](../../install_setup/configuration/) and runs Gramps Web API 3.27 or later, you can instead leave the password to the user: with **Send welcome e-mail** ticked, the user gets an e-mail with a link to choose it.
+
+## Merge two users
+
+If someone has two accounts – for example one from self-registration and one from single sign-on – a site administrator can merge them with **Merge into…** in the edit dialog of the account to remove (Gramps Web API 3.26 or later). That account is deleted, and its sign-in methods and edit history move to the account you keep.
 
 ## Delete a user
 
