@@ -122,6 +122,3 @@ Gramps Webに関する質問に答えるため、AIアシスタントはwww.gram
 
 - Gramps Web [26.12.0](https://github.com/gramps-project/gramps-web/releases/tag/v26.12.0)
 - Gramps Web API [3.27.0](https://github.com/gramps-project/gramps-web-api/releases/tag/v3.27.0)
-
-
-Translated document in Japanese:

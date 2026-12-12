@@ -11,6 +11,3 @@ Gramps Web — це вебзастосунок, що складається з �
 Примітка щодо версіювання: Gramps Web API і фронтенд Gramps Web мають незалежне версіювання. Наразі «Gramps Web» &ndash; сукупний застосунок &ndash; не має окремого номера версії. Обидва проєкти дотримуються [SemVer](https://semver.org/).
 
 Якщо ви не розробник Python або JavaScript, але все ж хочете зробити внесок у Gramps Web, перегляньте розділ [Взяти участь](../../contribute/contribute/).
-
-
-Translated document in Ukrainian:

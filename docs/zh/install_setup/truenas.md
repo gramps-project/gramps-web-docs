@@ -98,6 +98,3 @@ TrueNAS Community Edition 25.04 引入了新的基于 Docker Compose 的应用�
 - 在“SSL Certificates”下，选择“Add SSL Certificate” > “Let's Encrypt”以为您的域创建新的 Let's Encrypt 证书。
 
 有关配置路由器和获取 SSL 证书的更多详细信息，请参阅 [Nginx Proxy Manager 文档](https://nginxproxymanager.com/guide/)。
-
-
-翻译后的简体中文文档：

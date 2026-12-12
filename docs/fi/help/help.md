@@ -60,6 +60,3 @@ task queue: true
 Voit vapaasti aloittaa keskustelun yleisistä ideoista ja tulevista parannuksista [foorumilla](https://gramps.discourse.group/c/gramps-web/). Voit myös tarkistaa ongelmasivuilta (katso yllä olevat linkit), onko jokin tietty ominaisuus jo suunniteltu tai työn alla.
 
 Jos sinulla on tarkasti rajattu parannusehdotus, voit avata ominaisuuspyynnön suoraan asianmukaiseen frontend- tai backend-GitHub-säilöön.
-
-
-Translated document in Finnish:

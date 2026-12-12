@@ -24,6 +24,3 @@ docker run -p "5055:5000" -e GRAMPSWEB_TREE=new \
 ```
 
 Observe que isso não manterá as alterações feitas no banco de dados quando você reiniciar o contêiner. Para configurar corretamente o Gramps Web, continue lendo sobre a [Implantação](../deployment/).
-
-
-Tradução do documento em português:

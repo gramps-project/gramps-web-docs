@@ -102,6 +102,3 @@ docker compose logs postgres_gramps
 ```
 
 Jos epäilet, että Gramps Webissä (tai dokumentaatiossa) on ongelma, ilmoita siitä [Githubissa](https://github.com/gramps-project/gramps-web-api/issues).
-
-
-Translated document in Finnish:

@@ -122,6 +122,3 @@ A lista completa de alterações, com links para cada pull request, está nas no
 
 - Gramps Web [26.12.0](https://github.com/gramps-project/gramps-web/releases/tag/v26.12.0)
 - API do Gramps Web [3.27.0](https://github.com/gramps-project/gramps-web-api/releases/tag/v3.27.0)
-
-
-Translated document in Portuguese:

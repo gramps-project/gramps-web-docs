@@ -11,6 +11,3 @@ Gramps Web er en webapplikation, der består af to komponenter, som udvikles sep
 En bemærkning om versionsstyring: Gramps Web API og Gramps Web-frontendenden versionsstyres uafhængigt af hinanden. På nuværende tidspunkt har "Gramps Web" &ndash; den samlede applikation &ndash; ikke et separat versionsnummer. Begge projekter følger [SemVer](https://semver.org/).
 
 Hvis du ikke er Python- eller JavaScript-udvikler, men stadig gerne vil bidrage til Gramps Web, kan du se [Bidrag](../../contribute/contribute/).
-
-
-Translated document in Danish:

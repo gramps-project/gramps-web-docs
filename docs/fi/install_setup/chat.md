@@ -144,5 +144,3 @@ Jos mallisi hyväksyy kuvia, aseta `LLM_VISION` arvoksi `True`, jotta käyttäj�
 Kun `LLM_ALLOW_WRITE_PROPOSALS`-asetuksen arvo on `True` (Gramps Web API 3.26+), avustaja voi [ehdottaa muutoksia puuhun](../../user-guide/chat/#letting-the-assistant-change-your-tree), jotka käyttäjät ottavat käyttöön tarkistamisen jälkeen. Avustaja itse ei koskaan kirjoita tietokantaan. Ehdotuksia tarjotaan vain käyttäjille, joilla on oikeus lisätä, muokata ja poistaa objekteja, eli muokkaajille ja tätä ylemmän tason käyttäjille, ja joilla on oikeus käyttää chattia.
 
 Oikeiden ehdotusten tekeminen on mallille vaikeampaa kuin kysymyksiin vastaaminen, joten testaa ominaisuutta mallillasi ennen kuin otat sen käyttöön käyttäjille. Lisätyökalut tekevät myös jokaisesta mallille lähetettävästä pyynnöstä jonkin verran suuremman.
-
-Translated document in Finnish:

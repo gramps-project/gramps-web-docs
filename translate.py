@@ -115,12 +115,13 @@ INSTRUCTIONS:
 - Keep HTML tags and their attributes unchanged, translating only the text between tags and `alt` texts
 - Keep URLs, file paths, and code unchanged, including relative links such as `../search/`
 - Maintain the exact structure and line breaks
+- Reply with the translated document only, with nothing before or after it
 {glossary}
-Document to translate:
+The document to translate is between the <document> tags:
 
+<document>
 {content}
-
-Translated document in {target_lang_name}:"""
+</document>"""
 
     max_retries = api_config.get("max_retries", 3)
     timeout = api_config.get("timeout", 180)

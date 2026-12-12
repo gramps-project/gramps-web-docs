@@ -56,6 +56,3 @@ docker compose up -d
 - При использовании файлов, хранящихся на том же сервере, что и Gramps Web, можно подключить каталог к контейнеру Docker вместо использования именованного тома, то есть `/home/server_user/gramps_media/:/app/media` вместо `gramps_media:/app/media`, и загружать медиафайлы туда.
 - При использовании медиафайлов, [размещенных в S3](../s3/), можно использовать дополнение S3 Media Uploader
 - Вероятно, самый удобный вариант — использовать [Gramps Web Sync](../../administration/sync/).
-
-
-Translated document in Russian:

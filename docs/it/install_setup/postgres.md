@@ -102,6 +102,3 @@ docker compose logs postgres_gramps
 ```
 
 Se sospetti che ci sia un problema con Gramps Web (o con la documentazione), segnala un problema [su Github](https://github.com/gramps-project/gramps-web-api/issues).
-
-
-Translated document in Italian:

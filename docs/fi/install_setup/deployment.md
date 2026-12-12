@@ -56,6 +56,3 @@ Mediatiedostojen lataamiseen on useita vaihtoehtoja.
 - Kun käytät tiedostoja, jotka on tallennettu samalle palvelimelle kuin Gramps Web, voit liittää hakemiston Docker-säilöön nimetyn taltion käytön sijaan, eli käyttää `/home/server_user/gramps_media/:/app/media`-määritystä `gramps_media:/app/media`-määrityksen sijaan, ja ladata mediatiedostosi sinne.
 - Kun käytät [S3-palvelussa](../s3/) isännöityjä mediatiedostoja, voit käyttää S3 Media Uploader -lisäosaa
 - Todennäköisesti kätevin vaihtoehto on käyttää [Gramps Web Synciä](../../administration/sync/).
-
-
-Translated document in Finnish:

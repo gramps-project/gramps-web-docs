@@ -43,6 +43,3 @@ Esta es una lista de proveedores de alojamiento dedicados para Gramps Web (la co
 - Grampshub ([www.grampshub.com](https://www.grampshub.com)), ofrecido por uno de los principales colaboradores de Gramps Web
 
 Si utilizas una opción alojada para Gramps Web, puedes omitir el resto de esta sección y pasar directamente a la sección de [Administración](../../administration/admin/).
-
-
-Translated document in Spanish:

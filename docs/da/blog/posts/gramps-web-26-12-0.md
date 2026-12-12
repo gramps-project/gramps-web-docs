@@ -122,6 +122,3 @@ Den komplette liste over ændringer med links til alle pull requests findes i ud
 
 - Gramps Web [26.12.0](https://github.com/gramps-project/gramps-web/releases/tag/v26.12.0)
 - Gramps Web API [3.27.0](https://github.com/gramps-project/gramps-web-api/releases/tag/v3.27.0)
-
-
-Oversat dokument på dansk:

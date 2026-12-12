@@ -49,6 +49,3 @@ Da die Statistikdaten für das Gramps-Web-Team nützlich sind und wir sichergest
 Dennoch gibt Gramps Web den Benutzern die vollständige Kontrolle, sodass du die Funktion selbstverständlich deaktivieren kannst, wenn du möchtest.
 
 Setze dazu einfach die Konfigurationsoption `DISABLE_TELEMETRY` auf `True` (z. B. indem du die Umgebungsvariable `GRAMPSWEB_DISABLE_TELEMETRY` auf `true` setzt &ndash; Einzelheiten findest du in der [Konfigurationsdokumentation](../configuration/)).
-
-
-Translated document in German:

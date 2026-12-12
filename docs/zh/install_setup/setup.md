@@ -43,6 +43,3 @@ Gramps Web 的主要原则之一是让用户始终能够控制自己的数据，
 - Grampshub ([www.grampshub.com](https://www.grampshub.com))，由 Gramps Web 的主要贡献者之一提供
 
 如果您为 Gramps Web 使用托管选项，则可以跳过本节的其余内容，直接转到[管理](../../administration/admin/)部分。
-
-
-简体中文翻译文档：
