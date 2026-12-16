@@ -12,13 +12,13 @@ utilisent l’application simultanément). Gunicorn et Celery permettent tous de
 
 ## Obtenir des informations sur votre système
 
-Sous Linux, vous pouvez vérifier le nombre de cœurs disponibles sur votre système à l’aide de la commande suivante :
+Sous Linux, vous pouvez vérifier le nombre de cœurs disponibles sur votre système avec la commande suivante :
 
 ```bash
 lscpu | grep CPU
 ```
 
-Pour voir la quantité de mémoire et d’espace swap dont vous disposez, utilisez
+Pour voir la quantité de mémoire et d’espace swap disponibles, utilisez
 
 ```bash
 free -h
@@ -39,11 +39,11 @@ services:
       GUNICORN_NUM_WORKERS: 2
 ```
 
-Consultez [la documentation de Gunicorn](https://docs.gunicorn.org/en/stable/design.html#how-many-workers) pour décider
+Consultez [la documentation de Gunicorn](https://gunicorn.org/design/#how-many-workers) pour décider
 du nombre idéal de workers.
 
 :::note
-L’image Docker démarre Gunicorn avec l’option `--preload`, de sorte que les workers partagent la mémoire de l’application chargée et que chaque worker supplémentaire nécessite moins de mémoire. Si vous remplacez la commande Gunicorn, conservez `--preload` pour en bénéficier.
+L’image Docker démarre Gunicorn avec l’option `--preload`, afin que les workers partagent la mémoire de l’application chargée et que chaque worker supplémentaire nécessite moins de mémoire. Si vous remplacez la commande Gunicorn, conservez `--preload` pour en bénéficier.
 :::
 
 ## Limiter le nombre de workers Celery

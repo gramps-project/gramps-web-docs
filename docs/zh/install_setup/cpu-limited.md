@@ -1,17 +1,18 @@
 ---
 title: 限制 CPU 和内存使用量
-description: 通过限制 Gunicorn 和 Celery worker 的数量，减少 Gramps Web 服务器的 CPU 和内存使用量。
+description: 通过限制 Gunicorn 和 Celery worker 的数量，降低 Gramps Web 服务器的 CPU 和内存使用量。
 ---
 
 在推荐的基于 Docker 的设置中，Gramps Web 使用 [Gunicorn](https://gunicorn.org/) 提供
 后端服务，并使用 [Celery](https://docs.celeryq.dev) 处理后台任务。在这两种情况下，都可以并行运行多个 worker
-进程，从用户角度来看，这会使应用程序响应更迅速。
-但是，增加 worker 数量也会增加 RAM 的使用量（即使应用程序处于空闲状态），
-而允许并行处理请求可能会导致 CPU 使用率较高（尤其是在许多用户同时使用应用程序时）。Gunicorn 和 Celery 都允许限制并行 worker 的数量。
+进程，这会让应用从用户角度来看响应更快。
+但是，增加 worker 数量也会增加 RAM 的使用量（即使应用处于空闲状态），
+并且允许并行处理请求可能会导致 CPU 使用率较高（尤其是在许多用户
+同时使用应用时）。Gunicorn 和 Celery 都允许限制并行 worker 的数量。
 
 ## 获取系统信息
 
-在 Linux 上，您可以使用以下命令检查系统中可用的核心数：
+在 Linux 上，您可以使用以下命令检查系统上可用的核心数量：
 
 ```bash
 lscpu | grep CPU
@@ -37,11 +38,11 @@ services:
       GUNICORN_NUM_WORKERS: 2
 ```
 
-请参阅 [Gunicorn 文档](https://docs.gunicorn.org/en/stable/design.html#how-many-workers)，以决定
+请参阅 [Gunicorn 文档](https://gunicorn.org/design/#how-many-workers) 来决定
 理想的 worker 数量。
 
 :::note
-Docker 镜像使用 `--preload` 选项启动 Gunicorn，因此 worker 会共享已加载应用程序所占用的内存，每个额外的 worker 所需的内存更少。如果您覆盖 Gunicorn 命令，请保留 `--preload`，以从中受益。
+Docker 镜像使用 `--preload` 选项启动 Gunicorn，因此 worker 会共享已加载应用的内存，每个额外的 worker 所需的内存更少。如果您覆盖 Gunicorn 命令，请保留 `--preload`，以从中受益。
 :::
 
 ## 限制 Celery worker 的数量
@@ -53,10 +54,10 @@ Docker 镜像使用 `--preload` 选项启动 Gunicorn，因此 worker 会共享�
     command: celery -A gramps_webapi.celery worker --loglevel=INFO --concurrency=2
 ```
 
-请参阅 [Celery 文档](https://docs.celeryq.dev/en/stable/userguide/workers.html#concurrency)，以决定
+请参阅 [Celery 文档](https://docs.celeryq.dev/en/stable/userguide/workers.html#concurrency) 来决定
 理想的 worker 数量。
 
 :::note
 如果省略 `concurrency` 标志（Gramps Web 文档直到 v2.5.0 都是如此），它
-默认使用系统中可用的 CPU 核心数，这可能会消耗大量内存。
+默认使用系统上可用的 CPU 核心数，这可能会消耗大量内存。
 :::
