@@ -30,6 +30,16 @@ Click a task to open it. Users with edit permissions can also click the status i
 
 The **filter** button above the list filters the tasks by title, status, priority, or tag, with a [GOQL](../goql/) expression, or with the [advanced filter](../lists/#advanced-filter). Ticking several statuses or priorities shows tasks with any of them, for example all open and blocked tasks.
 
+### Board view
+
+The buttons at the end of the filter bar switch between the list and a board with one column per status. Users with edit permissions can drag a task to another column to change its status. Within a column, tasks are always sorted by priority, then by last change. To change several tasks at once, use the list.
+
+### Hidden done tasks
+
+Done tasks are hidden 14 days after their last change, in the list as well as on the board. The button **Show … older done tasks** brings them back temporarily. The **Hide done tasks** button in the filter bar sets a different number of days or shows all of them permanently.
+
+This setting and the choice between list and board are stored in your browser, separately for each tree, and don't affect other users.
+
 ## Edit a task
 
 The task page does not have a separate "edit mode" like other Gramps objects:

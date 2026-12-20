@@ -15,7 +15,7 @@ If this link is missing, either registration is disabled on this server, or it i
 
 If the server supports signing in with an external account (such as Google, Microsoft, or your organization's single sign-on), the registration page offers these as well. Choosing one creates your account without a password and without the e-mail confirmation below. Unless the server assigns roles automatically, the account still has to be enabled by the tree owner (step 4).
 
-The tree owner can find and copy the registration link under Settings/Administration.
+The tree owner can find and copy the registration link under [Settings > Manage users](../../administration/users/#registration-link-multi-tree-setup-only).
 
 ## 2. Submit registration form
 
@@ -30,6 +30,6 @@ If the confirmation e-mail does not arrive (and you have checked your Spam folde
 
 ## 4. Enable account
 
-After the e-mail address has been confirmed, the tree owner will receive an e-mail notification and can enable the new user account by going to the "User administration" section in settings page (accessible via the user icon in the top app bar) and changing the user role from "disabled" to any of the [other roles](../../install_setup/users/).
+After the e-mail address has been confirmed, the tree owner will receive an e-mail notification and can enable the new user account under **Settings > Manage users**, where it is listed under **Pending accounts**, by changing the user role from "disabled" to any of the [other roles](../../install_setup/users/).
 
 Note that the new user will *not* receive an automated notification that their account has been enabled, so it is advisible for the administrator to notify them personally.

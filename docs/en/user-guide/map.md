@@ -61,6 +61,10 @@ When the Historical Map layer is active, the time slider also filters the map ti
 OpenHistoricalMap coverage varies by region and period. Areas or eras with sparse contributions may show limited historical detail. If you notice missing or inaccurate historical data, consider [contributing to OpenHistoricalMap](https://www.openhistoricalmap.org) – it is an open community project that anyone can edit.
 :::
 
+### Heat map
+
+Under **Places**, the layer switcher can show a heat map instead of the markers. Each place counts with the number of its events that match the filters and the time slider, not with the number of people. When you zoom in to the level of single towns, the heat map gives way to the markers.
+
 ## Custom map overlays
 
 In addition to the built-in base layers, you can turn any scanned historical map image – stored in Gramps as a **Media** object – into a custom overlay positioned on the live map. This is useful for scans of old city plans, parish maps, or property maps that you want to compare directly against modern or historical geography.
