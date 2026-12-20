@@ -76,15 +76,8 @@
 <h2 id="user-roles">User roles</h2>
 <p>See <a href="../../install_setup/users/">User system</a> for a full description of the available user roles and their permissions. The main difference between guests and members is that guests can’t see <a href="../../user-guide/privacy/">private records</a>, so choose the role together with what you mark as private.</p>
 <h2 id="view-and-filter-users">View and filter users</h2>
-<p>The manage users page shows a table of all registered user accounts with the following columns:</p>
-<ul>
-<li><strong>Username</strong> – the login name</li>
-<li><strong>Full Name</strong> – the display name</li>
-<li><strong>E-mail</strong> – the user’s e-mail address</li>
-<li><strong>Role</strong> – the assigned role (Guest, Member, Contributor, Editor, Owner, or Administrator)</li>
-<li><strong>Account Source</strong> – either “Password” (local account) or the name of an external identity provider (e.g. when using OIDC)</li>
-</ul>
-<p>Use the search field and role drop-down at the top of the table to filter the list. Click the filter-clear button to reset all filters.</p>
+<p>Accounts that can’t sign in yet are listed separately under <strong>Pending accounts</strong>: <em>unconfirmed</em> users haven’t confirmed their e-mail address, and <em>disabled</em> users are waiting for you to <a href="#edit-a-user">give them a role</a>. The section is only shown while there are such accounts, and the filters below it don’t apply to it.</p>
+<p><strong>Linked sign-in methods</strong> lists the external providers (see <a href="../../install_setup/oidc/">OIDC authentication</a>) a user has linked. It doesn’t tell whether the user can also sign in with a password.</p>
 <h2 id="edit-a-user">Edit a user</h2>
 <p>Click the edit (pencil) icon on any row to open the edit dialog. You can change the user’s:</p>
 <ul>
@@ -99,7 +92,7 @@
 <p>Disabling a user, or changing their password, ends all of their sessions within 15 minutes.</p>
 <div><p>Owners cannot edit, change the password of, or delete users with a higher role, such as the site administrator. Users with the same role, such as two owners of a tree, can manage each other.</p></div>
 <h2 id="add-a-user-manually">Add a user manually</h2>
-<p>Click the <strong>add user</strong> (person-add) icon above the table to create a new user account directly without requiring self-registration. Fill in the username, full name, e-mail address, password, and role in the dialog and click <strong>Save</strong>.</p>
+<p>Click <strong>Add a new user</strong> to create an account without requiring self-registration.</p>
 <p>If the server can <a href="../../install_setup/configuration/">send e-mails</a> and runs Gramps Web API 3.27 or later, you can instead leave the password to the user: with <strong>Send welcome e-mail</strong> ticked, the user gets an e-mail with a link to choose it.</p>
 <h2 id="merge-two-users">Merge two users</h2>
 <p>If someone has two accounts – for example one from self-registration and one from single sign-on – a site administrator can merge them with <strong>Merge into…</strong> in the edit dialog of the account to remove (Gramps Web API 3.26 or later). That account is deleted, and its sign-in methods and edit history move to the account you keep.</p>
@@ -109,14 +102,14 @@
 <h2 id="export-and-import-user-accounts">Export and import user accounts</h2>
 <p>These buttons are useful when <a href="../export/">migrating to a different Gramps Web instance</a>.</p>
 <ul>
-<li><strong>Export user details</strong> (download icon) – downloads a JSON file containing all user accounts (without passwords, since passwords are stored in encrypted form).</li>
-<li><strong>Import user accounts</strong> (group-add icon) – uploads a previously exported JSON file to create user accounts in bulk. All imported users will need to set a new password via the “Forgot password” link, since passwords cannot be transferred.</li>
+<li><strong>Export</strong> – downloads a JSON file containing all user accounts (without passwords, since passwords are stored in encrypted form).</li>
+<li><strong>Import</strong> – uploads a previously exported JSON file to create user accounts in bulk. All imported users will need to set a new password via the “Forgot password” link, since passwords cannot be transferred.</li>
 </ul>
 <h2 id="registration-link-multi-tree-setup-only">Registration link (multi-tree setup only)</h2>
-<p>In a multi-tree setup the registration link for new users is shown at the top of the manage users page. You can copy this link and share it with people you want to invite to register an account on your tree.</p>
+<p>In a multi-tree setup the registration link for new users is in the <strong>Registration</strong> section at the top of the manage users page. You can copy this link and share it with people you want to invite to register an account on your tree. The section is hidden while registration is disabled for the tree.</p>
 <div><p>In a single-tree setup there is a generic “Register” link on the login page; the per-tree registration link is only needed in multi-tree installations.</p></div>
 <h2 id="ai-chat-permissions">AI chat permissions</h2>
-<p>If AI chat has been enabled on the server, a drop-down at the top of the page lets you control which user roles are allowed to use the chat feature:</p>
+<p>If AI chat has been enabled on the server, the <strong>Assistant</strong> section at the top of the page lets you control which user roles are allowed to use the chat feature:</p>
 <ul>
 <li>Everybody (including guests)</li>
 <li>Member and above</li>

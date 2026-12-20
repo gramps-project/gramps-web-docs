@@ -12,15 +12,9 @@ See [User system](https://www.grampsweb.org/install_setup/users/) for a full des
 
 ## View and filter users
 
-The manage users page shows a table of all registered user accounts with the following columns:
+Accounts that can't sign in yet are listed separately under **Pending accounts**: *unconfirmed* users haven't confirmed their e-mail address, and *disabled* users are waiting for you to [give them a role](https://www.grampsweb.org/administration/users/#edit-a-user). The section is only shown while there are such accounts, and the filters below it don't apply to it.
 
-- **Username** – the login name
-- **Full Name** – the display name
-- **E-mail** – the user's e-mail address
-- **Role** – the assigned role (Guest, Member, Contributor, Editor, Owner, or Administrator)
-- **Account Source** – either "Password" (local account) or the name of an external identity provider (e.g. when using OIDC)
-
-Use the search field and role drop-down at the top of the table to filter the list. Click the filter-clear button to reset all filters.
+**Linked sign-in methods** lists the external providers (see [OIDC authentication](https://www.grampsweb.org/install_setup/oidc/)) a user has linked. It doesn't tell whether the user can also sign in with a password.
 
 ## Edit a user
 
@@ -46,7 +40,7 @@ Owners cannot edit, change the password of, or delete users with a higher role, 
 
 ## Add a user manually
 
-Click the **add user** (person-add) icon above the table to create a new user account directly without requiring self-registration. Fill in the username, full name, e-mail address, password, and role in the dialog and click **Save**.
+Click **Add a new user** to create an account without requiring self-registration.
 
 If the server can [send e-mails](https://www.grampsweb.org/install_setup/configuration/) and runs Gramps Web API 3.27 or later, you can instead leave the password to the user: with **Send welcome e-mail** ticked, the user gets an e-mail with a link to choose it.
 
@@ -66,12 +60,12 @@ To prevent a tree from being left without anybody who can administer it, you can
 
 These buttons are useful when [migrating to a different Gramps Web instance](https://www.grampsweb.org/administration/export/).
 
-- **Export user details** (download icon) – downloads a JSON file containing all user accounts (without passwords, since passwords are stored in encrypted form).
-- **Import user accounts** (group-add icon) – uploads a previously exported JSON file to create user accounts in bulk. All imported users will need to set a new password via the "Forgot password" link, since passwords cannot be transferred.
+- **Export** – downloads a JSON file containing all user accounts (without passwords, since passwords are stored in encrypted form).
+- **Import** – uploads a previously exported JSON file to create user accounts in bulk. All imported users will need to set a new password via the "Forgot password" link, since passwords cannot be transferred.
 
 ## Registration link (multi-tree setup only)
 
-In a multi-tree setup the registration link for new users is shown at the top of the manage users page. You can copy this link and share it with people you want to invite to register an account on your tree.
+In a multi-tree setup the registration link for new users is in the **Registration** section at the top of the manage users page. You can copy this link and share it with people you want to invite to register an account on your tree. The section is hidden while registration is disabled for the tree.
 
 :::note
 In a single-tree setup there is a generic "Register" link on the login page; the per-tree registration link is only needed in multi-tree installations.
@@ -79,7 +73,7 @@ In a single-tree setup there is a generic "Register" link on the login page; the
 
 ## AI chat permissions
 
-If AI chat has been enabled on the server, a drop-down at the top of the page lets you control which user roles are allowed to use the chat feature:
+If AI chat has been enabled on the server, the **Assistant** section at the top of the page lets you control which user roles are allowed to use the chat feature:
 
 - Everybody (including guests)
 - Member and above

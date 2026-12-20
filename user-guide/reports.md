@@ -33,3 +33,7 @@ Adjust the options as needed, then click **Generate**. The report is generated o
 :::tip
 Most reports default to the **database home person** – the home person set in the Gramps database, which may differ from your personal home person setting in the browser. If the report covers the wrong person, change the person option in the report's settings.
 :::
+
+:::note
+Images in reports are not supported.
+:::

@@ -21,7 +21,7 @@ Gramps Web is a web app for collaborative genealogy. It is built on [Gramps](htt
 
 ### Interactive family tree graphs
 
-Navigate your family tree as an ancestor tree, descendant tree, hourglass graph, relationship graph, or fan chart, with high-quality interactive graphics and a configurable number of generations.
+Navigate your family tree as an ancestor tree, descendant tree, hourglass graph, relationship graph, fan chart, or lifespans on a common time axis, with high-quality interactive graphics and a configurable number of generations.
 
 Hover over any person to see a preview card with their key facts, and jump straight from the chart to the full detail page.
 
@@ -45,7 +45,7 @@ See [Timeline](https://www.grampsweb.org/user-guide/timeline/).
 
 ### Interactive map
 
-Display all places in your tree on an interactive, searchable map. Search for new places directly on OpenStreetMap when creating a place, plot the people in your database geographically, and trace a single person's life by connecting their events with lines on the map.
+Display all places in your tree on an interactive, searchable map. Search for new places directly on OpenStreetMap when creating a place, plot the people in your database geographically, trace a single person's life by connecting their events with lines on the map, or see where your family's events concentrate on a heat map.
 
 <div style="clear:both;"></div>
 
@@ -128,7 +128,7 @@ Identify ancestors in old family photos together with your relatives. Faces are 
 
 ### Integrated task management app
 
-Gramps Web comes with an integrated task management app to organize and plan your genealogical research. Give each task a status, a priority and tags, document your progress in a rich-text description, and attach the media you gathered along the way.
+Gramps Web comes with an integrated task management app to organize and plan your genealogical research. View your tasks as a list or as a board, give each one a status, a priority and tags, document your progress in a rich-text description, and attach the media you gathered along the way.
 
 The tasks are stored as sources in the Gramps database, so they form part of your genealogical data and can be accessed and edited in Gramps Desktop as well.
 
@@ -2166,15 +2166,9 @@ See [User system](https://www.grampsweb.org/install_setup/users/) for a full des
 
 ## View and filter users
 
-The manage users page shows a table of all registered user accounts with the following columns:
+Accounts that can't sign in yet are listed separately under **Pending accounts**: *unconfirmed* users haven't confirmed their e-mail address, and *disabled* users are waiting for you to [give them a role](https://www.grampsweb.org/administration/users/#edit-a-user). The section is only shown while there are such accounts, and the filters below it don't apply to it.
 
-- **Username** – the login name
-- **Full Name** – the display name
-- **E-mail** – the user's e-mail address
-- **Role** – the assigned role (Guest, Member, Contributor, Editor, Owner, or Administrator)
-- **Account Source** – either "Password" (local account) or the name of an external identity provider (e.g. when using OIDC)
-
-Use the search field and role drop-down at the top of the table to filter the list. Click the filter-clear button to reset all filters.
+**Linked sign-in methods** lists the external providers (see [OIDC authentication](https://www.grampsweb.org/install_setup/oidc/)) a user has linked. It doesn't tell whether the user can also sign in with a password.
 
 ## Edit a user
 
@@ -2200,7 +2194,7 @@ Owners cannot edit, change the password of, or delete users with a higher role, 
 
 ## Add a user manually
 
-Click the **add user** (person-add) icon above the table to create a new user account directly without requiring self-registration. Fill in the username, full name, e-mail address, password, and role in the dialog and click **Save**.
+Click **Add a new user** to create an account without requiring self-registration.
 
 If the server can [send e-mails](https://www.grampsweb.org/install_setup/configuration/) and runs Gramps Web API 3.27 or later, you can instead leave the password to the user: with **Send welcome e-mail** ticked, the user gets an e-mail with a link to choose it.
 
@@ -2220,12 +2214,12 @@ To prevent a tree from being left without anybody who can administer it, you can
 
 These buttons are useful when [migrating to a different Gramps Web instance](https://www.grampsweb.org/administration/export/).
 
-- **Export user details** (download icon) – downloads a JSON file containing all user accounts (without passwords, since passwords are stored in encrypted form).
-- **Import user accounts** (group-add icon) – uploads a previously exported JSON file to create user accounts in bulk. All imported users will need to set a new password via the "Forgot password" link, since passwords cannot be transferred.
+- **Export** – downloads a JSON file containing all user accounts (without passwords, since passwords are stored in encrypted form).
+- **Import** – uploads a previously exported JSON file to create user accounts in bulk. All imported users will need to set a new password via the "Forgot password" link, since passwords cannot be transferred.
 
 ## Registration link (multi-tree setup only)
 
-In a multi-tree setup the registration link for new users is shown at the top of the manage users page. You can copy this link and share it with people you want to invite to register an account on your tree.
+In a multi-tree setup the registration link for new users is in the **Registration** section at the top of the manage users page. You can copy this link and share it with people you want to invite to register an account on your tree. The section is hidden while registration is disabled for the tree.
 
 :::note
 In a single-tree setup there is a generic "Register" link on the login page; the per-tree registration link is only needed in multi-tree installations.
@@ -2233,7 +2227,7 @@ In a single-tree setup there is a generic "Register" link on the login page; the
 
 ## AI chat permissions
 
-If AI chat has been enabled on the server, a drop-down at the top of the page lets you control which user roles are allowed to use the chat feature:
+If AI chat has been enabled on the server, the **Assistant** section at the top of the page lets you control which user roles are allowed to use the chat feature:
 
 - Everybody (including guests)
 - Member and above
@@ -2667,7 +2661,7 @@ If this link is missing, either registration is disabled on this server, or it i
 
 If the server supports signing in with an external account (such as Google, Microsoft, or your organization's single sign-on), the registration page offers these as well. Choosing one creates your account without a password and without the e-mail confirmation below. Unless the server assigns roles automatically, the account still has to be enabled by the tree owner (step 4).
 
-The tree owner can find and copy the registration link under Settings/Administration.
+The tree owner can find and copy the registration link under [Settings > Manage users](https://www.grampsweb.org/administration/users/#registration-link-multi-tree-setup-only).
 
 ## 2. Submit registration form
 
@@ -2682,7 +2676,7 @@ If the confirmation e-mail does not arrive (and you have checked your Spam folde
 
 ## 4. Enable account
 
-After the e-mail address has been confirmed, the tree owner will receive an e-mail notification and can enable the new user account by going to the "User administration" section in settings page (accessible via the user icon in the top app bar) and changing the user role from "disabled" to any of the [other roles](https://www.grampsweb.org/install_setup/users/).
+After the e-mail address has been confirmed, the tree owner will receive an e-mail notification and can enable the new user account under **Settings > Manage users**, where it is listed under **Pending accounts**, by changing the user role from "disabled" to any of the [other roles](https://www.grampsweb.org/install_setup/users/).
 
 Note that the new user will *not* receive an automated notification that their account has been enabled, so it is advisible for the administrator to notify them personally.
 
@@ -3020,9 +3014,9 @@ If you choose an action without a valid selection – for example a merge with o
 
 URL: https://www.grampsweb.org/user-guide/tree/
 
-> How to view and navigate the interactive family tree charts of Gramps Web: ancestor tree, descendant tree, hourglass graph, relationship graph and fan chart.
+> How to view and navigate the interactive family tree charts of Gramps Web: ancestor tree, descendant tree, hourglass graph, relationship graph, fan chart and lifespans.
 
-The Family Tree page is accessible from the sidebar and displays interactive charts centred on a selected person. Five chart types are available via tabs at the top of the page.
+The Family Tree page is accessible from the sidebar and displays interactive charts centred on a selected person. Six chart types are available via tabs at the top of the page.
 
 ## Selecting the starting person
 
@@ -3046,19 +3040,31 @@ Combines ancestors above and descendants below the selected person in a single v
 
 ### Relationship Graph
 
-Shows the relationship path between two people. The selected person is one endpoint; click any other person in the chart to set the second endpoint and display the shortest relationship path between them.
+Shows the selected person with their relatives in all directions, up to the **Max Degree of Separation** set in the [preferences](https://www.grampsweb.org/user-guide/tree/#chart-preferences).
+
+To see how two people are related, choose the second person with the **Connection to another person** button in the toolbar. The chart then only shows the people on the shortest chains of family links between the two, including links through marriage. **Blood relatives only** restricts them to links by birth, so adoptive, step and foster relationships are left out as well. On a person's page, the relationship to your Home Person is a link to this chart. Both need Gramps Web API 3.27 or later.
 
 Each couple is joined by a small family node between the two partners. Hover over it, or click or tap it, to see the family's details – such as the marriage date and place and the children – without leaving the chart. The **Open** button in the preview leads to the family's page. The node of a couple who are not married has a dashed outline.
 
 :::note
-The same person may appear more than once in the graph – for example when someone has been married multiple times and appears in several family units along the path. This is intentional, not a bug.
+The same person may appear more than once in the graph – for example when someone has been married multiple times and appears in several family units. This is intentional, not a bug.
 :::
 
 ### Fan Chart
 
 A circular pedigree chart. Ancestors radiate outward from the selected person at the centre.
 
+To see the person's partner and children as well, set **Fan chart type** in the [preferences](https://www.grampsweb.org/user-guide/tree/#chart-preferences) to **2-Way Fan Chart**. If the person has several families, or more children than fit, a tab next to the partner or the children opens a menu to choose from.
+
 The **Color** button in the toolbar colours the segments by a property of each person: the number of events or notes, birth year, death year, age, surname, religion, or ancestor frequency (how often a person appears in the chart). Colouring by surname uses the surname of the person's birth name, or of the primary name if there is no birth name. To remove the colouring, clear the chip that shows the chosen colour.
+
+### Lifespans
+
+Shows the lives of the selected person, their ancestors and their children as bars on a common time axis, so you can see who was alive at the same time.
+
+- A bar fades where a date is uncertain or missing, and `~` marks an age calculated from such a date.
+- Someone born more than 100 years ago is treated as dead even if no death is recorded.
+- The scroll wheel scrolls through the people. To zoom the time axis, hold Ctrl (or Cmd) while scrolling, or use the zoom buttons.
 
 ## Moving to relatives and expanding branches
 
@@ -3075,7 +3081,7 @@ All chart types share a toolbar with the following buttons:
 - **Person Details** – open the full profile page of the currently centred person
 - **Preferences** – open a dialog to adjust chart-specific display options (see below)
 
-All charts support **pan** (click and drag) and **zoom** (scroll wheel or pinch).
+All charts support **pan** (click and drag) and, except for [Lifespans](https://www.grampsweb.org/user-guide/tree/#lifespans), **zoom** with the scroll wheel or by pinching.
 
 ## Chart preferences
 
@@ -3083,7 +3089,7 @@ The **Preferences** dialog (gear icon in the toolbar) lets you adjust the follow
 
 - **Max Ancestor Generations** – how many generations of ancestors to display
 - **Max Descendant Generations** – how many generations of descendants to display
-- **Max Degree of Separation** – for the Relationship Graph, the maximum path length to search. High values can make the chart slow to load on large trees.
+- **Max Degree of Separation** – for the Relationship Graph, how many family links away from the selected person people are shown. High values can make the chart slow to load on large trees.
 - **Max Number of Images displayed** – limits profile photos shown in the chart for performance
 - **Name Display Format** – controls how names are shown on person cards
 
@@ -3192,6 +3198,10 @@ When the Historical Map layer is active, the time slider also filters the map ti
 :::note
 OpenHistoricalMap coverage varies by region and period. Areas or eras with sparse contributions may show limited historical detail. If you notice missing or inaccurate historical data, consider [contributing to OpenHistoricalMap](https://www.openhistoricalmap.org) – it is an open community project that anyone can edit.
 :::
+
+### Heat map
+
+Under **Places**, the layer switcher can show a heat map instead of the markers. Each place counts with the number of its events that match the filters and the time slider, not with the number of people. When you zoom in to the level of single towns, the heat map gives way to the markers.
 
 ## Custom map overlays
 
@@ -3419,6 +3429,16 @@ By default, the task list is sorted by status – done tasks last – and within
 Click a task to open it. Users with edit permissions can also click the status icon of a task to change its status directly in the list, for example to mark it as done.
 
 The **filter** button above the list filters the tasks by title, status, priority, or tag, with a [GOQL](https://www.grampsweb.org/user-guide/goql/) expression, or with the [advanced filter](https://www.grampsweb.org/user-guide/lists/#advanced-filter). Ticking several statuses or priorities shows tasks with any of them, for example all open and blocked tasks.
+
+### Board view
+
+The buttons at the end of the filter bar switch between the list and a board with one column per status. Users with edit permissions can drag a task to another column to change its status. Within a column, tasks are always sorted by priority, then by last change. To change several tasks at once, use the list.
+
+### Hidden done tasks
+
+Done tasks are hidden 14 days after their last change, in the list as well as on the board. The button **Show … older done tasks** brings them back temporarily. The **Hide done tasks** button in the filter bar sets a different number of days or shows all of them permanently.
+
+This setting and the choice between list and board are stored in your browser, separately for each tree, and don't affect other users.
 
 ## Edit a task
 
@@ -3832,6 +3852,10 @@ Adjust the options as needed, then click **Generate**. The report is generated o
 
 :::tip
 Most reports default to the **database home person** – the home person set in the Gramps database, which may differ from your personal home person setting in the browser. If the report covers the wrong person, change the person option in the report's settings.
+:::
+
+:::note
+Images in reports are not supported.
 :::
 
 # Bookmarks
@@ -4268,7 +4292,7 @@ The theme setting is stored in the browser's local storage.
 
 #### Default family tree view
 
-Sets which chart type opens by default when you navigate to the [Family Tree](https://www.grampsweb.org/user-guide/tree/) page. Options are Ancestor Tree, Descendant Tree, Hourglass Graph, Relationship Graph, and Fan Chart.
+Sets which chart type opens by default when you navigate to the [Family Tree](https://www.grampsweb.org/user-guide/tree/) page. Options are Ancestor Tree, Descendant Tree, Hourglass Graph, Relationship Graph, Fan Chart, and Lifespans.
 
 This preference is stored in the browser's local storage.
 

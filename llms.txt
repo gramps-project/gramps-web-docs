@@ -66,7 +66,7 @@ For everyone using a family tree in the web interface. Adding data needs the Con
 - [How Gramps organizes data](https://www.grampsweb.org/user-guide/data-model.md): How Gramps and Gramps Web organize a family tree as linked people, families, events, places and sources, and how to enter dates.
 - [Search](https://www.grampsweb.org/user-guide/search.md): How to find people, places, sources and other records with the full-text search of Gramps Web, and the search syntax.
 - [Lists](https://www.grampsweb.org/user-guide/lists.md): How to sort, filter, delete, tag and merge objects in the list views of Gramps Web, including advanced and saved filters.
-- [Family Tree](https://www.grampsweb.org/user-guide/tree.md): How to view and navigate the interactive family tree charts of Gramps Web: ancestor tree, descendant tree, hourglass graph, relationship graph and fan chart.
+- [Family Tree](https://www.grampsweb.org/user-guide/tree.md): How to view and navigate the interactive family tree charts of Gramps Web: ancestor tree, descendant tree, hourglass graph, relationship graph, fan chart and lifespans.
 - [Timeline](https://www.grampsweb.org/user-guide/timeline.md): How to browse all events of your family tree on the zoomable timeline of Gramps Web.
 - [Map](https://www.grampsweb.org/user-guide/map.md): How to explore the places of your family tree on the map of Gramps Web, with historical maps, custom overlays and a time slider.
 - [Add media files](https://www.grampsweb.org/user-guide/media.md): How to add photos, documents and other media files to Gramps Web and link them to people and other objects, including text recognition (OCR).
@@ -121,5 +121,6 @@ Where to get help with Gramps Web.
 
 Blog posts: news about past releases. They may be outdated – the documentation pages above describe the current version.
 
+- [Gramps Web 26.12.1: new family tree charts, task board and heat map](https://www.grampsweb.org/blog/2026/12/20/gramps-web-26-12-1.md) (2026-12-20): Gramps Web 26.12.1 adds a lifespans chart, a 2-way fan chart, a chart of how two people are related, a board for research tasks and a heat map of your places.
 - [Gramps Web 26.12.0: easier invitations, clearer edit history](https://www.grampsweb.org/blog/2026/12/12/gramps-web-26-12-0.md) (2026-12-12): Gramps Web 26.12.0 simplifies inviting relatives, makes other contributors' edits easier to review, and shows more of the citations and notes in your tree.
 - [November 2026: a fresh look, an AI assistant that edits your tree, and more](https://www.grampsweb.org/blog/2026/11/18/gramps-web-november-2026.md) (2026-11-18): A refreshed look, an AI assistant that can edit your tree, easier editing, and a server that needs a third of the memory.

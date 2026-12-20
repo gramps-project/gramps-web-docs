@@ -60,7 +60,7 @@ The theme setting is stored in the browser's local storage.
 
 #### Default family tree view
 
-Sets which chart type opens by default when you navigate to the [Family Tree](https://www.grampsweb.org/user-guide/tree/) page. Options are Ancestor Tree, Descendant Tree, Hourglass Graph, Relationship Graph, and Fan Chart.
+Sets which chart type opens by default when you navigate to the [Family Tree](https://www.grampsweb.org/user-guide/tree/) page. Options are Ancestor Tree, Descendant Tree, Hourglass Graph, Relationship Graph, Fan Chart, and Lifespans.
 
 This preference is stored in the browser's local storage.
 
