@@ -12,7 +12,7 @@ Gramps Web is a web app for collaborative genealogy. It is built on [Gramps](htt
 
 ### Interactive family tree graphs
 
-Navigate your family tree as an ancestor tree, descendant tree, hourglass graph, relationship graph, or fan chart, with high-quality interactive graphics and a configurable number of generations.
+Navigate your family tree as an ancestor tree, descendant tree, hourglass graph, relationship graph, fan chart, or lifespans on a common time axis, with high-quality interactive graphics and a configurable number of generations.
 
 Hover over any person to see a preview card with their key facts, and jump straight from the chart to the full detail page.
 
@@ -36,7 +36,7 @@ See [Timeline](../user-guide/timeline/).
 
 ### Interactive map
 
-Display all places in your tree on an interactive, searchable map. Search for new places directly on OpenStreetMap when creating a place, plot the people in your database geographically, and trace a single person's life by connecting their events with lines on the map.
+Display all places in your tree on an interactive, searchable map. Search for new places directly on OpenStreetMap when creating a place, plot the people in your database geographically, trace a single person's life by connecting their events with lines on the map, or see where your family's events concentrate on a heat map.
 
 <div style="clear:both;"></div>
 
@@ -119,7 +119,7 @@ Identify ancestors in old family photos together with your relatives. Faces are 
 
 ### Integrated task management app
 
-Gramps Web comes with an integrated task management app to organize and plan your genealogical research. Give each task a status, a priority and tags, document your progress in a rich-text description, and attach the media you gathered along the way.
+Gramps Web comes with an integrated task management app to organize and plan your genealogical research. View your tasks as a list or as a board, give each one a status, a priority and tags, document your progress in a rich-text description, and attach the media you gathered along the way.
 
 The tasks are stored as sources in the Gramps database, so they form part of your genealogical data and can be accessed and edited in Gramps Desktop as well.
 
