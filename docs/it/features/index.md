@@ -1,9 +1,9 @@
 ---
 title: Funzionalità
-description: 'Panoramica delle funzionalità di Gramps Web: grafici interattivi dell’albero genealogico, mappe, cronologia, assistente IA, strumenti per il DNA, collaborazione, rapporti ed esportazione dei dati.'
+description: 'Panoramica delle funzionalità di Gramps Web: grafici interattivi dell’albero genealogico, mappe, cronologia, assistente IA, strumenti DNA, collaborazione, report ed esportazione dei dati.'
 ---
 
-Gramps Web è un’app web per la genealogia collaborativa. È basata su [Gramps](https://gramps-project.org/), il programma open source per la genealogia, e utilizza gli stessi dati. Puoi eseguirla sul tuo server oppure usare un provider di hosting.
+Gramps Web è un’app web per la genealogia collaborativa. È basata su [Gramps](https://gramps-project.org/), il programma di genealogia open source, e utilizza gli stessi dati. Puoi eseguirla sul tuo server o usare un provider di hosting.
 
 <a class="gw-button gw-button--primary" href="#demo">Prova la demo</a> <a class="gw-button" href="../install_setup/setup/">Inizia</a>
 
@@ -12,19 +12,19 @@ Gramps Web è un’app web per la genealogia collaborativa. È basata su [Gramps
 
 ### Grafici interattivi dell’albero genealogico
 
-Esplora il tuo albero genealogico come albero degli antenati, albero dei discendenti, grafico a clessidra, grafico delle relazioni o grafico a ventaglio, con elementi grafici interattivi di alta qualità e un numero configurabile di generazioni.
+Esplora il tuo albero genealogico come albero degli antenati, albero dei discendenti, grafico a clessidra, grafico delle relazioni, grafico a ventaglio o durata della vita su un asse temporale comune, con grafica interattiva di alta qualità e un numero configurabile di generazioni.
 
-Passa il mouse su una persona per visualizzare una scheda di anteprima con le informazioni principali e passa direttamente dal grafico alla pagina completa dei dettagli.
+Passa il mouse su una persona per visualizzare una scheda di anteprima con i suoi fatti principali e passa direttamente dal grafico alla pagina con tutti i dettagli.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/timeline.png" alt="Cronologia degli eventi familiari tra gli anni Quaranta e Settanta" width="400" class="align-left" />
+<img src="/features/screenshots/timeline.png" alt="Cronologia degli eventi familiari tra gli anni 1940 e 1970" width="400" class="align-left" />
 
 ### Cronologia in ordine cronologico
 
-Visualizza tutti gli eventi del tuo albero genealogico disposti su una cronologia orizzontale con zoom. Scorri e ingrandisci attraverso i secoli, quindi filtra fino a una singola persona, a tutti i suoi antenati o discendenti, oppure a tutto ciò che è avvenuto in un determinato luogo.
+Visualizza tutti gli eventi del tuo albero genealogico disposti su una cronologia orizzontale con zoom. Scorri e ingrandisci attraverso i secoli, quindi filtra fino a una singola persona, a tutti i suoi antenati o discendenti, oppure a tutto ciò che è accaduto in un determinato luogo.
 
 Vedi [Cronologia](../user-guide/timeline/).
 
@@ -36,7 +36,7 @@ Vedi [Cronologia](../user-guide/timeline/).
 
 ### Mappa interattiva
 
-Visualizza tutti i luoghi del tuo albero su una mappa interattiva e ricercabile. Cerca nuovi luoghi direttamente su OpenStreetMap quando ne crei uno, traccia geograficamente le persone presenti nel tuo database e ricostruisci la vita di una singola persona collegando i suoi eventi con linee sulla mappa.
+Visualizza tutti i luoghi del tuo albero su una mappa interattiva e ricercabile. Cerca nuovi luoghi direttamente su OpenStreetMap quando ne crei uno, visualizza geograficamente le persone nel tuo database, ricostruisci la vita di una singola persona collegando i suoi eventi con linee sulla mappa oppure scopri dove si concentrano gli eventi della tua famiglia con una mappa di calore.
 
 <div style="clear:both;"></div>
 
@@ -46,32 +46,32 @@ Visualizza tutti i luoghi del tuo albero su una mappa interattiva e ricercabile.
 
 ### Mappe storiche
 
-Trasforma una mappa storica archiviata come oggetto multimediale in Gramps in una sovrapposizione personalizzata.
+Trasforma una mappa storica memorizzata come oggetto multimediale in Gramps in una sovrapposizione personalizzata sulla mappa.
 
-Puoi anche passare alle mappe vettoriali storiche del progetto [OpenHistoricalMap](https://www.openhistoricalmap.org/). Usa il cursore temporale per scorrere l’evoluzione dei luoghi presenti nella storia della tua famiglia e visualizzare i luoghi in cui vivevano gli antenati o si sono verificati gli eventi.
+Puoi anche passare alle mappe vettoriali storiche del progetto [OpenHistoricalMap](https://www.openhistoricalmap.org/). Usa il cursore temporale per scorrere l’evoluzione dei luoghi nella storia della tua famiglia e visualizzare i luoghi in cui vivevano gli antenati o si sono verificati gli eventi.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/search.png" alt="Risultati di ricerca per "Albert" tra persone, eventi e contenuti multimediali" width="400" class="align-right" />
+<img src="/features/screenshots/search.png" alt="Risultati della ricerca di "Albert" tra persone, eventi e contenuti multimediali" width="400" class="align-right" />
 
 ### Trova qualsiasi cosa
 
-Il motore di ricerca full-text copre tutti i tipi di oggetti di Gramps, compreso il contenuto delle note testuali, e supporta caratteri jolly e operatori logici.
+Il motore di ricerca full-text copre tutti i tipi di oggetti di Gramps, incluso il contenuto delle note testuali, e supporta caratteri jolly e operatori logici.
 
-Per query precise, le viste degli elenchi degli oggetti offrono una modalità di filtro avanzata basata sul [linguaggio di query degli oggetti di Gramps](../user-guide/goql/), oltre a filtri rapidi per testo, etichetta e privacy.
+Per query precise, le visualizzazioni degli elenchi di oggetti offrono una modalità di filtro avanzata basata sul [Gramps Object Query Language](../user-guide/goql/), oltre a filtri rapidi per testo, etichetta e privacy.
 
-Dalla pagina di qualsiasi persona, [Ricerca esterna](../user-guide/external-search/) apre una ricerca precompilata su FamilySearch, Ancestry, CompGen e altri siti; puoi anche aggiungerne di tuoi.
+Dalla pagina di qualsiasi persona, [Ricerca esterna](../user-guide/external-search/) apre una ricerca precompilata su FamilySearch, Ancestry, CompGen e altri siti; puoi anche aggiungere i tuoi.
 
 <div style="clear:both;"></div>
 
-## Costruisci e ricerca
-<img src="/features/screenshots/tree-edit.png" alt="Albero degli antenati in modalità di modifica con la finestra di dialogo per aggiungere un membro della famiglia" width="400" class="align-left" />
+## Costruisci e fai ricerche
+<img src="/features/screenshots/tree-edit.png" alt="Albero degli antenati in modalità modifica con la finestra di dialogo per aggiungere un membro della famiglia" width="400" class="align-left" />
 
 ### Costruisci il tuo albero direttamente nel grafico
 
-Attiva la modalità di modifica nella vista dell’albero e amplia il tuo albero genealogico senza uscire dal grafico. Ogni scheda persona include un pulsante **+** per aggiungere un padre, una madre, un figlio o un coniuge, collegando una persona già presente nel database oppure creando al momento una persona completamente nuova. Ogni modifica viene salvata immediatamente.
+Passa la visualizzazione dell’albero alla modalità modifica e fai crescere il tuo albero genealogico senza uscire dal grafico. Ogni scheda persona include un pulsante **+** per aggiungere un padre, una madre, un figlio o un coniuge, collegando una persona già presente nel database oppure creando subito una persona completamente nuova. Ogni modifica viene salvata immediatamente.
 
 Vedi [Modifica dell’albero genealogico](../user-guide/tree-edit/).
 
@@ -79,25 +79,25 @@ Vedi [Modifica dell’albero genealogico](../user-guide/tree-edit/).
 
 ---
 
-<img src="/features/screenshots/chat.png" alt="L’assistente IA legge un certificato di nascita e propone nuovi record" width="400" class="align-right" />
+<img src="/features/screenshots/chat.png" alt="L’assistente IA che legge un certificato di nascita e propone nuovi record" width="400" class="align-right" />
 
 ### Assistente IA integrato
 
 Fai domande sul tuo albero genealogico nella tua lingua e ricevi risposte basate sui tuoi dati.
 
-L’assistente non si limita a cercare: interroga direttamente il tuo database tramite una serie di strumenti, filtrando persone, eventi, famiglie e luoghi e calcolando le relazioni tra gli individui. Puoi osservare quali strumenti sta utilizzando mentre costruisce una risposta; le domande più lunghe vengono eseguite come attività in background, così puoi spostarti altrove e tornare in seguito.
+L’assistente non si limita a cercare: interroga direttamente il tuo database con una serie di strumenti, filtrando persone, eventi, famiglie e luoghi e calcolando le relazioni tra individui. Puoi vedere quali strumenti sta utilizzando mentre elabora una risposta; le domande più lunghe vengono eseguite come attività in background, così puoi allontanarti e tornare in seguito.
 
-L’assistente è facoltativo e deve essere [configurato dall’amministratore del server](../install_setup/chat/) con un provider di modelli IA.
+L’assistente è opzionale e deve essere [configurato dall’amministratore del server](../install_setup/chat/) con un provider di modelli IA.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/dna.png" alt="Browser dei cromosomi che mostra i segmenti di DNA condivisi di undici corrispondenze" width="400" class="align-left" />
+<img src="/features/screenshots/dna.png" alt="Browser dei cromosomi che mostra i segmenti di DNA condivisi da undici corrispondenze" width="400" class="align-left" />
 
 ### Corrispondenze del DNA, browser dei cromosomi e Y-DNA
 
-Carica i dati delle corrispondenze del DNA dal tuo provider di test del DNA, archiviali insieme al tuo albero genealogico e visualizza le corrispondenze in un browser interattivo dei cromosomi.
+Carica i dati delle corrispondenze del DNA dal tuo provider di test del DNA, conservali insieme al tuo albero genealogico e visualizza le corrispondenze in un browser interattivo dei cromosomi.
 
 I dati grezzi degli SNP del cromosoma Y possono essere utilizzati per determinare l’[aplogruppo Y-DNA](../user-guide/y-dna/) più probabile di una persona e visualizzare i suoi antenati patrilineari nell’albero del cromosoma Y umano, con stime temporali. L’analisi viene eseguita interamente sul tuo server: nessun dato viene inviato a terze parti.
 
@@ -105,11 +105,11 @@ I dati grezzi degli SNP del cromosoma Y possono essere utilizzati per determinar
 
 ---
 
-<img src="/features/screenshots/tag.png" alt="Dipinto con due persone contrassegnate e gli altri volti rilevati e delineati" width="400" class="align-right" />
+<img src="/features/screenshots/tag.png" alt="Dipinto con due persone etichettate e gli altri volti rilevati delineati" width="400" class="align-right" />
 
-### Contrassegna le persone nelle foto con il rilevamento automatico dei volti
+### Etichetta le persone nelle foto con il rilevamento automatico dei volti
 
-Identifica gli antenati nelle vecchie foto di famiglia insieme ai tuoi parenti. I volti vengono rilevati automaticamente, quindi per contrassegnare una persona bastano due clic.
+Identifica gli antenati nelle vecchie foto di famiglia insieme ai tuoi parenti. I volti vengono rilevati automaticamente, quindi per etichettare una persona bastano due clic.
 
 <div style="clear:both;"></div>
 
@@ -119,7 +119,7 @@ Identifica gli antenati nelle vecchie foto di famiglia insieme ai tuoi parenti. 
 
 ### App integrata per la gestione delle attività
 
-Gramps Web include un’app integrata per la gestione delle attività, che ti permette di organizzare e pianificare la tua ricerca genealogica. Assegna a ogni attività uno stato, una priorità ed etichette, documenta i tuoi progressi in una descrizione con formattazione avanzata e allega i contenuti multimediali raccolti lungo il percorso.
+Gramps Web include un’app integrata per la gestione delle attività, per organizzare e pianificare le tue ricerche genealogiche. Visualizza le attività come elenco o come bacheca, assegna a ciascuna uno stato, una priorità e delle etichette, documenta i tuoi progressi in una descrizione con testo formattato e allega i contenuti multimediali raccolti lungo il percorso.
 
 Le attività vengono memorizzate come fonti nel database di Gramps, quindi fanno parte dei tuoi dati genealogici e possono essere consultate e modificate anche in Gramps Desktop.
 
@@ -131,11 +131,11 @@ Le attività vengono memorizzate come fonti nel database di Gramps, quindi fanno
 
 ### Blog genealogico incluso
 
-Riassumi la tua ricerca sotto forma di articoli del blog con immagini e condividili con i tuoi parenti. Un editor dedicato rende semplice scrivere un nuovo articolo. Tutti i dati vengono memorizzati nel database di Gramps.
+Riassumi le tue ricerche sotto forma di articoli di blog con immagini e condividili con i tuoi parenti. Un editor dedicato rende semplice scrivere un nuovo articolo. Tutti i dati vengono memorizzati nel database di Gramps.
 
 <div style="clear:both;"></div>
 
-## Lavora insieme
+## Collabora
 <img src="/features/screenshots/list.png" alt="Elenco delle persone nell’albero genealogico" width="400" class="align-left" />
 
 ### Livelli di privacy e accesso degli utenti
@@ -152,7 +152,7 @@ Gli utenti possono accedere con una password oppure tramite un provider di ident
 
 ### Cronologia completa delle revisioni, con annullamento
 
-Ogni modifica al tuo albero genealogico viene registrata. Esplora la cronologia completa raggruppata per transazione, analizza qualsiasi modifica individuale per vedere esattamente quali campi sono stati aggiunti, rimossi o modificati e annulla una transazione se si è rivelata un errore. La pagina di ogni oggetto include anche una scheda delle revisioni che mostra chi lo ha modificato e quando.
+Ogni modifica al tuo albero genealogico viene registrata. Esplora la cronologia completa raggruppata per transazione, analizza qualsiasi modifica individuale per vedere esattamente quali campi sono stati aggiunti, rimossi o modificati e annulla una transazione se si rivela un errore. La pagina di ogni oggetto dispone inoltre di una scheda delle revisioni che mostra chi lo ha modificato e quando.
 
 Vedi [Cronologia delle revisioni](../user-guide/revisions/).
 
@@ -160,22 +160,22 @@ Vedi [Cronologia delle revisioni](../user-guide/revisions/).
 
 ---
 
-<img src="/features/screenshots/sync.png" alt="Il menu Strumenti di Gramps Desktop con la voce Gramps Web Sync" width="300" class="align-left" />
+<img src="/features/screenshots/sync.png" alt="Menu Strumenti di Gramps Desktop con la voce Gramps Web Sync" width="300" class="align-left" />
 
 ### Integrazione completa con Gramps Desktop
 
 Gramps Web utilizza lo stesso modello di dati e lo stesso database di [Gramps Desktop](https://gramps-project.org/). Puoi consultare e modificare tutti gli stessi [tipi di record](https://gramps-project.org/wiki/index.php/Gramps_Data_Model): persone, famiglie, eventi, luoghi, archivi, fonti, citazioni, oggetti multimediali e note.
 
-Con il [componente aggiuntivo Gramps Web Sync](../administration/sync/) per Gramps Desktop puoi sincronizzare i tuoi dati in entrambe le direzioni, così puoi continuare a lavorare in Gramps Desktop e Gramps Web affiancati.
+Con il [componente aggiuntivo Gramps Web Sync](../administration/sync/) per Gramps Desktop, puoi sincronizzare i tuoi dati in entrambe le direzioni, così puoi continuare a lavorare in Gramps Desktop e Gramps Web affiancati.
 
 <div style="clear:both;"></div>
 
-## Rapporti ed esportazione dei dati
-<img src="/features/screenshots/report.png" alt="Rapporto sugli antenati generato come PDF" width="400" class="align-right" />
+## Report ed esportazione dei dati
+<img src="/features/screenshots/report.png" alt="Report degli antenati generato come PDF" width="400" class="align-right" />
 
-### Genera rapporti stampabili
+### Genera report stampabili
 
-Gramps Web è basato sullo stesso nucleo di Gramps Desktop, quindi puoi generare direttamente dal browser quasi tutti i [rapporti](https://gramps-project.org/wiki/index.php/Gramps_6.0_Wiki_Manual_-_Reports) supportati dall’app desktop, inclusi grafici delle relazioni o rapporti in formato PDF.
+Gramps Web è basato sullo stesso nucleo di Gramps Desktop, quindi puoi generare direttamente dal browser quasi tutti i [report](https://gramps-project.org/wiki/index.php/Gramps_6.0_Wiki_Manual_-_Reports) supportati dall’app desktop, inclusi grafici delle relazioni o report in formato libro come PDF.
 
 <div style="clear:both;"></div>
 
@@ -185,14 +185,14 @@ Gramps Web è basato sullo stesso nucleo di Gramps Desktop, quindi puoi generare
 
 ### Nessun vincolo: importazione ed esportazione dei dati
 
-Importa dati in vari formati, tra cui Gramps XML e GEDCOM, e scarica tutti i tuoi dati in qualsiasi momento: dati dell’albero genealogico, file multimediali e account utente, per i backup o per trasferirli su un altro server.
+Importa dati in vari formati, inclusi Gramps XML e GEDCOM, e scarica tutti i tuoi dati in qualsiasi momento: dati dell’albero genealogico, file multimediali e account utente, per i backup o per trasferirli su un server diverso.
 
-Le importazioni possono essere visualizzate in anteprima come simulazione prima che venga scritto qualsiasi dato e un backup completo può essere ripristinato nell’albero.
+Le importazioni possono essere visualizzate in anteprima come simulazione prima che venga scritto qualsiasi dato, e un backup completo può essere ripristinato nell’albero.
 
 <div style="clear:both;"></div>
 
 ## Usalo ovunque
-<img src="/features/screenshots/mobile.png" alt="La stessa pagina di una persona su un computer desktop e su un telefono" width="400" class="align-right" />
+<img src="/features/screenshots/mobile.png" alt="La stessa pagina persona su un computer desktop e su un telefono" width="400" class="align-right" />
 
 ### Funziona su ogni dispositivo
 
@@ -214,25 +214,25 @@ Usa l’interfaccia in una qualsiasi delle oltre 50 lingue tradotte dalla comuni
 
 ## E molto altro
 
-- **Notifiche e attività in background** – importazioni, esportazioni, rapporti e ricostruzioni degli indici vengono eseguiti in background, con avanzamento ed errori raccolti in un unico luogo
-- **Etichette, segnalibri e cronologia** – organizza gli oggetti con etichette codificate a colori e torna a ciò su cui stavi lavorando
-- **Modifica in blocco** – seleziona più oggetti nelle viste elenco per eliminarli contemporaneamente oppure unisci oggetti duplicati
-- **Viste elenco personalizzabili** – scegli quali colonne visualizzare e filtra per testo, etichetta o privacy
-- **Riconoscimento del testo (OCR)** – estrai il testo dai documenti scansionati nella tua galleria multimediale
-- **Verifica dei dati** – controlla il tuo albero per individuare date implausibili e altri problemi nei dati
-- **Calendari** – inserisci le date nei calendari gregoriano, giuliano, ebraico, repubblicano francese, persiano, islamico o svedese
-- **Personalizzalo** – assegna al tuo sito un nome, colori del tema e testo e immagine della pagina iniziale
+- **Notifiche e attività in background**: importazioni, esportazioni, report e ricostruzioni degli indici vengono eseguiti in background, con avanzamento ed errori raccolti in un unico punto
+- **Etichette, segnalibri e cronologia**: organizza gli oggetti con etichette a colori e torna a ciò su cui stavi lavorando
+- **Modifica in blocco**: seleziona più oggetti nelle visualizzazioni elenco per eliminarli contemporaneamente oppure unire oggetti duplicati
+- **Visualizzazioni elenco personalizzabili**: scegli quali colonne mostrare e filtra per testo, etichetta o privacy
+- **Riconoscimento del testo (OCR)**: estrai il testo dai documenti scansionati nella tua galleria multimediale
+- **Verifica dei dati**: controlla il tuo albero per individuare date implausibili e altri problemi nei dati
+- **Calendari**: inserisci le date nei calendari gregoriano, giuliano, ebraico, della Repubblica francese, persiano, islamico o svedese
+- **Personalizzalo**: assegna al tuo sito un nome, colori del tema e testo e immagine della pagina iniziale
 
 ## Demo
 
-Per accedere alla demo, usa una delle seguenti coppie nome utente/password. Ognuna rappresenta uno dei ruoli utente di Gramps Web.
+Per accedere alla demo, usa una delle seguenti coppie nome utente/password. Ognuna rappresenta uno dei ruoli utente in Gramps Web.
 
 `owner / owner` <br>
 `editor / editor` <br>
 `contributor / contributor` <br>
 `member / member`
 
-La demo viene reimpostata ogni due ore, quindi qualsiasi modifica apporti è temporanea.
+La demo viene reimpostata ogni due ore, quindi tutte le modifiche che apporti sono temporanee.
 
 <a class="gw-button gw-button--primary" href="https://demo.grampsweb.org/">Vai all’accesso della demo</a>
 
@@ -240,4 +240,4 @@ La demo viene reimpostata ogni due ore, quindi qualsiasi modifica apporti è tem
 
 La demo è gentilmente supportata da DigitalOcean.
 
-<a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="Badge referral di DigitalOcean" /></a>
+<a href="https://www.digitalocean.com/?refcode=b1d13ebe86ac&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge"><img src="https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg" alt="Badge referral DigitalOcean" /></a>

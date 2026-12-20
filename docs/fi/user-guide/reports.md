@@ -1,9 +1,9 @@
 ---
 title: Raportit
-description: Kuinka voit luoda tulostettavia raportteja, kuten esi-isä- ja jälkeläisraportteja tai kaavioita, sukupuustasi Gramps Webissä.
+description: Näin luot tulostettavia raportteja, kuten esi-isä- ja jälkeläisraportteja tai kaavioita, sukupuustasi Gramps Webissä.
 ---
 
-Raportti on sukupuusi tiedoista luotu muotoiltu ja ladattava asiakirja. Raportit ovat samoja liitännäisiä, jotka ovat käytettävissä Gramps Desktopissa – katso [Gramps Wikin raportteja käsittelevä sivu](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports), josta löydät kattavan yleiskatsauksen. Verkkokäyttöliittymä käyttää samaa raporttimoottoria palvelimella ja toimittaa tuloksena syntyvän tiedoston selaimeesi.
+Raportti on sukupuusi tiedoista luotu muotoiltu ja ladattava asiakirja. Raportit ovat samoja laajennuksia, jotka ovat käytettävissä Gramps Desktopissa – katso [Gramps Wikin raporttisivu](https://gramps-project.org/wiki/index.php/Gramps_5.1_Wiki_Manual_-_Reports) kattavaa yleiskatsausta varten. Verkkokäyttöliittymä käyttää samaa raporttimoottoria palvelimella ja toimittaa tuloksena syntyvän tiedoston selaimeesi.
 
 Raportit ovat käytettävissä sivupalkista.
 
@@ -11,24 +11,28 @@ Raportit ovat käytettävissä sivupalkista.
 
 Raportit-sivulla kaikki käytettävissä olevat raportit on ryhmitelty luokittain:
 
-- **Tekstiraportit** – kerronnallisia tai taulukkomuotoisia asiakirjoja, kuten esi-isäluetteloita, jälkeläisraportteja ja syntymäpäiväkalentereita. Tulostusmuotoja ovat PDF, ODT/OpenDocument, RTF, HTML ja muut.
-- **Graafiset raportit** – kaavioita ja diagrammeja, kuten esi-isäpuukaavioita ja viuhkakaavioita. Tulostusmuotoja ovat PDF, SVG, PNG ja muut.
-- **Puut** – sukupuiden diagrammeja.
-- **Kirjat** – useita tekstiraportteja ja graafisia raportteja yhdeksi asiakirjaksi yhdistäviä monilukuisia raporttikirjoja.
-- **Verkkosivut** – staattisten verkkosivustojen generaattoreita, jotka tuottavat puustasi täydellisen HTML-sivuston.
+- **Tekstiraportit** – kerronnalliset tai taulukkomuotoiset asiakirjat, kuten esi-isäluettelot, jälkeläisraportit ja syntymäpäiväkalenterit. Tulostusmuotoja ovat muun muassa PDF, ODT/OpenDocument, RTF ja HTML.
+- **Graafiset raportit** – kaaviot ja diagrammit, kuten esi-isäpuut ja viuhkakaaviot. Tulostusmuotoja ovat muun muassa PDF, SVG ja PNG.
+- **Puut** – sukupuiden diagrammit.
+- **Kirjat** – monilukuiset raporttikirjat, joissa useita teksti- ja graafisia raportteja yhdistetään yhdeksi asiakirjaksi.
+- **Verkkosivut** – staattiset verkkosivustogeneraattorit, jotka tuottavat puustasi kokonaisen joukon HTML-sivuja.
 
-Näytettävät raportit riippuvat siitä, mitä Gramps-raporttiliitännäisiä palvelimelle on asennettu.
+Näytettävät raportit riippuvat siitä, mitkä Gramps-raporttilaajennukset palvelimelle on asennettu.
 
 ## Raportin suorittaminen
 
-Avaa raportin asetussivu napsauttamalla raporttia. Sivu näyttää seuraavat tiedot:
+Avaa raportin asetusnäkymä napsauttamalla raporttia. Näkymässä näytetään:
 
 - **Kuvaus** – mitä raportti sisältää
-- Liitännäisen **tekijä** ja **versio**
+- Laajennuksen **tekijä** ja **versio**
 - **Asetukset** – raporttikohtaiset asetukset, kuten aloitushenkilö, sukupolvien määrä, tulostusmuoto, sivukoko ja muut parametrit
 
-Säädä asetuksia tarpeen mukaan ja napsauta sitten **Luo**. Raportti luodaan palvelimella, ja tuloksena syntyvä tiedosto ladataan selaimeesi automaattisesti.
+Säädä asetuksia tarpeen mukaan ja napsauta sitten **Luo**. Raportti luodaan palvelimella, ja tuloksena syntyvä tiedosto ladataan automaattisesti selaimeesi.
 
 :::tip
-Useimpien raporttien oletuksena on **tietokannan kotihenkilö** – Gramps-tietokantaan määritetty kotihenkilö, joka saattaa poiketa selaimessa määrittämästäsi henkilökohtaisesta kotihenkilöstä. Jos raportti koskee väärää henkilöä, vaihda henkilö raportin asetuksissa.
+Useimpien raporttien oletuksena on **tietokannan kotihenkilö** – Gramps-tietokantaan määritetty kotihenkilö, joka voi poiketa selaimessa henkilökohtaisesti määrittämästäsi kotihenkilöstä. Jos raportissa on väärä henkilö, vaihda henkilö raportin asetuksissa.
+:::
+
+:::note
+Raportit eivät tue kuvia.
 :::

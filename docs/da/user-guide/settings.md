@@ -1,25 +1,25 @@
 ---
 title: Brugerindstillinger
-description: Sådan ændrer du din egen konto, adgangskode, loginmetoder, sprog, tema og slægtstræsindstillinger i Gramps Web samt får et API-token.
+description: Sådan ændrer du din egen konto, adgangskode, loginmetoder, sprog, tema og præferencer for slægtstræet i Gramps Web samt får et API-token.
 ---
 
-Du kan få adgang til brugerindstillingerne via brugerikonet i den øverste applinje og derefter **Brugerindstillinger**. Siden er organiseret i sektioner, der kan foldes sammen. Ændringer træder i kraft med det samme, medmindre andet er angivet.
+Brugerindstillinger er tilgængelige via brugerikonet i den øverste applinje og derefter **Brugerindstillinger**. Siden er organiseret i sektioner, der kan foldes sammen. Ændringer træder i kraft med det samme, medmindre andet er angivet.
 
 :::note
-Ændringer i brugerindstillingerne påvirker kun din egen konto. Indstillinger, der påvirker alle brugere af træet, administreres under [Administrationsindstillinger](../../administration/settings/).
+Ændringer i Brugerindstillinger påvirker kun din egen konto. Indstillinger, der påvirker alle brugere af træet, administreres i [Administrationsindstillinger](../../administration/settings/).
 :::
 
 ## Konto
 
-Omfatter dine profiloplysninger, legitimationsoplysninger og kontosikkerhed.
+Omhandler dine profiloplysninger, legitimationsoplysninger og kontosikkerhed.
 
 ### Brugeroplysninger
 
 Viser dit **brugernavn** og din aktuelle **brugerrolle** (f.eks. Gæst, Medlem, Redaktør). Disse oplysninger kan kun læses.
 
-### Skift e-mailadresse
+### Skift e-mail
 
-Indtast en ny e-mailadresse, og klik på **Indsend** for at opdatere den adresse, der er knyttet til din konto. E-mailadressen bruges til nulstilling af adgangskoden og (hvis det er konfigureret) meddelelser.
+Indtast en ny e-mailadresse, og klik på **Indsend** for at opdatere den adresse, der er knyttet til din konto. E-mailadressen bruges til nulstilling af adgangskode og (hvis det er konfigureret) notifikationer.
 
 ### Skift adgangskode
 
@@ -29,13 +29,13 @@ Denne sektion er skjult, hvis serveren kun tillader login via en ekstern udbyder
 
 ### Tilknyttede loginmetoder
 
-Hvis din server tilbyder single sign-on (se [OIDC-godkendelse](../../install_setup/oidc/)), kan du knytte en konto fra en udbyder, f.eks. Google eller din organisations login, til din Gramps Web-konto. Du kan derefter logge ind med denne udbyder og få adgang til din eksisterende konto med din rolle og dine redigeringer. Denne sektion vises kun, når single sign-on er aktiveret, og serveren understøtter tilknytning (Gramps Web API 3.24 og nyere).
+Hvis din server tilbyder single sign-on (se [OIDC-godkendelse](../../install_setup/oidc/)), kan du knytte en konto fra en udbyder, f.eks. Google eller din organisations login, til din Gramps Web-konto. Du kan derefter logge ind med denne udbyder og komme ind på din eksisterende konto med din rolle og dine redigeringer. Denne sektion vises kun, når single sign-on er aktiveret, og serveren understøtter tilknytning (Gramps Web API 3.24 og nyere).
 
-Hvis du vil knytte en konto, skal du klikke på **Knyt til** og udbyderens navn, logge ind hos udbyderen, hvorefter du føres tilbage til dine indstillinger. Hvis du ikke har logget ind for nylig, bliver du først bedt om at logge ind igen.
+Hvis du vil knytte en konto, skal du klikke på **Tilknyt med** og udbyderens navn, logge ind hos udbyderen, hvorefter du føres tilbage til dine indstillinger. Hvis du ikke har logget ind for nylig, bliver du først bedt om at logge ind igen.
 
-En udbyderkonto kan kun knyttes til én Gramps Web-konto. Hvis du ser "Dette login er allerede knyttet til en anden konto", er den knyttet et andet sted, f.eks. til en konto, der blev oprettet, da du loggede ind med denne udbyder første gang. En administrator kan slette den anden konto, hvorefter du kan knytte den til din konto.
+En udbyderkonto kan kun knyttes til én Gramps Web-konto. Hvis du ser "Dette login er allerede knyttet til en anden konto", er det knyttet et andet sted, f.eks. til en konto, der blev oprettet, da du loggede ind med denne udbyder første gang. En administrator kan slette den anden konto, hvorefter du kan knytte den til din.
 
-Hvis du vil fjerne tilknytningen til en konto, skal du klikke på **Fjern tilknytning**. Hvis det er din sidste tilknyttede loginmetode, skal du også indtaste din adgangskode, så du stadig kan logge ind bagefter. Hvis din konto blev oprettet via single sign-on, og du aldrig har angivet en adgangskode, skal du bruge **Glemt adgangskode** på login-siden for først at angive en (det kræver, at serveren kan sende e-mails). Hvis serveren kun tillader login via en udbyder, kan tilknytningen til den sidste konto ikke fjernes.
+Hvis du vil fjerne tilknytningen til en konto, skal du klikke på **Fjern tilknytning**. Hvis det er din sidste tilknyttede loginmetode, skal du også indtaste din adgangskode, så du stadig kan logge ind bagefter. Hvis din konto blev oprettet via single sign-on, og du aldrig har indstillet en adgangskode, skal du bruge **Glemt adgangskode** på login-siden for at indstille en først (dette kræver, at serveren kan sende e-mails). Hvis serveren kun tillader login via en udbyder, kan den sidste tilknyttede konto ikke fjernes.
 
 ## Udseende
 
@@ -43,7 +43,7 @@ Styrer visningsindstillinger, der gemmes på din enhed.
 
 ### Sprog
 
-Vælg sproget for Gramps Web-grænsefladen. Sprogindstillingen gemmes i browserens lokale lager og gælder kun for den aktuelle enhed.
+Vælg sproget til Gramps Web-grænsefladen. Sprogindstillingen gemmes i browserens lokale lager og gælder kun for den aktuelle enhed.
 
 ### Tema
 
@@ -55,21 +55,21 @@ Vælg mellem:
 
 Temaindstillingen gemmes i browserens lokale lager.
 
-### Indstillinger for slægtstræ
+### Præferencer for slægtstræet
 
-#### Standardvisning for slægtstræ
+#### Standardvisning for slægtstræet
 
-Angiver, hvilken diagramtype der som standard åbnes, når du navigerer til siden [Slægtstræ](../tree/). Mulighederne er Anetræ, Efterkommertræ, Timeglasgraf, Relationsgraf og Viftekort.
+Angiver, hvilken diagramtype der som standard åbnes, når du navigerer til siden [Slægtstræ](../tree/). Mulighederne er Forfædret træ, Efterkommertræ, Timeglasgraf, Relationsgraf, Viftekort og Levetider.
 
-Denne indstilling gemmes i browserens lokale lager.
+Denne præference gemmes i browserens lokale lager.
 
 ## Udviklerværktøjer
 
 ### API-token
 
-Kopierer dit aktuelle sessionstoken til udklipsholderen. Tokenet kan bruges til at godkende direkte mod REST API'et, f.eks. i den interaktive Swagger-brugerflade, der leveres af din Gramps Web-instans på `/api/swagger-ui`.
+Kopierer dit aktuelle sessionstoken til udklipsholderen. Tokenet kan bruges til at godkende direkte mod REST API'et, f.eks. i den interaktive Swagger UI, der leveres af din Gramps Web-instans på `/api/swagger-ui`.
 
-Klik på **Start Swagger** for at åbne Swagger-brugerfladen i en ny fane, hvor din session allerede er tilgængelig.
+Klik på **Start Swagger** for at åbne Swagger UI i en ny fane med din session allerede tilgængelig.
 
 :::note
 Sessionstokenet er kortvarigt. Kopiér det umiddelbart før du bruger det i Swagger, da det kan udløbe.

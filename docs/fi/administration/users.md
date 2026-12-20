@@ -1,88 +1,82 @@
 ---
 title: Hallitse käyttäjiä
-description: Kuinka puun omistajat voivat tarkastella, lisätä, muokata, poistaa ja viedä käyttäjätilejä sekä määrittää niiden roolit ja tekoälychatin käyttöoikeudet Gramps Webissä.
+description: Kuinka puun omistajat tarkastelevat, lisäävät, muokkaavat, poistavat ja vievät käyttäjätilejä sekä määrittävät niiden roolit ja tekoälykeskustelun käyttöoikeudet Gramps Webissä.
 ---
 
-Käyttäjienhallintaliittymä on käytettävissä kohdassa **Asetukset > Hallitse käyttäjiä** (yläpalkin käyttäjäkuvake). Se on käytettävissä vain käyttäjille, joilla on omistajan tai ylläpitäjän rooli.
+Käyttäjien hallintaliittymä on käytettävissä kohdassa **Asetukset > Hallitse käyttäjiä** (yläpalkin käyttäjäkuvake). Se on käytettävissä vain käyttäjille, joilla on omistajan tai ylläpitäjän rooli.
 
 ## Käyttäjäroolit
 
-Katso kohdasta [Käyttäjäjärjestelmä](../../install_setup/users/) täydellinen kuvaus käytettävissä olevista käyttäjärooleista ja niiden käyttöoikeuksista. Vieraiden ja jäsenten tärkein ero on se, että vieraat eivät voi nähdä [yksityisiä tietoja](../../user-guide/privacy/), joten valitse rooli yhdessä sen kanssa, mitkä tiedot merkitset yksityisiksi.
+Katso kohdasta [Käyttäjäjärjestelmä](../../install_setup/users/) täydellinen kuvaus käytettävissä olevista käyttäjärooleista ja niiden käyttöoikeuksista. Vierailijoiden ja jäsenten tärkein ero on, että vierailijat eivät voi nähdä [yksityisiä tietoja](../../user-guide/privacy/), joten valitse rooli yhdessä sen kanssa, mitä merkitset yksityiseksi.
 
 ## Käyttäjien tarkastelu ja suodatus
 
-Käyttäjienhallintasivu näyttää taulukon kaikista rekisteröidyistä käyttäjätileistä seuraavilla sarakkeilla:
+Tilit, joilla ei vielä voi kirjautua sisään, luetellaan erikseen kohdassa **Odottavat tilit**: *vahvistamattomat* käyttäjät eivät ole vahvistaneet sähköpostiosoitettaan, ja *käytöstä poistetut* käyttäjät odottavat, että [annat heille roolin](#edit-a-user). Osio näytetään vain, kun tällaisia tilejä on, eivätkä sen alapuolella olevat suodattimet vaikuta siihen.
 
-- **Käyttäjänimi** – kirjautumisnimi
-- **Koko nimi** – näyttönimi
-- **Sähköposti** – käyttäjän sähköpostiosoite
-- **Rooli** – määritetty rooli (Vieras, Jäsen, Avustaja, Muokkaaja, Omistaja tai Ylläpitäjä)
-- **Tilin lähde** – joko ”Salasana” (paikallinen tili) tai ulkoisen identiteetintarjoajan nimi (esimerkiksi OIDC:tä käytettäessä)
-
-Suodata luetteloa käyttämällä taulukon yläpuolella olevaa hakukenttää ja roolien avattavaa valikkoa. Nollaa kaikki suodattimet napsauttamalla suodattimien tyhjennyspainiketta.
+**Linkitetyt kirjautumistavat** näyttää ulkoiset palveluntarjoajat (katso [OIDC-todennus](../../install_setup/oidc/)), jotka käyttäjä on linkittänyt. Se ei kerro, voiko käyttäjä kirjautua sisään myös salasanalla.
 
 ## Käyttäjän muokkaaminen
 
-Avaa muokkausikkuna napsauttamalla minkä tahansa rivin muokkauskuvaketta (kynäkuvaketta). Voit muuttaa käyttäjän:
+Avaa muokkausikkuna napsauttamalla minkä tahansa rivin muokkauskuvaketta (kynä). Voit muuttaa käyttäjän:
 
-- koko nimeä
-- sähköpostiosoitetta
-- roolia
+- Koko nimen
+- Sähköpostiosoitteen
+- Roolin
 
-Tämä on ensisijainen tapa **ottaa käyttöön äskettäin itse rekisteröitynyt käyttäjä**: muuta hänen roolinsa *käytöstä poistetusta* mihin tahansa aktiiviseen rooliin (esimerkiksi jäseneksi tai muokkaajaksi).
+Tämä on ensisijainen tapa **ottaa juuri itse rekisteröitynyt käyttäjä käyttöön**: vaihda hänen roolinsa *käytöstä poistetusta* mihin tahansa aktiiviseen rooliin (esimerkiksi jäseneksi tai muokkaajaksi).
 
-Muokkausikkunassa tili voidaan myös yhdistää puussa olevaan henkilöön, joka käyttää tiliä (Gramps Web API 3.27 tai uudempi). Jos käyttäjä ei ole valinnut [kotihenkilöä](../../user-guide/first-login/) laitteella, käytetään yhdistettyä henkilöä. Käyttäjät voivat nähdä yhdistämisen asetuksissaan, mutta eivät muuttaa sitä. Usean puun asetuksissa vain oman puusi käyttäjät voidaan yhdistää.
+Muokkausikkunassa voit myös linkittää tilin sitä käyttävään sukupuussa olevaan henkilöön (Gramps Web API 3.27 tai uudempi). Jos käyttäjä ei ole valinnut [kotihenkilöä](../../user-guide/first-login/) laitteella, käytetään linkitettyä henkilöä. Käyttäjät voivat nähdä linkin asetuksissaan, mutta eivät muuttaa sitä. Usean puun asetuksessa vain omaan puuhusi kuuluvat käyttäjät voidaan linkittää.
 
-Jos tervetuliaisviestissä oleva linkki (katso [alla](#add-a-user-manually)) on vanhentunut, muokkausikkunan **Lähetä tervetuliaisviesti** lähettää uuden viestin.
+Jos tervetuliaissähköpostiviestissä oleva linkki (katso [alla](#add-a-user-manually)) on vanhentunut, muokkausikkunan **Lähetä tervetuliaissähköposti** lähettää uuden viestin.
 
-Sähköpostiosoitteiden ei tarvitse olla yksilöllisiä (Gramps Web API 3.22:sta lähtien), joten useat tilit voivat käyttää samaa osoitetta.
+Sähköpostiosoitteiden ei tarvitse olla yksilöllisiä (Gramps Web API 3.22:sta alkaen), joten useilla tileillä voi olla sama osoite.
 
-Käyttäjän poistaminen käytöstä tai hänen salasanansa vaihtaminen lopettaa kaikki hänen istuntonsa 15 minuutin kuluessa.
+Käyttäjän poistaminen käytöstä tai salasanan vaihtaminen päättää kaikki hänen istuntonsa 15 minuutin kuluessa.
 
 :::note
-Omistajat eivät voi muokata käyttäjiä, vaihtaa heidän salasanaansa tai poistaa käyttäjiä, joilla on korkeampi rooli, kuten sivuston ylläpitäjää. Käyttäjät, joilla on sama rooli, kuten puun kaksi omistajaa, voivat hallita toistensa tilejä.
+Omistajat eivät voi muokata käyttäjiä, joilla on korkeampi rooli, kuten sivuston ylläpitäjää, vaihtaa heidän salasanaansa tai poistaa heitä. Käyttäjät, joilla on sama rooli, kuten kaksi puun omistajaa, voivat hallita toisiaan.
 :::
 
 ## Käyttäjän lisääminen manuaalisesti
 
-Luo uusi käyttäjätili suoraan ilman itse rekisteröitymistä napsauttamalla taulukon yläpuolella olevaa **lisää käyttäjä** -kuvaketta (henkilö ja plus). Täytä valintaikkunassa käyttäjänimi, koko nimi, sähköpostiosoite, salasana ja rooli ja napsauta **Tallenna**.
+Luo tili ilman itse rekisteröitymistä napsauttamalla **Lisää uusi käyttäjä**.
 
-Jos palvelin voi [lähettää sähköposteja](../../install_setup/configuration/) ja käytössä on Gramps Web API 3.27 tai uudempi, voit vaihtoehtoisesti jättää salasanan käyttäjän määritettäväksi: kun **Lähetä tervetuliaisviesti** on valittuna, käyttäjä saa sähköpostin, jossa on linkki salasanan valitsemista varten.
+Jos palvelin voi [lähettää sähköposteja](../../install_setup/configuration/) ja käyttää Gramps Web API:n versiota 3.27 tai uudempaa, voit sen sijaan jättää salasanan käyttäjän asetettavaksi: kun **Lähetä tervetuliaissähköposti** on valittuna, käyttäjä saa sähköpostiviestin, jossa on linkki salasanan valitsemista varten.
 
 ## Kahden käyttäjän yhdistäminen
 
-Jos jollakulla on kaksi tiliä – esimerkiksi yksi itse rekisteröitymistä ja toinen kertakirjautumista varten – sivuston ylläpitäjä voi yhdistää ne käyttämällä poistettavan tilin muokkausikkunan toimintoa **Yhdistä tiliin…** (Gramps Web API 3.26 tai uudempi). Kyseinen tili poistetaan, ja sen kirjautumistavat ja muokkaushistoria siirretään säilytettävään tiliin.
+Jos jollakulla on kaksi tiliä – esimerkiksi toinen itse rekisteröitymistä ja toinen kertakirjautumista varten – sivuston ylläpitäjä voi yhdistää ne käyttämällä poistettavan tilin muokkausikkunan toimintoa **Yhdistä tiliin…** (Gramps Web API 3.26 tai uudempi). Kyseinen tili poistetaan, ja sen kirjautumistavat sekä muokkaushistoria siirretään säilytettävälle tilille.
 
 ## Käyttäjän poistaminen
 
-Napsauta minkä tahansa rivin poistokuvaketta (roskakorikuvaketta) ja vahvista valintaikkunassa. Tätä toimintoa ei voi kumota.
+Napsauta minkä tahansa rivin poisto- (roskakori-) kuvaketta ja vahvista valinta valintaikkunassa. Tätä toimintoa ei voi kumota.
 
 :::note
-Jotta puu ei jäisi ilman ketään, joka voi hallinnoida sitä, et voi alentaa omaa rooliasi omistajaa alemmalle tasolle etkä poistaa omaa tiliäsi, jos olet puun ainoa omistaja tai ylläpitäjä. Ylennä ensin toinen käyttäjä omistajaksi. Ylläpitäjä voi silti muuttaa toisen käyttäjän puun viimeisen omistajan roolia tai poistaa hänet, koska ylläpitäjä voi nimittää uuden omistajan.
+Jotta puu ei jäisi ilman ketään, joka voi hallinnoida sitä, et voi alentaa omaa rooliasi omistajaa alemmalle tasolle tai poistaa omaa tiliäsi, jos olet puun ainoa omistaja tai ylläpitäjä. Ylennä toinen käyttäjä ensin omistajaksi. Ylläpitäjä voi silti vaihtaa toisen käyttäjän puun viimeisen omistajan tai poistaa hänet, koska ylläpitäjä voi nimittää uuden omistajan.
 :::
 
-## Käyttäjätilien vieminen ja tuominen
+## Käyttäjätilien vienti ja tuonti
 
 Nämä painikkeet ovat hyödyllisiä, kun [siirrät tietoja toiseen Gramps Web -instanssiin](../export/).
 
-- **Vie käyttäjätiedot** (latauskuvake) – lataa JSON-tiedoston, joka sisältää kaikki käyttäjätilit (ilman salasanoja, koska salasanat tallennetaan salatussa muodossa).
-- **Tuo käyttäjätilit** (ryhmä ja plus) – lataa aiemmin viedyn JSON-tiedoston käyttäjätilien luomiseksi joukkona. Kaikkien tuotujen käyttäjien on määritettävä uusi salasana **Unohditko salasanan** -linkin kautta, koska salasanoja ei voi siirtää.
+- **Vienti** – lataa JSON-tiedoston, joka sisältää kaikki käyttäjätilit (ilman salasanoja, koska salasanat tallennetaan salatussa muodossa).
+- **Tuonti** – lataa aiemmin viedyn JSON-tiedoston käyttäjätilien luomiseksi joukkona. Kaikkien tuotujen käyttäjien on asetettava uusi salasana **Unohditko salasanasi** -linkin kautta, koska salasanoja ei voi siirtää.
 
-## Rekisteröitymislinkki (vain usean puun asetuksissa)
+## Rekisteröitymislinkki (vain usean puun asetuksessa)
 
-Usean puun asetuksissa uusien käyttäjien rekisteröitymislinkki näkyy käyttäjienhallintasivun yläosassa. Voit kopioida tämän linkin ja jakaa sen henkilöille, jotka haluat kutsua rekisteröimään tilin puuhusi.
+Usean puun asetuksessa uusien käyttäjien rekisteröitymislinkki on käyttäjien hallintasivun yläosassa olevassa **Rekisteröityminen**-osiossa. Voit kopioida tämän linkin ja jakaa sen henkilöille, jotka haluat kutsua rekisteröimään tilin puuhusi. Osio piilotetaan, kun rekisteröityminen on poistettu käytöstä puussa.
 
 :::note
-Yhden puun asetuksissa kirjautumissivulla on yleinen **Rekisteröidy**-linkki; puukohtaista rekisteröitymislinkkiä tarvitaan vain usean puun asennuksissa.
+Yhden puun asetuksessa kirjautumissivulla on yleinen **Rekisteröidy**-linkki; puukohtaista rekisteröitymislinkkiä tarvitaan vain usean puun asennuksissa.
 :::
 
-## Tekoälychatin käyttöoikeudet
+## Tekoälykeskustelun käyttöoikeudet
 
-Jos tekoälychat on otettu palvelimella käyttöön, sivun yläosassa olevasta avattavasta valikosta voit hallita, mitkä käyttäjäroolit saavat käyttää chat-ominaisuutta:
+Jos tekoälykeskustelu on otettu käyttöön palvelimella, sivun yläosassa olevan **Avustaja**-osion avulla voit hallita, mitkä käyttäjäroolit saavat käyttää keskusteluominaisuutta:
 
-- Kaikki (myös vieraat)
-- Jäsenet ja sitä korkeammat roolit
-- Avustajat ja sitä korkeammat roolit
-- Muokkaajat ja sitä korkeammat roolit
+- Kaikki (myös vierailijat)
+- Jäsenet ja sitä ylemmät
+- Osallistujat ja sitä ylemmät
+- Muokkaajat ja sitä ylemmät
 - Vain omistajat ja ylläpitäjät
-- Ei kukaan (poista chat käytöstä kaikilta käyttäjiltä)
+- Ei kukaan (poista keskustelu käytöstä kaikilta käyttäjiltä)

@@ -1,30 +1,30 @@
 ---
 title: Ominaisuudet
-description: 'Gramps Webin ominaisuuksien yleiskatsaus: interaktiiviset sukupuu- ja sukutaulukaaviot, kartat, aikajana, tekoälyavustaja, DNA-työkalut, yhteistyö, raportit ja tietojen vienti.'
+description: 'Gramps Webin ominaisuuksien yleiskatsaus: interaktiiviset sukupuu- ja sukukaaviot, kartat, aikajana, tekoälyavustaja, DNA-työkalut, yhteistyö, raportit ja tietojen vienti.'
 ---
 
-Gramps Web on verkkosovellus sukututkimukseen ja yhteistyöhön. Se perustuu [Grampsiin](https://gramps-project.org/), avoimen lähdekoodin sukututkimusohjelmaan, ja käyttää samoja tietoja. Voit käyttää sitä omalla palvelimellasi tai hosting-palveluntarjoajan kautta.
+Gramps Web on yhteistyöhön tarkoitettu sukututkimuksen verkkosovellus. Se perustuu [Grampsiin](https://gramps-project.org/), avoimen lähdekoodin sukututkimusohjelmaan, ja käyttää samoja tietoja. Voit käyttää sitä omalla palvelimellasi tai palveluntarjoajan kautta.
 
-<a class="gw-button gw-button--primary" href="#demo">Kokeile demoa</a> <a class="gw-button" href="../install_setup/setup/">Aloita käyttö</a>
+<a class="gw-button gw-button--primary" href="#demo">Kokeile demoa</a> <a class="gw-button" href="../install_setup/setup/">Aloita</a>
 
-## Tutki sukupuusi
-<img src="/features/screenshots/fan.png" alt="Viuhkakaavio, jossa näkyy seitsemän sukupolvea esivanhempia" width="400" class="align-right" />
+## Tutki sukupuutasi
+<img src="/features/screenshots/fan.png" alt="Viuhkakaavio, joka näyttää esi-isien seitsemän sukupolvea" width="400" class="align-right" />
 
 ### Interaktiiviset sukupuukaaviot
 
-Voit tarkastella sukupuuta esivanhempipuuna, jälkeläispuuna, tiimalasukaaviona, sukulaisuussuhdekaaviona tai viuhkakaaviona korkealaatuisen interaktiivisen grafiikan avulla ja määrittää sukupolvien määrän.
+Navigoi sukupuussasi esi-isäpuuna, jälkeläispuuna, tiimalasikaaviona, sukulaisuussuhdekaaviona, viuhkakaaviona tai elinaikoina yhteisellä aika-akselilla korkealaatuisten interaktiivisten grafiikoiden avulla ja määritä sukupolvien määrä.
 
-Kun viet hiiren osoittimen henkilön päälle, näet esikatselukortin hänen tärkeimmistä tiedoistaan ja voit siirtyä suoraan kaaviosta täydelle tietosivulle.
+Kun viet hiiren kenen tahansa henkilön päälle, näet esikatselukortin hänen tärkeimmistä tiedoistaan ja voit siirtyä suoraan kaaviosta täydelle tietosivulle.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/timeline.png" alt="Sukutapahtumien aikajana 1940-luvulta 1970-luvulle" width="400" class="align-left" />
+<img src="/features/screenshots/timeline.png" alt="Sukutapahtumien aikajana 1940-luvun ja 1970-luvun välillä" width="400" class="align-left" />
 
 ### Kronologinen aikajana
 
-Näet kaikki sukupuusi tapahtumat vaakasuuntaisella, zoomattavalla aikajanalla. Vieritä ja zoomaa vuosisatojen läpi ja suodata sitten näkymä yhteen henkilöön – tai kaikkiin hänen esivanhempiinsa tai jälkeläisiinsä – tai kaikkeen yhdessä paikassa tapahtuneeseen.
+Näe kaikki sukupuusi tapahtumat vaakasuoralla, zoomattavalla aikajanalla. Vieritä ja zoomaa vuosisatojen läpi ja suodata sitten yhteen henkilöön – tai kaikkiin hänen esi-isiinsä tai jälkeläisiinsä – tai kaikkeen yhdessä paikassa tapahtuneeseen.
 
 Katso [Aikajana](../user-guide/timeline/).
 
@@ -32,46 +32,46 @@ Katso [Aikajana](../user-guide/timeline/).
 
 ---
 
-<img src="/features/screenshots/map.png" alt="Lontoon kartta, josta paikka on valittu ja jossa näkyvät sen valokuva ja tapahtumat" width="400" class="align-right" />
+<img src="/features/screenshots/map.png" alt="Lontoon kartta, jossa paikka on valittuna ja sen valokuva ja tapahtumat näkyvät" width="400" class="align-right" />
 
 ### Interaktiivinen kartta
 
-Näytä kaikki sukupuusi paikat interaktiivisella ja haettavalla kartalla. Hae uusia paikkoja suoraan OpenStreetMapista paikkaa luodessasi, sijoita tietokantasi henkilöt kartalle ja seuraa yhden henkilön elämää yhdistämällä hänen tapahtumansa viivoilla kartalla.
+Näytä kaikki sukupuusi paikat interaktiivisella, haettavalla kartalla. Etsi uusia paikkoja suoraan OpenStreetMapista paikkaa luodessasi, merkitse tietokantasi henkilöt kartalle, seuraa yhden henkilön elämää yhdistämällä hänen tapahtumansa viivoilla kartalla tai näe, mihin perheesi tapahtumat keskittyvät lämpökartalla.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/ohm.png" alt="Lontoo OpenHistoricalMap-tasolla, jonka ajan liukusäädin on asetettu vuoteen 1707" width="400" class="align-left" />
+<img src="/features/screenshots/ohm.png" alt="Lontoo OpenHistoricalMap-tasolla, aikaliukusäätimen ollessa kohdassa 1707" width="400" class="align-left" />
 
 ### Historialliset kartat
 
 Muunna Grampsiin mediaobjektina tallennettu historiallinen kartta mukautetuksi karttatasoksi.
 
-Voit myös vaihtaa [OpenHistoricalMap](https://www.openhistoricalmap.org/)-projektin historiallisiin vektorikarttoihin. Vieritä ajan liukusäätimellä sukupuusi paikkojen kehitystä ja näytä paikat, joissa esivanhempasi asuivat tai joissa tapahtumia tapahtui.
+Voit myös vaihtaa [OpenHistoricalMap](https://www.openhistoricalmap.org/)-projektin historiallisiin vektorikarttoihin. Vieritä aikaliukusäätimellä sukututkimuksesi paikkojen kehityksen läpi ja näytä paikat, joissa esi-isäsi asuivat tai joissa tapahtumia tapahtui.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/search.png" alt="Haun tulokset henkilöistä, tapahtumista ja mediasta hakusanalla "Albert"" width="400" class="align-right" />
+<img src="/features/screenshots/search.png" alt="Hakutulokset haulle "Albert" henkilöiden, tapahtumien ja median joukosta" width="400" class="align-right" />
 
 ### Löydä mitä tahansa
 
-Kokotekstihaku kattaa kaikki Gramps-objektityypit, myös tekstimuistiinpanojen sisällön, ja tukee jokerimerkkejä sekä loogisia operaattoreita.
+Kokotekstihaku kattaa kaikki Gramps-objektityypit, tekstimuistiinpanojen sisältö mukaan lukien, ja tukee jokerimerkkejä sekä loogisia operaattoreita.
 
-Tarkkoja kyselyjä varten objektien luettelonäkymät tarjoavat [Gramps Object Query Language](../user-guide/goql/)-kieleen perustuvan edistyneen suodatustilan sekä teksti-, tunniste- ja yksityisyyssuodattimet.
+Tarkkoja kyselyjä varten objektilistanäkymät tarjoavat edistyneen suodatustilan, joka perustuu [Gramps Object Query Language](../user-guide/goql/)-kieleen, sekä tekstin, tunnisteen ja yksityisyyden mukaiset pikasuodattimet.
 
-Minkä tahansa henkilön sivulta [Ulkoinen haku](../user-guide/external-search/) avaa valmiiksi täytetyn haun FamilySearchissa, Ancestryssä, CompGenissä ja muissa palveluissa – ja voit lisätä omia palveluita.
+Minkä tahansa henkilön sivulta [Ulkoinen haku](../user-guide/external-search/) avaa valmiiksi täytetyn haun FamilySearchissa, Ancestryssä, CompGenissä ja muilla sivustoilla – ja voit lisätä omia sivustojasi.
 
 <div style="clear:both;"></div>
 
 ## Rakenna ja tutki
-<img src="/features/screenshots/tree-edit.png" alt="Esivanhempipuu muokkaustilassa ja valintaikkuna perheenjäsenen lisäämistä varten" width="400" class="align-left" />
+<img src="/features/screenshots/tree-edit.png" alt="Esi-isäpuu muokkaustilassa ja perheenjäsenen lisäämiseen tarkoitettu valintaikkuna" width="400" class="align-left" />
 
 ### Rakenna puusi suoraan kaaviossa
 
-Vaihda puunäkymä muokkaustilaan ja kasvata sukupuuta poistumatta kaaviosta. Jokaisessa henkilökortissa on **+**-painike isän, äidin, lapsen tai puolison lisäämistä varten – voit joko yhdistää tietokannassasi jo olevaan henkilöön tai luoda uuden henkilön heti. Jokainen muutos tallennetaan välittömästi.
+Vaihda puunäkymä muokkaustilaan ja kasvata sukupuutasi poistumatta kaaviosta. Jokainen henkilökortti saa **+**-painikkeen isän, äidin, lapsen tai puolison lisäämiseen – voit joko linkittää tietokannassasi jo olevan henkilön tai luoda uuden henkilön saman tien. Jokainen muutos tallennetaan heti.
 
 Katso [Sukupuun muokkaaminen](../user-guide/tree-edit/).
 
@@ -83,11 +83,11 @@ Katso [Sukupuun muokkaaminen](../user-guide/tree-edit/).
 
 ### Integroitu tekoälyavustaja
 
-Esitä sukupuusi tietoja koskevia kysymyksiä omalla kielelläsi ja saa vastauksia tietojesi perusteella.
+Esitä sukupuustasi kysymyksiä omalla kielelläsi ja saa vastauksia tietojesi perusteella.
 
-Avustaja ei vain tee hakua, vaan kysyy tietoja suoraan tietokannastasi työkalujen avulla, suodattaa henkilöitä, tapahtumia, perheitä ja paikkoja sekä laskee henkilöiden välisiä suhteita. Voit seurata, mitä työkaluja se käyttää vastausta muodostaessaan. Pidemmät kysymykset suoritetaan taustatehtävinä, joten voit siirtyä muualle ja palata myöhemmin.
+Avustaja ei vain hae tietoja: se kysyy tietoja suoraan tietokannastasi työkalujen avulla, suodattaa henkilöitä, tapahtumia, perheitä ja paikkoja sekä laskee henkilöiden välisiä suhteita. Voit seurata, mitä työkaluja se käyttää vastausta muodostaessaan, ja pidemmät kysymykset suoritetaan taustatehtävinä, joten voit siirtyä muualle ja palata myöhemmin.
 
-Avustaja on valinnainen, ja palvelimen ylläpitäjän on [määritettävä se](../install_setup/chat/) tekoälymallipalveluntarjoajan kanssa.
+Avustaja on valinnainen, ja palvelimen ylläpitäjän on [määritettävä se](../install_setup/chat/) tekoälymallin tarjoajan kanssa.
 
 <div style="clear:both;"></div>
 
@@ -95,33 +95,33 @@ Avustaja on valinnainen, ja palvelimen ylläpitäjän on [määritettävä se](.
 
 <img src="/features/screenshots/dna.png" alt="Kromosomiselaimessa näkyvät yhdentoista osuman yhteiset DNA-segmentit" width="400" class="align-left" />
 
-### DNA-osumat, kromosomiselaus ja Y-DNA
+### DNA-osumat, kromosomiselaimen ja Y-DNA
 
-Lataa DNA-testauspalveluntarjoajasi DNA-osumatiedot, tallenna ne sukupuusi yhteyteen ja tarkastele osumia interaktiivisessa kromosomiselaimessa.
+Lataa DNA-testauspalveluntarjoajaltasi saamasi DNA-osumatiedot, tallenna ne sukupuusi yhteyteen ja tarkastele osumiasi interaktiivisessa kromosomiselaimessa.
 
-Raakoja Y-kromosomin SNP-tietoja voidaan käyttää henkilön todennäköisimmän [Y-DNA-haploryhmän](../user-guide/y-dna/) määrittämiseen sekä hänen isälinjansa esivanhempien näyttämiseen ihmisen Y-kromosomipuussa aika-arvioineen. Analyysi suoritetaan kokonaan omalla palvelimellasi – tietoja ei lähetetä kolmansille osapuolille.
-
-<div style="clear:both;"></div>
-
----
-
-<img src="/features/screenshots/tag.png" alt="Maalaus, jossa kaksi henkilöä on merkitty tunnisteilla ja muiden kasvot rajattu" width="400" class="align-right" />
-
-### Merkitse henkilöt valokuviin automaattisella kasvojentunnistuksella
-
-Tunnista esivanhempasi vanhoista perhevalokuvista yhdessä sukulaistesi kanssa. Kasvot tunnistetaan automaattisesti, joten henkilön merkitseminen vaatii kaksi napsautusta.
+Raakaa Y-kromosomin SNP-dataa voidaan käyttää henkilön todennäköisimmän [Y-DNA-haploryhmän](../user-guide/y-dna/) määrittämiseen sekä hänen isälinjansa esi-isien näyttämiseen ihmisen Y-kromosomipuussa ajoitusarvioineen. Analyysi suoritetaan kokonaan omalla palvelimellasi – tietoja ei lähetetä kolmansille osapuolille.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/tasks.png" alt="Tutkimustehtävien luettelo, jossa näkyvät tila, prioriteetti ja tunnisteet" width="400" class="align-left" />
+<img src="/features/screenshots/tag.png" alt="Maalaus, jossa kaksi henkilöä on merkitty ja muiden havaitut kasvot rajattu" width="400" class="align-right" />
+
+### Merkitse henkilöt valokuviin automaattisen kasvojentunnistuksen avulla
+
+Tunnista esi-isäsi vanhoista perhevalokuvista yhdessä sukulaistesi kanssa. Kasvot tunnistetaan automaattisesti, joten henkilön merkitseminen vaatii kaksi napsautusta.
+
+<div style="clear:both;"></div>
+
+---
+
+<img src="/features/screenshots/tasks.png" alt="Tutkimustehtävien luettelo, jossa näkyvät tila, tärkeys ja tunnisteet" width="400" class="align-left" />
 
 ### Integroitu tehtävienhallintasovellus
 
-Gramps Web sisältää integroidun tehtävienhallintasovelluksen sukututkimuksen järjestämistä ja suunnittelua varten. Anna jokaiselle tehtävälle tila, prioriteetti ja tunnisteet, dokumentoi edistymisesi monipuotoisessa tekstikuvauksessa ja liitä mukaan keräämäsi media.
+Gramps Web sisältää integroidun tehtävienhallintasovelluksen sukututkimuksesi järjestämiseen ja suunnitteluun. Tarkastele tehtäviäsi luettelona tai tauluna, määritä kullekin tila, tärkeys ja tunnisteet, dokumentoi edistymisesi monipuolisessa tekstikuvauksessa ja liitä mukaan keräämäsi media.
 
-Tehtävät tallennetaan Gramps-tietokantaan lähteinä, joten ne ovat osa sukututkimustietojasi, ja niitä voi käyttää ja muokata myös Gramps Desktopissa.
+Tehtävät tallennetaan lähteinä Gramps-tietokantaan, joten ne ovat osa sukututkimustietojasi ja niitä voi käyttää ja muokata myös Gramps Desktopissa.
 
 <div style="clear:both;"></div>
 
@@ -131,7 +131,7 @@ Tehtävät tallennetaan Gramps-tietokantaan lähteinä, joten ne ovat osa sukutu
 
 ### Sukututkimusblogi mukana
 
-Tiivistä tutkimuksesi kuvallisten blogitarinoiden muotoon ja jaa ne sukulaistesi kanssa. Erillisen editorin avulla uuden kirjoituksen laatiminen on helppoa. Kaikki tiedot tallennetaan Gramps-tietokantaan.
+Tiivistä tutkimuksesi blogitarinoiksi kuvien kera ja jaa ne sukulaistesi kanssa. Erillinen editori tekee uuden kirjoituksen laatimisesta helppoa. Kaikki tiedot tallennetaan Gramps-tietokantaan.
 
 <div style="clear:both;"></div>
 
@@ -140,19 +140,19 @@ Tiivistä tutkimuksesi kuvallisten blogitarinoiden muotoon ja jaa ne sukulaistes
 
 ### Yksityisyystasot ja käyttäjien käyttöoikeudet
 
-Voit [merkitä tietueet yksityisiksi](../user-guide/privacy/) – aina yksittäiseen nimeen, tapahtumalinkkiin tai DNA-osumaan asti – ja hallita, ketkä käyttäjät saavat tarkastella yksityisiä tietueita. Yksityiset tietueet suodatetaan tietokantatasolla parhaan mahdollisen turvallisuuden takaamiseksi. Lisäksi voit hallita, mitä käyttäjät voivat lisätä ja muokata.
+Voit [merkitä tietueet yksityisiksi](../user-guide/privacy/) – aina yksittäiseen nimeen, tapahtumalinkkiin tai DNA-osumaan asti – ja hallita, ketkä käyttäjät saavat tarkastella yksityisiä tietueita. Yksityiset tietueet suodatetaan tietokantatasolla parhaan mahdollisen turvallisuuden varmistamiseksi. Lisäksi voit hallita, mitä käyttäjät voivat lisätä ja muokata.
 
-Käyttäjät voivat kirjautua salasanalla tai ulkoisen identiteetintarjoajan kautta käyttäen [OpenID Connectia](../install_setup/oidc/) – Google ja Microsoft ovat valmiina käytettävissä, minkä lisäksi voit käyttää mukautettuja palveluntarjoajia, kuten Keycloakia, Authentikia ja Autheliaa.
+Käyttäjät voivat kirjautua salasanalla tai ulkoisen identiteetintarjoajan kautta käyttämällä [OpenID Connectia](../install_setup/oidc/) – Google ja Microsoft ovat käytettävissä suoraan, minkä lisäksi voit käyttää mukautettuja tarjoajia, kuten Keycloakia, Authentikia ja Autheliaa.
 
 <div style="clear:both;"></div>
 
 ---
 
-<img src="/features/screenshots/revisions.png" alt="Versio, jossa näkyvät henkilötietueeseen tehdyt kenttämuutokset" width="400" class="align-right" />
+<img src="/features/screenshots/revisions.png" alt="Muutoshistoria, joka näyttää henkilötietueessa muutetut kentät" width="400" class="align-right" />
 
-### Täydellinen muutoshistoria – kumoamistoiminnolla
+### Täydellinen muutoshistoria – kumoamisella
 
-Jokainen sukupuuhusi tekemäsi muutos tallennetaan. Selaa täydellistä historiaa tapahtumaryhmittäin, tarkastele yksittäisiä muutoksia nähdäksesi tarkasti, mitä kenttiä lisättiin, poistettiin tai muokattiin, ja kumoa tapahtuma, jos se osoittautuu virheeksi. Jokaisen objektin sivulla on myös oma muutoshistoriavälilehti, josta näet, kuka muutti objektia ja milloin.
+Jokainen sukupuusi muokkaus tallennetaan. Selaa täydellistä historiaa tapahtumaryhmittäin, tarkastele yksittäisiä muutoksia nähdäksesi tarkalleen, mitkä kentät lisättiin, poistettiin tai joita muokattiin, ja kumoa tapahtuma, jos se osoittautuu virheeksi. Jokaisella objektisivulla on myös oma muutoshistoriavälilehti, josta näet, kuka objektia muutti ja milloin.
 
 Katso [Muutoshistoria](../user-guide/revisions/).
 
@@ -160,22 +160,22 @@ Katso [Muutoshistoria](../user-guide/revisions/).
 
 ---
 
-<img src="/features/screenshots/sync.png" alt="Gramps Desktopin Työkalut-valikko, jossa näkyy Gramps Web Sync -kohta" width="300" class="align-left" />
+<img src="/features/screenshots/sync.png" alt="Gramps Desktopin Työkalut-valikko, jossa näkyy Gramps Web Sync -merkintä" width="300" class="align-left" />
 
 ### Täysi integraatio Gramps Desktopin kanssa
 
-Gramps Web käyttää samaa tietomallia ja tietokantaa kuin [Gramps Desktop](https://gramps-project.org/). Voit selata ja muokata kaikkia samoja [tietuetyyppejä](https://gramps-project.org/wiki/index.php/Gramps_Data_Model): henkilöitä, perheitä, tapahtumia, paikkoja, säilytyspaikkoja, lähteitä, viitteitä, mediaobjekteja ja muistiinpanoja.
+Gramps Web käyttää samaa tietomallia ja tietokantaa kuin [Gramps Desktop](https://gramps-project.org/). Voit selata ja muokata kaikkia samoja [tietuetyyppejä](https://gramps-project.org/wiki/index.php/Gramps_Data_Model): henkilöitä, perheitä, tapahtumia, paikkoja, arkistoja, lähteitä, lähdeviitteitä, mediaobjekteja ja muistiinpanoja.
 
-Gramps Desktopin [Gramps Web Sync -lisäosan](../administration/sync/) avulla voit synkronoida tietosi molempiin suuntiin, joten voit työskennellä Gramps Desktopissa ja Gramps Webissä rinnakkain.
+Gramps Desktopin [Gramps Web Sync -lisäosan](../administration/sync/) avulla voit synkronoida tietosi molempiin suuntiin, joten voit työskennellä rinnakkain Gramps Desktopissa ja Gramps Webissä.
 
 <div style="clear:both;"></div>
 
 ## Raportit ja tietojen vienti
-<img src="/features/screenshots/report.png" alt="PDF-muodossa luotu esivanhempiraportti" width="400" class="align-right" />
+<img src="/features/screenshots/report.png" alt="PDF-muodossa luotu esi-isäraportti" width="400" class="align-right" />
 
 ### Luo tulostettavia raportteja
 
-Gramps Web perustuu samaan ytimeen kuin Gramps Desktop, joten voit luoda suoraan selaimesta lähes kaikki työpöytäsovelluksen tukemat [raportit](https://gramps-project.org/wiki/index.php/Gramps_6.0_Wiki_Manual_-_Reports), kuten sukulaisuussuhdekaaviot tai PDF-muotoiset kirjaraportit.
+Gramps Web perustuu samaan ytimeen kuin Gramps Desktop, joten voit luoda selaimesta lähes kaikki ne [raportit](https://gramps-project.org/wiki/index.php/Gramps_6.0_Wiki_Manual_-_Reports), joita työpöytäsovellus tukee, kuten sukulaisuussuhdekaavioita tai kirjamuotoisia raportteja PDF-tiedostoina.
 
 <div style="clear:both;"></div>
 
@@ -185,9 +185,9 @@ Gramps Web perustuu samaan ytimeen kuin Gramps Desktop, joten voit luoda suoraan
 
 ### Ei toimittajalukkoa – tietojen tuonti ja vienti
 
-Tuo tietoja eri muodoissa, kuten Gramps XML- ja GEDCOM-muodossa, ja lataa kaikki tietosi milloin tahansa – sukupuutiedot, mediatiedostot ja käyttäjätilit – varmuuskopiointia tai toiselle palvelimelle siirtymistä varten.
+Tuo tietoja eri muodoissa, kuten Gramps XML- ja GEDCOM-muodoissa, ja lataa kaikki tietosi milloin tahansa – sukupuudata, mediatiedostot ja käyttäjätilit – varmuuskopiointia tai toiselle palvelimelle siirtämistä varten.
 
-Voit esikatsella tuonteja kokeiluajona ennen tietojen kirjoittamista, ja täydellisen varmuuskopion voi palauttaa takaisin puuhun.
+Tuonnit voi esikatsella kokeiluna ennen kuin mitään kirjoitetaan, ja täydellisen varmuuskopion voi palauttaa takaisin puuhun.
 
 <div style="clear:both;"></div>
 
@@ -196,9 +196,9 @@ Voit esikatsella tuonteja kokeiluajona ennen tietojen kirjoittamista, ja täydel
 
 ### Toimii kaikilla laitteilla
 
-Käytä Gramps Webiä millä tahansa verkkoselaimella varustetulla laitteella: lataa valokuvia, luo tai muokkaa tietueita tai esittele sukupuusi sukulaisille seuraavassa sukujuhlassa.
+Käytä Gramps Webiä millä tahansa laitteella, jossa on verkkoselain: lataa valokuvia, luo tai muokkaa tietueita tai näytä sukupuusi sukulaisille seuraavassa sukujuhlassa.
 
-Gramps Web on progressiivinen verkkosovellus: asenna se aloitusnäyttöön tai työpöydälle, jolloin se toimii natiivisovelluksen tavoin. Työpöytäsovelluksessa [pikanäppäimillä](../user-guide/shortcuts/) pääset kaikkialle muutamalla näppäinpainalluksella – paina `?`, niin näet kaikki pikanäppäimet.
+Gramps Web on progressiivinen verkkosovellus: asenna se aloitusnäyttöön tai työpöydälle, niin se toimii natiivisovelluksen tavoin. Työpöydällä [pikanäppäimet](../user-guide/shortcuts/) vievät sinut kaikkialle muutamalla näppäimenpainalluksella – paina `?`, niin näet ne kaikki.
 
 <div style="clear:both;"></div>
 
@@ -214,18 +214,18 @@ Käytä käyttöliittymää millä tahansa yli 50 kielestä, jotka Gramps-yhteis
 
 ## Ja paljon muuta
 
-- **Ilmoitukset ja taustatehtävät** – tuonnit, viennit, raportit ja indeksien uudelleenluonnit suoritetaan taustalla, ja edistyminen sekä virheet kerätään yhteen paikkaan
-- **Tunnisteet, kirjanmerkit ja historia** – järjestä objektit värikoodatuilla tunnisteilla ja palaa nopeasti siihen, mitä olit tekemässä
-- **Massamuokkaus** – valitse luettelonäkymissä useita objekteja poistaaksesi ne kerralla tai yhdistääksesi päällekkäiset objektit
+- **Ilmoitukset ja taustatehtävät** – tuonnit, viennit, raportit ja hakemistojen uudelleenluonnit suoritetaan taustalla, ja edistyminen sekä virheet kerätään yhteen paikkaan
+- **Tunnisteet, kirjanmerkit ja historia** – järjestä objektit värikoodatuilla tunnisteilla ja palaa siihen, mitä olit tekemässä
+- **Massamuokkaus** – valitse luettelonäkymissä useita objekteja ja poista ne kerralla tai yhdistä päällekkäiset objektit
 - **Mukautettavat luettelonäkymät** – valitse näytettävät sarakkeet ja suodata tekstin, tunnisteen tai yksityisyyden perusteella
-- **Tekstintunnistus (OCR)** – poimi tekstiä mediagallerian skannatuista asiakirjoista
-- **Tietojen tarkistus** – tarkista puusi epäuskottavien päivämäärien ja muiden tieto-ongelmien varalta
-- **Kalenterit** – syötä päivämääriä gregoriaanisen, juliaanisen, heprealaisen, Ranskan tasavaltalaisen, persialaisen, islamilaisen tai ruotsalaisen kalenterin mukaan
+- **Tekstintunnistus (OCR)** – poimi tekstiä mediagalleriasi skannatuista asiakirjoista
+- **Tietojen tarkistus** – tarkista puustasi epäuskottavat päivämäärät ja muut tieto-ongelmat
+- **Kalenterit** – syötä päivämääriä gregoriaanisen, juliaanisen, heprealaisen, Ranskan vallankumouskalenterin, persialaisen, islamilaisen tai ruotsalaisen kalenterin mukaan
 - **Tee siitä omasi** – anna sivustollesi oma nimi, teeman värit sekä aloitussivun teksti ja kuva
 
 ## Demo
 
-Kirjaudu demoon käyttämällä jotakin seuraavista käyttäjänimi-/salasanapareista. Kukin pari edustaa yhtä Gramps Webin käyttäjäroolia.
+Kirjaudu demoon käyttämällä jotakin seuraavista käyttäjätunnus- ja salasanapareista. Kukin niistä edustaa yhtä Gramps Webin käyttäjärooleista.
 
 `owner / owner` <br>
 `editor / editor` <br>
