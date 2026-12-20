@@ -6,7 +6,7 @@ import { getPosts } from '../blog'
 
 const { locale, lang } = Astro.locals.starlightRoute
 const t = home[locale ?? 'en'] ?? home.en
-const posts = (await getPosts(locale, lang)).slice(0, 3)
+const posts = (await getPosts(locale, lang)).slice(0, 2)
 const prefix = locale ? `/${locale}` : ''
 const dateFormat = new Intl.DateTimeFormat(lang, { dateStyle: 'long' })
 
