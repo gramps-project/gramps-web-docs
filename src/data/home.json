@@ -20,7 +20,7 @@
       },
       {
         "title": "Install and Setup Information",
-        "description": "Get started with step-by-step instructions for installing and configuring Gramps Web.",
+        "description": "Sign up for a hosted instance or install Gramps Web yourself, with step-by-step instructions.",
         "href": "/install_setup/setup/",
         "icon": "server"
       },
@@ -68,7 +68,7 @@
       },
       {
         "title": "Installations- und Einrichtungsinformationen",
-        "description": "Leg los mit Schritt-für-Schritt-Anleitungen zur Installation und Konfiguration von Gramps Web.",
+        "description": "Melde dich für eine gehostete Instanz an oder installiere Gramps Web selbst, mit Schritt-für-Schritt-Anleitungen.",
         "href": "/de/install_setup/setup/",
         "icon": "server"
       },
@@ -116,7 +116,7 @@
       },
       {
         "title": "Informations d'installation et de configuration",
-        "description": "Commencez avec des instructions étape par étape pour installer et configurer Gramps Web.",
+        "description": "Inscrivez-vous à une instance hébergée ou installez Gramps Web vous-même, avec des instructions étape par étape.",
         "href": "/fr/install_setup/setup/",
         "icon": "server"
       },
@@ -164,7 +164,7 @@
       },
       {
         "title": "Información de instalación y configuración",
-        "description": "Comience con instrucciones paso a paso para instalar y configurar Gramps Web.",
+        "description": "Regístrese en una instancia alojada o instale Gramps Web usted mismo, con instrucciones paso a paso.",
         "href": "/es/install_setup/setup/",
         "icon": "server"
       },
@@ -212,7 +212,7 @@
       },
       {
         "title": "安装和设置信息",
-        "description": "通过分步说明开始安装和配置 Gramps Web。",
+        "description": "注册托管实例，或按照分步说明自行安装 Gramps Web。",
         "href": "/zh/install_setup/setup/",
         "icon": "server"
       },
@@ -260,7 +260,7 @@
       },
       {
         "title": "Thông tin cài đặt và thiết lập",
-        "description": "Bắt đầu với hướng dẫn từng bước để cài đặt và cấu hình Gramps Web.",
+        "description": "Đăng ký một phiên bản được lưu trữ sẵn hoặc tự cài đặt Gramps Web, với hướng dẫn từng bước.",
         "href": "/vi/install_setup/setup/",
         "icon": "server"
       },
@@ -308,7 +308,7 @@
       },
       {
         "title": "Kurulum ve Yapılandırma Bilgileri",
-        "description": "Gramps Web'i kurmak ve yapılandırmak için adım adım talimatlarla başlayın.",
+        "description": "Barındırılan bir örneğe kaydolun veya Gramps Web'i adım adım talimatlarla kendiniz kurun.",
         "href": "/tr/install_setup/setup/",
         "icon": "server"
       },
@@ -356,7 +356,7 @@
       },
       {
         "title": "Информация по установке и настройке",
-        "description": "Начните с пошаговых инструкций по установке и настройке Gramps Web.",
+        "description": "Зарегистрируйтесь в размещённом экземпляре или установите Gramps Web самостоятельно по пошаговым инструкциям.",
         "href": "/ru/install_setup/setup/",
         "icon": "server"
       },
@@ -404,7 +404,7 @@
       },
       {
         "title": "Informações de instalação e configuração",
-        "description": "Comece com instruções passo a passo para instalar e configurar o Gramps Web.",
+        "description": "Cadastre-se em uma instância hospedada ou instale o Gramps Web você mesmo, com instruções passo a passo.",
         "href": "/pt/install_setup/setup/",
         "icon": "server"
       },
@@ -452,7 +452,7 @@
       },
       {
         "title": "インストールとセットアップ情報",
-        "description": "Gramps Web のインストールと構成のステップバイステップの手順を開始します。",
+        "description": "ホスティングされたインスタンスに登録するか、手順に沿って Gramps Web をご自身でインストールできます。",
         "href": "/ja/install_setup/setup/",
         "icon": "server"
       },
@@ -500,7 +500,7 @@
       },
       {
         "title": "Installations- og opsætningsoplysninger",
-        "description": "Kom i gang med trin-for-trin instruktioner til installation og konfiguration af Gramps Web.",
+        "description": "Tilmeld dig en hostet instans, eller installer Gramps Web selv med trin-for-trin-vejledninger.",
         "href": "/da/install_setup/setup/",
         "icon": "server"
       },
@@ -548,7 +548,7 @@
       },
       {
         "title": "Asennus- ja määritystiedot",
-        "description": "Aloita vaiheittaisilla ohjeilla Gramps Webin asentamiseen ja konfigurointiin.",
+        "description": "Rekisteröidy ylläpidettyyn instanssiin tai asenna Gramps Web itse vaiheittaisten ohjeiden avulla.",
         "href": "/fi/install_setup/setup/",
         "icon": "server"
       },
@@ -596,7 +596,7 @@
       },
       {
         "title": "Informazioni su installazione e configurazione",
-        "description": "Inizia con istruzioni passo-passo per installare e configurare Gramps Web.",
+        "description": "Registrati a un’istanza ospitata o installa Gramps Web da solo, con istruzioni passo-passo.",
         "href": "/it/install_setup/setup/",
         "icon": "server"
       },
@@ -644,7 +644,7 @@
       },
       {
         "title": "Інформація про встановлення та налаштування",
-        "description": "Почніть з покрокових інструкцій для встановлення та налаштування Gramps Web.",
+        "description": "Зареєструйтеся в розміщеному екземплярі або встановіть Gramps Web самостійно за покроковими інструкціями.",
         "href": "/uk/install_setup/setup/",
         "icon": "server"
       },
