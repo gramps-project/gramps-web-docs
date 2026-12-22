@@ -1,45 +1,53 @@
 ---
 title: Installazione / configurazione di Gramps Web
-description: 'Come scegliere una modalità per utilizzare Gramps Web: self-hosting sul tuo hardware o nel cloud, oppure sottoscrivendo un''istanza ospitata.'
+description: 'Come scegliere un modo per ottenere Gramps Web: registrandoti per un''istanza ospitata oppure effettuando l''hosting autonomamente sul tuo hardware o nel cloud.'
 ---
 
 Questa sezione tratta dell'installazione e della configurazione di Gramps Web, nonché delle altre opzioni per iniziare.
 
-## Iniziare a usare Gramps Web
+## Per iniziare con Gramps Web
 
 Gramps Web è un'app web che viene eseguita su un server e a cui si accede tramite il browser web. È pensata per essere resa accessibile agli utenti autenticati tramite Internet.
 
-Se vuoi utilizzare Gramps Web per i tuoi dati di ricerca genealogica, devi scegliere una delle seguenti opzioni:
+Se vuoi usare Gramps Web per i tuoi dati di ricerca genealogica, devi scegliere una delle seguenti opzioni:
 
-1. Ospitarlo sul tuo hardware
-2. Ospitarlo nel cloud
-3. Sottoscrivere un'istanza ospitata
+| Opzione | Configurazione tecnica | A chi è adatta |
+|--------|-----------------|--------------|
+| [Registrati per un'istanza ospitata](#sign-up-for-a-hosted-instance) | Nessuna | A chiunque voglia iniziare subito, senza gestire un server |
+| [Hosting autonomo nel cloud](#self-host-in-the-cloud) | Parziale | Agli utenti che vogliono un server proprio, ma non il proprio hardware |
+| [Hosting autonomo sul tuo hardware](#self-host-on-your-own-hardware) | Completa | Agli utenti che conoscono Docker e vogliono la massima flessibilità e il massimo controllo |
 
-Sebbene la prima opzione offra la massima flessibilità e il massimo controllo, può anche essere tecnicamente impegnativa.
+Tutte le opzioni eseguono lo stesso software open source: non esiste un'edizione a pagamento.
 
 :::tip
 Uno dei principi fondamentali di Gramps Web è lasciare agli utenti il controllo dei propri dati in qualsiasi momento, quindi migrare i dati da un'istanza a un'altra è semplice. Non preoccuparti di rimanere vincolato dopo aver scelto una delle opzioni!
 :::
 
-## Ospitare Gramps Web sul tuo hardware
+## Registrati per un'istanza ospitata
 
-Il modo più pratico per ospitare autonomamente Gramps Web è tramite Docker Compose. Forniamo anche immagini Docker per l'architettura ARM, quindi puoi eseguire Gramps Web su un Raspberry Pi nella tua cantina.
+Un'istanza di Gramps Web ospitata è il modo più semplice per iniziare a usare Gramps Web, poiché non è richiesta alcuna installazione o configurazione.
+Il provider gestisce il server, installa gli aggiornamenti ed esegue i backup; tu hai bisogno solo di un browser web.
 
-Consulta [Distribuire con Docker](../deployment/) per le istruzioni di configurazione.
+Le istanze di Gramps Web ospitate sono offerte da [Grampshub](https://www.grampshub.com), un servizio di hosting a pagamento gestito da David Straub, lo sviluppatore principale di Gramps Web.
+Grampshub finanzia parte dell'infrastruttura del progetto e contribuisce al suo sviluppo; consulta [Come Grampshub sostiene Gramps Web](https://www.grampshub.com/blog/en/2026/11/13/how-grampshub-supports-gramps-web.html).
+La comunità open source di Gramps non si assume la responsabilità dei suoi servizi.
 
+Se usi un'opzione ospitata per Gramps Web, puoi saltare il resto di questa sezione e passare direttamente alla sezione [Amministrazione](../../administration/admin/).
 
-## Ospitare Gramps Web nel cloud
+## Hosting autonomo nel cloud
 
-Installare Gramps Web può essere più impegnativo rispetto ad altre semplici applicazioni web e non è compatibile con i normali provider di "hosting condiviso". Puoi sottoscrivere un server virtuale e installare Gramps Web [manualmente](../deployment/).
+Il modo più semplice per eseguire Gramps Web sul tuo server cloud è usare un'immagine cloud preinstallata, come la nostra [app DigitalOcean con installazione in un clic](../digital_ocean/).
+Configura il server per te, ma sei tu responsabile degli aggiornamenti e dei backup.
 
-Un'opzione più semplice consiste nell'utilizzare un'immagine cloud preinstallata. Un esempio è la nostra [app DigitalOcean con installazione in un clic](../digital_ocean/).
+In alternativa, puoi noleggiare un qualsiasi server virtuale e installare Gramps Web con Docker Compose, come descritto in [Esegui il deployment con Docker](../deployment/).
 
-## Sottoscrivere un'istanza ospitata
+:::note
+Gramps Web viene eseguito su un server dedicato e non è compatibile con le normali offerte di "hosting condiviso" per i siti web.
+:::
 
-Un'istanza ospitata di Gramps Web è il modo più semplice per iniziare a utilizzare Gramps Web, poiché non è richiesta alcuna installazione o configurazione.
+## Hosting autonomo sul tuo hardware
 
-Ecco un elenco di provider di hosting dedicati a Gramps Web (la comunità open source di Gramps non si assume alcuna responsabilità per i loro servizi):
+Gramps Web viene eseguito su qualsiasi computer in grado di eseguire Docker, incluso un Raspberry Pi nel tuo seminterrato, poiché forniamo anche immagini Docker per l'architettura ARM.
+Lo installi con Docker Compose e ti occupi autonomamente degli aggiornamenti, dei backup e di renderlo raggiungibile da Internet.
 
-- Grampshub ([www.grampshub.com](https://www.grampshub.com)), offerto da uno dei principali collaboratori di Gramps Web
-
-Se utilizzi un'opzione ospitata per Gramps Web, puoi saltare il resto di questa sezione e passare direttamente alla sezione [Amministrazione](../../administration/admin/).
+Consulta [Esegui il deployment con Docker](../deployment/) per le istruzioni di configurazione.

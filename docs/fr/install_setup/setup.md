@@ -1,45 +1,53 @@
 ---
-title: Installation / configuration de Gramps Web
-description: 'Comment choisir une méthode pour utiliser Gramps Web : auto-hébergement sur votre propre matériel ou dans le cloud, ou inscription à une instance hébergée.'
+title: Installation / Configuration de Gramps Web
+description: 'Comment choisir une méthode pour utiliser Gramps Web : s’inscrire à une instance hébergée ou l’auto-héberger sur votre propre matériel ou dans le cloud.'
 ---
 
 Cette section traite de l’installation et de la configuration de Gramps Web, ainsi que des autres options pour commencer.
 
 ## Premiers pas avec Gramps Web
 
-Gramps Web est une application web qui s’exécute sur un serveur et à laquelle vous accédez via un navigateur web. Elle est conçue pour être rendue accessible à des utilisateurs authentifiés via Internet.
+Gramps Web est une application web qui s’exécute sur un serveur et à laquelle vous accédez via un navigateur web. Elle est conçue pour être accessible aux utilisateurs authentifiés via Internet.
 
 Si vous souhaitez utiliser Gramps Web pour vos données de recherche généalogique, vous devez choisir l’une des options suivantes :
 
-1. Auto-héberger sur votre propre matériel
-2. Auto-héberger dans le cloud
-3. Vous inscrire à une instance hébergée
+| Option | Configuration technique | À qui cela convient |
+|--------|-------------------------|---------------------|
+| [S’inscrire à une instance hébergée](#sign-up-for-a-hosted-instance) | Aucune | Toute personne souhaitant commencer immédiatement, sans gérer de serveur |
+| [Auto-héberger dans le cloud](#self-host-in-the-cloud) | Modérée | Utilisateurs souhaitant disposer de leur propre serveur, mais pas de leur propre matériel |
+| [Auto-héberger sur votre propre matériel](#self-host-on-your-own-hardware) | Importante | Utilisateurs familiarisés avec Docker et souhaitant bénéficier d’une flexibilité et d’un contrôle maximaux |
 
-Bien que la première option vous offre un maximum de flexibilité et de contrôle, elle peut également être techniquement exigeante.
+Toutes les options utilisent le même logiciel open source : il n’existe pas d’édition payante.
 
 :::tip
-L’un des principes fondamentaux de Gramps Web est de vous laisser le contrôle de vos propres données à tout moment, de sorte que la migration des données d’une instance à une autre soit simple. Ne craignez pas d’être captif après avoir choisi l’une des options !
+L’un des principes fondamentaux de Gramps Web est de vous laisser le contrôle de vos propres données à tout moment, afin que la migration des données d’une instance à une autre soit simple. Ne vous inquiétez pas de vous retrouver captif après avoir choisi l’une des options !
 :::
 
-## Auto-hébergement sur votre propre matériel
+## S’inscrire à une instance hébergée
 
-La manière la plus pratique d’auto-héberger Gramps Web est d’utiliser Docker Compose. Nous fournissons également des images Docker pour l’architecture ARM, afin que vous puissiez exécuter Gramps Web sur un Raspberry Pi dans votre sous-sol.
+Une instance Gramps Web hébergée est le moyen le plus simple de commencer à utiliser Gramps Web, car aucune installation ni configuration n’est requise.
+Le fournisseur gère le serveur, installe les mises à jour et effectue les sauvegardes ; vous avez uniquement besoin d’un navigateur web.
 
-Consultez [Déployer avec Docker](../deployment/) pour obtenir les instructions de configuration.
-
-
-## Auto-hébergement dans le cloud
-
-L’installation de Gramps Web peut être plus complexe que celle d’autres applications web simples et n’est pas compatible avec les fournisseurs d’« hébergement mutualisé » ordinaires. Vous pouvez souscrire à un serveur virtuel et installer Gramps Web [manuellement](../deployment/).
-
-Une option plus simple consiste à utiliser une image cloud préinstallée. Un exemple est notre [application DigitalOcean en un clic](../digital_ocean/).
-
-## Inscription à une instance hébergée
-
-Une instance Gramps Web hébergée est le moyen le plus simple de commencer à utiliser Gramps Web, puisqu’aucune installation ni configuration n’est requise.
-
-Voici une liste de fournisseurs d’hébergement dédiés à Gramps Web (la communauté open source de Gramps n’assume aucune responsabilité concernant leurs services) :
-
-- Grampshub ([www.grampshub.com](https://www.grampshub.com)), proposé par l’un des principaux contributeurs de Gramps Web
+Les instances Gramps Web hébergées sont proposées par [Grampshub](https://www.grampshub.com), un service d’hébergement payant géré par David Straub, le développeur principal de Gramps Web.
+Grampshub finance une partie de l’infrastructure du projet et contribue à son développement ; consultez [Comment Grampshub soutient Gramps Web](https://www.grampshub.com/blog/en/2026/11/13/how-grampshub-supports-gramps-web.html).
+La communauté open source de Gramps n’assume aucune responsabilité concernant ses services.
 
 Si vous utilisez une option hébergée pour Gramps Web, vous pouvez ignorer le reste de cette section et passer directement à la section [Administration](../../administration/admin/).
+
+## Auto-héberger dans le cloud
+
+La manière la plus simple d’exécuter Gramps Web sur votre propre serveur cloud consiste à utiliser une image cloud préinstallée, telle que notre [application 1-clic DigitalOcean](../digital_ocean/).
+Elle configure le serveur pour vous, mais vous êtes responsable des mises à jour et des sauvegardes.
+
+Vous pouvez également louer n’importe quel serveur virtuel et installer Gramps Web avec Docker Compose, comme décrit dans [Déployer avec Docker](../deployment/).
+
+:::note
+Gramps Web s’exécute sur son propre serveur et n’est pas compatible avec les offres ordinaires d’« hébergement mutualisé » pour les sites web.
+:::
+
+## Auto-héberger sur votre propre matériel
+
+Gramps Web s’exécute sur tout ordinateur capable d’exécuter Docker, notamment un Raspberry Pi dans votre sous-sol, car nous fournissons également des images Docker pour l’architecture ARM.
+Vous l’installez avec Docker Compose et vous vous chargez vous-même des mises à jour, des sauvegardes et de son accessibilité depuis Internet.
+
+Consultez [Déployer avec Docker](../deployment/) pour obtenir les instructions de configuration.
