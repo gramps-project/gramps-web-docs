@@ -18,7 +18,7 @@ What Gramps Web can do.
 
 For whoever installs and runs the Gramps Web server (command line, Docker, configuration). Regular users and tree owners cannot do these things in the web interface.
 
-- [Gramps Web Install / Setup](https://www.grampsweb.org/install_setup/setup.md): How to choose a way to get Gramps Web: self-hosting on your own hardware or in the cloud, or signing up for a hosted instance.
+- [Gramps Web Install / Setup](https://www.grampsweb.org/install_setup/setup.md): How to choose a way to get Gramps Web: signing up for a hosted instance, or self-hosting on your own hardware or in the cloud.
 - [Try out locally](https://www.grampsweb.org/install_setup/quickstart.md): How to try out Gramps Web on your own computer with a single Docker command.
 - [Deploying Gramps Web with Docker](https://www.grampsweb.org/install_setup/deployment.md): Step-by-step guide to self-hosting Gramps Web on your own server with Docker Compose.
 - [Setting up HTTPS with Let's Encrypt and Docker Compose](https://www.grampsweb.org/install_setup/lets_encrypt.md): How to serve Gramps Web over HTTPS with an Nginx reverse proxy and automatic Let's Encrypt certificates in Docker Compose.
