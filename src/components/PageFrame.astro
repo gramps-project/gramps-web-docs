@@ -5,17 +5,19 @@
 // in Starlight's own PageFrame (popover + focus trap), copied from there.
 import MobileMenuToggle from 'virtual:starlight/components/MobileMenuToggle'
 
-const { hasSidebar, sidebar } = Astro.locals.starlightRoute
+const { entry, hasSidebar, sidebar } = Astro.locals.starlightRoute
 // a section with a single page needs no sidebar next to it (only the mobile menu)
 const singlePage = sidebar.length === 1 && sidebar[0].type === 'link'
+// start pages and 404: the sections as mobile menu only (see routeData.ts)
+const splash = entry.data.template === 'splash'
 ---
 
 <div class="page">
   <header class="header"><div class="gw-header-inner"><slot name="header" /></div></header>
-  <div class:list={['gw-shell', { 'gw-has-sidebar': hasSidebar && !singlePage, 'gw-single': singlePage }]}>
+  <div class:list={['gw-shell', { 'gw-has-sidebar': hasSidebar && !singlePage && !splash, 'gw-single': singlePage }]}>
     {hasSidebar && (
       <nav
-        class:list={['sidebar', 'print:hidden', { 'gw-single-page': singlePage }]}
+        class:list={['sidebar', 'print:hidden', { 'gw-mobile-only': singlePage || splash }]}
         aria-label={Astro.locals.t('sidebarNav.accessibleLabel')}
       >
         <MobileMenuToggle />
@@ -151,8 +153,8 @@ const singlePage = sidebar.length === 1 && sidebar[0].type === 'link'
       padding: 2rem 0.5rem 3rem 0;
     }
     /* sections with one page: no menu, the table of contents takes its
-       column instead (see TwoColumnContent.astro) */
-    .gw-single-page {
+       column instead (see TwoColumnContent.astro); splash pages: no menu */
+    .gw-mobile-only {
       display: none;
     }
   }

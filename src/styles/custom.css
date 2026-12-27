@@ -112,6 +112,14 @@ site-search button[data-open-modal]:hover {
   color: var(--sl-color-gray-2);
 }
 
+/* mobile search: Starlight reserves 5rem for the cancel button next to the input,
+   which is too narrow for its label in these languages ("Abbrechen") */
+@media (max-width: 49.99rem) {
+  :root:is(:lang(de), :lang(ja), :lang(ru), :lang(uk)) #starlight__search {
+    --sl-search-cancel-space: 6.25rem;
+  }
+}
+
 @media (min-width: 50rem) {
   :root {
     --sl-nav-height: 6.25rem;
