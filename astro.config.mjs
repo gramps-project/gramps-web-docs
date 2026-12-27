@@ -58,6 +58,9 @@ export default defineConfig({
 			editLink: { baseUrl: 'https://github.com/gramps-project/gramps-web-docs/edit/main/' },
 			// no previous/next links below the pages: the docs are mostly read page by page
 			pagination: false,
+			// the pages are not in Starlight's default folder: without this, asides (:::note)
+			// and the anchor links of headings are not rendered
+			markdown: { processedDirs: ['./docs'] },
 			routeMiddleware: './src/routeData.ts',
 			components: {
 				Header: './src/components/Header.astro',
