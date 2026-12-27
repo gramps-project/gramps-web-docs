@@ -1,0 +1,12 @@
+# Plugins
+
+URL: https://www.grampsweb.org/plugins/
+
+> Third-party plugins that extend Gramps Web with additional features.
+
+Plugins extend Gramps Web with additional features. They are third-party software, developed independently of Gramps Web, and can access your family tree data. [Read this before installing one](https://www.grampsweb.org/administration/plugins/#before-you-install-a-plugin).
+
+Tree owners can [install plugins](https://www.grampsweb.org/administration/plugins/) for their tree. You can also [write your own](https://www.grampsweb.org/development/plugins/).
+
+- [Anniversaries calendar](https://github.com/elig-45/gramps-web-plugin-anniversaries) 0.1.0 by elig-45: A four-week list and calendar of family tree anniversaries.
+- [Data entry](https://github.com/DavidMStraub/gramps-web-plugin-data-entry) 0.1.1 by DavidMStraub: Enter a family in one go: parents, new or from the tree, the marriage and the children.

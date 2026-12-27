@@ -50,6 +50,7 @@ For tree owners and administrators, in the web interface: needs the Owner or Adm
 - [Back up and restore](https://www.grampsweb.org/administration/backups.md): How tree owners create, download and restore backups of a family tree, including its settings and users, in Gramps Web.
 - [Manage Users](https://www.grampsweb.org/administration/users.md): How tree owners view, add, edit, delete and export user accounts and set their roles and AI chat permissions in Gramps Web.
 - [Customize the tree](https://www.grampsweb.org/administration/customization.md): How tree owners change the name, colors, app title and home page of a Gramps Web tree for all users.
+- [Plugins](https://www.grampsweb.org/administration/plugins.md): How tree owners install, update and remove Gramps Web plugins, and why each user has to turn them on.
 - [Check and verify data](https://www.grampsweb.org/administration/check-repair.md): How to find and fix database errors and implausible data in a family tree with the Check and Repair and Verify the Data tools.
 - [Search index](https://www.grampsweb.org/administration/search-index.md): How the full-text search index of a Gramps Web tree is kept up to date, and how to rebuild it.
 - [Administration Settings](https://www.grampsweb.org/administration/settings.md): Where to find each tool of the Administration settings page of Gramps Web, available to tree owners and administrators.
@@ -91,6 +92,12 @@ For everyone using a family tree in the web interface. Adding data needs the Con
 - [Using Keyboard Shortcuts](https://www.grampsweb.org/user-guide/shortcuts.md): How to navigate Gramps Web with keyboard shortcuts.
 - [Notifications](https://www.grampsweb.org/user-guide/notifications.md): How to follow changes by other users and the progress of background tasks, such as imports and reports, in the notifications of Gramps Web.
 
+## Plugins
+
+Third-party plugins that tree owners can install in Gramps Web.
+
+- [Plugins](https://www.grampsweb.org/plugins.md): Third-party plugins that extend Gramps Web with additional features.
+
 ## Developers
 
 For developers working on the code of Gramps Web.
@@ -104,6 +111,7 @@ For developers working on the code of Gramps Web.
 - [Frontend development setup](https://www.grampsweb.org/development/frontend/setup.md): How to set up a development environment for the Gramps Web frontend and run its development server.
 - [Architecture](https://www.grampsweb.org/development/frontend/architecture.md): Architecture of the Gramps Web frontend: web components, data flow and authentication.
 - [Translation](https://www.grampsweb.org/development/frontend/translation.md): How to translate Gramps Web into your language with Weblate.
+- [Developing plugins](https://www.grampsweb.org/development/plugins.md): How to write, test and publish a plugin that extends Gramps Web with additional features.
 
 ## Contribute
 
