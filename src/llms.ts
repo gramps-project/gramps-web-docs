@@ -7,6 +7,7 @@ import { getCollection, type CollectionEntry } from 'astro:content'
 import topics from './config/topics.mjs'
 import locales from './config/locales.mjs'
 import { getPosts } from './blog'
+import { getPlugins } from './plugins'
 
 type Page = CollectionEntry<'docs'>
 type NavItem = string | { slug?: string; items?: NavItem[] }
@@ -37,6 +38,7 @@ const audiences: Record<string, string> = {
     'For tree owners and administrators, in the web interface: needs the Owner or Administrator role.',
   'user-guide':
     'For everyone using a family tree in the web interface. Adding data needs the Contributor role or higher, editing and deleting the Editor role or higher; some features need to be enabled on the server.',
+  plugins: 'Third-party plugins that tree owners can install in Gramps Web.',
   developers: 'For developers working on the code of Gramps Web.',
   contribute: 'How to help the Gramps Web project.',
   'get-help': 'Where to get help with Gramps Web.',
@@ -70,11 +72,17 @@ export async function sections(): Promise<{ label: string; audience?: string; bl
 }
 
 /** The Markdown source of a page, with its links and images made absolute. */
-export function markdown(page: Page, site: URL): string {
+export async function markdown(page: Page, site: URL): Promise<string> {
   const base = pageUrl(page, site)
   const absolute = (target: string) => (/^[a-z][a-z0-9+.-]*:/i.test(target) ? target : new URL(target, base).href)
   let code = false
-  return (page.body ?? '')
+  let body = page.body ?? ''
+  if (page.id === 'plugins') {
+    // the list is a component (src/components/PluginList.astro)
+    const list = (await getPlugins()).map((p) => `- [${p.name}](${p.url}) ${p.version} by ${p.author}: ${p.description}`)
+    body = body.replace(/^import .*$/m, '').replace('<PluginList />', () => list.join('\n'))
+  }
+  return body
     .split('\n')
     .map((line) => {
       if (/^\s*(```|~~~)/.test(line)) code = !code

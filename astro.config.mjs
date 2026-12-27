@@ -83,6 +83,7 @@ export default defineConfig({
 							'install-setup': 'install_setup',
 							administration: 'administration',
 							'user-guide': 'user-guide',
+							plugins: 'plugins',
 							developers: 'development',
 							contribute: 'contribute',
 							'get-help': 'help',

@@ -1,0 +1,16 @@
+{
+  "en": { "by": "By {author}", "count": { "one": "{n} plugin", "other": "{n} plugins" }, "updated": "Updated {date}" },
+  "de": { "by": "Von {author}", "count": { "one": "{n} Plugin", "other": "{n} Plugins" }, "updated": "Aktualisiert am {date}" },
+  "fr": { "by": "Par {author}", "count": { "one": "{n} plugin", "other": "{n} plugins" }, "updated": "Mise à jour : {date}" },
+  "es": { "by": "Por {author}", "count": { "one": "{n} plugin", "other": "{n} plugins" }, "updated": "Actualización: {date}" },
+  "zh": { "by": "作者：{author}", "count": { "other": "{n} 个插件" }, "updated": "更新于 {date}" },
+  "vi": { "by": "Tác giả: {author}", "count": { "other": "{n} plugin" }, "updated": "Cập nhật: {date}" },
+  "tr": { "by": "Geliştiren: {author}", "count": { "other": "{n} eklenti" }, "updated": "Güncelleme: {date}" },
+  "ru": { "by": "Автор: {author}", "count": { "one": "{n} плагин", "few": "{n} плагина", "other": "{n} плагинов" }, "updated": "Обновлено {date}" },
+  "pt": { "by": "Por {author}", "count": { "one": "{n} plugin", "other": "{n} plugins" }, "updated": "Atualização: {date}" },
+  "ja": { "by": "作者：{author}", "count": { "other": "{n} 件のプラグイン" }, "updated": "{date}更新" },
+  "da": { "by": "Af {author}", "count": { "one": "{n} plugin", "other": "{n} plugins" }, "updated": "Opdateret {date}" },
+  "fi": { "by": "Tekijä: {author}", "count": { "one": "{n} lisäosa", "other": "{n} lisäosaa" }, "updated": "Päivitetty {date}" },
+  "it": { "by": "Di {author}", "count": { "other": "{n} plugin" }, "updated": "Aggiornamento: {date}" },
+  "uk": { "by": "Автор: {author}", "count": { "one": "{n} плагін", "few": "{n} плагіни", "other": "{n} плагінів" }, "updated": "Оновлено {date}" }
+}

@@ -13,6 +13,19 @@ window.grampsjsConfig = {
 }
 ```
 
+With the [Docker Compose based setup](../deployment/), create the `config.js` file next to your `docker-compose.yml`. Then mount it by adding the last line below to the `volumes:` of the `grampsweb:` block:
+
+```yaml
+services:
+  grampsweb: &grampsweb
+    # ...
+    volumes:
+      # ... keep the existing entries
+      - ./config.js:/app/static/config.js:ro
+```
+
+Run `docker compose up -d` to apply the change. Create the file before you do this: if it is missing, Docker creates a directory with that name instead. If you edit the file later, run `docker compose restart grampsweb`.
+
 The following option keys exist.
 
 Key |Type | Description 
@@ -24,3 +37,30 @@ Key |Type | Description
 `mapBaseStyleDark` | string | MapLibre style URL for the base map in dark theme (default: `https://tiles.openfreemap.org/styles/dark`)
 `mapOhmStyle` | string | MapLibre style URL for the OpenHistoricalMap overlay (default: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
 `mapWikidata` | boolean | If false, remove the [Wikidata buildings](../../user-guide/map/#wikidata-buildings) layer from the map (default: true)
+`pluginDevUrl` | string | Address of a plugin to load during [plugin development](../../development/plugins/). Only local addresses are accepted.
+`pluginMirrors` | array | Sites that plugins can be installed from (default: `https://plugins.grampsweb.org`), see [below](#plugins)
+`pluginsEnabled` | boolean | If true, tree owners can install [plugins](../../administration/plugins/) (default: false)
+
+## Plugins
+
+To let tree owners install [plugins](../../administration/plugins/), set `pluginsEnabled`:
+
+```javascript
+window.grampsjsConfig = {
+    pluginsEnabled: true
+}
+```
+
+Plugins are installed from `https://plugins.grampsweb.org`. To use [another mirror](../../development/plugins/#host-your-own-plugins), set `pluginMirrors`. It replaces the default, so list both if you want to keep it:
+
+```javascript
+window.grampsjsConfig = {
+    pluginsEnabled: true,
+    pluginMirrors: [
+        {name: 'Gramps Web', url: 'https://plugins.grampsweb.org'},
+        {name: 'My mirror', url: 'https://plugins.example.org'}
+    ]
+}
+```
+
+Plugins only load if Gramps Web is served over HTTPS or on `localhost`. If your web server sends a Content Security Policy, it must allow `blob:` in `script-src` and the addresses of the mirrors in `connect-src`.

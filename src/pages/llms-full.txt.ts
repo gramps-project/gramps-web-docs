@@ -11,7 +11,7 @@ export const GET: APIRoute = async ({ site }) => {
     for (const page of pages) {
       const head = [`# ${page.data.title}`, `URL: ${pageUrl(page, site!)}`]
       if (page.data.description) head.push(`> ${page.data.description}`)
-      parts.push([...head, markdown(page, site!)].join('\n\n'))
+      parts.push([...head, await markdown(page, site!)].join('\n\n'))
     }
   }
   return new Response(parts.join('\n\n') + '\n', { headers: { 'Content-Type': 'text/plain; charset=utf-8' } })

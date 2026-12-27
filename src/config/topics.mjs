@@ -635,6 +635,25 @@ export default [
         "slug": "administration/customization"
       },
       {
+        "label": "Plugins",
+        "translations": {
+          "de": "Plugins",
+          "fr": "Plugins",
+          "es": "Plugins",
+          "zh-CN": "插件",
+          "vi": "Plugin",
+          "tr": "Eklentiler",
+          "ru": "Плагины",
+          "pt": "Plugins",
+          "ja": "プラグイン",
+          "da": "Plugins",
+          "fi": "Lisäosat",
+          "it": "Plugin",
+          "uk": "Плагіни"
+        },
+        "slug": "administration/plugins"
+      },
+      {
         "label": "Check and verify data",
         "translations": {
           "de": "Daten prüfen",
@@ -1464,6 +1483,29 @@ export default [
     ]
   },
   {
+    "id": "plugins",
+    "label": {
+      "en": "Plugins",
+      "de": "Plugins",
+      "fr": "Plugins",
+      "es": "Plugins",
+      "zh": "插件",
+      "vi": "Plugin",
+      "tr": "Eklentiler",
+      "ru": "Плагины",
+      "pt": "Plugins",
+      "ja": "プラグイン",
+      "da": "Plugins",
+      "fi": "Lisäosat",
+      "it": "Plugin",
+      "uk": "Плагіни"
+    },
+    "link": "/plugins/",
+    "items": [
+      "plugins"
+    ]
+  },
+  {
     "id": "developers",
     "label": {
       "en": "Developers",
@@ -1693,6 +1735,25 @@ export default [
             "slug": "development/frontend/translation"
           }
         ]
+      },
+      {
+        "label": "Developing plugins",
+        "translations": {
+          "de": "Plugins entwickeln",
+          "fr": "Développer des plugins",
+          "es": "Desarrollar plugins",
+          "zh-CN": "开发插件",
+          "vi": "Phát triển plugin",
+          "tr": "Eklenti geliştirme",
+          "ru": "Разработка плагинов",
+          "pt": "Desenvolver plugins",
+          "ja": "プラグインの開発",
+          "da": "Udvikling af plugins",
+          "fi": "Lisäosien kehittäminen",
+          "it": "Sviluppare plugin",
+          "uk": "Розробка плагінів"
+        },
+        "slug": "development/plugins"
       }
     ]
   },

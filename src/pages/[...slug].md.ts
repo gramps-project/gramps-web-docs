@@ -8,11 +8,11 @@ export const getStaticPaths = (async () => {
   return pages.map((page) => ({ params: { slug: page.id }, props: { page } }))
 }) satisfies GetStaticPaths
 
-export const GET: APIRoute = ({ props, site }) => {
+export const GET: APIRoute = async ({ props, site }) => {
   const { page } = props as Awaited<ReturnType<typeof getStaticPaths>>[number]['props']
   const head = [`# ${page.data.title}`, `URL: ${pageUrl(page, site!)}`]
   if (page.data.description) head.push(`> ${page.data.description}`)
-  return new Response([...head, markdown(page, site!)].join('\n\n') + '\n', {
+  return new Response([...head, await markdown(page, site!)].join('\n\n') + '\n', {
     headers: { 'Content-Type': 'text/markdown; charset=utf-8' },
   })
 }

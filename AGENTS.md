@@ -36,8 +36,12 @@ Astro caches rendered pages in `.astro/`; delete it if a change to a component d
   in the frontmatter and are translated like all other pages. They are published at `/blog/YYYY/MM/DD/<name>/`
   and listed on the start page and in the blog automatically (in English until translated).
   Their images go in `public/blog/<name>/`.
-- The start pages (`docs/<lang>/index.mdx`) and blog overviews (`docs/<lang>/blog/index.mdx`) are
-  not machine-translated; their few texts are translated by hand.
+- The **plugin list** (`/plugins/`) is read from <https://plugins.grampsweb.org/index.json> when the site
+  is built (`src/plugins.ts`); a daily run of the deploy workflow keeps it up to date. Plugins are added
+  in [gramps-web-plugins](https://github.com/DavidMStraub/gramps-web-plugins), not here.
+- The start pages (`docs/<lang>/index.mdx`), blog overviews (`docs/<lang>/blog/index.mdx`) and plugin
+  lists (`docs/<lang>/plugins/index.mdx`, labels in `src/data/plugins.json`) are not machine-translated;
+  their few texts are translated by hand.
 
 ## Adding or editing a page
 

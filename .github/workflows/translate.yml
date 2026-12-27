@@ -5,6 +5,9 @@ on:
     branches:
       - main
   workflow_dispatch: # Allow manual triggering
+  schedule:
+    # Rebuild daily, without translating, to update the list of plugins
+    - cron: '43 4 * * *'
 
 jobs:
   translate-and-deploy:
@@ -33,6 +36,7 @@ jobs:
 
       - name: Get changed files
         id: changed-files
+        if: github.event_name != 'schedule'
         run: |
           # Get list of added or modified Markdown files in docs/en/
           # Using --diff-filter=AM to include both Added and Modified files

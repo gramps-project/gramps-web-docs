@@ -63,6 +63,10 @@ Sets which chart type opens by default when you navigate to the [Family Tree](..
 
 This preference is stored in the browser's local storage.
 
+## Plugins
+
+If the owner of your tree has installed [plugins](../../administration/plugins/), they are listed under **Settings > Plugins**. A plugin only runs for you once you turn on **Load**, separately in each browser. It can then see and change whatever you can.
+
 ## Developer tools
 
 ### API token
