@@ -48,6 +48,7 @@ Key | Description
 `TREE` | The name of the family tree database to use. Show available trees with `gramps -l`. If a tree with this name does not exist, a new empty one will be created.
 `SECRET_KEY` | The secret key for flask. The secret must not be shared publicly. Changing it will invalidate all access tokens.
 `USER_DB_URI` | The database URL of the user database. Any URL compatible with SQLAlchemy is allowed.
+`CELERY_CONFIG` | Settings for the Celery background task queue. Required in production, together with a running Celery worker; without it, long tasks block the server and can be killed before they finish. Can only be omitted for development or for trying out Gramps Web. Set at least `GRAMPSWEB_CELERY_CONFIG__broker_url` and `GRAMPSWEB_CELERY_CONFIG__result_backend`, e.g. to `redis://grampsweb_redis:6379/0`. See [Celery](https://docs.celeryq.dev/en/stable/userguide/configuration.html) for all settings.
 
 :::note
 You can generate a secure secret key e.g. with the command
@@ -79,7 +80,6 @@ Key | Description
 `THUMBNAIL_CACHE_CONFIG` | Dictionary with settings for the thumbnail cache. See [Flask-Caching](https://flask-caching.readthedocs.io/en/latest/) for possible settings.
 `REQUEST_CACHE_CONFIG` | Dictionary with settings for the request cache. See [Flask-Caching](https://flask-caching.readthedocs.io/en/latest/) for possible settings.
 `PERSISTENT_CACHE_CONFIG` | Dictionary with settings for the persistent cache, used e.g. for telemetry. See [Flask-Caching](https://flask-caching.readthedocs.io/en/latest/) for possible settings.
-`CELERY_CONFIG` | Settings for the Celery background task queue. See [Celery](https://docs.celeryq.dev/en/stable/userguide/configuration.html) for possible settings.
 `REPORT_DIR` | Temporary directory where the output of running Gramps reports will be stored
 `EXPORT_DIR` | Temporary directory where the output of exporting the Gramps database will be stored
 `BACKUP_DIR` | Directory where [backups](../../administration/backups/) are stored, in a subdirectory per tree (v3.24.0+). If unset (the default), backups can't be stored on the server, but can still be restored from an uploaded file. Use a persistent location, e.g. a Docker volume, and preferably one that is itself backed up or synchronized elsewhere.
