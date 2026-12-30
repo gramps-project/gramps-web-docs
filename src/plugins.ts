@@ -8,6 +8,8 @@ export interface Plugin {
   id: string
   name: string
   description: string
+  /** by language as named in Gramps Web, e.g. de or pt_BR */
+  translations: Record<string, { name?: string; description?: string }>
   author: string
   url: string
   license?: string
@@ -38,6 +40,7 @@ async function load(): Promise<Plugin[]> {
         id: plugin.id,
         name: plugin.name,
         description: plugin.description,
+        translations: plugin.translations ?? {},
         author: plugin.id.split('/')[0],
         url: `https://github.com/${plugin.id}`,
         license: plugin.license,
@@ -46,6 +49,22 @@ async function load(): Promise<Plugin[]> {
       }
     })
     .sort((a: Plugin, b: Plugin) => b.date.getTime() - a.date.getTime())
+}
+
+// languages of the site that Gramps Web names differently, in order of preference
+const languageCodes: Record<string, string[]> = {
+  'zh-CN': ['zh_CN', 'zh'],
+  pt: ['pt', 'pt_BR', 'pt_PT'],
+}
+
+/** The name or description of a plugin in a language of the site, or else in
+ * English, with the language it is in (for the lang attribute). */
+export function localized(plugin: Plugin, field: 'name' | 'description', lang: string) {
+  for (const code of languageCodes[lang] ?? [lang]) {
+    const text = plugin.translations[code]?.[field]
+    if (text) return { text, lang: code.replace('_', '-') }
+  }
+  return { text: plugin[field], lang: 'en' }
 }
 
 let plugins: Promise<Plugin[]> | undefined

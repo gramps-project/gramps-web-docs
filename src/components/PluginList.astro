@@ -1,12 +1,16 @@
 ---
 // List of the published plugins (used in docs/<lang>/plugins/index.mdx).
-// Their names and descriptions are in English in all languages.
+// Their names and descriptions are in English unless the plugin translates them.
 import strings from '../data/plugins.json'
-import { getPlugins } from '../plugins'
+import { getPlugins, localized } from '../plugins'
 
 const { locale, lang } = Astro.locals.starlightRoute
 const dateFormat = new Intl.DateTimeFormat(lang, { dateStyle: 'long' })
-const plugins = await getPlugins()
+const plugins = (await getPlugins()).map((plugin) => ({
+  ...plugin,
+  name: localized(plugin, 'name', lang),
+  description: localized(plugin, 'description', lang),
+}))
 const t = strings[locale ?? 'en'] ?? strings.en
 const count = (t.count[new Intl.PluralRules(lang).select(plugins.length)] ?? t.count.other).replace('{n}', plugins.length)
 const updated = (date: Date) => t.updated.replace('{date}', dateFormat.format(date))
@@ -17,8 +21,8 @@ const updated = (date: Date) => t.updated.replace('{date}', dateFormat.format(da
   {plugins.map((plugin) => (
     <li>
       <a class="gw-plugin" href={plugin.url}>
-        <span class="gw-plugin-title" lang="en">{plugin.name}</span>
-        <span class="gw-plugin-text" lang="en">{plugin.description}</span>
+        <span class="gw-plugin-title" lang={plugin.name.lang}>{plugin.name.text}</span>
+        <span class="gw-plugin-text" lang={plugin.description.lang}>{plugin.description.text}</span>
         <span class="gw-plugin-meta">
           <span>{[t.by.replace('{author}', plugin.author), plugin.license].filter(Boolean).join(' · ')}</span>
           <span>v{plugin.version} · {updated(plugin.date)}</span>
