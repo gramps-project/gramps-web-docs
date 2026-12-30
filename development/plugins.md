@@ -37,7 +37,7 @@ Gramps Web then loads the plugin on every page load, without installing it. Only
 2. Publish a GitHub release whose tag is the `version` in `manifest.json`, such as `1.0.0` or `v1.0.0`.
 3. Open a pull request that adds your repository to `plugins.yaml` in [gramps-web-plugins](https://github.com/DavidMStraub/gramps-web-plugins).
 
-After a maintainer has reviewed and merged it, tree owners can install the plugin, and it appears in the [list of plugins](https://www.grampsweb.org/plugins/) within about a day. The list takes the name and description from `manifest.json` and links to your repository, so describe in the README what the plugin does and how to use it.
+After a maintainer has reviewed and merged it, tree owners can install the plugin, and it appears in the [list of plugins](https://www.grampsweb.org/plugins/) within about a day. The list takes the name and description, and their `translations` if there are any, from `manifest.json` and links to your repository, so describe in the README what the plugin does and how to use it.
 
 ### New versions
 
