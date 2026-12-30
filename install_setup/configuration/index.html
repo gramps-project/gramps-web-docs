@@ -110,6 +110,10 @@
 <td><code dir="auto">USER_DB_URI</code></td>
 <td>The database URL of the user database. Any URL compatible with SQLAlchemy is allowed.</td>
 </tr>
+<tr>
+<td><code dir="auto">CELERY_CONFIG</code></td>
+<td>Settings for the Celery background task queue. Required in production, together with a running Celery worker; without it, long tasks block the server and can be killed before they finish. Can only be omitted for development or for trying out Gramps Web. Set at least <code dir="auto">GRAMPSWEB_CELERY_CONFIG__broker_url</code> and <code dir="auto">GRAMPSWEB_CELERY_CONFIG__result_backend</code>, e.g. to <code dir="auto">redis://grampsweb_redis:6379/0</code>. See <a href="https://docs.celeryq.dev/en/stable/userguide/configuration.html">Celery</a> for all settings.</td>
+</tr>
 </tbody>
 </table>
 <aside aria-label="Note" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"></path></svg>Note</p><div class="starlight-aside__content"><p>You can generate a secure secret key e.g. with the command</p><div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="plaintext"><code><div class="ec-line"><div class="code"><span style="--0:#e6edf3;--1:#1f2328">python3 -c "import secrets;print(secrets.token_urlsafe(32))"</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="python3 -c &quot;import secrets;print(secrets.token_urlsafe(32))&quot;"><div></div></button></div></figure></div></div></aside>
@@ -193,10 +197,6 @@
 <tr>
 <td><code dir="auto">PERSISTENT_CACHE_CONFIG</code></td>
 <td>Dictionary with settings for the persistent cache, used e.g. for telemetry. See <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a> for possible settings.</td>
-</tr>
-<tr>
-<td><code dir="auto">CELERY_CONFIG</code></td>
-<td>Settings for the Celery background task queue. See <a href="https://docs.celeryq.dev/en/stable/userguide/configuration.html">Celery</a> for possible settings.</td>
 </tr>
 <tr>
 <td><code dir="auto">REPORT_DIR</code></td>

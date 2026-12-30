@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="ru" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Конфигурация сервера | Gramps Web</title><link rel="canonical" href="https://www.grampsweb.org/ru/install_setup/configuration/"/><link rel="alternate" hreflang="en" href="https://www.grampsweb.org/install_setup/configuration/"/><link rel="alternate" hreflang="de" href="https://www.grampsweb.org/de/install_setup/configuration/"/><link rel="alternate" hreflang="fr" href="https://www.grampsweb.org/fr/install_setup/configuration/"/><link rel="alternate" hreflang="es" href="https://www.grampsweb.org/es/install_setup/configuration/"/><link rel="alternate" hreflang="zh-CN" href="https://www.grampsweb.org/zh/install_setup/configuration/"/><link rel="alternate" hreflang="vi" href="https://www.grampsweb.org/vi/install_setup/configuration/"/><link rel="alternate" hreflang="tr" href="https://www.grampsweb.org/tr/install_setup/configuration/"/><link rel="alternate" hreflang="ru" href="https://www.grampsweb.org/ru/install_setup/configuration/"/><link rel="alternate" hreflang="pt" href="https://www.grampsweb.org/pt/install_setup/configuration/"/><link rel="alternate" hreflang="ja" href="https://www.grampsweb.org/ja/install_setup/configuration/"/><link rel="alternate" hreflang="da" href="https://www.grampsweb.org/da/install_setup/configuration/"/><link rel="alternate" hreflang="fi" href="https://www.grampsweb.org/fi/install_setup/configuration/"/><link rel="alternate" hreflang="it" href="https://www.grampsweb.org/it/install_setup/configuration/"/><link rel="alternate" hreflang="uk" href="https://www.grampsweb.org/uk/install_setup/configuration/"/><link rel="alternate" hreflang="x-default" href="https://www.grampsweb.org/install_setup/configuration/"/><link rel="sitemap" href="/sitemap-index.xml"/><link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"/><meta name="generator" content="Astro v7.4.1"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Конфигурация сервера"/><meta property="og:type" content="article"/><meta property="og:url" content="https://www.grampsweb.org/ru/install_setup/configuration/"/><meta property="og:locale" content="ru"/><meta property="og:description" content="Как настроить сервер Gramps Web с помощью файла конфигурации или переменных окружения, со списком всех параметров и примером."/><meta property="og:site_name" content="Gramps Web"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Как настроить сервер Gramps Web с помощью файла конфигурации или переменных окружения, со списком всех параметров и примером."/><script>
+<!DOCTYPE html><html lang="ru" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Конфигурация сервера | Gramps Web</title><link rel="canonical" href="https://www.grampsweb.org/ru/install_setup/configuration/"/><link rel="alternate" hreflang="en" href="https://www.grampsweb.org/install_setup/configuration/"/><link rel="alternate" hreflang="de" href="https://www.grampsweb.org/de/install_setup/configuration/"/><link rel="alternate" hreflang="fr" href="https://www.grampsweb.org/fr/install_setup/configuration/"/><link rel="alternate" hreflang="es" href="https://www.grampsweb.org/es/install_setup/configuration/"/><link rel="alternate" hreflang="zh-CN" href="https://www.grampsweb.org/zh/install_setup/configuration/"/><link rel="alternate" hreflang="vi" href="https://www.grampsweb.org/vi/install_setup/configuration/"/><link rel="alternate" hreflang="tr" href="https://www.grampsweb.org/tr/install_setup/configuration/"/><link rel="alternate" hreflang="ru" href="https://www.grampsweb.org/ru/install_setup/configuration/"/><link rel="alternate" hreflang="pt" href="https://www.grampsweb.org/pt/install_setup/configuration/"/><link rel="alternate" hreflang="ja" href="https://www.grampsweb.org/ja/install_setup/configuration/"/><link rel="alternate" hreflang="da" href="https://www.grampsweb.org/da/install_setup/configuration/"/><link rel="alternate" hreflang="fi" href="https://www.grampsweb.org/fi/install_setup/configuration/"/><link rel="alternate" hreflang="it" href="https://www.grampsweb.org/it/install_setup/configuration/"/><link rel="alternate" hreflang="uk" href="https://www.grampsweb.org/uk/install_setup/configuration/"/><link rel="alternate" hreflang="x-default" href="https://www.grampsweb.org/install_setup/configuration/"/><link rel="sitemap" href="/sitemap-index.xml"/><link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"/><meta name="generator" content="Astro v7.4.1"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Конфигурация сервера"/><meta property="og:type" content="article"/><meta property="og:url" content="https://www.grampsweb.org/ru/install_setup/configuration/"/><meta property="og:locale" content="ru"/><meta property="og:description" content="Как настроить сервер Gramps Web с помощью конфигурационного файла или переменных среды, со списком всех параметров и примером."/><meta property="og:site_name" content="Gramps Web"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Как настроить сервер Gramps Web с помощью конфигурационного файла или переменных среды, со списком всех параметров и примером."/><script>
 	(() => {
 		const storedTheme =
 			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
@@ -72,43 +72,47 @@
 	</script></sl-sidebar-state-persist><div class="md:sl-hidden"><div class="mobile-preferences sl-flex" data-astro-cid-p4azlveh><div class="social-icons" data-astro-cid-p4azlveh><a href="https://github.com/gramps-project/gramps-web" rel="me" class="sl-flex" data-astro-cid-n2mnl6yq><span class="sr-only" data-astro-cid-n2mnl6yq>GitHub</span><svg data-astro-cid-n2mnl6yq="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.08 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3Z"/></svg></a></div><starlight-theme-select data-astro-cid-smhvfpqh="true"><label style="--sl-select-width: 6.25em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Выберите тему</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg class="sl-theme-icon-dark" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.64 13a1 1 0 0 0-1.05-.14 8.049 8.049 0 0 1-3.37.73 8.15 8.15 0 0 1-8.14-8.1 8.59 8.59 0 0 1 .25-2A1 1 0 0 0 8 2.36a10.14 10.14 0 1 0 14 11.69 1 1 0 0 0-.36-1.05Zm-9.5 6.69A8.14 8.14 0 0 1 7.08 5.22v.27a10.15 10.15 0 0 0 10.14 10.14 9.784 9.784 0 0 0 2.1-.22 8.11 8.11 0 0 1-7.18 4.32v-.04Z"/></svg><svg class="sl-theme-icon-light" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M5 12a1 1 0 0 0-1-1H3a1 1 0 0 0 0 2h1a1 1 0 0 0 1-1Zm.64 5-.71.71a1 1 0 0 0 0 1.41 1 1 0 0 0 1.41 0l.71-.71A1 1 0 0 0 5.64 17ZM12 5a1 1 0 0 0 1-1V3a1 1 0 0 0-2 0v1a1 1 0 0 0 1 1Zm5.66 2.34a1 1 0 0 0 .7-.29l.71-.71a1 1 0 1 0-1.41-1.41l-.66.71a1 1 0 0 0 0 1.41 1 1 0 0 0 .66.29Zm-12-.29a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.71-.71a1.004 1.004 0 1 0-1.43 1.41l.73.71ZM21 11h-1a1 1 0 0 0 0 2h1a1 1 0 0 0 0-2Zm-2.64 6A1 1 0 0 0 17 18.36l.71.71a1 1 0 0 0 1.41 0 1 1 0 0 0 0-1.41l-.76-.66ZM12 6.5a5.5 5.5 0 1 0 5.5 5.5A5.51 5.51 0 0 0 12 6.5Zm0 9a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7Zm0 3.5a1 1 0 0 0-1 1v1a1 1 0 0 0 2 0v-1a1 1 0 0 0-1-1Z"/></svg><svg class="sl-theme-icon-auto" data-astro-cid-smhvfpqh="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21 14h-1V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v7H3a1 1 0 0 0-1 1v2a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-2a1 1 0 0 0-1-1ZM6 7a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v7H6V7Zm14 10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-1h16v1Z"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="dark" data-astro-cid-2z5xp7gb>Тёмная</option><option value="light" data-astro-cid-2z5xp7gb>Светлая</option><option value="auto" selected data-astro-cid-2z5xp7gb>Авто</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-theme-select><script>(() => {
 		const theme = (typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme'));
 		if (theme) document.querySelectorAll('starlight-theme-select select').forEach((s) => { s.value = theme; });
-	})();</script><starlight-lang-select><label style="--sl-select-width: 7em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Выберите язык</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path fill-rule="evenodd" d="M8.516 3a.94.94 0 0 0-.941.94v1.15H2.94a.94.94 0 1 0 0 1.882h7.362a7.422 7.422 0 0 1-1.787 3.958 7.42 7.42 0 0 1-1.422-2.425.94.94 0 1 0-1.774.627 9.303 9.303 0 0 0 1.785 3.043 7.422 7.422 0 0 1-4.164 1.278.94.94 0 1 0 0 1.881 9.303 9.303 0 0 0 5.575-1.855 9.303 9.303 0 0 0 4.11 1.74l-.763 1.525a.968.968 0 0 0-.016.034l-1.385 2.77a.94.94 0 1 0 1.683.841l1.133-2.267h5.806l1.134 2.267a.94.94 0 0 0 1.683-.841l-1.385-2.769a.95.95 0 0 0-.018-.036l-3.476-6.951a.94.94 0 0 0-1.682 0l-1.82 3.639a7.423 7.423 0 0 1-3.593-1.256 9.303 9.303 0 0 0 2.27-5.203h1.894a.94.94 0 0 0 0-1.881H9.456V3.94A.94.94 0 0 0 8.516 3Zm6.426 11.794a1.068 1.068 0 0 1-.02.039l-.703 1.407h3.924l-1.962-3.924-1.24 2.478Z" clip-rule="evenodd"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="/install_setup/configuration/" data-astro-cid-2z5xp7gb>English</option><option value="/de/install_setup/configuration/" data-astro-cid-2z5xp7gb>Deutsch</option><option value="/fr/install_setup/configuration/" data-astro-cid-2z5xp7gb>Français</option><option value="/es/install_setup/configuration/" data-astro-cid-2z5xp7gb>Español</option><option value="/zh/install_setup/configuration/" data-astro-cid-2z5xp7gb>简体中文</option><option value="/vi/install_setup/configuration/" data-astro-cid-2z5xp7gb>Tiếng Việt</option><option value="/tr/install_setup/configuration/" data-astro-cid-2z5xp7gb>Türkçe</option><option value="/ru/install_setup/configuration/" selected data-astro-cid-2z5xp7gb>Русский</option><option value="/pt/install_setup/configuration/" data-astro-cid-2z5xp7gb>Português</option><option value="/ja/install_setup/configuration/" data-astro-cid-2z5xp7gb>日本語</option><option value="/da/install_setup/configuration/" data-astro-cid-2z5xp7gb>Dansk</option><option value="/fi/install_setup/configuration/" data-astro-cid-2z5xp7gb>Suomi</option><option value="/it/install_setup/configuration/" data-astro-cid-2z5xp7gb>Italiano</option><option value="/uk/install_setup/configuration/" data-astro-cid-2z5xp7gb>Українська</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-lang-select></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-7pllvep4><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="gw-two-columns gw-has-toc" data-astro-cid-sfifgsse><aside class="gw-toc print:hidden" data-astro-cid-sfifgsse><div class="gw-toc-inner" data-astro-cid-sfifgsse><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>На этой странице<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Обзор</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#файл-конфигурации-и-переменные-окружения" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Файл конфигурации и переменные окружения</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#существующие-параметры-конфигурации" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Существующие параметры конфигурации</span></a><ul class="isMobile" style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#обязательные-параметры" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Обязательные параметры</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#необязательные-параметры" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Необязательные параметры</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-для-баз-данных-postgresql" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры для баз данных PostgreSQL</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-относящиеся-к-размещению-нескольких-деревьев" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры, относящиеся к размещению нескольких деревьев</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-аутентификации-oidc" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры аутентификации OIDC</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-только-для-функций-ии" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры только для функций ИИ</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#пример-файла-конфигурации" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Пример файла конфигурации</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">На этой странице</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Обзор</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#файл-конфигурации-и-переменные-окружения" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Файл конфигурации и переменные окружения</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#существующие-параметры-конфигурации" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Существующие параметры конфигурации</span></a><ul style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#обязательные-параметры" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Обязательные параметры</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#необязательные-параметры" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Необязательные параметры</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-для-баз-данных-postgresql" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры для баз данных PostgreSQL</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-относящиеся-к-размещению-нескольких-деревьев" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры, относящиеся к размещению нескольких деревьев</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-аутентификации-oidc" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры аутентификации OIDC</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-только-для-функций-ии" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры только для функций ИИ</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#пример-файла-конфигурации" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Пример файла конфигурации</span></a></li></ul></nav></starlight-toc><script type="module" src="/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-sfifgsse><main data-pagefind-body lang="ru" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>Конфигурация сервера</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><starlight-image-zoom data-astro-cid-uhbei7rv="true"><template data-astro-cid-uhbei7rv><dialog class="starlight-image-zoom-dialog" data-astro-cid-uhbei7rv><button aria-label="Unzoom image" class="starlight-image-zoom-control" data-astro-cid-uhbei7rv><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" data-astro-cid-uhbei7rv><use href="#starlight-image-zoom-icon-unzoom" data-astro-cid-uhbei7rv></use></svg></button><figure data-astro-cid-uhbei7rv></figure></dialog></template><svg xmlns="http://www.w3.org/2000/svg" style="display:none" data-astro-cid-uhbei7rv><symbol id="starlight-image-zoom-icon-zoom" viewBox="0 0 24 24" data-astro-cid-uhbei7rv><path d="M9.79 12.79 4 18.59V17a1 1 0 0 0-2 0v4a1 1 0 0 0 .08.38 1 1 0 0 0 .54.54A1 1 0 0 0 3 22h4a1 1 0 0 0 0-2H5.41l5.8-5.79a1 1 0 0 0-1.42-1.42ZM21.92 2.62a1 1 0 0 0-.54-.54A1 1 0 0 0 21 2h-4a1 1 0 0 0 0 2h1.59l-5.8 5.79a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0L20 5.41V7a1 1 0 0 0 2 0V3a1 1 0 0 0-.08-.38Z" data-astro-cid-uhbei7rv></path></symbol><symbol id="starlight-image-zoom-icon-unzoom" viewBox="0 0 24 24" data-astro-cid-uhbei7rv><path d="M21.71 2.29a1 1 0 0 0-1.42 0l-5.79 5.8V6.5a1 1 0 0 0-2 0v4a1 1 0 0 0 .08.38 1 1 0 0 0 .54.54 1 1 0 0 0 .38.08h4a1 1 0 0 0 0-2h-1.59l5.8-5.79a1 1 0 0 0 0-1.42ZM10.88 12.58a1 1 0 0 0-.38-.08h-4a1 1 0 0 0 0 2h1.59l-5.8 5.79a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l5.79-5.8v1.59a1 1 0 0 0 2 0v-4a1 1 0 0 0-.08-.38 1 1 0 0 0-.54-.54Z" data-astro-cid-uhbei7rv></path></symbol></svg></starlight-image-zoom><script type="module" src="/_astro/ImageZoom.astro_astro_type_script_index_0_lang.BMacvPKd.js"></script><div class="sl-markdown-content"><p>При использовании стандартного образа Docker всю необходимую настройку можно выполнить в браузере. Однако в зависимости от способа развёртывания может потребоваться изменить конфигурацию сервера.</p>
+	})();</script><starlight-lang-select><label style="--sl-select-width: 7em" data-astro-cid-2z5xp7gb><span class="sr-only" data-astro-cid-2z5xp7gb>Выберите язык</span><span class="icon label-icon" data-astro-cid-2z5xp7gb><svg data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path fill-rule="evenodd" d="M8.516 3a.94.94 0 0 0-.941.94v1.15H2.94a.94.94 0 1 0 0 1.882h7.362a7.422 7.422 0 0 1-1.787 3.958 7.42 7.42 0 0 1-1.422-2.425.94.94 0 1 0-1.774.627 9.303 9.303 0 0 0 1.785 3.043 7.422 7.422 0 0 1-4.164 1.278.94.94 0 1 0 0 1.881 9.303 9.303 0 0 0 5.575-1.855 9.303 9.303 0 0 0 4.11 1.74l-.763 1.525a.968.968 0 0 0-.016.034l-1.385 2.77a.94.94 0 1 0 1.683.841l1.133-2.267h5.806l1.134 2.267a.94.94 0 0 0 1.683-.841l-1.385-2.769a.95.95 0 0 0-.018-.036l-3.476-6.951a.94.94 0 0 0-1.682 0l-1.82 3.639a7.423 7.423 0 0 1-3.593-1.256 9.303 9.303 0 0 0 2.27-5.203h1.894a.94.94 0 0 0 0-1.881H9.456V3.94A.94.94 0 0 0 8.516 3Zm6.426 11.794a1.068 1.068 0 0 1-.02.039l-.703 1.407h3.924l-1.962-3.924-1.24 2.478Z" clip-rule="evenodd"/></svg></span><select autocomplete="off" data-astro-cid-2z5xp7gb><option value="/install_setup/configuration/" data-astro-cid-2z5xp7gb>English</option><option value="/de/install_setup/configuration/" data-astro-cid-2z5xp7gb>Deutsch</option><option value="/fr/install_setup/configuration/" data-astro-cid-2z5xp7gb>Français</option><option value="/es/install_setup/configuration/" data-astro-cid-2z5xp7gb>Español</option><option value="/zh/install_setup/configuration/" data-astro-cid-2z5xp7gb>简体中文</option><option value="/vi/install_setup/configuration/" data-astro-cid-2z5xp7gb>Tiếng Việt</option><option value="/tr/install_setup/configuration/" data-astro-cid-2z5xp7gb>Türkçe</option><option value="/ru/install_setup/configuration/" selected data-astro-cid-2z5xp7gb>Русский</option><option value="/pt/install_setup/configuration/" data-astro-cid-2z5xp7gb>Português</option><option value="/ja/install_setup/configuration/" data-astro-cid-2z5xp7gb>日本語</option><option value="/da/install_setup/configuration/" data-astro-cid-2z5xp7gb>Dansk</option><option value="/fi/install_setup/configuration/" data-astro-cid-2z5xp7gb>Suomi</option><option value="/it/install_setup/configuration/" data-astro-cid-2z5xp7gb>Italiano</option><option value="/uk/install_setup/configuration/" data-astro-cid-2z5xp7gb>Українська</option></select><svg class="icon caret" data-astro-cid-2z5xp7gb="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 9.17a1 1 0 0 0-1.41 0L12 12.71 8.46 9.17a1 1 0 1 0-1.41 1.42l4.24 4.24a1.002 1.002 0 0 0 1.42 0L17 10.59a1.002 1.002 0 0 0 0-1.42Z"/></svg></label></starlight-lang-select></div></div></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-7pllvep4><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="gw-two-columns gw-has-toc" data-astro-cid-sfifgsse><aside class="gw-toc print:hidden" data-astro-cid-sfifgsse><div class="gw-toc-inner" data-astro-cid-sfifgsse><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>На этой странице<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Обзор</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#конфигурационный-файл-и-переменные-среды" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Конфигурационный файл и переменные среды</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#существующие-параметры-конфигурации" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Существующие параметры конфигурации</span></a><ul class="isMobile" style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#обязательные-параметры" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Обязательные параметры</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#необязательные-параметры" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Необязательные параметры</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-для-баз-данных-postgresql" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры для баз данных PostgreSQL</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-относящиеся-к-размещению-нескольких-деревьев" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры, относящиеся к размещению нескольких деревьев</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-аутентификации-oidc" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры аутентификации OIDC</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-только-для-функций-ии" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры только для функций ИИ</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#пример-конфигурационного-файла" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Пример конфигурационного файла</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">На этой странице</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Обзор</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#конфигурационный-файл-и-переменные-среды" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Конфигурационный файл и переменные среды</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#существующие-параметры-конфигурации" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Существующие параметры конфигурации</span></a><ul style="--depth: 1;" data-astro-cid-jugkfwgx><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#обязательные-параметры" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Обязательные параметры</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#необязательные-параметры" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Необязательные параметры</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-для-баз-данных-postgresql" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры для баз данных PostgreSQL</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-относящиеся-к-размещению-нескольких-деревьев" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры, относящиеся к размещению нескольких деревьев</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-аутентификации-oidc" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры аутентификации OIDC</span></a></li><li style="--depth: 1;" data-astro-cid-jugkfwgx><a href="#параметры-только-для-функций-ии" style="--depth: 1;" data-astro-cid-jugkfwgx><span style="--depth: 1;" data-astro-cid-jugkfwgx>Параметры только для функций ИИ</span></a></li></ul></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#пример-конфигурационного-файла" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Пример конфигурационного файла</span></a></li></ul></nav></starlight-toc><script type="module" src="/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-sfifgsse><main data-pagefind-body lang="ru" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><h1 id="_top" data-astro-cid-bebwqqxs>Конфигурация сервера</h1></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><starlight-image-zoom data-astro-cid-uhbei7rv="true"><template data-astro-cid-uhbei7rv><dialog class="starlight-image-zoom-dialog" data-astro-cid-uhbei7rv><button aria-label="Unzoom image" class="starlight-image-zoom-control" data-astro-cid-uhbei7rv><svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24" data-astro-cid-uhbei7rv><use href="#starlight-image-zoom-icon-unzoom" data-astro-cid-uhbei7rv></use></svg></button><figure data-astro-cid-uhbei7rv></figure></dialog></template><svg xmlns="http://www.w3.org/2000/svg" style="display:none" data-astro-cid-uhbei7rv><symbol id="starlight-image-zoom-icon-zoom" viewBox="0 0 24 24" data-astro-cid-uhbei7rv><path d="M9.79 12.79 4 18.59V17a1 1 0 0 0-2 0v4a1 1 0 0 0 .08.38 1 1 0 0 0 .54.54A1 1 0 0 0 3 22h4a1 1 0 0 0 0-2H5.41l5.8-5.79a1 1 0 0 0-1.42-1.42ZM21.92 2.62a1 1 0 0 0-.54-.54A1 1 0 0 0 21 2h-4a1 1 0 0 0 0 2h1.59l-5.8 5.79a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0L20 5.41V7a1 1 0 0 0 2 0V3a1 1 0 0 0-.08-.38Z" data-astro-cid-uhbei7rv></path></symbol><symbol id="starlight-image-zoom-icon-unzoom" viewBox="0 0 24 24" data-astro-cid-uhbei7rv><path d="M21.71 2.29a1 1 0 0 0-1.42 0l-5.79 5.8V6.5a1 1 0 0 0-2 0v4a1 1 0 0 0 .08.38 1 1 0 0 0 .54.54 1 1 0 0 0 .38.08h4a1 1 0 0 0 0-2h-1.59l5.8-5.79a1 1 0 0 0 0-1.42ZM10.88 12.58a1 1 0 0 0-.38-.08h-4a1 1 0 0 0 0 2h1.59l-5.8 5.79a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l5.79-5.8v1.59a1 1 0 0 0 2 0v-4a1 1 0 0 0-.08-.38 1 1 0 0 0-.54-.54Z" data-astro-cid-uhbei7rv></path></symbol></svg></starlight-image-zoom><script type="module" src="/_astro/ImageZoom.astro_astro_type_script_index_0_lang.BMacvPKd.js"></script><div class="sl-markdown-content"><p>При использовании стандартного образа Docker всю необходимую настройку можно выполнить в браузере. Однако в зависимости от способа развертывания может потребоваться настроить конфигурацию сервера.</p>
 <p>На этой странице перечислены все способы изменения конфигурации и все существующие параметры конфигурации.</p>
-<div class="sl-heading-wrapper level-h2"><h2 id="файл-конфигурации-и-переменные-окружения">Файл конфигурации и переменные окружения</h2><a class="sl-anchor-link" href="#файл-конфигурации-и-переменные-окружения"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Файл конфигурации и переменные окружения”</span></a></div>
-<p>Для настройки можно использовать файл конфигурации или переменные окружения.</p>
-<p>При использовании <a href="../deployment/">настройки на основе Docker Compose</a> можно подключить файл конфигурации, добавив следующий элемент списка под ключом <code dir="auto">volumes:</code> в блоке <code dir="auto">grampsweb:</code>:</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="конфигурационный-файл-и-переменные-среды">Конфигурационный файл и переменные среды</h2><a class="sl-anchor-link" href="#конфигурационный-файл-и-переменные-среды"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Конфигурационный файл и переменные среды”</span></a></div>
+<p>Для настройки можно использовать конфигурационный файл или переменные среды.</p>
+<p>При использовании <a href="../deployment/">настройки на основе Docker Compose</a> можно подключить конфигурационный файл, добавив следующий элемент списка под ключом <code dir="auto">volumes:</code> в блоке <code dir="auto">grampsweb:</code>:</p>
 <div class="expressive-code"><link rel="stylesheet" href="/_astro/ec.37f5r.css"><script type="module" src="/_astro/ec.0vx5m.js"></script><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="yaml"><code><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#E6EDF3;--1:#1F2328">      </span></span><span style="--0:#E6EDF3;--1:#1F2328">- </span><span style="--0:#A5D6FF;--1:#0A3069">/path/to/config.cfg:/app/config/config.cfg</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="      - /path/to/config.cfg:/app/config/config.cfg"><div></div></button></div></figure></div>
-<p>где <code dir="auto">/path/to/config.cfg</code> — путь к файлу конфигурации в файловой системе сервера (правая часть указывает путь в контейнере и не должна изменяться).</p>
-<p>При использовании переменных окружения:</p>
+<p>где <code dir="auto">/path/to/config.cfg</code> — путь к конфигурационному файлу в файловой системе вашего сервера (правая часть указывает путь в контейнере и не должна изменяться).</p>
+<p>При использовании переменных среды:</p>
 <ul>
-<li>добавьте префикс <code dir="auto">GRAMPSWEB_</code> к имени каждого параметра, чтобы получить имя переменной окружения;</li>
-<li>используйте двойное подчёркивание для вложенных параметров словаря, например <code dir="auto">GRAMPSWEB_THUMBNAIL_CACHE_CONFIG__CACHE_DEFAULT_TIMEOUT</code> задаст значение параметра конфигурации <code dir="auto">THUMBNAIL_CACHE_CONFIG['CACHE_DEFAULT_TIMEOUT']</code>.</li>
+<li>добавьте префикс <code dir="auto">GRAMPSWEB_</code> к имени каждого параметра, чтобы получить имя переменной среды;</li>
+<li>используйте двойное подчеркивание для вложенных параметров словаря, например <code dir="auto">GRAMPSWEB_THUMBNAIL_CACHE_CONFIG__CACHE_DEFAULT_TIMEOUT</code> задаст значение параметра конфигурации <code dir="auto">THUMBNAIL_CACHE_CONFIG['CACHE_DEFAULT_TIMEOUT']</code>.</li>
 </ul>
-<p>Обратите внимание, что параметры конфигурации, заданные через окружение, имеют приоритет над параметрами из файла конфигурации. Если заданы оба варианта, «побеждает» переменная окружения.</p>
-<aside aria-label="Переменные окружения без префикса объявлены устаревшими" class="starlight-aside starlight-aside--caution"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 16a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm10.67 1.47-8.05-14a3 3 0 0 0-5.24 0l-8 14A3 3 0 0 0 3.94 22h16.12a3 3 0 0 0 2.61-4.53Zm-1.73 2a1 1 0 0 1-.88.51H3.94a1 1 0 0 1-.88-.51 1 1 0 0 1 0-1l8-14a1 1 0 0 1 1.78 0l8.05 14a1 1 0 0 1 .05 1.02v-.02ZM12 8a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0V9a1 1 0 0 0-1-1Z"></path></svg>Переменные окружения без префикса объявлены устаревшими</p><div class="starlight-aside__content"><p>По историческим причинам несколько параметров — <code dir="auto">TREE</code>, <code dir="auto">SECRET_KEY</code>, <code dir="auto">USER_DB_URI</code>, <code dir="auto">POSTGRES_USER</code>, <code dir="auto">POSTGRES_PASSWORD</code>, <code dir="auto">MEDIA_BASE_DIR</code>, <code dir="auto">SEARCH_INDEX_DIR</code>, <code dir="auto">EMAIL_HOST</code>, <code dir="auto">EMAIL_PORT</code>, <code dir="auto">EMAIL_HOST_USER</code>, <code dir="auto">EMAIL_HOST_PASSWORD</code>, <code dir="auto">DEFAULT_FROM_EMAIL</code>, <code dir="auto">BASE_URL</code> и <code dir="auto">STATIC_PATH</code> — всё ещё можно задавать через переменные окружения <em>без</em> префикса <code dir="auto">GRAMPSWEB_</code>. Такой способ объявлен устаревшим, при запуске записывается предупреждение, а в будущем выпуске он перестанет работать. Всегда используйте форму с префиксом, например <code dir="auto">GRAMPSWEB_TREE</code> вместо <code dir="auto">TREE</code>.</p><p>Обратите внимание, что это касается только переменных окружения. В файле конфигурации имена параметров всегда указываются без префикса.</p></div></aside>
-<aside aria-label="Проверка устаревших параметров" class="starlight-aside starlight-aside--tip"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path fill-rule="evenodd" d="M1.44 8.855v-.001l3.527-3.516c.34-.344.802-.541 1.285-.548h6.649l.947-.947c3.07-3.07 6.207-3.072 7.62-2.868a1.821 1.821 0 0 1 1.557 1.557c.204 1.413.203 4.55-2.868 7.62l-.946.946v6.649a1.845 1.845 0 0 1-.549 1.286l-3.516 3.528a1.844 1.844 0 0 1-3.11-.944l-.858-4.275-4.52-4.52-2.31-.463-1.964-.394A1.847 1.847 0 0 1 .98 10.693a1.843 1.843 0 0 1 .46-1.838Zm5.379 2.017-3.873-.776L6.32 6.733h4.638l-4.14 4.14Zm8.403-5.655c2.459-2.46 4.856-2.463 5.89-2.33.134 1.035.13 3.432-2.329 5.891l-6.71 6.71-3.561-3.56 6.71-6.711Zm-1.318 15.837-.776-3.873 4.14-4.14v4.639l-3.364 3.374Z" clip-rule="evenodd"></path><path d="M9.318 18.345a.972.972 0 0 0-1.86-.561c-.482 1.435-1.687 2.204-2.934 2.619a8.22 8.22 0 0 1-1.23.302c.062-.365.157-.79.303-1.229.415-1.247 1.184-2.452 2.62-2.935a.971.971 0 1 0-.62-1.842c-.12.04-.236.084-.35.13-2.02.828-3.012 2.588-3.493 4.033a10.383 10.383 0 0 0-.51 2.845l-.001.016v.063c0 .536.434.972.97.972H2.24a7.21 7.21 0 0 0 .878-.065c.527-.063 1.248-.19 2.02-.447 1.445-.48 3.205-1.472 4.033-3.494a5.828 5.828 0 0 0 .147-.407Z"></path></svg>Проверка устаревших параметров</p><div class="starlight-aside__content"><p>Устаревшие параметры конфигурации, от которых всё ещё зависит ваш сервер, — например, переменные окружения без префикса, <code dir="auto">SEARCH_INDEX_DIR</code> или <code dir="auto">EMAIL_USE_TLS</code> — при запуске записываются в журнал как предупреждения. Начиная с Gramps Web API 3.22, они также перечисляются вместе с заменой и версией, в которой поддержка будет удалена, в верхней части страницы <strong>Сведения о системе</strong> (доступной через значок пользователя на верхней панели приложения), если вы вошли в систему как администратор.</p><p>Настройки электронной почты и базовый URL, сохранённые в базе данных мастером первоначальной настройки старых версий, также перечисляются на этой странице. Задайте их в конфигурации в соответствии со сохранёнными значениями; предупреждение исчезнет после их совпадения.</p></div></aside>
+<p>Обратите внимание, что параметры конфигурации, заданные через среду, имеют приоритет над параметрами из конфигурационного файла. Если заданы оба варианта, «побеждает» переменная среды.</p>
+<aside aria-label="Переменные среды без префикса объявлены устаревшими" class="starlight-aside starlight-aside--caution"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 16a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm10.67 1.47-8.05-14a3 3 0 0 0-5.24 0l-8 14A3 3 0 0 0 3.94 22h16.12a3 3 0 0 0 2.61-4.53Zm-1.73 2a1 1 0 0 1-.88.51H3.94a1 1 0 0 1-.88-.51 1 1 0 0 1 0-1l8-14a1 1 0 0 1 1.78 0l8.05 14a1 1 0 0 1 .05 1.02v-.02ZM12 8a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0V9a1 1 0 0 0-1-1Z"></path></svg>Переменные среды без префикса объявлены устаревшими</p><div class="starlight-aside__content"><p>По историческим причинам несколько параметров — <code dir="auto">TREE</code>, <code dir="auto">SECRET_KEY</code>, <code dir="auto">USER_DB_URI</code>, <code dir="auto">POSTGRES_USER</code>, <code dir="auto">POSTGRES_PASSWORD</code>, <code dir="auto">MEDIA_BASE_DIR</code>, <code dir="auto">SEARCH_INDEX_DIR</code>, <code dir="auto">EMAIL_HOST</code>, <code dir="auto">EMAIL_PORT</code>, <code dir="auto">EMAIL_HOST_USER</code>, <code dir="auto">EMAIL_HOST_PASSWORD</code>, <code dir="auto">DEFAULT_FROM_EMAIL</code>, <code dir="auto">BASE_URL</code> и <code dir="auto">STATIC_PATH</code> — по-прежнему можно задавать через переменную среды <em>без</em> префикса <code dir="auto">GRAMPSWEB_</code>. Это устаревший способ, при запуске в журнал записывается предупреждение, а в будущем выпуске он перестанет работать. Всегда используйте форму с префиксом, например <code dir="auto">GRAMPSWEB_TREE</code> вместо <code dir="auto">TREE</code>.</p><p>Обратите внимание, что это относится только к переменным среды. В конфигурационном файле имена параметров всегда используются без префикса.</p></div></aside>
+<aside aria-label="Проверка устаревших параметров" class="starlight-aside starlight-aside--tip"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path fill-rule="evenodd" d="M1.44 8.855v-.001l3.527-3.516c.34-.344.802-.541 1.285-.548h6.649l.947-.947c3.07-3.07 6.207-3.072 7.62-2.868a1.821 1.821 0 0 1 1.557 1.557c.204 1.413.203 4.55-2.868 7.62l-.946.946v6.649a1.845 1.845 0 0 1-.549 1.286l-3.516 3.528a1.844 1.844 0 0 1-3.11-.944l-.858-4.275-4.52-4.52-2.31-.463-1.964-.394A1.847 1.847 0 0 1 .98 10.693a1.843 1.843 0 0 1 .46-1.838Zm5.379 2.017-3.873-.776L6.32 6.733h4.638l-4.14 4.14Zm8.403-5.655c2.459-2.46 4.856-2.463 5.89-2.33.134 1.035.13 3.432-2.329 5.891l-6.71 6.71-3.561-3.56 6.71-6.711Zm-1.318 15.837-.776-3.873 4.14-4.14v4.639l-3.364 3.374Z" clip-rule="evenodd"></path><path d="M9.318 18.345a.972.972 0 0 0-1.86-.561c-.482 1.435-1.687 2.204-2.934 2.619a8.22 8.22 0 0 1-1.23.302c.062-.365.157-.79.303-1.229.415-1.247 1.184-2.452 2.62-2.935a.971.971 0 1 0-.62-1.842c-.12.04-.236.084-.35.13-2.02.828-3.012 2.588-3.493 4.033a10.383 10.383 0 0 0-.51 2.845l-.001.016v.063c0 .536.434.972.97.972H2.24a7.21 7.21 0 0 0 .878-.065c.527-.063 1.248-.19 2.02-.447 1.445-.48 3.205-1.472 4.033-3.494a5.828 5.828 0 0 0 .147-.407Z"></path></svg>Проверка устаревших параметров</p><div class="starlight-aside__content"><p>Устаревшие параметры конфигурации, от которых по-прежнему зависит ваш сервер, — например, переменные среды без префикса, <code dir="auto">SEARCH_INDEX_DIR</code> или <code dir="auto">EMAIL_USE_TLS</code> — при запуске записываются в журнал как предупреждения. Начиная с Gramps Web API 3.22 они также отображаются вместе с заменой и версией, в которой поддержка будет удалена, в верхней части страницы <strong>Сведения о системе</strong> (доступной через значок пользователя на верхней панели приложения), если вы вошли в систему как администратор.</p><p>Настройки электронной почты и базовый URL, которые мастер первоначальной настройки старых версий сохранял в базе данных, также отображаются там. Задайте их в конфигурации в соответствии со сохраненными значениями; предупреждение исчезнет после их совпадения.</p></div></aside>
 <div class="sl-heading-wrapper level-h2"><h2 id="существующие-параметры-конфигурации">Существующие параметры конфигурации</h2><a class="sl-anchor-link" href="#существующие-параметры-конфигурации"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Существующие параметры конфигурации”</span></a></div>
-<p>Доступны следующие параметры конфигурации.</p>
+<p>Существуют следующие параметры конфигурации.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="обязательные-параметры">Обязательные параметры</h3><a class="sl-anchor-link" href="#обязательные-параметры"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Обязательные параметры”</span></a></div>
 <table>
 <thead>
 <tr>
-<th>Key</th>
-<th>Description</th>
+<th>Ключ</th>
+<th>Описание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code dir="auto">TREE</code></td>
-<td>Имя базы данных генеалогического древа, которую следует использовать. Просмотреть доступные деревья можно с помощью <code dir="auto">gramps -l</code>. Если дерева с таким именем не существует, будет создано новое пустое дерево.</td>
+<td>Имя базы данных семейного дерева, которую следует использовать. Доступные деревья можно просмотреть с помощью <code dir="auto">gramps -l</code>. Если дерева с таким именем не существует, будет создано новое пустое дерево.</td>
 </tr>
 <tr>
 <td><code dir="auto">SECRET_KEY</code></td>
-<td>Секретный ключ Flask. Секрет нельзя разглашать. Его изменение сделает недействительными все токены доступа.</td>
+<td>Секретный ключ Flask. Секрет нельзя публиковать. Его изменение сделает недействительными все токены доступа.</td>
 </tr>
 <tr>
 <td><code dir="auto">USER_DB_URI</code></td>
-<td>URL базы данных пользователей. Допускается любой URL, совместимый с SQLAlchemy.</td>
+<td>URL базы данных пользователей. Разрешен любой URL, совместимый с SQLAlchemy.</td>
+</tr>
+<tr>
+<td><code dir="auto">CELERY_CONFIG</code></td>
+<td>Настройки фоновой очереди задач Celery. В рабочей среде этот параметр обязателен вместе с запущенным рабочим процессом Celery; без него длительные задачи блокируют сервер и могут быть завершены до окончания работы. Может отсутствовать только в режиме разработки или при пробном использовании Gramps Web. Задайте как минимум <code dir="auto">GRAMPSWEB_CELERY_CONFIG__broker_url</code> и <code dir="auto">GRAMPSWEB_CELERY_CONFIG__result_backend</code>, например <code dir="auto">redis://grampsweb_redis:6379/0</code>. Все параметры см. в разделе <a href="https://docs.celeryq.dev/en/stable/userguide/configuration.html">Celery</a>.</td>
 </tr>
 </tbody>
 </table>
@@ -117,34 +121,34 @@
 <table>
 <thead>
 <tr>
-<th>Key</th>
-<th>Description</th>
+<th>Ключ</th>
+<th>Описание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code dir="auto">MEDIA_BASE_DIR</code></td>
-<td>Путь к базовому каталогу файлов мультимедиа, переопределяющий базовый каталог мультимедиа, заданный в Gramps. При использовании <a href="../s3/">S3</a> должен иметь вид <code dir="auto">s3://&lt;bucket_name&gt;</code></td>
+<td>Путь, используемый в качестве базового каталога медиафайлов, заменяющий базовый каталог медиафайлов, заданный в Gramps. При использовании <a href="../s3/">S3</a> должен иметь форму <code dir="auto">s3://&lt;bucket_name&gt;</code></td>
 </tr>
 <tr>
 <td><code dir="auto">TREE_ID</code></td>
-<td>Имя каталога базы данных генеалогического древа, используемого в режиме одного дерева (когда <code dir="auto">TREE</code> не задан как <code dir="auto">*</code>). Если параметр задан, сервер идентифицирует дерево по имени его каталога, а не по отображаемому имени, что лучше подходит для переименования. Параметр необходим, если вы хотите переименовать дерево через API. Имя каталога можно найти с помощью <code dir="auto">GET /api/trees/-</code> (поле <code dir="auto">id</code>).</td>
+<td>Имя каталога базы данных семейного дерева, используемое в режиме одного дерева (когда для <code dir="auto">TREE</code> не задано значение <code dir="auto">*</code>). Если задано, сервер идентифицирует дерево по имени каталога, а не по отображаемому имени, что надежнее при переименовании. Требуется, если вы хотите переименовать дерево через API. Имя каталога можно узнать с помощью <code dir="auto">GET /api/trees/-</code> (поле <code dir="auto">id</code>).</td>
 </tr>
 <tr>
 <td><code dir="auto">SEARCH_INDEX_DB_URI</code></td>
-<td>URL базы данных поискового индекса. В качестве серверных компонентов разрешены только <code dir="auto">sqlite</code> и <code dir="auto">postgresql</code>. По умолчанию используется <code dir="auto">sqlite:///indexdir/search_index.db</code>, при этом файл SQLite создаётся в каталоге <code dir="auto">indexdir</code> относительно пути, из которого запущен скрипт.</td>
+<td>URL базы данных для поискового индекса. В качестве серверных частей разрешены только <code dir="auto">sqlite</code> или <code dir="auto">postgresql</code>. По умолчанию используется <code dir="auto">sqlite:///indexdir/search_index.db</code>, при этом файл SQLite создается в каталоге <code dir="auto">indexdir</code> относительно пути, из которого запущен скрипт.</td>
 </tr>
 <tr>
 <td><code dir="auto">SEARCH_INDEX_DIR</code></td>
-<td><strong>Устаревший параметр</strong> (используйте вместо него <code dir="auto">SEARCH_INDEX_DB_URI</code>). Каталог, содержащий поисковый индекс. Если задан, а <code dir="auto">SEARCH_INDEX_DB_URI</code> не задан, URL поискового индекса формируется как <code dir="auto">sqlite:///&lt;SEARCH_INDEX_DIR&gt;/search_index.db</code>.</td>
+<td><strong>Устарело</strong> (используйте вместо этого <code dir="auto">SEARCH_INDEX_DB_URI</code>). Каталог, содержащий поисковый индекс. Если задано, а <code dir="auto">SEARCH_INDEX_DB_URI</code> не задан, URL поискового индекса формируется как <code dir="auto">sqlite:///&lt;SEARCH_INDEX_DIR&gt;/search_index.db</code>.</td>
 </tr>
 <tr>
 <td><code dir="auto">STATIC_PATH</code></td>
-<td>Путь, из которого следует предоставлять статические файлы (например, статический веб-интерфейс).</td>
+<td>Путь, из которого следует отдавать статические файлы (например, статическую веб-часть интерфейса)</td>
 </tr>
 <tr>
 <td><code dir="auto">BASE_URL</code></td>
-<td>Базовый URL, по которому доступен API (например, <code dir="auto">https://mygramps.mydomain.com/</code>). Он необходим, например, для формирования корректных ссылок сброса пароля. Для Web Push также требуется общедоступный URL HTTPS; URL по умолчанию <code dir="auto">http://localhost/</code> отключает Web Push. При настройке этого параметра через окружение используйте <code dir="auto">GRAMPSWEB_BASE_URL</code>.</td>
+<td>Базовый URL, по которому доступен API (например, <code dir="auto">https://mygramps.mydomain.com/</code>). Он необходим, например, для формирования правильных ссылок для сброса пароля. Для Web Push также требуется общедоступный URL HTTPS; URL по умолчанию <code dir="auto">http://localhost/</code> отключает Web Push. При настройке этого параметра через среду используйте <code dir="auto">GRAMPSWEB_BASE_URL</code>.</td>
 </tr>
 <tr>
 <td><code dir="auto">CORS_ORIGINS</code></td>
@@ -152,144 +156,140 @@
 </tr>
 <tr>
 <td><code dir="auto">EMAIL_HOST</code></td>
-<td>Узел SMTP-сервера (например, для отправки писем со ссылками сброса пароля).</td>
+<td>Имя хоста SMTP-сервера (например, для отправки писем со ссылкой на сброс пароля)</td>
 </tr>
 <tr>
 <td><code dir="auto">EMAIL_PORT</code></td>
-<td>Порт SMTP-сервера. По умолчанию — 465.</td>
+<td>Порт SMTP-сервера. По умолчанию 465</td>
 </tr>
 <tr>
 <td><code dir="auto">EMAIL_HOST_USER</code></td>
-<td>Имя пользователя SMTP-сервера.</td>
+<td>Имя пользователя SMTP-сервера</td>
 </tr>
 <tr>
 <td><code dir="auto">EMAIL_HOST_PASSWORD</code></td>
-<td>Пароль SMTP-сервера.</td>
+<td>Пароль SMTP-сервера</td>
 </tr>
 <tr>
 <td><code dir="auto">EMAIL_USE_TLS</code></td>
-<td><strong>Устаревший параметр</strong> (используйте вместо него <code dir="auto">EMAIL_USE_SSL</code> или <code dir="auto">EMAIL_USE_STARTTLS</code>). Логическое значение, указывающее, следует ли использовать TLS для отправки писем. По умолчанию — <code dir="auto">True</code>. При использовании STARTTLS задайте значение <code dir="auto">False</code> и используйте порт, отличный от 25.</td>
+<td><strong>Устарело</strong> (используйте вместо этого <code dir="auto">EMAIL_USE_SSL</code> или <code dir="auto">EMAIL_USE_STARTTLS</code>). Логическое значение, указывающее, следует ли использовать TLS для отправки писем. По умолчанию <code dir="auto">True</code>. При использовании STARTTLS задайте значение <code dir="auto">False</code> и используйте порт, отличный от 25.</td>
 </tr>
 <tr>
 <td><code dir="auto">EMAIL_USE_SSL</code></td>
-<td>Логическое значение, указывающее, следует ли использовать неявный SSL/TLS для SMTP (начиная с версии v3.6.0). По умолчанию — <code dir="auto">True</code>, если <code dir="auto">EMAIL_USE_TLS</code> явно не задан. Обычно используется с портом 465.</td>
+<td>Логическое значение, указывающее, следует ли использовать неявный SSL/TLS для SMTP (v3.6.0+). По умолчанию <code dir="auto">True</code>, если <code dir="auto">EMAIL_USE_TLS</code> явно не задан. Обычно используется с портом 465.</td>
 </tr>
 <tr>
 <td><code dir="auto">EMAIL_USE_STARTTLS</code></td>
-<td>Логическое значение, указывающее, следует ли использовать явный STARTTLS для SMTP (начиная с версии v3.6.0). По умолчанию — <code dir="auto">False</code>. Обычно используется с портом 587 или 25.</td>
+<td>Логическое значение, указывающее, следует ли использовать явный STARTTLS для SMTP (v3.6.0+). По умолчанию <code dir="auto">False</code>. Обычно используется с портом 587 или 25.</td>
 </tr>
 <tr>
 <td><code dir="auto">DEFAULT_FROM_EMAIL</code></td>
-<td>Адрес «От» для автоматических писем.</td>
+<td>Адрес отправителя для автоматических писем</td>
 </tr>
 <tr>
 <td><code dir="auto">THUMBNAIL_CACHE_CONFIG</code></td>
-<td>Словарь с параметрами кэша миниатюр. Возможные параметры см. в документации <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a>.</td>
+<td>Словарь с настройками кэша миниатюр. Возможные настройки см. в документации <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a>.</td>
 </tr>
 <tr>
 <td><code dir="auto">REQUEST_CACHE_CONFIG</code></td>
-<td>Словарь с параметрами кэша запросов. Возможные параметры см. в документации <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a>.</td>
+<td>Словарь с настройками кэша запросов. Возможные настройки см. в документации <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a>.</td>
 </tr>
 <tr>
 <td><code dir="auto">PERSISTENT_CACHE_CONFIG</code></td>
-<td>Словарь с параметрами постоянного кэша, используемого, например, для телеметрии. Возможные параметры см. в документации <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a>.</td>
-</tr>
-<tr>
-<td><code dir="auto">CELERY_CONFIG</code></td>
-<td>Параметры фоновой очереди задач Celery. Возможные параметры см. в документации <a href="https://docs.celeryq.dev/en/stable/userguide/configuration.html">Celery</a>.</td>
+<td>Словарь с настройками постоянного кэша, используемого, например, для телеметрии. Возможные настройки см. в документации <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a>.</td>
 </tr>
 <tr>
 <td><code dir="auto">REPORT_DIR</code></td>
-<td>Временный каталог, в котором сохраняются результаты выполнения отчётов Gramps.</td>
+<td>Временный каталог, в котором хранится результат выполнения отчетов Gramps</td>
 </tr>
 <tr>
 <td><code dir="auto">EXPORT_DIR</code></td>
-<td>Временный каталог, в котором сохраняются результаты экспорта базы данных Gramps.</td>
+<td>Временный каталог, в котором хранится результат экспорта базы данных Gramps</td>
 </tr>
 <tr>
 <td><code dir="auto">BACKUP_DIR</code></td>
-<td>Каталог, в котором хранятся <a href="../../administration/backups/">резервные копии</a>, в отдельном подкаталоге для каждого дерева (v3.24.0+). Если параметр не задан (значение по умолчанию), резервные копии нельзя сохранять на сервере, но их по-прежнему можно восстанавливать из загруженного файла. Используйте постоянное расположение, например том Docker, и предпочтительно такое, которое само резервируется или синхронизируется в другом месте.</td>
+<td>Каталог, в котором хранятся <a href="../../administration/backups/">резервные копии</a>, в отдельном подкаталоге для каждого дерева (v3.24.0+). Если не задано (по умолчанию), резервные копии нельзя сохранять на сервере, но их по-прежнему можно восстанавливать из загруженного файла. Используйте постоянное расположение, например том Docker, и предпочтительно такое, для которого также выполняется резервное копирование или синхронизация в другом месте.</td>
 </tr>
 <tr>
 <td><code dir="auto">BACKUP_KEEP</code></td>
-<td>Количество сохраняемых резервных копий для каждого дерева; более старые копии удаляются при создании новой резервной копии (v3.24.0+). По умолчанию — <code dir="auto">5</code>.</td>
+<td>Количество хранимых резервных копий для каждого дерева; более старые удаляются при создании новой резервной копии (v3.24.0+). По умолчанию <code dir="auto">5</code></td>
 </tr>
 <tr>
 <td><code dir="auto">RATE_LIMIT_BACKUP</code></td>
-<td>Ограничение частоты создания резервных копий для каждого дерева (v3.24.0+). По умолчанию — <code dir="auto">"10 per day"</code>.</td>
+<td>Ограничение частоты создания резервных копий для каждого дерева (v3.24.0+). По умолчанию <code dir="auto">"10 per day"</code></td>
 </tr>
 <tr>
 <td><code dir="auto">RATE_LIMIT_MEDIA_ARCHIVE</code></td>
-<td>Ограничение частоты создания архивов мультимедиа на странице экспорта. По умолчанию — <code dir="auto">"1 per hour"</code>.</td>
+<td>Ограничение частоты создания медиаархивов на странице экспорта. По умолчанию <code dir="auto">"1 per hour"</code></td>
 </tr>
 <tr>
 <td><code dir="auto">REGISTRATION_DISABLED</code></td>
-<td>Если значение равно <code dir="auto">True</code>, регистрация новых пользователей запрещена (по умолчанию <code dir="auto">False</code>). Начиная с Gramps Web API 3.26, страница входа также скрывает ссылку регистрации.</td>
+<td>Если имеет значение <code dir="auto">True</code>, запрещает регистрацию новых пользователей (по умолчанию <code dir="auto">False</code>). Начиная с Gramps Web API 3.26, страница входа также скрывает ссылку для регистрации.</td>
 </tr>
 <tr>
 <td><code dir="auto">PROXY_FIX_X_FOR</code></td>
-<td>Количество доверенных обратных прокси перед Gramps Web (v3.26.0+). Установите значение <code dir="auto">1</code>, если сервер находится за одним обратным прокси, чтобы ограничения частоты применялись для каждого клиента, а не ко всем пользователям вместе. По умолчанию — <code dir="auto">0</code>. Устанавливайте этот параметр только в том случае, если доступ к серверу осуществляется исключительно через эти прокси.</td>
+<td>Количество доверенных обратных прокси перед Gramps Web (v3.26.0+). Установите значение <code dir="auto">1</code> при использовании одного обратного прокси, чтобы ограничения частоты применялись к каждому клиенту, а не ко всем пользователям вместе. По умолчанию <code dir="auto">0</code>. Устанавливайте этот параметр только в том случае, если доступ к серверу осуществляется исключительно через эти прокси.</td>
 </tr>
 <tr>
 <td><code dir="auto">DISABLE_TELEMETRY</code></td>
-<td>Если значение равно <code dir="auto">True</code>, телеметрия статистики отключена (по умолчанию <code dir="auto">False</code>). Подробнее см. в разделе <a href="../telemetry/">телеметрия</a>.</td>
+<td>Если имеет значение <code dir="auto">True</code>, отключает сбор статистики телеметрии (по умолчанию <code dir="auto">False</code>). Подробнее см. в разделе <a href="../telemetry/">телеметрии</a>.</td>
 </tr>
 <tr>
 <td><code dir="auto">PILLOW_MAX_IMAGE_PIXELS</code></td>
-<td>Задаёт параметр <code dir="auto">PIL.Image.MAX_IMAGE_PIXELS</code>, который указывает количество пикселей, допустимое для обрабатываемого изображения. Подробнее см. в <a href="https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.MAX_IMAGE_PIXELS">документации</a>.</td>
+<td>Задает параметр <code dir="auto">PIL.Image.MAX_IMAGE_PIXELS</code>, который определяет количество пикселей, которое может содержать обрабатываемое изображение. Подробнее см. в <a href="https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.MAX_IMAGE_PIXELS">документации</a>.</td>
 </tr>
 <tr>
 <td><code dir="auto">MAX_THUMBNAIL_FILE_BYTES</code></td>
-<td>Задаёт жёсткое максимальное ограничение размера файлов миниатюр. По умолчанию — <code dir="auto">50 * 1024 * 1024</code> (50 МБ). Увеличение этого значения может значительно повысить потребление памяти и привести к сбоям из-за нехватки памяти или потере данных, если большие файлы распаковываются в памяти.</td>
+<td>Задает максимальный размер файла миниатюры. По умолчанию <code dir="auto">50 * 1024 * 1024</code> (50 МБ). Увеличение этого значения может значительно повысить потребление памяти и привести к сбоям из-за нехватки памяти или потере данных, если большие файлы распаковываются в памяти.</td>
 </tr>
 </tbody>
 </table>
-<aside aria-label="Note" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"></path></svg>Note</p><div class="starlight-aside__content"><p>При использовании переменных окружения для настройки логические параметры, такие как <code dir="auto">EMAIL_USE_SSL</code>, должны иметь значение в виде строки <code dir="auto">true</code> или <code dir="auto">false</code> (с учётом регистра!).</p></div></aside>
+<aside aria-label="Note" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"></path></svg>Note</p><div class="starlight-aside__content"><p>При использовании переменных среды для настройки логические параметры, такие как <code dir="auto">EMAIL_USE_SSL</code>, должны иметь значение либо строки <code dir="auto">true</code>, либо <code dir="auto">false</code> (с учетом регистра!).</p></div></aside>
 <div class="sl-heading-wrapper level-h3"><h3 id="параметры-для-баз-данных-postgresql">Параметры для баз данных PostgreSQL</h3><a class="sl-anchor-link" href="#параметры-для-баз-данных-postgresql"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Параметры для баз данных PostgreSQL”</span></a></div>
-<p>Эти параметры обязательны, если ваши генеалогические деревья размещены в <a href="../postgres/">базе данных PostgreSQL</a> с использованием дополнения SharedPostgreSQL.</p>
+<p>Эти параметры обязательны, если ваши семейные деревья размещены в <a href="../postgres/">базе данных PostgreSQL</a> с использованием дополнения SharedPostgreSQL.</p>
 <table>
 <thead>
 <tr>
-<th>Key</th>
-<th>Description</th>
+<th>Ключ</th>
+<th>Описание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code dir="auto">POSTGRES_USER</code></td>
-<td>Имя пользователя для подключения к базе данных.</td>
+<td>Имя пользователя для подключения к базе данных</td>
 </tr>
 <tr>
 <td><code dir="auto">POSTGRES_PASSWORD</code></td>
-<td>Пароль пользователя базы данных.</td>
+<td>Пароль пользователя базы данных</td>
 </tr>
 </tbody>
 </table>
 <div class="sl-heading-wrapper level-h3"><h3 id="параметры-относящиеся-к-размещению-нескольких-деревьев">Параметры, относящиеся к размещению нескольких деревьев</h3><a class="sl-anchor-link" href="#параметры-относящиеся-к-размещению-нескольких-деревьев"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Параметры, относящиеся к размещению нескольких деревьев”</span></a></div>
-<p>Следующие параметры относятся к <a href="../multi-tree/">размещению нескольких деревьев</a>.</p>
+<p>Следующие параметры используются при <a href="../multi-tree/">размещении нескольких деревьев</a>.</p>
 <table>
 <thead>
 <tr>
-<th>Key</th>
-<th>Description</th>
+<th>Ключ</th>
+<th>Описание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code dir="auto">MEDIA_PREFIX_TREE</code></td>
-<td>Логическое значение, указывающее, следует ли использовать отдельный подкаталог для файлов мультимедиа каждого дерева. По умолчанию — <code dir="auto">False</code>, однако настоятельно рекомендуется использовать <code dir="auto">True</code> в конфигурации с несколькими деревьями.</td>
+<td>Логическое значение, указывающее, следует ли использовать отдельный подкаталог для медиафайлов каждого дерева. По умолчанию <code dir="auto">False</code>, но при размещении нескольких деревьев настоятельно рекомендуется использовать <code dir="auto">True</code></td>
 </tr>
 <tr>
 <td><code dir="auto">NEW_DB_BACKEND</code></td>
-<td>Серверный компонент базы данных, используемый для вновь создаваемых генеалогических деревьев. Допустимы значения <code dir="auto">sqlite</code> и <code dir="auto">sharedpostgresql</code>. По умолчанию — <code dir="auto">sqlite</code>. Значение <code dir="auto">postgresql</code> всё ещё принимается, но объявлено устаревшим, поскольку серверный компонент PostgreSQL будет удалён в Gramps Web API 4.0.</td>
+<td>Серверная часть базы данных, используемая для вновь создаваемых семейных деревьев. Должна иметь значение <code dir="auto">sqlite</code> или <code dir="auto">sharedpostgresql</code>. По умолчанию <code dir="auto">sqlite</code>. Значение <code dir="auto">postgresql</code> по-прежнему принимается, но объявлено устаревшим, поскольку серверная часть PostgreSQL будет удалена из Gramps Web API 4.0.</td>
 </tr>
 <tr>
 <td><code dir="auto">POSTGRES_HOST</code></td>
-<td>Имя узла сервера PostgreSQL, используемого для создания новых деревьев при конфигурации с несколькими деревьями и серверным компонентом SharedPostgreSQL.</td>
+<td>Имя хоста сервера PostgreSQL, используемого для создания новых деревьев при размещении нескольких деревьев с серверной частью SharedPostgreSQL</td>
 </tr>
 <tr>
 <td><code dir="auto">POSTGRES_PORT</code></td>
-<td>Порт сервера PostgreSQL, используемого для создания новых деревьев при конфигурации с несколькими деревьями и серверным компонентом SharedPostgreSQL.</td>
+<td>Порт сервера PostgreSQL, используемого для создания новых деревьев при размещении нескольких деревьев с серверной частью SharedPostgreSQL</td>
 </tr>
 </tbody>
 </table>
@@ -298,58 +298,58 @@
 <table>
 <thead>
 <tr>
-<th>Key</th>
-<th>Description</th>
+<th>Ключ</th>
+<th>Описание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code dir="auto">OIDC_ENABLED</code></td>
-<td>Логическое значение, указывающее, следует ли включить аутентификацию OIDC. По умолчанию — <code dir="auto">False</code>.</td>
+<td>Логическое значение, указывающее, следует ли включить аутентификацию OIDC. По умолчанию <code dir="auto">False</code>.</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_ISSUER</code></td>
-<td>URL издателя поставщика OIDC (для пользовательских поставщиков OIDC).</td>
+<td>URL издателя OIDC (для пользовательских поставщиков OIDC)</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_CLIENT_ID</code></td>
-<td>Идентификатор клиента OAuth (для пользовательских поставщиков OIDC).</td>
+<td>Идентификатор клиента OAuth (для пользовательских поставщиков OIDC)</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_CLIENT_SECRET</code></td>
-<td>Секрет клиента OAuth (для пользовательских поставщиков OIDC).</td>
+<td>Секрет клиента OAuth (для пользовательских поставщиков OIDC)</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_NAME</code></td>
-<td>Пользовательское отображаемое имя поставщика. По умолчанию — <code dir="auto">"OIDC"</code>.</td>
+<td>Пользовательское отображаемое имя поставщика. По умолчанию <code dir="auto">"OIDC"</code></td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_SCOPES</code></td>
-<td>Области OAuth. По умолчанию — <code dir="auto">"openid email profile"</code>.</td>
+<td>Области OAuth. По умолчанию <code dir="auto">"openid email profile"</code></td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_USERNAME_CLAIM</code></td>
-<td>Утверждение, используемое для имени пользователя. По умолчанию — <code dir="auto">"preferred_username"</code>.</td>
+<td>Утверждение, используемое для имени пользователя. По умолчанию <code dir="auto">"preferred_username"</code></td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_OPENID_CONFIG_URL</code></td>
-<td>Необязательно: URL конечной точки конфигурации OpenID Connect (если не используется стандартный <code dir="auto">/.well-known/openid-configuration</code>).</td>
+<td>Необязательно: URL конечной точки конфигурации OpenID Connect (если не используется стандартный <code dir="auto">/.well-known/openid-configuration</code>)</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_PKCE</code></td>
-<td>Логическое значение, указывающее, следует ли использовать PKCE. Если параметр не задан, PKCE используется, когда документ обнаружения поставщика содержит <code dir="auto">S256</code>. См. раздел <a href="../oidc/#pkce">PKCE</a>.</td>
+<td>Логическое значение, указывающее, следует ли использовать PKCE. Если не задано, PKCE используется, когда в документе обнаружения поставщика указано <code dir="auto">S256</code>. См. раздел <a href="../oidc/#pkce">PKCE</a></td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_DISABLE_LOCAL_AUTH</code></td>
-<td>Логическое значение, указывающее, следует ли отключить локальную аутентификацию по имени пользователя и паролю. По умолчанию — <code dir="auto">False</code>.</td>
+<td>Логическое значение, указывающее, следует ли отключить локальную аутентификацию по имени пользователя и паролю. По умолчанию <code dir="auto">False</code></td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_AUTO_REDIRECT</code></td>
-<td>Логическое значение, указывающее, следует ли автоматически перенаправлять пользователя в OIDC, если настроен только один поставщик. По умолчанию — <code dir="auto">False</code>.</td>
+<td>Логическое значение, указывающее, следует ли автоматически перенаправлять на OIDC, когда настроен только один поставщик. По умолчанию <code dir="auto">False</code></td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_ALLOWED_REDIRECT_URIS</code></td>
-<td>Список URI <code dir="auto">https</code>, по которым нативные приложения могут получать результат входа (v3.26.0+); задаётся как список JSON в переменной окружения. По умолчанию список пуст. Требуется только в том случае, если это указано в документации нативного приложения. См. раздел <a href="../oidc/#нативные-приложения">Нативные приложения</a>.</td>
+<td>Список URI <code dir="auto">https</code>, на которых нативные приложения могут получать результат входа (v3.26.0+); в переменной среды задается как список JSON. По умолчанию пуст. Требуется только в том случае, если это указано в документации нативного приложения. См. раздел <a href="../oidc/#нативные-приложения">Нативные приложения</a></td>
 </tr>
 </tbody>
 </table>
@@ -358,131 +358,131 @@
 <table>
 <thead>
 <tr>
-<th>Key</th>
-<th>Description</th>
+<th>Ключ</th>
+<th>Описание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code dir="auto">OIDC_GOOGLE_CLIENT_ID</code></td>
-<td>Идентификатор клиента для Google OAuth.</td>
+<td>Идентификатор клиента для Google OAuth</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GOOGLE_CLIENT_SECRET</code></td>
-<td>Секрет клиента для Google OAuth.</td>
+<td>Секрет клиента для Google OAuth</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_MICROSOFT_CLIENT_ID</code></td>
-<td>Идентификатор клиента для Microsoft OAuth.</td>
+<td>Идентификатор клиента для Microsoft OAuth</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_MICROSOFT_CLIENT_SECRET</code></td>
-<td>Секрет клиента для Microsoft OAuth.</td>
+<td>Секрет клиента для Microsoft OAuth</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GOOGLE_PKCE</code></td>
-<td>Логическое значение, параметр PKCE для Google; см. раздел <a href="../oidc/#pkce">PKCE</a>.</td>
+<td>Логическое значение PKCE для Google, см. раздел <a href="../oidc/#pkce">PKCE</a></td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_MICROSOFT_PKCE</code></td>
-<td>Логическое значение, параметр PKCE для Microsoft; см. раздел <a href="../oidc/#pkce">PKCE</a>.</td>
+<td>Логическое значение PKCE для Microsoft, см. раздел <a href="../oidc/#pkce">PKCE</a></td>
 </tr>
 </tbody>
 </table>
 <div class="sl-heading-wrapper level-h4"><h4 id="сопоставление-ролей-oidc">Сопоставление ролей OIDC</h4><a class="sl-anchor-link" href="#сопоставление-ролей-oidc"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Сопоставление ролей OIDC”</span></a></div>
-<p>Эти параметры позволяют сопоставлять группы и роли OIDC от вашего поставщика удостоверений с ролями пользователей Gramps Web:</p>
+<p>Эти параметры позволяют сопоставлять группы/роли OIDC от вашего поставщика удостоверений с ролями пользователей Gramps Web:</p>
 <table>
 <thead>
 <tr>
-<th>Key</th>
-<th>Description</th>
+<th>Ключ</th>
+<th>Описание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code dir="auto">OIDC_ROLE_CLAIM</code></td>
-<td>Имя утверждения в токене OIDC, содержащего группы или роли пользователя. По умолчанию — <code dir="auto">"groups"</code>.</td>
+<td>Имя утверждения в токене OIDC, содержащего группы/роли пользователя. По умолчанию <code dir="auto">"groups"</code></td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GROUP_ADMIN</code></td>
-<td>Имя группы или роли у вашего поставщика OIDC, сопоставляемой с ролью Gramps «Администратор».</td>
+<td>Имя группы/роли у вашего поставщика OIDC, сопоставляемой с ролью Gramps «Администратор»</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GROUP_OWNER</code></td>
-<td>Имя группы или роли у вашего поставщика OIDC, сопоставляемой с ролью Gramps «Владелец».</td>
+<td>Имя группы/роли у вашего поставщика OIDC, сопоставляемой с ролью Gramps «Владелец»</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GROUP_EDITOR</code></td>
-<td>Имя группы или роли у вашего поставщика OIDC, сопоставляемой с ролью Gramps «Редактор».</td>
+<td>Имя группы/роли у вашего поставщика OIDC, сопоставляемой с ролью Gramps «Редактор»</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GROUP_CONTRIBUTOR</code></td>
-<td>Имя группы или роли у вашего поставщика OIDC, сопоставляемой с ролью Gramps «Участник».</td>
+<td>Имя группы/роли у вашего поставщика OIDC, сопоставляемой с ролью Gramps «Участник»</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GROUP_MEMBER</code></td>
-<td>Имя группы или роли у вашего поставщика OIDC, сопоставляемой с ролью Gramps «Участник сообщества».</td>
+<td>Имя группы/роли у вашего поставщика OIDC, сопоставляемой с ролью Gramps «Участник»</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GROUP_GUEST</code></td>
-<td>Имя группы или роли у вашего поставщика OIDC, сопоставляемой с ролью Gramps «Гость».</td>
+<td>Имя группы/роли у вашего поставщика OIDC, сопоставляемой с ролью Gramps «Гость»</td>
 </tr>
 </tbody>
 </table>
 <div class="sl-heading-wrapper level-h3"><h3 id="параметры-только-для-функций-ии">Параметры только для функций ИИ</h3><a class="sl-anchor-link" href="#параметры-только-для-функций-ии"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Параметры только для функций ИИ”</span></a></div>
 <p>Эти параметры необходимы, если вы хотите использовать чат с ИИ. Подробнее см. в разделе <a href="../chat/">Настройка чата с ИИ</a>.</p>
-<aside aria-label="Note" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"></path></svg>Note</p><div class="starlight-aside__content"><p>Параметры <code dir="auto">VECTOR_EMBEDDING_MODEL</code>, <code dir="auto">VECTOR_EMBEDDING_BASE_URL</code> и <code dir="auto">VECTOR_EMBEDDING_API_KEY</code>, предназначенные для семантического поиска, игнорируются начиная с Gramps Web API 3.25, в котором семантический поиск был удалён. Для чата с ИИ требуется только <code dir="auto">LLM_MODEL</code>.</p></div></aside>
+<aside aria-label="Note" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"></path></svg>Note</p><div class="starlight-aside__content"><p>Параметры <code dir="auto">VECTOR_EMBEDDING_MODEL</code>, <code dir="auto">VECTOR_EMBEDDING_BASE_URL</code> и <code dir="auto">VECTOR_EMBEDDING_API_KEY</code> для семантического поиска игнорируются начиная с Gramps Web API 3.25, в котором семантический поиск был удален. Для чата с ИИ требуется только <code dir="auto">LLM_MODEL</code>.</p></div></aside>
 <table>
 <thead>
 <tr>
-<th>Key</th>
-<th>Description</th>
+<th>Ключ</th>
+<th>Описание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code dir="auto">LLM_BASE_URL</code></td>
-<td>Базовый URL совместимого с OpenAI API чата. По умолчанию — <code dir="auto">None</code>, что означает использование OpenAI API.</td>
+<td>Базовый URL совместимого с OpenAI API чата. По умолчанию <code dir="auto">None</code>, что означает использование API OpenAI.</td>
 </tr>
 <tr>
 <td><code dir="auto">LLM_MODEL</code></td>
-<td>Модель, используемая совместимым с OpenAI API чатом. Если параметр не задан (по умолчанию), чат отключён. Начиная с версии v3.6.0 помощник ИИ использует Pydantic AI с поддержкой вызова инструментов.</td>
+<td>Модель, используемая совместимым с OpenAI API чатом. Если не задано (по умолчанию), чат отключен. Начиная с v3.6.0 помощник ИИ использует Pydantic AI с возможностями вызова инструментов.</td>
 </tr>
 <tr>
 <td><code dir="auto">LLM_MAX_OUTPUT_TOKENS</code></td>
-<td>Максимальное количество токенов, которое модель может сгенерировать в одном ответе. По умолчанию параметр не задан, поэтому ограничение определяется сервером модели. Полезно для серверов моделей без собственного ограничения, где в противном случае ответ мог бы продолжаться бесконечно.</td>
+<td>Максимальное количество токенов, которое модель может сгенерировать в одном ответе. По умолчанию не задано, поэтому ограничение определяется сервером модели. Полезно для серверов моделей без собственного ограничения, где ответ в противном случае может продолжаться бесконечно.</td>
 </tr>
 <tr>
 <td><code dir="auto">LLM_MAX_REQUESTS</code></td>
-<td>Максимальное количество запросов к модели для одного вопроса. По умолчанию — 15. См. раздел <a href="../chat/#ограничения-для-одного-вопроса">Ограничения для одного вопроса</a>.</td>
+<td>Максимальное количество запросов к модели для одного вопроса. По умолчанию 15. См. раздел <a href="../chat/#ограничения-для-одного-вопроса">Ограничения для одного вопроса</a></td>
 </tr>
 <tr>
 <td><code dir="auto">LLM_MAX_TOKENS</code></td>
-<td>Максимальное общее количество входных и выходных токенов, которое могут использовать все запросы для одного вопроса. По умолчанию — 200000. См. раздел <a href="../chat/#ограничения-для-одного-вопроса">Ограничения для одного вопроса</a>.</td>
+<td>Максимальное общее количество входных и выходных токенов, которое все запросы для одного вопроса могут использовать. По умолчанию 200000. См. раздел <a href="../chat/#ограничения-для-одного-вопроса">Ограничения для одного вопроса</a></td>
 </tr>
 <tr>
 <td><code dir="auto">LLM_MAX_CONTEXT_LENGTH</code></td>
-<td>Ограничение количества символов контекста генеалогического древа, передаваемого LLM. По умолчанию — 50000.</td>
+<td>Ограничение на количество символов контекста семейного дерева, предоставляемого LLM. По умолчанию 50000.</td>
 </tr>
 <tr>
 <td><code dir="auto">LLM_SYSTEM_PROMPT</code></td>
-<td>Пользовательская системная подсказка для помощника чата с LLM (v3.6.0+). Если параметр не задан, используется подсказка по умолчанию, оптимизированная для генеалогии.</td>
+<td>Пользовательский системный запрос для помощника чата с LLM (v3.6.0+). Если не задан, используется запрос по умолчанию, оптимизированный для генеалогии.</td>
 </tr>
 <tr>
 <td><code dir="auto">LLM_VISION</code></td>
-<td>Логическое значение, указывающее, могут ли пользователи прикреплять изображения к своим вопросам (v3.26.0+). Включайте этот параметр только в том случае, если модель принимает изображения. По умолчанию — <code dir="auto">False</code>. См. раздел <a href="../chat/#изображения-в-вопросах">Изображения в вопросах</a>.</td>
+<td>Логическое значение, указывающее, могут ли пользователи прикреплять изображения к своим вопросам (v3.26.0+). Включайте только в том случае, если модель принимает изображения. По умолчанию <code dir="auto">False</code>. См. раздел <a href="../chat/#изображения-в-вопросах">Изображения в вопросах</a></td>
 </tr>
 <tr>
 <td><code dir="auto">LLM_ALLOW_WRITE_PROPOSALS</code></td>
-<td>Логическое значение, указывающее, может ли помощник предлагать пользователям изменения дерева для проверки и применения (v3.26.0+). По умолчанию — <code dir="auto">False</code>. См. раздел <a href="../chat/#разрешение-помощнику-предлагать-изменения">Разрешение помощнику предлагать изменения</a>.</td>
+<td>Логическое значение, указывающее, может ли помощник предлагать пользователям изменения дерева для проверки и применения (v3.26.0+). По умолчанию <code dir="auto">False</code>. См. раздел <a href="../chat/#разрешение-помощнику-предлагать-изменения">Разрешение помощнику предлагать изменения</a></td>
 </tr>
 <tr>
 <td><code dir="auto">LLM_DOCS_URL</code></td>
-<td>URL индекса документации, которую помощник читает для ответов на вопросы о самом Gramps Web (v3.27.0+). По умолчанию — <code dir="auto">https://www.grampsweb.org/llms.txt</code>. Задайте пустую строку, чтобы отключить инструмент документации. См. раздел <a href="../chat/#вопросы-о-gramps-web">Вопросы о Gramps Web</a>.</td>
+<td>URL указателя документации, которую помощник читает для ответов на вопросы непосредственно о Gramps Web (v3.27.0+). По умолчанию <code dir="auto">https://www.grampsweb.org/llms.txt</code>. Задайте пустую строку, чтобы отключить инструмент документации. См. раздел <a href="../chat/#вопросы-о-gramps-web">Вопросы о Gramps Web</a></td>
 </tr>
 </tbody>
 </table>
-<div class="sl-heading-wrapper level-h2"><h2 id="пример-файла-конфигурации">Пример файла конфигурации</h2><a class="sl-anchor-link" href="#пример-файла-конфигурации"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Пример файла конфигурации”</span></a></div>
-<p>Минимальный файл конфигурации для рабочей среды может выглядеть так:</p>
-<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="python"><code><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">TREE</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"My Family Tree"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">BASE_URL</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"https://mytree.example.com"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">SECRET_KEY</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"..."</span><span style="--0:#E6EDF3;--1:#1F2328">  </span><span style="--0:#8B949E;--1:#5B636B"># ваш секретный ключ</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">USER_DB_URI</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"sqlite:////path/to/users.sqlite"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_HOST</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"mail.example.com"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_PORT</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#79C0FF;--1:#0550AE">465</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_USE_SSL</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#79C0FF;--1:#0550AE">True</span><span style="--0:#E6EDF3;--1:#1F2328">  </span><span style="--0:#8B949E;--1:#5B636B"># Использовать неявный SSL для порта 465</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_HOST_USER</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"gramps@example.com"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_HOST_PASSWORD</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"..."</span><span style="--0:#E6EDF3;--1:#1F2328"> </span><span style="--0:#8B949E;--1:#5B636B"># ваш пароль SMTP</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">DEFAULT_FROM_EMAIL</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"gramps@example.com"</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="TREE=&quot;My Family Tree&quot;BASE_URL=&quot;https://mytree.example.com&quot;SECRET_KEY=&quot;...&quot;  # ваш секретный ключUSER_DB_URI=&quot;sqlite:////path/to/users.sqlite&quot;EMAIL_HOST=&quot;mail.example.com&quot;EMAIL_PORT=465EMAIL_USE_SSL=True  # Использовать неявный SSL для порта 465EMAIL_HOST_USER=&quot;gramps@example.com&quot;EMAIL_HOST_PASSWORD=&quot;...&quot; # ваш пароль SMTPDEFAULT_FROM_EMAIL=&quot;gramps@example.com&quot;"><div></div></button></div></figure></div>
+<div class="sl-heading-wrapper level-h2"><h2 id="пример-конфигурационного-файла">Пример конфигурационного файла</h2><a class="sl-anchor-link" href="#пример-конфигурационного-файла"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Пример конфигурационного файла”</span></a></div>
+<p>Минимальный конфигурационный файл для рабочей среды может выглядеть так:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="python"><code><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">TREE</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"My Family Tree"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">BASE_URL</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"https://mytree.example.com"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">SECRET_KEY</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"..."</span><span style="--0:#E6EDF3;--1:#1F2328">  </span><span style="--0:#8B949E;--1:#5B636B"># your secret key</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">USER_DB_URI</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"sqlite:////path/to/users.sqlite"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_HOST</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"mail.example.com"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_PORT</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#79C0FF;--1:#0550AE">465</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_USE_SSL</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#79C0FF;--1:#0550AE">True</span><span style="--0:#E6EDF3;--1:#1F2328">  </span><span style="--0:#8B949E;--1:#5B636B"># Use implicit SSL for port 465</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_HOST_USER</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"gramps@example.com"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_HOST_PASSWORD</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"..."</span><span style="--0:#E6EDF3;--1:#1F2328"> </span><span style="--0:#8B949E;--1:#5B636B"># your SMTP password</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">DEFAULT_FROM_EMAIL</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"gramps@example.com"</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="TREE=&quot;My Family Tree&quot;BASE_URL=&quot;https://mytree.example.com&quot;SECRET_KEY=&quot;...&quot;  # your secret keyUSER_DB_URI=&quot;sqlite:////path/to/users.sqlite&quot;EMAIL_HOST=&quot;mail.example.com&quot;EMAIL_PORT=465EMAIL_USE_SSL=True  # Use implicit SSL for port 465EMAIL_HOST_USER=&quot;gramps@example.com&quot;EMAIL_HOST_PASSWORD=&quot;...&quot; # your SMTP passwordDEFAULT_FROM_EMAIL=&quot;gramps@example.com&quot;"><div></div></button></div></figure></div>
 </div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k><a href="https://github.com/gramps-project/gramps-web-docs/edit/main/docs/en/install_setup/configuration.md" class="sl-flex print:hidden" data-astro-cid-qlekgd3o><svg data-astro-cid-qlekgd3o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.2em;" data-astro-cid-hkc32dio><path d="M22 7.24a1 1 0 0 0-.29-.71l-4.24-4.24a1 1 0 0 0-1.1-.22 1 1 0 0 0-.32.22l-2.83 2.83L2.29 16.05a1 1 0 0 0-.29.71V21a1 1 0 0 0 1 1h4.24a1 1 0 0 0 .76-.29l10.87-10.93L21.71 8c.1-.1.17-.2.22-.33a1 1 0 0 0 0-.24v-.14l.07-.05ZM6.83 20H4v-2.83l9.93-9.93 2.83 2.83L6.83 20ZM18.17 8.66l-2.83-2.83 1.42-1.41 2.82 2.82-1.41 1.42Z"/></svg>Редактировать страницу</a></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3></div></footer></div></div></main></div></div></div></div></div></body></html>

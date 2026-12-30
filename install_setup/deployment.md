@@ -20,6 +20,12 @@ Create a new file on the server named `docker-compose.yml` and insert the follow
 
 This will generate six named volumes to make sure that all relevant data will persist when restarting the container.
 
+:::note
+If you adapt this file or use a different container platform, keep all three services: the web server, the Celery worker and Redis (or Valkey).
+The worker runs long tasks such as imports, search indexing and reports, and needs the same configuration and volumes as the web server.
+Running only the web server container is not supported in production, and setting `CELERY_CONFIG` without a running worker leaves tasks stuck in the queue.
+:::
+
 Set `GRAMPSWEB_BASE_URL` to the address Gramps Web will be reached at, e.g. `https://gramps.mydomain.com`. It is used to build links in e-mails, such as password resets. To send e-mails, also add the e-mail settings described in the [configuration](https://www.grampsweb.org/install_setup/configuration/).
 
 :::caution
