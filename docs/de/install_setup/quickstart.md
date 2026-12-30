@@ -9,10 +9,11 @@ Um Gramps Web auf deinem lokalen Computer (Linux, Mac oder Windows) auszuprobier
 docker run -p "5055:5000" -e GRAMPSWEB_TREE=new ghcr.io/gramps-project/grampsweb:latest
 ```
 
-Dadurch wird eine neue, leere Gramps-Web-Instanz unter [http://localhost:5055](http://localhost:5055) verfügbar, wo du einen Administrationsbenutzer erstellen und eine Gramps-XML-Datei importieren kannst.
+Dadurch wird eine neue, leere Gramps-Web-Instanz unter [http://localhost:5055](http://localhost:5055) zugänglich, wo du einen Administrationsbenutzer erstellen und eine Gramps-XML-Datei importieren kannst.
 
 :::note
-Da diese einfache Einrichtung das Ausführen langer Aufgaben in einem separaten Prozess nicht erlaubt, kann der Import einer großen Gramps-XML-Datei aufgrund einer Zeitüberschreitung im Assistenten für die erstmalige Ausführung fehlschlagen.
+Diese einfache Einrichtung ist nur zum Ausprobieren von Gramps Web gedacht und wird für den Produktionseinsatz nicht unterstützt.
+Da das Ausführen langer Aufgaben in einem separaten Prozess nicht möglich ist, kann der Import einer großen Gramps-XML-Datei aufgrund eines Zeitüberschreitungsfehlers im Assistenten für die erstmalige Ausführung fehlschlagen.
 :::
 
 Um Mediendateien von deinem Computer zu verwenden, kannst du den Gramps-Medienordner mit dem folgenden Befehl in den Container einbinden:
@@ -23,4 +24,4 @@ docker run -p "5055:5000" -e GRAMPSWEB_TREE=new \
   ghcr.io/gramps-project/grampsweb:latest
 ```
 
-Beachte, dass die von dir an der Datenbank vorgenommenen Änderungen beim Neustart des Containers nicht dauerhaft gespeichert werden. Um Gramps Web ordnungsgemäß einzurichten, lies weiter unter [Bereitstellung](../deployment/).
+Beachte, dass die Änderungen, die du an der Datenbank vornimmst, beim Neustart des Containers nicht erhalten bleiben. Um Gramps Web richtig einzurichten, lies weiter über die [Bereitstellung](../deployment/).
