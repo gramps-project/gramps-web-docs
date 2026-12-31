@@ -3,10 +3,10 @@ title: Editing the Family Tree
 description: How to add parents, children, partners and siblings directly in the family tree chart of Gramps Web.
 ---
 
-The Ancestor Tree view offers a quick way to build and extend the structure of your family tree directly from the chart, without leaving the tree view.
+The [family tree charts](../tree/) offer a quick way to build and extend the structure of your family tree, without leaving the chart.
 
 :::note
-Tree editing is available in the Ancestor Tree, Descendant Tree, Hourglass Graph, and Relationship Graph tabs. It is not available in the Fan Chart. Only users with the Editor role or above can use it.
+Tree editing is available in the Ancestor Tree, Descendant Tree, Hourglass Graph, and Relationship Graph tabs. It is not available in the Fan Chart and Lifespans. Only users with the Editor role or above can use it.
 :::
 
 ## Entering and exiting edit mode

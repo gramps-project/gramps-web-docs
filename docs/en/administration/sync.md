@@ -17,14 +17,14 @@ Your desktop and your server must run the same version of Gramps. The version ha
 
 The addon checks two things about your server as soon as it connects, before anything is downloaded, and stops with a message if either is not met:
 
-- **Gramps Web API version 3.x.** This version of the addon, for Gramps 6.0, works with Gramps Web API 3. An older server needs updating; a server running a *newer* API major version needs a newer version of Gramps, not a newer addon, because each Gramps release line pairs with one API version. You can find the version of your server under *Settings ▸ Version info* in Gramps Web.
+- **Gramps Web API version 3.x.** This version of the addon, for Gramps 6.0, works with Gramps Web API 3. An older server needs updating; a server running a *newer* API major version needs a newer version of Gramps, not a newer addon, because each Gramps release line pairs with one API version. You can find the version of your server under *Settings ▸ System Information* in Gramps Web.
 - **A background task queue.** Changes are applied on the server as a background task. Without a task queue, this would run synchronously and time out on any real family tree.
 
 To apply changes to the remote database, you need an account with the role editor, owner, or administrator.
 
 ### Staying signed in (optional)
 
-Install `keyring` (e.g. `sudo apt install python3-keyring` or `sudo dnf install python3-keyring`) so that the addon can keep you signed in, see [Connecting](#connecting). If the keyring cannot be used, the addon says so and carries on without it – you will simply be asked for your password each time.
+Install `keyring` (e.g. `sudo apt install python3-keyring` or `sudo dnf install python3-keyring`) so that the addon can keep you signed in, see [Connecting](#connecting). On macOS, this is not necessary, since the addon uses the macOS keychain. If the keyring cannot be used, the addon says so and carries on without it – you will simply be asked for your password each time.
 
 On the Gramps **Snap** package, the system keyring is blocked by confinement until you connect the interface once. The addon shows this command when it detects the situation:
 
@@ -49,14 +49,14 @@ A strip along the top of the window names the family tree you are synchronizing 
 
 If you have synchronized this family tree before and stayed signed in, the addon connects as soon as it opens and goes straight to comparing. Otherwise it asks for the base URL of your Gramps Web instance (example: `https://mygrampsweb.com/`), your username, and your password.
 
-The URL and username are stored in plain text in your Gramps user directory. If you leave **Stay signed in** ticked, the addon does not store your password: it creates a sync token for this computer, named "Gramps Web Sync on" followed by the computer's name, and stores that in your system password manager. The token can only read and change the family tree, not your account. You can see and revoke it in Gramps Web under *Settings ▸ Access tokens ▸ Desktop sync*, for example for a lost laptop; the addon then asks for your password again. Signing in again replaces this computer's previous token. Servers older than Gramps Web API 3.23 have no sync tokens, so there the password is stored instead. Unticking **Stay signed in** removes what is stored for that server. If you enter an address beginning with `http://` rather than `https://`, the addon warns you as you type, because your password would be sent in clear text.
+The URL and username are stored in plain text in your Gramps user directory. If you leave **Stay signed in** ticked, the addon does not store your password: it creates a sync token for this computer, named "Gramps Web Sync on" followed by the computer's name, and stores that in your system password manager. The token can only read and change the family tree, not your account. You can see and revoke it in Gramps Web under [*User Settings ▸ Access tokens*](../../user-guide/settings/), for example for a lost laptop; the addon then asks for your password again. Signing in again replaces this computer's previous token. Servers older than Gramps Web API 3.23 have no sync tokens, so there the password is stored instead. Unticking **Stay signed in** removes what is stored for that server. If you enter an address beginning with `http://` rather than `https://`, the addon warns you as you type, because your password would be sent in clear text.
 
 Each server you synchronize with is stored separately, together with its own record of when it was last synchronized, so you can alternate between two servers without disturbing either. Each entry also records which local family tree it was last synchronized from. The addon only connects on its own when that matches the tree you have open; otherwise it shows the connection details and waits for you to press *Connect*.
 
 Two actions are available while nothing is being written:
 
 - **Change server…**, on the top strip, returns to the connection details so you can point this tree at a different server. It interrupts a comparison in progress rather than making you wait for it to finish.
-- **Forget this server**, on the connection pane, removes the stored address, username and sync token or password, along with the record of when this tree last synchronized. The next synchronization then compares the two trees from scratch. The sync token stays valid on the server until you revoke it in Gramps Web, under *Settings ▸ Access tokens ▸ Desktop sync*.
+- **Forget this server**, on the connection pane, removes the stored address, username and sync token or password, along with the record of when this tree last synchronized. The next synchronization then compares the two trees from scratch. The sync token stays valid on the server until you revoke it in Gramps Web, under *User Settings ▸ Access tokens*.
 
 ### Reviewing the changes
 
@@ -74,6 +74,8 @@ The addon compares the local and remote databases and shows the actions it propo
 
 Each row names the object, so you can tell who or what is affected rather than only seeing a Gramps ID. If anything is going to be deleted, a note above the list says how many objects and on which side.
 
+To see why an object is listed as an update or merge, select it. A table below the list shows the fields in which the version on this computer and the one on the server differ. Long values are shortened there; **Copy differences** copies them in full, for example to ask about them in the forum.
+
 Press **Apply** to carry out what the list describes.
 
 The sync window does not block the rest of Gramps, so you can keep working while the list is open. If you edit an affected object in the meantime, the addon notices when you press Apply, stops without changing anything, and asks you to compare again.
@@ -82,7 +84,7 @@ The sync window does not block the rest of Gramps, so you can keep working while
 
 The synchronization mode is selected above the list of changes. Changing it rebuilds the list, because the mode decides what each difference becomes.
 
-- **Bidirectional synchronization** (the default) – changes from both sides are combined. Objects edited in both places are merged.
+- **Bidirectional synchronization** (the default) – changes from both sides are combined. Objects edited in both places are merged. If different objects with the same Gramps ID were added on both sides, the one added on this computer gets a new ID.
 - **Reset the server to match this computer** – the server is made to match this computer. Anything changed only on the server is discarded.
 - **Reset this computer to match the server** – this computer is made to match the server. Anything changed only here is discarded.
 
@@ -119,6 +121,8 @@ Technical details of the failure are available behind a *Details* expander, with
 
 **Unexpected changes.** If the addon proposes an alarming number of deletions, check the top strip first: it names the family tree on the server you are about to write to. Synchronizing a tree against a server holding a *different* tree produces exactly this symptom.
 
+If many objects you haven't edited are listed as changed on both sides, [select one](#reviewing-the-changes) to see what differs. The difference can be hard to spot elsewhere, for example Gramps IDs in a different format (`N0850` on one side, `N00850` on the other) or invisible characters such as line breaks. If you apply the changes, merged objects keep the Gramps ID from the server.
+
 Otherwise, differences you did not expect can come from inconsistencies in one of the databases, or from clocks that are out of sync between your computer and your server. Check that both clocks are correctly set (the time zone does not matter, as the tool uses Unix timestamps) and run the check & repair tool on your local database. As a last resort, export your local database to Gramps XML and reimport it into a new, empty database. This is a lossless operation, but ensures all data is stored consistently.
 
 **Media file errors.** A failed upload is often caused by a mismatch between the checksum of the file on disk and the checksum in the local Gramps database, which happens with editable files such as office documents edited outside of Gramps. Use the Gramps Media Verify Addon to correct the checksums.
@@ -131,7 +135,7 @@ If none of the above helps, ask the community by posting in the [Gramps Web cate
 
 - the version of the Gramps Web Sync addon, shown at the bottom of the sync window next to the server's Web API version (and please use the latest released version)
 - the version of Gramps desktop you are using
-- the version info of Gramps Web, found under *Settings ▸ Version info*
+- the version info of Gramps Web, found under *Settings ▸ System Information*
 - any details about your Gramps Web installation (self-hosted, Grampshub, ...)
 - the output of your Gramps Web server logs, if you have access to them (when using Docker: `docker compose logs --tail 100 grampsweb` and `docker compose logs --tail 100 grampsweb-celery`)
 
