@@ -14,7 +14,7 @@ Only places that have GPS coordinates stored in the Gramps database are shown on
 If many of your places are missing from the map, open a place detail page and check whether latitude and longitude are set. You can add or correct coordinates directly from the place's edit view.
 :::
 
-Each place with coordinates is shown as a marker. Clicking a marker opens a summary card showing the place name and its linked events and people. Click the place name in the card to open the full place detail page.
+Each place with coordinates is shown as a marker. The more events a place has, the larger its marker; only events that match the filters and the time slider count. Clicking a marker opens a summary card showing the place name and its linked events and people. Click the place name in the card to open the full place detail page.
 
 ## Search
 

@@ -16,7 +16,7 @@ If this link is missing, either registration is disabled on this server, or it i
 
 If the server supports signing in with an external account (such as Google, Microsoft, or your organization's single sign-on), the registration page offers these as well. Choosing one creates your account without a password and without the e-mail confirmation below. Unless the server assigns roles automatically, the account still has to be enabled by the tree owner (step 4).
 
-The tree owner can find and copy the registration link under [Settings > Manage users](https://www.grampsweb.org/administration/users/#registration-link-multi-tree-setup-only).
+The tree owner can find and copy the registration link under [Settings > Manage users](https://www.grampsweb.org/administration/users/#let-people-register-themselves).
 
 ## 2. Submit registration form
 

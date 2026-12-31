@@ -78,6 +78,7 @@ Key | Description
 `EMAIL_USE_SSL` | Boolean, whether to use implicit SSL/TLS for SMTP (v3.6.0+). Defaults to `True` if `EMAIL_USE_TLS` is not explicitly set. Typically used with port 465.
 `EMAIL_USE_STARTTLS` | Boolean, whether to use explicit STARTTLS for SMTP (v3.6.0+). Defaults to `False`. Typically used with port 587 or 25.
 `DEFAULT_FROM_EMAIL` | "From" address for automated e-mails
+`WELCOME_LINK_EXPIRY_DAYS` | Number of days for which the link in the [welcome e-mail](https://www.grampsweb.org/administration/users/#invite-users) to a new user is valid (v3.27.0+). Defaults to `7`
 `THUMBNAIL_CACHE_CONFIG` | Dictionary with settings for the thumbnail cache. See [Flask-Caching](https://flask-caching.readthedocs.io/en/latest/) for possible settings.
 `REQUEST_CACHE_CONFIG` | Dictionary with settings for the request cache. See [Flask-Caching](https://flask-caching.readthedocs.io/en/latest/) for possible settings.
 `PERSISTENT_CACHE_CONFIG` | Dictionary with settings for the persistent cache, used e.g. for telemetry. See [Flask-Caching](https://flask-caching.readthedocs.io/en/latest/) for possible settings.

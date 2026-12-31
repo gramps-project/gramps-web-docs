@@ -40,15 +40,15 @@ Key |Type | Description
 `mapWikidata` | boolean | If false, remove the [Wikidata buildings](https://www.grampsweb.org/user-guide/map/#wikidata-buildings) layer from the map (default: true)
 `pluginDevUrl` | string | Address of a plugin to load during [plugin development](https://www.grampsweb.org/development/plugins/). Only local addresses are accepted.
 `pluginMirrors` | array | Sites that plugins can be installed from (default: `https://plugins.grampsweb.org`), see [below](https://www.grampsweb.org/install_setup/frontend-config/#plugins)
-`pluginsEnabled` | boolean | If true, tree owners can install [plugins](https://www.grampsweb.org/administration/plugins/) (default: false)
+`pluginsEnabled` | boolean | If false, no [plugins](https://www.grampsweb.org/administration/plugins/) can be installed or loaded (default: true)
 
 ## Plugins
 
-To let tree owners install [plugins](https://www.grampsweb.org/administration/plugins/), set `pluginsEnabled`:
+Tree owners can install [plugins](https://www.grampsweb.org/administration/plugins/), and each user decides whether to load them. To turn plugins off for the whole server, set `pluginsEnabled` to `false`:
 
 ```javascript
 window.grampsjsConfig = {
-    pluginsEnabled: true
+    pluginsEnabled: false
 }
 ```
 
@@ -56,7 +56,6 @@ Plugins are installed from `https://plugins.grampsweb.org`. To use [another mirr
 
 ```javascript
 window.grampsjsConfig = {
-    pluginsEnabled: true,
     pluginMirrors: [
         {name: 'Gramps Web', url: 'https://plugins.grampsweb.org'},
         {name: 'My mirror', url: 'https://plugins.example.org'}

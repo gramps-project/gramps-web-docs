@@ -711,6 +711,7 @@ Key | Description
 `EMAIL_USE_SSL` | Boolean, whether to use implicit SSL/TLS for SMTP (v3.6.0+). Defaults to `True` if `EMAIL_USE_TLS` is not explicitly set. Typically used with port 465.
 `EMAIL_USE_STARTTLS` | Boolean, whether to use explicit STARTTLS for SMTP (v3.6.0+). Defaults to `False`. Typically used with port 587 or 25.
 `DEFAULT_FROM_EMAIL` | "From" address for automated e-mails
+`WELCOME_LINK_EXPIRY_DAYS` | Number of days for which the link in the [welcome e-mail](https://www.grampsweb.org/administration/users/#invite-users) to a new user is valid (v3.27.0+). Defaults to `7`
 `THUMBNAIL_CACHE_CONFIG` | Dictionary with settings for the thumbnail cache. See [Flask-Caching](https://flask-caching.readthedocs.io/en/latest/) for possible settings.
 `REQUEST_CACHE_CONFIG` | Dictionary with settings for the request cache. See [Flask-Caching](https://flask-caching.readthedocs.io/en/latest/) for possible settings.
 `PERSISTENT_CACHE_CONFIG` | Dictionary with settings for the persistent cache, used e.g. for telemetry. See [Flask-Caching](https://flask-caching.readthedocs.io/en/latest/) for possible settings.
@@ -916,7 +917,7 @@ The PKCE code verifier is kept in the user's session between the redirect to the
 
 On a multi-tree server, a user who signs in with an identity that is already linked to a Gramps Web account is logged into that account's tree, so the plain login page works for them.
 
-To create a *new* account with an OIDC identity, Gramps Web needs to know the tree it should belong to. New users therefore have to start from the tree's registration link (`/register/<tree_id>`, see [Registration link](https://www.grampsweb.org/administration/users/#registration-link-multi-tree-setup-only)), or from the login page of the tree (`/login/<tree_id>`). Both offer the configured providers. Signing in with an unknown identity from the plain login page is refused with a message pointing to the registration link. This requires Gramps Web API 3.25.3 and Gramps Web 26.11.2 or newer.
+To create a *new* account with an OIDC identity, Gramps Web needs to know the tree it should belong to. New users therefore have to start from the tree's registration link (`/register/<tree_id>`, see [Registration link](https://www.grampsweb.org/administration/users/#let-people-register-themselves)), or from the login page of the tree (`/login/<tree_id>`). Both offer the configured providers. Signing in with an unknown identity from the plain login page is refused with a message pointing to the registration link. This requires Gramps Web API 3.25.3 and Gramps Web 26.11.2 or newer.
 
 Behind the scenes, the login starts with:
 
@@ -1428,15 +1429,15 @@ Key |Type | Description
 `mapWikidata` | boolean | If false, remove the [Wikidata buildings](https://www.grampsweb.org/user-guide/map/#wikidata-buildings) layer from the map (default: true)
 `pluginDevUrl` | string | Address of a plugin to load during [plugin development](https://www.grampsweb.org/development/plugins/). Only local addresses are accepted.
 `pluginMirrors` | array | Sites that plugins can be installed from (default: `https://plugins.grampsweb.org`), see [below](https://www.grampsweb.org/install_setup/frontend-config/#plugins)
-`pluginsEnabled` | boolean | If true, tree owners can install [plugins](https://www.grampsweb.org/administration/plugins/) (default: false)
+`pluginsEnabled` | boolean | If false, no [plugins](https://www.grampsweb.org/administration/plugins/) can be installed or loaded (default: true)
 
 ## Plugins
 
-To let tree owners install [plugins](https://www.grampsweb.org/administration/plugins/), set `pluginsEnabled`:
+Tree owners can install [plugins](https://www.grampsweb.org/administration/plugins/), and each user decides whether to load them. To turn plugins off for the whole server, set `pluginsEnabled` to `false`:
 
 ```javascript
 window.grampsjsConfig = {
-    pluginsEnabled: true
+    pluginsEnabled: false
 }
 ```
 
@@ -1444,7 +1445,6 @@ Plugins are installed from `https://plugins.grampsweb.org`. To use [another mirr
 
 ```javascript
 window.grampsjsConfig = {
-    pluginsEnabled: true,
     pluginMirrors: [
         {name: 'Gramps Web', url: 'https://plugins.grampsweb.org'},
         {name: 'My mirror', url: 'https://plugins.example.org'}
@@ -2211,7 +2211,7 @@ Note that if your Gramps Web user does not have permission to view private recor
 
 URL: https://www.grampsweb.org/administration/users/
 
-> How tree owners view, add, edit, delete and export user accounts and set their roles and AI chat permissions in Gramps Web.
+> How tree owners invite, view, edit, delete and export user accounts and set their roles and AI chat permissions in Gramps Web.
 
 The user management interface is accessible via **Settings > Manage Users** (the user icon in the top app bar). It is only available to users with the Owner or Administrator role.
 
@@ -2225,6 +2225,25 @@ Accounts that can't sign in yet are listed separately under **Pending accounts**
 
 **Linked sign-in methods** lists the external providers (see [OIDC authentication](https://www.grampsweb.org/install_setup/oidc/)) a user has linked. It doesn't tell whether the user can also sign in with a password.
 
+## Invite users
+
+To invite someone, click **Add a new user**, choose their role and leave **Send welcome e-mail** ticked. They get an e-mail with a link to choose their password and can then sign in right away. The e-mail is in the language you use Gramps Web in.
+
+If the person is in your tree, select them in the same dialog (Gramps Web API 3.27 or later). They become the user's [Home Person](https://www.grampsweb.org/user-guide/first-login/) automatically, so relationships and charts are relative to them from the first sign-in. The user can still choose a different Home Person on each device.
+
+The link in the e-mail works once and expires after seven days, unless the server is [configured](https://www.grampsweb.org/install_setup/configuration/#optional-settings) differently. To send a new one, choose **Send welcome e-mail** in the ⋮ menu of the user's row.
+
+If you don't see **Send welcome e-mail** when adding a user, there are two possible reasons:
+
+- The server is not set up to [send e-mails](https://www.grampsweb.org/install_setup/configuration/), or runs a Gramps Web API older than 3.27. In both cases, enter a password for the new user yourself and pass it on.
+- The server only allows [single sign-on](https://www.grampsweb.org/install_setup/oidc/), so there is no password to choose.
+
+### Let people register themselves
+
+People can also [register](https://www.grampsweb.org/user-guide/registration/) on their own, but can only sign in once you have [given them a role](https://www.grampsweb.org/administration/users/#edit-a-user). They are not notified when you do.
+
+In a multi-tree setup, they need the link from the **Registration** section at the top of the page, which is hidden while registration is disabled for the tree. In a single-tree setup, the login page has a registration link, unless the server administrator has disabled registration.
+
 ## Edit a user
 
 Click the edit (pencil) icon on any row to open the edit dialog. You can change the user's:
@@ -2235,9 +2254,7 @@ Click the edit (pencil) icon on any row to open the edit dialog. You can change 
 
 This is the primary way to **enable a newly self-registered user**: change their role from *disabled* to any active role (e.g. Member or Editor).
 
-The edit dialog can also link the account to the person in the tree who uses it (Gramps Web API 3.27 or later). If the user hasn't chosen a [Home Person](https://www.grampsweb.org/user-guide/first-login/) on a device, the linked person is used. Users can see the link in their settings, but not change it. In a multi-tree setup, only users of your own tree can be linked.
-
-If the link in a welcome e-mail (see [below](https://www.grampsweb.org/administration/users/#add-a-user-manually)) has expired, **Send welcome e-mail** in the edit dialog sends a new one.
+You can also choose which person in the tree the user is, or change it (Gramps Web API 3.27 or later). That person is their [Home Person](https://www.grampsweb.org/user-guide/first-login/) until they choose a different one. Users can see this person in their settings, but not change it. In a multi-tree setup, you can only do this for users of your own tree.
 
 E-mail addresses do not have to be unique (since Gramps Web API 3.22), so several accounts can share the same address.
 
@@ -2247,19 +2264,13 @@ Disabling a user, or changing their password, ends all of their sessions within 
 Owners cannot edit, change the password of, or delete users with a higher role, such as the site administrator. Users with the same role, such as two owners of a tree, can manage each other.
 :::
 
-## Add a user manually
-
-Click **Add a new user** to create an account without requiring self-registration.
-
-If the server can [send e-mails](https://www.grampsweb.org/install_setup/configuration/) and runs Gramps Web API 3.27 or later, you can instead leave the password to the user: with **Send welcome e-mail** ticked, the user gets an e-mail with a link to choose it.
-
 ## Merge two users
 
-If someone has two accounts – for example one from self-registration and one from single sign-on – a site administrator can merge them with **Merge into…** in the edit dialog of the account to remove (Gramps Web API 3.26 or later). That account is deleted, and its sign-in methods and edit history move to the account you keep.
+If someone has two accounts – for example one from self-registration and one from single sign-on – a site administrator can merge them with **Merge into…** in the ⋮ menu of the account to remove (Gramps Web API 3.26 or later). That account is deleted, and its sign-in methods and edit history move to the account you keep.
 
 ## Delete a user
 
-Click the delete (trash) icon on any row and confirm the dialog. This action cannot be undone.
+Choose **Delete user** in the ⋮ menu of the user's row and confirm the dialog. This action cannot be undone.
 
 :::note
 To prevent a tree from being left without anybody who can administer it, you cannot lower your own role below Owner or delete your own account if you are the only Owner or Administrator of the tree. Promote another user to Owner first. An administrator can still change or remove the last owner of another user's tree, since they can appoint a new one.
@@ -2271,14 +2282,6 @@ These buttons are useful when [migrating to a different Gramps Web instance](htt
 
 - **Export** – downloads a JSON file containing all user accounts (without passwords, since passwords are stored in encrypted form).
 - **Import** – uploads a previously exported JSON file to create user accounts in bulk. All imported users will need to set a new password via the "Forgot password" link, since passwords cannot be transferred.
-
-## Registration link (multi-tree setup only)
-
-In a multi-tree setup the registration link for new users is in the **Registration** section at the top of the manage users page. You can copy this link and share it with people you want to invite to register an account on your tree. The section is hidden while registration is disabled for the tree.
-
-:::note
-In a single-tree setup there is a generic "Register" link on the login page; the per-tree registration link is only needed in multi-tree installations.
-:::
 
 ## AI chat permissions
 
@@ -2354,8 +2357,8 @@ URL: https://www.grampsweb.org/administration/plugins/
 
 Plugins extend Gramps Web with additional features. The [list of plugins](https://www.grampsweb.org/plugins/) shows what is available. Tree owners install them for their tree under **Settings > Plugins**.
 
-:::note[Plugins need to be enabled on the server]
-Plugins are off by default. If you don't see **Plugins** in the settings, whoever runs your server has to set [`pluginsEnabled`](https://www.grampsweb.org/install_setup/frontend-config/#plugins) first. This needs Gramps Web 26.12.0 or later.
+:::note[If you don't see Plugins in the settings]
+Whoever runs your server may have [turned plugins off](https://www.grampsweb.org/install_setup/frontend-config/#plugins). Up to Gramps Web 26.12.1, they are off unless `pluginsEnabled` is set to `true`.
 :::
 
 ## Before you install a plugin
@@ -2758,7 +2761,7 @@ If this link is missing, either registration is disabled on this server, or it i
 
 If the server supports signing in with an external account (such as Google, Microsoft, or your organization's single sign-on), the registration page offers these as well. Choosing one creates your account without a password and without the e-mail confirmation below. Unless the server assigns roles automatically, the account still has to be enabled by the tree owner (step 4).
 
-The tree owner can find and copy the registration link under [Settings > Manage users](https://www.grampsweb.org/administration/users/#registration-link-multi-tree-setup-only).
+The tree owner can find and copy the registration link under [Settings > Manage users](https://www.grampsweb.org/administration/users/#let-people-register-themselves).
 
 ## 2. Submit registration form
 
@@ -2908,7 +2911,7 @@ Events that concern a couple, such as a marriage, belong to the family rather th
 
 This affects editing. The event itself – its type, date, place, and description – is the same for everybody linked to it, so editing a shared event from one person's page changes it for all of them. The edit dialog therefore lists the other participants first, and the fields only become editable after **Edit for everyone**. What belongs to one person's link to the event – the role, and citations, notes, and attributes that only apply to that person – is edited on the event's page, in the **Participants** tab in edit mode. There you can also add and remove participants. For example, a godparent's role and the note "signed with a mark" belong to the godparent's link to the baptism, not to the baptism itself.
 
-The same applies to other parts of a record. Names, attributes, addresses, the link between a child and its family, and the link to a media object can have their own citations and notes – for example, a citation for a name that is only found in one source. Add them in the edit dialog of the row; for a media link, with the pencil on its tile in the gallery.
+The same applies to other parts of a record. Names, attributes, addresses, associations, the link between a child and its family, and the link to a media object can have their own citations and notes – for example, a citation for a name that is only found in one source. Add them in the edit dialog of the row; for a media link, with the pencil on its tile in the gallery.
 
 ## Shared objects: places and sources
 
@@ -3248,7 +3251,7 @@ Only places that have GPS coordinates stored in the Gramps database are shown on
 If many of your places are missing from the map, open a place detail page and check whether latitude and longitude are set. You can add or correct coordinates directly from the place's edit view.
 :::
 
-Each place with coordinates is shown as a marker. Clicking a marker opens a summary card showing the place name and its linked events and people. Click the place name in the card to open the full place detail page.
+Each place with coordinates is shown as a marker. The more events a place has, the larger its marker; only events that match the filters and the time slider count. Clicking a marker opens a summary card showing the place name and its linked events and people. Click the place name in the card to open the full place detail page.
 
 ## Search
 
@@ -4367,6 +4370,10 @@ A provider account can only be linked to one Gramps Web account. If you see "Thi
 
 To unlink an account, click **Unlink**. If it is your last linked sign-in method, you also need to enter your password, so that you can still sign in afterwards. If your account was created through single sign-on and you never set a password, use **Forgot password** on the login page to set one first (this needs the server to send e-mails). If the server only allows signing in through a provider, the last linked account can't be unlinked.
 
+### Access tokens
+
+Lists the tokens that give other applications limited access to your account, for example the [Gramps Web Sync addon](https://www.grampsweb.org/administration/sync/) on each of your computers. If you lose a device or no longer use an application, click **Revoke** to end its access.
+
 ## Appearance
 
 Controls display preferences saved on your device.
@@ -4374,6 +4381,12 @@ Controls display preferences saved on your device.
 ### Language
 
 Select the language for the Gramps Web interface. The language setting is stored in the browser's local storage and applies only to the current device.
+
+### Date format
+
+Choose how dates are displayed (Gramps Web API 3.27 or later). The available formats depend on the language, so changing the language resets the format to the default, `YYYY-MM-DD`. A few dates, such as those of addresses, are always shown in the default format.
+
+Like the language, the date format only applies to the current device.
 
 ### Theme
 
@@ -4722,7 +4735,7 @@ URL: https://www.grampsweb.org/development/plugins/
 
 > How to write, test and publish a plugin that extends Gramps Web with additional features.
 
-A plugin extends Gramps Web, for example with pages and dashboard cards, without changing Gramps Web itself. It is a JavaScript module that runs in the browser and works with the tree through the [Gramps Web API](https://www.grampsweb.org/development/backend/api/), with the permissions of the signed-in user. It can't add anything to the backend.
+A plugin extends Gramps Web, for example with pages, dashboard cards, family tree charts and sections on the pages of people or places, without changing Gramps Web itself. It is a JavaScript module that runs in the browser and works with the tree through the [Gramps Web API](https://www.grampsweb.org/development/backend/api/), with the permissions of the signed-in user. It can't add anything to the backend.
 
 :::caution
 The plugin API is experimental and can still change.

@@ -6,8 +6,8 @@ URL: https://www.grampsweb.org/administration/plugins/
 
 Plugins extend Gramps Web with additional features. The [list of plugins](https://www.grampsweb.org/plugins/) shows what is available. Tree owners install them for their tree under **Settings > Plugins**.
 
-:::note[Plugins need to be enabled on the server]
-Plugins are off by default. If you don't see **Plugins** in the settings, whoever runs your server has to set [`pluginsEnabled`](https://www.grampsweb.org/install_setup/frontend-config/#plugins) first. This needs Gramps Web 26.12.0 or later.
+:::note[If you don't see Plugins in the settings]
+Whoever runs your server may have [turned plugins off](https://www.grampsweb.org/install_setup/frontend-config/#plugins). Up to Gramps Web 26.12.1, they are off unless `pluginsEnabled` is set to `true`.
 :::
 
 ## Before you install a plugin

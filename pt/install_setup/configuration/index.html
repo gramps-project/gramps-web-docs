@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="pt" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Configuração do servidor | Gramps Web</title><link rel="canonical" href="https://www.grampsweb.org/pt/install_setup/configuration/"/><link rel="alternate" hreflang="en" href="https://www.grampsweb.org/install_setup/configuration/"/><link rel="alternate" hreflang="de" href="https://www.grampsweb.org/de/install_setup/configuration/"/><link rel="alternate" hreflang="fr" href="https://www.grampsweb.org/fr/install_setup/configuration/"/><link rel="alternate" hreflang="es" href="https://www.grampsweb.org/es/install_setup/configuration/"/><link rel="alternate" hreflang="zh-CN" href="https://www.grampsweb.org/zh/install_setup/configuration/"/><link rel="alternate" hreflang="vi" href="https://www.grampsweb.org/vi/install_setup/configuration/"/><link rel="alternate" hreflang="tr" href="https://www.grampsweb.org/tr/install_setup/configuration/"/><link rel="alternate" hreflang="ru" href="https://www.grampsweb.org/ru/install_setup/configuration/"/><link rel="alternate" hreflang="pt" href="https://www.grampsweb.org/pt/install_setup/configuration/"/><link rel="alternate" hreflang="ja" href="https://www.grampsweb.org/ja/install_setup/configuration/"/><link rel="alternate" hreflang="da" href="https://www.grampsweb.org/da/install_setup/configuration/"/><link rel="alternate" hreflang="fi" href="https://www.grampsweb.org/fi/install_setup/configuration/"/><link rel="alternate" hreflang="it" href="https://www.grampsweb.org/it/install_setup/configuration/"/><link rel="alternate" hreflang="uk" href="https://www.grampsweb.org/uk/install_setup/configuration/"/><link rel="alternate" hreflang="x-default" href="https://www.grampsweb.org/install_setup/configuration/"/><link rel="sitemap" href="/sitemap-index.xml"/><link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"/><meta name="generator" content="Astro v7.4.1"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Configuração do servidor"/><meta property="og:type" content="article"/><meta property="og:url" content="https://www.grampsweb.org/pt/install_setup/configuration/"/><meta property="og:locale" content="pt"/><meta property="og:description" content="Como configurar o servidor do Gramps Web com um arquivo de configuração ou variáveis de ambiente, com uma lista de todas as opções e um exemplo."/><meta property="og:site_name" content="Gramps Web"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Como configurar o servidor do Gramps Web com um arquivo de configuração ou variáveis de ambiente, com uma lista de todas as opções e um exemplo."/><script>
+<!DOCTYPE html><html lang="pt" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Configuração do servidor | Gramps Web</title><link rel="canonical" href="https://www.grampsweb.org/pt/install_setup/configuration/"/><link rel="alternate" hreflang="en" href="https://www.grampsweb.org/install_setup/configuration/"/><link rel="alternate" hreflang="de" href="https://www.grampsweb.org/de/install_setup/configuration/"/><link rel="alternate" hreflang="fr" href="https://www.grampsweb.org/fr/install_setup/configuration/"/><link rel="alternate" hreflang="es" href="https://www.grampsweb.org/es/install_setup/configuration/"/><link rel="alternate" hreflang="zh-CN" href="https://www.grampsweb.org/zh/install_setup/configuration/"/><link rel="alternate" hreflang="vi" href="https://www.grampsweb.org/vi/install_setup/configuration/"/><link rel="alternate" hreflang="tr" href="https://www.grampsweb.org/tr/install_setup/configuration/"/><link rel="alternate" hreflang="ru" href="https://www.grampsweb.org/ru/install_setup/configuration/"/><link rel="alternate" hreflang="pt" href="https://www.grampsweb.org/pt/install_setup/configuration/"/><link rel="alternate" hreflang="ja" href="https://www.grampsweb.org/ja/install_setup/configuration/"/><link rel="alternate" hreflang="da" href="https://www.grampsweb.org/da/install_setup/configuration/"/><link rel="alternate" hreflang="fi" href="https://www.grampsweb.org/fi/install_setup/configuration/"/><link rel="alternate" hreflang="it" href="https://www.grampsweb.org/it/install_setup/configuration/"/><link rel="alternate" hreflang="uk" href="https://www.grampsweb.org/uk/install_setup/configuration/"/><link rel="alternate" hreflang="x-default" href="https://www.grampsweb.org/install_setup/configuration/"/><link rel="sitemap" href="/sitemap-index.xml"/><link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"/><meta name="generator" content="Astro v7.4.1"/><meta name="generator" content="Starlight v0.43.2"/><meta property="og:title" content="Configuração do servidor"/><meta property="og:type" content="article"/><meta property="og:url" content="https://www.grampsweb.org/pt/install_setup/configuration/"/><meta property="og:locale" content="pt"/><meta property="og:description" content="Como configurar o servidor Gramps Web com um arquivo de configuração ou variáveis de ambiente, com uma lista de todas as opções e um exemplo."/><meta property="og:site_name" content="Gramps Web"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Como configurar o servidor Gramps Web com um arquivo de configuração ou variáveis de ambiente, com uma lista de todas as opções e um exemplo."/><script>
 	(() => {
 		const storedTheme =
 			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
@@ -82,11 +82,11 @@
 <p>Ao usar variáveis de ambiente,</p>
 <ul>
 <li>prefixe cada nome de configuração com <code dir="auto">GRAMPSWEB_</code> para obter o nome da variável de ambiente</li>
-<li>use dois sublinhados para configurações de dicionário aninhadas, por exemplo, <code dir="auto">GRAMPSWEB_THUMBNAIL_CACHE_CONFIG__CACHE_DEFAULT_TIMEOUT</code> definirá o valor da opção de configuração <code dir="auto">THUMBNAIL_CACHE_CONFIG['CACHE_DEFAULT_TIMEOUT']</code></li>
+<li>use dois sublinhados para configurações de dicionário aninhadas; por exemplo, <code dir="auto">GRAMPSWEB_THUMBNAIL_CACHE_CONFIG__CACHE_DEFAULT_TIMEOUT</code> definirá o valor da opção de configuração <code dir="auto">THUMBNAIL_CACHE_CONFIG['CACHE_DEFAULT_TIMEOUT']</code></li>
 </ul>
 <p>Observe que as opções de configuração definidas pelo ambiente têm precedência sobre as do arquivo de configuração. Se ambas estiverem presentes, a variável de ambiente terá precedência.</p>
-<aside aria-label="Variáveis de ambiente sem prefixo estão obsoletas" class="starlight-aside starlight-aside--caution"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 16a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm10.67 1.47-8.05-14a3 3 0 0 0-5.24 0l-8 14A3 3 0 0 0 3.94 22h16.12a3 3 0 0 0 2.61-4.53Zm-1.73 2a1 1 0 0 1-.88.51H3.94a1 1 0 0 1-.88-.51 1 1 0 0 1 0-1l8-14a1 1 0 0 1 1.78 0l8.05 14a1 1 0 0 1 .05 1.02v-.02ZM12 8a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0V9a1 1 0 0 0-1-1Z"></path></svg>Variáveis de ambiente sem prefixo estão obsoletas</p><div class="starlight-aside__content"><p>Por razões históricas, algumas configurações — <code dir="auto">TREE</code>, <code dir="auto">SECRET_KEY</code>, <code dir="auto">USER_DB_URI</code>, <code dir="auto">POSTGRES_USER</code>, <code dir="auto">POSTGRES_PASSWORD</code>, <code dir="auto">MEDIA_BASE_DIR</code>, <code dir="auto">SEARCH_INDEX_DIR</code>, <code dir="auto">EMAIL_HOST</code>, <code dir="auto">EMAIL_PORT</code>, <code dir="auto">EMAIL_HOST_USER</code>, <code dir="auto">EMAIL_HOST_PASSWORD</code>, <code dir="auto">DEFAULT_FROM_EMAIL</code>, <code dir="auto">BASE_URL</code> e <code dir="auto">STATIC_PATH</code> — ainda podem ser definidas por uma variável de ambiente <em>sem</em> o prefixo <code dir="auto">GRAMPSWEB_</code>. Isso está obsoleto, registra um aviso na inicialização e deixará de funcionar em uma versão futura. Use sempre a forma com prefixo, por exemplo, <code dir="auto">GRAMPSWEB_TREE</code> em vez de <code dir="auto">TREE</code>.</p><p>Observe que isso diz respeito apenas às variáveis de ambiente. Em um arquivo de configuração, os nomes das configurações são sempre usados sem prefixo.</p></div></aside>
-<aside aria-label="Verificando opções obsoletas" class="starlight-aside starlight-aside--tip"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path fill-rule="evenodd" d="M1.44 8.855v-.001l3.527-3.516c.34-.344.802-.541 1.285-.548h6.649l.947-.947c3.07-3.07 6.207-3.072 7.62-2.868a1.821 1.821 0 0 1 1.557 1.557c.204 1.413.203 4.55-2.868 7.62l-.946.946v6.649a1.845 1.845 0 0 1-.549 1.286l-3.516 3.528a1.844 1.844 0 0 1-3.11-.944l-.858-4.275-4.52-4.52-2.31-.463-1.964-.394A1.847 1.847 0 0 1 .98 10.693a1.843 1.843 0 0 1 .46-1.838Zm5.379 2.017-3.873-.776L6.32 6.733h4.638l-4.14 4.14Zm8.403-5.655c2.459-2.46 4.856-2.463 5.89-2.33.134 1.035.13 3.432-2.329 5.891l-6.71 6.71-3.561-3.56 6.71-6.711Zm-1.318 15.837-.776-3.873 4.14-4.14v4.639l-3.364 3.374Z" clip-rule="evenodd"></path><path d="M9.318 18.345a.972.972 0 0 0-1.86-.561c-.482 1.435-1.687 2.204-2.934 2.619a8.22 8.22 0 0 1-1.23.302c.062-.365.157-.79.303-1.229.415-1.247 1.184-2.452 2.62-2.935a.971.971 0 1 0-.62-1.842c-.12.04-.236.084-.35.13-2.02.828-3.012 2.588-3.493 4.033a10.383 10.383 0 0 0-.51 2.845l-.001.016v.063c0 .536.434.972.97.972H2.24a7.21 7.21 0 0 0 .878-.065c.527-.063 1.248-.19 2.02-.447 1.445-.48 3.205-1.472 4.033-3.494a5.828 5.828 0 0 0 .147-.407Z"></path></svg>Verificando opções obsoletas</p><div class="starlight-aside__content"><p>As opções de configuração obsoletas das quais o seu servidor ainda depende — como variáveis de ambiente sem prefixo, <code dir="auto">SEARCH_INDEX_DIR</code> ou <code dir="auto">EMAIL_USE_TLS</code> — são registradas como avisos na inicialização. Desde o Gramps Web API 3.22, elas também são listadas, juntamente com sua substituição e a versão na qual o suporte será removido, no topo da página <strong>Informações do sistema</strong> (acessível pelo ícone de usuário na barra superior do aplicativo) quando você estiver conectado como administrador.</p><p>As configurações de e-mail e a URL base que o assistente de primeira execução de versões antigas armazenava no banco de dados também são listadas ali. Defina-as na sua configuração com os valores armazenados; o aviso desaparecerá assim que coincidirem.</p></div></aside>
+<aside aria-label="Variáveis de ambiente sem prefixo estão obsoletas" class="starlight-aside starlight-aside--caution"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 16a1 1 0 1 0 0 2 1 1 0 0 0 0-2Zm10.67 1.47-8.05-14a3 3 0 0 0-5.24 0l-8 14A3 3 0 0 0 3.94 22h16.12a3 3 0 0 0 2.61-4.53Zm-1.73 2a1 1 0 0 1-.88.51H3.94a1 1 0 0 1-.88-.51 1 1 0 0 1 0-1l8-14a1 1 0 0 1 1.78 0l8.05 14a1 1 0 0 1 .05 1.02v-.02ZM12 8a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0V9a1 1 0 0 0-1-1Z"></path></svg>Variáveis de ambiente sem prefixo estão obsoletas</p><div class="starlight-aside__content"><p>Por razões históricas, algumas configurações — <code dir="auto">TREE</code>, <code dir="auto">SECRET_KEY</code>, <code dir="auto">USER_DB_URI</code>, <code dir="auto">POSTGRES_USER</code>, <code dir="auto">POSTGRES_PASSWORD</code>, <code dir="auto">MEDIA_BASE_DIR</code>, <code dir="auto">SEARCH_INDEX_DIR</code>, <code dir="auto">EMAIL_HOST</code>, <code dir="auto">EMAIL_PORT</code>, <code dir="auto">EMAIL_HOST_USER</code>, <code dir="auto">EMAIL_HOST_PASSWORD</code>, <code dir="auto">DEFAULT_FROM_EMAIL</code>, <code dir="auto">BASE_URL</code> e <code dir="auto">STATIC_PATH</code> — ainda podem ser definidas por meio de uma variável de ambiente <em>sem</em> o prefixo <code dir="auto">GRAMPSWEB_</code>. Isso está obsoleto, gera um aviso na inicialização e deixará de funcionar em uma versão futura. Use sempre a forma com prefixo, por exemplo, <code dir="auto">GRAMPSWEB_TREE</code> em vez de <code dir="auto">TREE</code>.</p><p>Observe que isso diz respeito apenas às variáveis de ambiente. Em um arquivo de configuração, os nomes das configurações são sempre usados sem prefixo.</p></div></aside>
+<aside aria-label="Verificação de opções obsoletas" class="starlight-aside starlight-aside--tip"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path fill-rule="evenodd" d="M1.44 8.855v-.001l3.527-3.516c.34-.344.802-.541 1.285-.548h6.649l.947-.947c3.07-3.07 6.207-3.072 7.62-2.868a1.821 1.821 0 0 1 1.557 1.557c.204 1.413.203 4.55-2.868 7.62l-.946.946v6.649a1.845 1.845 0 0 1-.549 1.286l-3.516 3.528a1.844 1.844 0 0 1-3.11-.944l-.858-4.275-4.52-4.52-2.31-.463-1.964-.394A1.847 1.847 0 0 1 .98 10.693a1.843 1.843 0 0 1 .46-1.838Zm5.379 2.017-3.873-.776L6.32 6.733h4.638l-4.14 4.14Zm8.403-5.655c2.459-2.46 4.856-2.463 5.89-2.33.134 1.035.13 3.432-2.329 5.891l-6.71 6.71-3.561-3.56 6.71-6.711Zm-1.318 15.837-.776-3.873 4.14-4.14v4.639l-3.364 3.374Z" clip-rule="evenodd"></path><path d="M9.318 18.345a.972.972 0 0 0-1.86-.561c-.482 1.435-1.687 2.204-2.934 2.619a8.22 8.22 0 0 1-1.23.302c.062-.365.157-.79.303-1.229.415-1.247 1.184-2.452 2.62-2.935a.971.971 0 1 0-.62-1.842c-.12.04-.236.084-.35.13-2.02.828-3.012 2.588-3.493 4.033a10.383 10.383 0 0 0-.51 2.845l-.001.016v.063c0 .536.434.972.97.972H2.24a7.21 7.21 0 0 0 .878-.065c.527-.063 1.248-.19 2.02-.447 1.445-.48 3.205-1.472 4.033-3.494a5.828 5.828 0 0 0 .147-.407Z"></path></svg>Verificação de opções obsoletas</p><div class="starlight-aside__content"><p>As opções de configuração obsoletas das quais seu servidor ainda depende — como variáveis de ambiente sem prefixo, <code dir="auto">SEARCH_INDEX_DIR</code> ou <code dir="auto">EMAIL_USE_TLS</code> — são registradas como avisos na inicialização. Desde a API do Gramps Web 3.22, elas também são listadas, juntamente com sua substituição e a versão na qual o suporte será removido, no topo da página <strong>Informações do sistema</strong> (acessível pelo ícone de usuário na barra superior do aplicativo) quando você está conectado como administrador.</p><p>As configurações de e-mail e a URL base que o assistente de primeira execução de versões mais antigas armazenava no banco de dados também são listadas. Defina-as na sua configuração com os valores armazenados; o aviso desaparecerá quando elas coincidirem.</p></div></aside>
 <div class="sl-heading-wrapper level-h2"><h2 id="configurações-existentes">Configurações existentes</h2><a class="sl-anchor-link" href="#configurações-existentes"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Configurações existentes”</span></a></div>
 <p>As seguintes opções de configuração existem.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="configurações-obrigatórias">Configurações obrigatórias</h3><a class="sl-anchor-link" href="#configurações-obrigatórias"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Configurações obrigatórias”</span></a></div>
@@ -112,7 +112,7 @@
 </tr>
 <tr>
 <td><code dir="auto">CELERY_CONFIG</code></td>
-<td>Configurações da fila de tarefas em segundo plano do Celery. Obrigatória em produção, juntamente com um worker Celery em execução; sem ela, tarefas longas bloqueiam o servidor e podem ser encerradas antes de terminarem. Só pode ser omitida para desenvolvimento ou para experimentar o Gramps Web. Defina pelo menos <code dir="auto">GRAMPSWEB_CELERY_CONFIG__broker_url</code> e <code dir="auto">GRAMPSWEB_CELERY_CONFIG__result_backend</code>, por exemplo, como <code dir="auto">redis://grampsweb_redis:6379/0</code>. Consulte o <a href="https://docs.celeryq.dev/en/stable/userguide/configuration.html">Celery</a> para ver todas as configurações.</td>
+<td>Configurações da fila de tarefas em segundo plano do Celery. Obrigatória em produção, juntamente com um worker do Celery em execução; sem ela, tarefas longas bloqueiam o servidor e podem ser encerradas antes de serem concluídas. Só pode ser omitida em desenvolvimento ou para experimentar o Gramps Web. Defina pelo menos <code dir="auto">GRAMPSWEB_CELERY_CONFIG__broker_url</code> e <code dir="auto">GRAMPSWEB_CELERY_CONFIG__result_backend</code>, por exemplo, como <code dir="auto">redis://grampsweb_redis:6379/0</code>. Consulte <a href="https://docs.celeryq.dev/en/stable/userguide/configuration.html">Celery</a> para ver todas as configurações.</td>
 </tr>
 </tbody>
 </table>
@@ -128,7 +128,7 @@
 <tbody>
 <tr>
 <td><code dir="auto">MEDIA_BASE_DIR</code></td>
-<td>Caminho a ser usado como diretório base para arquivos de mídia, substituindo o diretório base de mídia definido no Gramps. Ao usar <a href="../s3/">S3</a>, deve ter o formato <code dir="auto">s3://&lt;bucket_name&gt;</code></td>
+<td>Caminho a ser usado como diretório base dos arquivos de mídia, substituindo o diretório base de mídia definido no Gramps. Ao usar <a href="../s3/">S3</a>, deve ter o formato <code dir="auto">s3://&lt;bucket_name&gt;</code></td>
 </tr>
 <tr>
 <td><code dir="auto">TREE_ID</code></td>
@@ -136,11 +136,11 @@
 </tr>
 <tr>
 <td><code dir="auto">SEARCH_INDEX_DB_URI</code></td>
-<td>URL do banco de dados para o índice de pesquisa. Somente <code dir="auto">sqlite</code> ou <code dir="auto">postgresql</code> são permitidos como backends. O padrão é <code dir="auto">sqlite:///indexdir/search_index.db</code>, criando um arquivo SQLite na pasta <code dir="auto">indexdir</code> relativa ao caminho onde o script é executado</td>
+<td>URL do banco de dados para o índice de pesquisa. Somente <code dir="auto">sqlite</code> ou <code dir="auto">postgresql</code> são permitidos como backends. O padrão é <code dir="auto">sqlite:///indexdir/search_index.db</code>, criando um arquivo SQLite na pasta <code dir="auto">indexdir</code>, relativa ao caminho onde o script é executado</td>
 </tr>
 <tr>
 <td><code dir="auto">SEARCH_INDEX_DIR</code></td>
-<td><strong>Obsoleto</strong> (use <code dir="auto">SEARCH_INDEX_DB_URI</code> em seu lugar). Diretório que contém o índice de pesquisa. Se definido enquanto <code dir="auto">SEARCH_INDEX_DB_URI</code> não estiver definido, a URL do índice de pesquisa será derivada como <code dir="auto">sqlite:///&lt;SEARCH_INDEX_DIR&gt;/search_index.db</code>.</td>
+<td><strong>Obsoleta</strong> (use <code dir="auto">SEARCH_INDEX_DB_URI</code> em vez disso). Diretório que contém o índice de pesquisa. Se definida enquanto <code dir="auto">SEARCH_INDEX_DB_URI</code> não está definida, a URL do índice de pesquisa é derivada como <code dir="auto">sqlite:///&lt;SEARCH_INDEX_DIR&gt;/search_index.db</code>.</td>
 </tr>
 <tr>
 <td><code dir="auto">STATIC_PATH</code></td>
@@ -148,11 +148,11 @@
 </tr>
 <tr>
 <td><code dir="auto">BASE_URL</code></td>
-<td>URL base na qual a API pode ser acessada (por exemplo, <code dir="auto">https://mygramps.mydomain.com/</code>). Isso é necessário, por exemplo, para criar links corretos de redefinição de senha. O Web Push também exige uma URL HTTPS acessível publicamente; o padrão <code dir="auto">http://localhost/</code> desativa o Web Push. Ao configurar esta opção pelo ambiente, use <code dir="auto">GRAMPSWEB_BASE_URL</code>.</td>
+<td>URL base onde a API pode ser acessada (por exemplo, <code dir="auto">https://mygramps.mydomain.com/</code>). Isso é necessário, por exemplo, para criar links corretos de redefinição de senha. O Web Push também requer uma URL HTTPS acessível publicamente; o padrão <code dir="auto">http://localhost/</code> desativa o Web Push. Ao configurar esta opção pelo ambiente, use <code dir="auto">GRAMPSWEB_BASE_URL</code>.</td>
 </tr>
 <tr>
 <td><code dir="auto">CORS_ORIGINS</code></td>
-<td>Origens das quais as solicitações CORS são permitidas. Por padrão, todas são proibidas. Use <code dir="auto">"*"</code> para permitir solicitações de qualquer domínio.</td>
+<td>Origens de onde as solicitações CORS são permitidas. Por padrão, todas são proibidas. Use <code dir="auto">"*"</code> para permitir solicitações de qualquer domínio.</td>
 </tr>
 <tr>
 <td><code dir="auto">EMAIL_HOST</code></td>
@@ -172,31 +172,35 @@
 </tr>
 <tr>
 <td><code dir="auto">EMAIL_USE_TLS</code></td>
-<td><strong>Obsoleto</strong> (use <code dir="auto">EMAIL_USE_SSL</code> ou <code dir="auto">EMAIL_USE_STARTTLS</code> em seu lugar). Booleano que indica se TLS deve ser usado para enviar e-mails. O padrão é <code dir="auto">True</code>. Ao usar STARTTLS, defina como <code dir="auto">False</code> e use uma porta diferente de 25.</td>
+<td><strong>Obsoleta</strong> (use <code dir="auto">EMAIL_USE_SSL</code> ou <code dir="auto">EMAIL_USE_STARTTLS</code> em vez disso). Booleano que indica se deve ser usado TLS para enviar e-mails. O padrão é <code dir="auto">True</code>. Ao usar STARTTLS, defina como <code dir="auto">False</code> e use uma porta diferente de 25.</td>
 </tr>
 <tr>
 <td><code dir="auto">EMAIL_USE_SSL</code></td>
-<td>Booleano que indica se SSL/TLS implícito deve ser usado para SMTP (v3.6.0+). O padrão é <code dir="auto">True</code> se <code dir="auto">EMAIL_USE_TLS</code> não estiver definido explicitamente. Normalmente usado com a porta 465.</td>
+<td>Booleano que indica se deve ser usado SSL/TLS implícito para SMTP (v3.6.0+). O padrão é <code dir="auto">True</code> se <code dir="auto">EMAIL_USE_TLS</code> não estiver definido explicitamente. Normalmente usado com a porta 465.</td>
 </tr>
 <tr>
 <td><code dir="auto">EMAIL_USE_STARTTLS</code></td>
-<td>Booleano que indica se STARTTLS explícito deve ser usado para SMTP (v3.6.0+). O padrão é <code dir="auto">False</code>. Normalmente usado com a porta 587 ou 25.</td>
+<td>Booleano que indica se deve ser usado STARTTLS explícito para SMTP (v3.6.0+). O padrão é <code dir="auto">False</code>. Normalmente usado com a porta 587 ou 25.</td>
 </tr>
 <tr>
 <td><code dir="auto">DEFAULT_FROM_EMAIL</code></td>
 <td>Endereço “De” para e-mails automatizados</td>
 </tr>
 <tr>
+<td><code dir="auto">WELCOME_LINK_EXPIRY_DAYS</code></td>
+<td>Número de dias durante os quais o link no <a href="../../administration/users/#convidar-usuários">e-mail de boas-vindas</a> para um novo usuário é válido (v3.27.0+). O padrão é <code dir="auto">7</code></td>
+</tr>
+<tr>
 <td><code dir="auto">THUMBNAIL_CACHE_CONFIG</code></td>
-<td>Dicionário com configurações para o cache de miniaturas. Consulte o <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a> para ver as configurações possíveis.</td>
+<td>Dicionário com configurações para o cache de miniaturas. Consulte <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a> para ver as configurações possíveis.</td>
 </tr>
 <tr>
 <td><code dir="auto">REQUEST_CACHE_CONFIG</code></td>
-<td>Dicionário com configurações para o cache de solicitações. Consulte o <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a> para ver as configurações possíveis.</td>
+<td>Dicionário com configurações para o cache de solicitações. Consulte <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a> para ver as configurações possíveis.</td>
 </tr>
 <tr>
 <td><code dir="auto">PERSISTENT_CACHE_CONFIG</code></td>
-<td>Dicionário com configurações para o cache persistente, usado, por exemplo, para telemetria. Consulte o <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a> para ver as configurações possíveis.</td>
+<td>Dicionário com configurações para o cache persistente, usado, por exemplo, para telemetria. Consulte <a href="https://flask-caching.readthedocs.io/en/latest/">Flask-Caching</a> para ver as configurações possíveis.</td>
 </tr>
 <tr>
 <td><code dir="auto">REPORT_DIR</code></td>
@@ -208,7 +212,7 @@
 </tr>
 <tr>
 <td><code dir="auto">BACKUP_DIR</code></td>
-<td>Diretório onde os <a href="../../administration/backups/">backups</a> são armazenados, em um subdiretório por árvore (v3.24.0+). Se não definido (o padrão), os backups não podem ser armazenados no servidor, mas ainda podem ser restaurados a partir de um arquivo enviado. Use um local persistente, por exemplo, um volume Docker, e de preferência um local que também tenha backup ou seja sincronizado em outro lugar.</td>
+<td>Diretório onde os <a href="../../administration/backups/">backups</a> são armazenados, em um subdiretório por árvore (v3.24.0+). Se não definido (o padrão), os backups não poderão ser armazenados no servidor, mas ainda poderão ser restaurados a partir de um arquivo carregado. Use um local persistente, por exemplo, um volume Docker, e de preferência um local que também tenha backup ou seja sincronizado em outro lugar.</td>
 </tr>
 <tr>
 <td><code dir="auto">BACKUP_KEEP</code></td>
@@ -224,11 +228,11 @@
 </tr>
 <tr>
 <td><code dir="auto">REGISTRATION_DISABLED</code></td>
-<td>Se <code dir="auto">True</code>, impede o registro de novos usuários (padrão <code dir="auto">False</code>). Desde o Gramps Web API 3.26, a página de login também oculta o link de registro.</td>
+<td>Se <code dir="auto">True</code>, impede o registro de novos usuários (padrão <code dir="auto">False</code>). Desde a API do Gramps Web 3.26, a página de login também oculta o link de registro.</td>
 </tr>
 <tr>
 <td><code dir="auto">PROXY_FIX_X_FOR</code></td>
-<td>Número de proxies reversos confiáveis à frente do Gramps Web (v3.26.0+). Defina como <code dir="auto">1</code> atrás de um único proxy reverso para que os limites de taxa sejam aplicados por cliente, em vez de a todos os usuários em conjunto. O padrão é <code dir="auto">0</code>. Defina-o somente se o servidor for acessível exclusivamente por meio desses proxies.</td>
+<td>Número de proxies reversos confiáveis à frente do Gramps Web (v3.26.0+). Defina como <code dir="auto">1</code> atrás de um único proxy reverso para que os limites de taxa sejam aplicados por cliente, e não a todos os usuários em conjunto. O padrão é <code dir="auto">0</code>. Defina-o somente se o servidor for acessível exclusivamente por meio desses proxies.</td>
 </tr>
 <tr>
 <td><code dir="auto">DISABLE_TELEMETRY</code></td>
@@ -240,7 +244,7 @@
 </tr>
 <tr>
 <td><code dir="auto">MAX_THUMBNAIL_FILE_BYTES</code></td>
-<td>Define um tamanho máximo rígido para arquivos de miniaturas. O padrão é <code dir="auto">50 * 1024 * 1024</code> (50 MB). Aumentá-lo pode elevar muito o uso de memória e causar falhas por falta de memória ou perda de dados se arquivos grandes forem descompactados na memória.</td>
+<td>Define um tamanho máximo rígido de arquivo para miniaturas. O padrão é <code dir="auto">50 * 1024 * 1024</code> (50 MB). Aumentá-lo pode elevar significativamente o uso de memória e causar falhas por falta de memória ou perda de dados se arquivos grandes forem descompactados na memória.</td>
 </tr>
 </tbody>
 </table>
@@ -266,7 +270,7 @@
 </tbody>
 </table>
 <div class="sl-heading-wrapper level-h3"><h3 id="configurações-relevantes-para-hospedar-várias-árvores">Configurações relevantes para hospedar várias árvores</h3><a class="sl-anchor-link" href="#configurações-relevantes-para-hospedar-várias-árvores"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Configurações relevantes para hospedar várias árvores”</span></a></div>
-<p>As configurações a seguir são relevantes ao <a href="../multi-tree/">hospedar várias árvores</a>.</p>
+<p>As seguintes configurações são relevantes ao <a href="../multi-tree/">hospedar várias árvores</a>.</p>
 <table>
 <thead>
 <tr>
@@ -277,11 +281,11 @@
 <tbody>
 <tr>
 <td><code dir="auto">MEDIA_PREFIX_TREE</code></td>
-<td>Booleano que indica se uma subpasta separada deve ser usada para os arquivos de mídia de cada árvore. O padrão é <code dir="auto">False</code>, mas é altamente recomendável usar <code dir="auto">True</code> em uma configuração com várias árvores</td>
+<td>Booleano que indica se deve ser usada uma subpasta separada para os arquivos de mídia de cada árvore. O padrão é <code dir="auto">False</code>, mas é altamente recomendável usar <code dir="auto">True</code> em uma configuração com várias árvores</td>
 </tr>
 <tr>
 <td><code dir="auto">NEW_DB_BACKEND</code></td>
-<td>O backend de banco de dados a ser usado para árvores genealógicas recém-criadas. Deve ser <code dir="auto">sqlite</code> ou <code dir="auto">sharedpostgresql</code>. O padrão é <code dir="auto">sqlite</code>. O valor <code dir="auto">postgresql</code> ainda é aceito, mas está obsoleto, pois o backend PostgreSQL será removido no Gramps Web API 4.0.</td>
+<td>O backend de banco de dados a ser usado para árvores genealógicas recém-criadas. Deve ser <code dir="auto">sqlite</code> ou <code dir="auto">sharedpostgresql</code>. O padrão é <code dir="auto">sqlite</code>. O valor <code dir="auto">postgresql</code> ainda é aceito, mas está obsoleto, pois o backend PostgreSQL será removido na API do Gramps Web 4.0.</td>
 </tr>
 <tr>
 <td><code dir="auto">POSTGRES_HOST</code></td>
@@ -289,12 +293,12 @@
 </tr>
 <tr>
 <td><code dir="auto">POSTGRES_PORT</code></td>
-<td>A porta do servidor PostgreSQL usado para criar novas árvores ao usar uma configuração com várias árvores e o backend SharedPostgreSQL</td>
+<td>A porta do servidor PostgreSQL usada para criar novas árvores ao usar uma configuração com várias árvores e o backend SharedPostgreSQL</td>
 </tr>
 </tbody>
 </table>
 <div class="sl-heading-wrapper level-h3"><h3 id="configurações-para-autenticação-oidc">Configurações para autenticação OIDC</h3><a class="sl-anchor-link" href="#configurações-para-autenticação-oidc"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Configurações para autenticação OIDC”</span></a></div>
-<p>Estas configurações são necessárias se você quiser usar a autenticação OpenID Connect (OIDC) com provedores externos. Para obter instruções detalhadas de configuração e exemplos, consulte <a href="../oidc/">Autenticação OIDC</a>.</p>
+<p>Estas configurações são necessárias se você quiser usar autenticação OpenID Connect (OIDC) com provedores externos. Para obter instruções detalhadas de configuração e exemplos, consulte <a href="../oidc/">Autenticação OIDC</a>.</p>
 <table>
 <thead>
 <tr>
@@ -305,7 +309,7 @@
 <tbody>
 <tr>
 <td><code dir="auto">OIDC_ENABLED</code></td>
-<td>Booleano que indica se a autenticação OIDC deve ser habilitada. O padrão é <code dir="auto">False</code>.</td>
+<td>Booleano que indica se a autenticação OIDC deve ser ativada. O padrão é <code dir="auto">False</code>.</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_ISSUER</code></td>
@@ -329,7 +333,7 @@
 </tr>
 <tr>
 <td><code dir="auto">OIDC_USERNAME_CLAIM</code></td>
-<td>A declaração a ser usada para o nome de usuário. O padrão é “preferred_username”</td>
+<td>A claim a ser usada para o nome de usuário. O padrão é “preferred_username”</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_OPENID_CONFIG_URL</code></td>
@@ -337,11 +341,11 @@
 </tr>
 <tr>
 <td><code dir="auto">OIDC_PKCE</code></td>
-<td>Booleano que indica se PKCE deve ser usado. Se não definido, PKCE será usado quando o documento de descoberta do provedor listar <code dir="auto">S256</code>. Consulte <a href="../oidc/#pkce">PKCE</a></td>
+<td>Booleano que indica se deve ser usado PKCE. Se não definido, o PKCE será usado quando o documento de descoberta do provedor listar <code dir="auto">S256</code>. Consulte <a href="../oidc/#pkce">PKCE</a></td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_DISABLE_LOCAL_AUTH</code></td>
-<td>Booleano que indica se a autenticação local por nome de usuário/senha deve ser desabilitada. O padrão é <code dir="auto">False</code></td>
+<td>Booleano que indica se a autenticação local por nome de usuário/senha deve ser desativada. O padrão é <code dir="auto">False</code></td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_AUTO_REDIRECT</code></td>
@@ -349,7 +353,7 @@
 </tr>
 <tr>
 <td><code dir="auto">OIDC_ALLOWED_REDIRECT_URIS</code></td>
-<td>Lista de URIs <code dir="auto">https</code> nas quais aplicativos nativos podem receber o resultado do login (v3.26.0+), definida como uma lista JSON em uma variável de ambiente. Vazia por padrão. Necessária apenas se a documentação de um aplicativo nativo solicitar isso. Consulte <a href="../oidc/#aplicativos-nativos">Aplicativos nativos</a></td>
+<td>Lista de URIs <code dir="auto">https</code> nas quais aplicativos nativos podem receber o resultado do login (v3.26.0+), definida como uma lista JSON em uma variável de ambiente. Vazia por padrão. Necessária somente se a documentação de um aplicativo nativo solicitar isso. Consulte <a href="../oidc/#aplicativos-nativos">Aplicativos nativos</a></td>
 </tr>
 </tbody>
 </table>
@@ -381,11 +385,11 @@
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GOOGLE_PKCE</code></td>
-<td>Booleano, configuração de PKCE para o Google; consulte <a href="../oidc/#pkce">PKCE</a></td>
+<td>Booleano, configuração PKCE para o Google; consulte <a href="../oidc/#pkce">PKCE</a></td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_MICROSOFT_PKCE</code></td>
-<td>Booleano, configuração de PKCE para a Microsoft; consulte <a href="../oidc/#pkce">PKCE</a></td>
+<td>Booleano, configuração PKCE para a Microsoft; consulte <a href="../oidc/#pkce">PKCE</a></td>
 </tr>
 </tbody>
 </table>
@@ -401,37 +405,37 @@
 <tbody>
 <tr>
 <td><code dir="auto">OIDC_ROLE_CLAIM</code></td>
-<td>O nome da declaração no token OIDC que contém os grupos/funções do usuário. O padrão é “groups”</td>
+<td>O nome da claim no token OIDC que contém os grupos/funções do usuário. O padrão é “groups”</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GROUP_ADMIN</code></td>
-<td>O nome do grupo/função do seu provedor OIDC que é mapeado para a função “Administrador” do Gramps</td>
+<td>O nome do grupo/função do seu provedor OIDC que corresponde à função “Admin” do Gramps</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GROUP_OWNER</code></td>
-<td>O nome do grupo/função do seu provedor OIDC que é mapeado para a função “Proprietário” do Gramps</td>
+<td>O nome do grupo/função do seu provedor OIDC que corresponde à função “Owner” do Gramps</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GROUP_EDITOR</code></td>
-<td>O nome do grupo/função do seu provedor OIDC que é mapeado para a função “Editor” do Gramps</td>
+<td>O nome do grupo/função do seu provedor OIDC que corresponde à função “Editor” do Gramps</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GROUP_CONTRIBUTOR</code></td>
-<td>O nome do grupo/função do seu provedor OIDC que é mapeado para a função “Colaborador” do Gramps</td>
+<td>O nome do grupo/função do seu provedor OIDC que corresponde à função “Contributor” do Gramps</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GROUP_MEMBER</code></td>
-<td>O nome do grupo/função do seu provedor OIDC que é mapeado para a função “Membro” do Gramps</td>
+<td>O nome do grupo/função do seu provedor OIDC que corresponde à função “Member” do Gramps</td>
 </tr>
 <tr>
 <td><code dir="auto">OIDC_GROUP_GUEST</code></td>
-<td>O nome do grupo/função do seu provedor OIDC que é mapeado para a função “Convidado” do Gramps</td>
+<td>O nome do grupo/função do seu provedor OIDC que corresponde à função “Guest” do Gramps</td>
 </tr>
 </tbody>
 </table>
 <div class="sl-heading-wrapper level-h3"><h3 id="configurações-somente-para-recursos-de-ia">Configurações somente para recursos de IA</h3><a class="sl-anchor-link" href="#configurações-somente-para-recursos-de-ia"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Configurações somente para recursos de IA”</span></a></div>
-<p>Estas configurações são necessárias se você quiser usar o chat de IA. Consulte <a href="../chat/">Configurando o chat de IA</a> para obter detalhes.</p>
-<aside aria-label="Note" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"></path></svg>Note</p><div class="starlight-aside__content"><p>As configurações <code dir="auto">VECTOR_EMBEDDING_MODEL</code>, <code dir="auto">VECTOR_EMBEDDING_BASE_URL</code> e <code dir="auto">VECTOR_EMBEDDING_API_KEY</code> para pesquisa semântica são ignoradas desde o Gramps Web API 3.25, que removeu a pesquisa semântica. O chat de IA precisa apenas de <code dir="auto">LLM_MODEL</code>.</p></div></aside>
+<p>Estas configurações são necessárias se você quiser usar o chat de IA. Consulte <a href="../chat/">Configuração do chat de IA</a> para obter detalhes.</p>
+<aside aria-label="Note" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"></path></svg>Note</p><div class="starlight-aside__content"><p>As configurações <code dir="auto">VECTOR_EMBEDDING_MODEL</code>, <code dir="auto">VECTOR_EMBEDDING_BASE_URL</code> e <code dir="auto">VECTOR_EMBEDDING_API_KEY</code> para pesquisa semântica são ignoradas desde a API do Gramps Web 3.25, que removeu a pesquisa semântica. O chat de IA precisa apenas de <code dir="auto">LLM_MODEL</code>.</p></div></aside>
 <table>
 <thead>
 <tr>
@@ -442,11 +446,11 @@
 <tbody>
 <tr>
 <td><code dir="auto">LLM_BASE_URL</code></td>
-<td>URL base para a API de chat compatível com OpenAI. O padrão é <code dir="auto">None</code>, que usa a API da OpenAI.</td>
+<td>URL base da API de chat compatível com OpenAI. O padrão é <code dir="auto">None</code>, que usa a API da OpenAI.</td>
 </tr>
 <tr>
 <td><code dir="auto">LLM_MODEL</code></td>
-<td>O modelo a ser usado para a API de chat compatível com OpenAI. Se não definido (o padrão), o chat será desabilitado. A partir da v3.6.0, o assistente de IA usa Pydantic AI com recursos de chamada de ferramentas.</td>
+<td>O modelo a ser usado para a API de chat compatível com OpenAI. Se não definido (o padrão), o chat é desativado. A partir da v3.6.0, o assistente de IA usa Pydantic AI com recursos de chamada de ferramentas.</td>
 </tr>
 <tr>
 <td><code dir="auto">LLM_MAX_OUTPUT_TOKENS</code></td>
@@ -470,7 +474,7 @@
 </tr>
 <tr>
 <td><code dir="auto">LLM_VISION</code></td>
-<td>Booleano que indica se os usuários podem anexar imagens às suas perguntas (v3.26.0+). Habilite-o somente se o modelo aceitar imagens. O padrão é <code dir="auto">False</code>. Consulte <a href="../chat/#imagens-nas-perguntas">Imagens nas perguntas</a></td>
+<td>Booleano que indica se os usuários podem anexar imagens às perguntas (v3.26.0+). Ative-o somente se o modelo aceitar imagens. O padrão é <code dir="auto">False</code>. Consulte <a href="../chat/#imagens-nas-perguntas">Imagens nas perguntas</a></td>
 </tr>
 <tr>
 <td><code dir="auto">LLM_ALLOW_WRITE_PROPOSALS</code></td>
@@ -478,11 +482,11 @@
 </tr>
 <tr>
 <td><code dir="auto">LLM_DOCS_URL</code></td>
-<td>URL do índice de documentação que o assistente lê para responder a perguntas sobre o próprio Gramps Web (v3.27.0+). O padrão é <code dir="auto">https://www.grampsweb.org/llms.txt</code>. Defina-o como uma string vazia para desativar a ferramenta de documentação. Consulte <a href="../chat/#perguntas-sobre-o-gramps-web">Perguntas sobre o Gramps Web</a></td>
+<td>URL do índice da documentação que o assistente lê para responder a perguntas sobre o próprio Gramps Web (v3.27.0+). O padrão é <code dir="auto">https://www.grampsweb.org/llms.txt</code>. Defina como uma string vazia para desativar a ferramenta de documentação. Consulte <a href="../chat/#perguntas-sobre-o-gramps-web">Perguntas sobre o Gramps Web</a></td>
 </tr>
 </tbody>
 </table>
 <div class="sl-heading-wrapper level-h2"><h2 id="exemplo-de-arquivo-de-configuração">Exemplo de arquivo de configuração</h2><a class="sl-anchor-link" href="#exemplo-de-arquivo-de-configuração"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Exemplo de arquivo de configuração”</span></a></div>
 <p>Um arquivo de configuração mínimo para produção poderia ser assim:</p>
-<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="python"><code><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">TREE</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"My Family Tree"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">BASE_URL</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"https://mytree.example.com"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">SECRET_KEY</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"..."</span><span style="--0:#E6EDF3;--1:#1F2328">  </span><span style="--0:#8B949E;--1:#5B636B"># sua chave secreta</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">USER_DB_URI</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"sqlite:////path/to/users.sqlite"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_HOST</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"mail.example.com"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_PORT</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#79C0FF;--1:#0550AE">465</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_USE_SSL</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#79C0FF;--1:#0550AE">True</span><span style="--0:#E6EDF3;--1:#1F2328">  </span><span style="--0:#8B949E;--1:#5B636B"># Use SSL implícito para a porta 465</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_HOST_USER</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"gramps@example.com"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_HOST_PASSWORD</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"..."</span><span style="--0:#E6EDF3;--1:#1F2328"> </span><span style="--0:#8B949E;--1:#5B636B"># sua senha SMTP</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">DEFAULT_FROM_EMAIL</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"gramps@example.com"</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="TREE=&quot;My Family Tree&quot;BASE_URL=&quot;https://mytree.example.com&quot;SECRET_KEY=&quot;...&quot;  # sua chave secretaUSER_DB_URI=&quot;sqlite:////path/to/users.sqlite&quot;EMAIL_HOST=&quot;mail.example.com&quot;EMAIL_PORT=465EMAIL_USE_SSL=True  # Use SSL implícito para a porta 465EMAIL_HOST_USER=&quot;gramps@example.com&quot;EMAIL_HOST_PASSWORD=&quot;...&quot; # sua senha SMTPDEFAULT_FROM_EMAIL=&quot;gramps@example.com&quot;"><div></div></button></div></figure></div>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="python"><code><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">TREE</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"My Family Tree"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">BASE_URL</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"https://mytree.example.com"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">SECRET_KEY</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"..."</span><span style="--0:#E6EDF3;--1:#1F2328">  </span><span style="--0:#8B949E;--1:#5B636B"># your secret key</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">USER_DB_URI</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"sqlite:////path/to/users.sqlite"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_HOST</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"mail.example.com"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_PORT</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#79C0FF;--1:#0550AE">465</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_USE_SSL</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#79C0FF;--1:#0550AE">True</span><span style="--0:#E6EDF3;--1:#1F2328">  </span><span style="--0:#8B949E;--1:#5B636B"># Use implicit SSL for port 465</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_HOST_USER</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"gramps@example.com"</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">EMAIL_HOST_PASSWORD</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"..."</span><span style="--0:#E6EDF3;--1:#1F2328"> </span><span style="--0:#8B949E;--1:#5B636B"># your SMTP password</span></div></div><div class="ec-line"><div class="code"><span style="--0:#79C0FF;--1:#0550AE">DEFAULT_FROM_EMAIL</span><span style="--0:#FF7B72;--1:#BF1F2A">=</span><span style="--0:#A5D6FF;--1:#0A3069">"gramps@example.com"</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="TREE=&quot;My Family Tree&quot;BASE_URL=&quot;https://mytree.example.com&quot;SECRET_KEY=&quot;...&quot;  # your secret keyUSER_DB_URI=&quot;sqlite:////path/to/users.sqlite&quot;EMAIL_HOST=&quot;mail.example.com&quot;EMAIL_PORT=465EMAIL_USE_SSL=True  # Use implicit SSL for port 465EMAIL_HOST_USER=&quot;gramps@example.com&quot;EMAIL_HOST_PASSWORD=&quot;...&quot; # your SMTP passwordDEFAULT_FROM_EMAIL=&quot;gramps@example.com&quot;"><div></div></button></div></figure></div>
 </div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k><a href="https://github.com/gramps-project/gramps-web-docs/edit/main/docs/en/install_setup/configuration.md" class="sl-flex print:hidden" data-astro-cid-qlekgd3o><svg data-astro-cid-qlekgd3o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.2em;" data-astro-cid-hkc32dio><path d="M22 7.24a1 1 0 0 0-.29-.71l-4.24-4.24a1 1 0 0 0-1.1-.22 1 1 0 0 0-.32.22l-2.83 2.83L2.29 16.05a1 1 0 0 0-.29.71V21a1 1 0 0 0 1 1h4.24a1 1 0 0 0 .76-.29l10.87-10.93L21.71 8c.1-.1.17-.2.22-.33a1 1 0 0 0 0-.24v-.14l.07-.05ZM6.83 20H4v-2.83l9.93-9.93 2.83 2.83L6.83 20ZM18.17 8.66l-2.83-2.83 1.42-1.41 2.82 2.82-1.41 1.42Z"/></svg>Editar página</a></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-b5raizh3></div></footer></div></div></main></div></div></div></div></div></body></html>

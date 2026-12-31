@@ -48,7 +48,7 @@ For tree owners and administrators, in the web interface: needs the Owner or Adm
 - [Import media files](https://www.grampsweb.org/administration/import-media.md): How to upload the media files of an imported family tree to Gramps Web as a ZIP file, and how files are matched to media objects.
 - [Export data](https://www.grampsweb.org/administration/export.md): How to export a family tree from Gramps Web as Gramps XML, GEDCOM or other formats, and download all media files.
 - [Back up and restore](https://www.grampsweb.org/administration/backups.md): How tree owners create, download and restore backups of a family tree, including its settings and users, in Gramps Web.
-- [Manage Users](https://www.grampsweb.org/administration/users.md): How tree owners view, add, edit, delete and export user accounts and set their roles and AI chat permissions in Gramps Web.
+- [Manage Users](https://www.grampsweb.org/administration/users.md): How tree owners invite, view, edit, delete and export user accounts and set their roles and AI chat permissions in Gramps Web.
 - [Customize the tree](https://www.grampsweb.org/administration/customization.md): How tree owners change the name, colors, app title and home page of a Gramps Web tree for all users.
 - [Plugins](https://www.grampsweb.org/administration/plugins.md): How tree owners install, update and remove Gramps Web plugins, and why each user has to turn them on.
 - [Check and verify data](https://www.grampsweb.org/administration/check-repair.md): How to find and fix database errors and implausible data in a family tree with the Check and Repair and Verify the Data tools.
@@ -129,6 +129,7 @@ Where to get help with Gramps Web.
 
 Blog posts: news about past releases. They may be outdated – the documentation pages above describe the current version.
 
+- [Gramps Web 26.12.2: plugins for everyone, and a look back at 2026](https://www.grampsweb.org/blog/2026/12/31/gramps-web-26-12-2.md) (2026-12-31): Gramps Web 26.12.2 turns on plugins by default and adds a choice of date formats. We also look back at 2026 and ahead to Gramps 6.1.
 - [Gramps Web 26.12.1: new family tree charts, task board and heat map](https://www.grampsweb.org/blog/2026/12/20/gramps-web-26-12-1.md) (2026-12-20): Gramps Web 26.12.1 adds a lifespans chart, a 2-way fan chart, a chart of how two people are related, a board for research tasks and a heat map of your places.
 - [Gramps Web 26.12.0: easier invitations, clearer edit history](https://www.grampsweb.org/blog/2026/12/12/gramps-web-26-12-0.md) (2026-12-12): Gramps Web 26.12.0 simplifies inviting relatives, makes other contributors' edits easier to review, and shows more of the citations and notes in your tree.
 - [November 2026: a fresh look, an AI assistant that edits your tree, and more](https://www.grampsweb.org/blog/2026/11/18/gramps-web-november-2026.md) (2026-11-18): A refreshed look, an AI assistant that can edit your tree, easier editing, and a server that needs a third of the memory.

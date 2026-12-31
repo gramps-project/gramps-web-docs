@@ -4,7 +4,7 @@ URL: https://www.grampsweb.org/development/plugins/
 
 > How to write, test and publish a plugin that extends Gramps Web with additional features.
 
-A plugin extends Gramps Web, for example with pages and dashboard cards, without changing Gramps Web itself. It is a JavaScript module that runs in the browser and works with the tree through the [Gramps Web API](https://www.grampsweb.org/development/backend/api/), with the permissions of the signed-in user. It can't add anything to the backend.
+A plugin extends Gramps Web, for example with pages, dashboard cards, family tree charts and sections on the pages of people or places, without changing Gramps Web itself. It is a JavaScript module that runs in the browser and works with the tree through the [Gramps Web API](https://www.grampsweb.org/development/backend/api/), with the permissions of the signed-in user. It can't add anything to the backend.
 
 :::caution
 The plugin API is experimental and can still change.

@@ -76,7 +76,7 @@ The PKCE code verifier is kept in the user's session between the redirect to the
 
 On a multi-tree server, a user who signs in with an identity that is already linked to a Gramps Web account is logged into that account's tree, so the plain login page works for them.
 
-To create a *new* account with an OIDC identity, Gramps Web needs to know the tree it should belong to. New users therefore have to start from the tree's registration link (`/register/<tree_id>`, see [Registration link](https://www.grampsweb.org/administration/users/#registration-link-multi-tree-setup-only)), or from the login page of the tree (`/login/<tree_id>`). Both offer the configured providers. Signing in with an unknown identity from the plain login page is refused with a message pointing to the registration link. This requires Gramps Web API 3.25.3 and Gramps Web 26.11.2 or newer.
+To create a *new* account with an OIDC identity, Gramps Web needs to know the tree it should belong to. New users therefore have to start from the tree's registration link (`/register/<tree_id>`, see [Registration link](https://www.grampsweb.org/administration/users/#let-people-register-themselves)), or from the login page of the tree (`/login/<tree_id>`). Both offer the configured providers. Signing in with an unknown identity from the plain login page is refused with a message pointing to the registration link. This requires Gramps Web API 3.25.3 and Gramps Web 26.11.2 or newer.
 
 Behind the scenes, the login starts with:
 
