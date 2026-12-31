@@ -1,17 +1,17 @@
 ---
 title: Käyttäjäasetukset
-description: Näin muutat omaa tiliäsi, salasanaasi, kirjautumistapojasi, kieltäsi, teemaa ja sukupuuasetuksiasi Gramps Webissä sekä hankit API-tunnuksen.
+description: Kuinka muutat omaa tiliäsi, salasanaasi, kirjautumistapojasi, kieltäsi, teemaa ja sukupuusi asetuksia Gramps Webissä sekä hankit API-tunnisteen.
 ---
 
-Käyttäjäasetukset ovat käytettävissä yläpalkin käyttäjäkuvakkeen kautta valitsemalla **Käyttäjäasetukset**. Sivu on järjestetty kokoon taittuviin osioihin. Muutokset tulevat voimaan heti, ellei toisin mainita.
+Käyttäjäasetukset ovat käytettävissä sovelluksen yläpalkin käyttäjäkuvakkeen kautta valitsemalla **Käyttäjäasetukset**. Sivu on järjestetty kokoontaitettaviin osioihin. Muutokset tulevat voimaan heti, ellei toisin mainita.
 
 :::note
-Käyttäjäasetukset vaikuttavat vain omaan tiliisi. Sukupuun kaikkiin käyttäjiin vaikuttavia asetuksia hallitaan kohdassa [Hallinta-asetukset](../../administration/settings/).
+Käyttäjäasetukset vaikuttavat vain omaan tiliisi. Asetuksia, jotka vaikuttavat kaikkiin puun käyttäjiin, hallitaan kohdassa [Hallinta-asetukset](../../administration/settings/).
 :::
 
 ## Tili
 
-Sisältää profiilitietosi, tunnistetietosi ja tilisi suojauksen.
+Sisältää profiilitietosi, kirjautumistietosi ja tilisi suojauksen.
 
 ### Käyttäjätiedot
 
@@ -23,35 +23,45 @@ Anna uusi sähköpostiosoite ja päivitä tiliisi liitetty osoite napsauttamalla
 
 ### Salasanan vaihtaminen
 
-Anna nykyinen salasanasi ja uusi salasana ja napsauta sitten **Lähetä**. Pysyt kirjautuneena nykyisellä laitteella, kun taas istuntosi muilla laitteilla ja selaimilla päättyvät 15 minuutin kuluessa. Jos olet unohtanut nykyisen salasanasi, käytä kirjautumissivulla olevaa **Unohditko salasanan** -linkkiä.
+Anna nykyinen salasanasi ja uusi salasana ja napsauta sitten **Lähetä**. Pysyt kirjautuneena nykyisellä laitteella, kun taas istuntosi muilla laitteilla ja selaimilla päättyvät 15 minuutin kuluessa. Jos olet unohtanut nykyisen salasanasi, käytä kirjautumissivun **Unohditko salasanan** -linkkiä.
 
 Tämä osio on piilotettu, jos palvelin sallii kirjautumisen vain ulkoisen palveluntarjoajan kautta (katso [OIDC-todennus](../../install_setup/oidc/)).
 
 ### Linkitetyt kirjautumistavat
 
-Jos palvelimesi tarjoaa kertakirjautumisen (katso [OIDC-todennus](../../install_setup/oidc/)), voit linkittää palveluntarjoajan, kuten Googlen tai organisaatiosi kirjautumisen, tilin Gramps Web -tiliisi. Tämän jälkeen voit kirjautua kyseisellä palveluntarjoajalla ja siirtyä olemassa olevaan tiliisi säilyttäen roolisi ja tekemäsi muokkaukset. Tämä osio näkyy vain, kun kertakirjautuminen on käytössä ja palvelin tukee linkittämistä (Gramps Web API 3.24 ja uudemmat).
+Jos palvelimesi tarjoaa kertakirjautumisen (katso [OIDC-todennus](../../install_setup/oidc/)), voit linkittää palveluntarjoajan, kuten Googlen tai organisaatiosi kirjautumisen, tilin Gramps Web -tiliisi. Voit sen jälkeen kirjautua kyseisen palveluntarjoajan kautta ja päätyä olemassa olevaan tiliisi rooleinesi ja muokkauksinesi. Tämä osio näkyy vain, kun kertakirjautuminen on käytössä ja palvelin tukee tilien linkittämistä (Gramps Web API 3.24 ja uudemmat).
 
-Linkitä tili napsauttamalla **Linkitä palveluntarjoajalla** ja palveluntarjoajan nimeä, kirjautumalla palveluntarjoajan sivustolla, minkä jälkeen sinut ohjataan takaisin asetuksiisi. Jos et ole kirjautunut äskettäin, sinua pyydetään ensin kirjautumaan uudelleen.
+Linkitä tili napsauttamalla **Linkitä palveluntarjoajan kanssa** ja palveluntarjoajan nimeä, kirjautumalla palveluntarjoajan sivustolla, minkä jälkeen sinut ohjataan takaisin asetuksiisi. Jos et ole kirjautunut äskettäin, sinua pyydetään ensin kirjautumaan uudelleen.
 
-Palveluntarjoajan tili voidaan linkittää vain yhteen Gramps Web -tiliin. Jos näet ilmoituksen ”Tämä kirjautuminen on jo linkitetty toiseen tiliin”, se on linkitetty muualla, esimerkiksi tiliin, joka luotiin, kun kirjauduit ensimmäisen kerran kyseisellä palveluntarjoajalla. Ylläpitäjä voi poistaa kyseisen toisen tilin, minkä jälkeen voit linkittää sen omaan tiliisi.
+Palveluntarjoajan tili voidaan linkittää vain yhteen Gramps Web -tiliin. Jos näet viestin ”Tämä kirjautuminen on jo linkitetty toiseen tiliin”, se on linkitetty muualle, esimerkiksi tiliin, joka luotiin kirjautuessasi ensimmäisen kerran kyseisen palveluntarjoajan kautta. Ylläpitäjä voi poistaa toisen tilin, minkä jälkeen voit linkittää sen omaan tiliisi.
 
-Poista tilin linkitys napsauttamalla **Poista linkitys**. Jos kyseessä on viimeinen linkitetty kirjautumistapasi, sinun on myös annettava salasanasi, jotta voit edelleen kirjautua sisään sen jälkeen. Jos tilisi luotiin kertakirjautumisella etkä ole koskaan määrittänyt salasanaa, määritä salasana ensin kirjautumissivulla käyttämällä **Unohditko salasanan** -toimintoa (tämä edellyttää, että palvelin lähettää sähköposteja). Jos palvelin sallii kirjautumisen vain palveluntarjoajan kautta, viimeisen linkitetyn tilin linkitystä ei voi poistaa.
+Poista tilin linkitys napsauttamalla **Poista linkitys**. Jos kyseessä on viimeinen linkitetty kirjautumistapasi, sinun on annettava myös salasanasi, jotta voit kirjautua myöhemmin uudelleen. Jos tilisi luotiin kertakirjautumisen kautta etkä ole koskaan määrittänyt salasanaa, määritä salasana ensin kirjautumissivun **Unohditko salasanan** -toiminnolla (tämä edellyttää, että palvelin voi lähettää sähköposteja). Jos palvelin sallii kirjautumisen vain palveluntarjoajan kautta, viimeisen linkitetyn tilin linkitystä ei voi poistaa.
+
+### Käyttöoikeustunnisteet
+
+Luettelee tunnisteet, jotka antavat muille sovelluksille rajoitetun pääsyn tiliisi, esimerkiksi [Gramps Web Sync -lisäosalle](../../administration/sync/) jokaisella tietokoneellasi. Jos kadotat laitteen tai et enää käytä sovellusta, lopeta sen käyttöoikeus napsauttamalla **Peruuta**.
 
 ## Ulkoasu
 
-Määrittää laitteeseesi tallennetut näyttöasetukset.
+Hallitsee laitteellesi tallennettuja näyttöasetuksia.
 
 ### Kieli
 
 Valitse Gramps Web -käyttöliittymän kieli. Kieliasetus tallennetaan selaimen paikalliseen tallennustilaan, ja se koskee vain nykyistä laitetta.
 
+### Päivämäärämuoto
+
+Valitse, miten päivämäärät näytetään (Gramps Web API 3.27 ja uudemmat). Käytettävissä olevat muodot riippuvat kielestä, joten kielen vaihtaminen palauttaa muodoksi oletusarvon `YYYY-MM-DD`. Jotkin päivämäärät, kuten osoitteiden päivämäärät, näytetään aina oletusmuodossa.
+
+Kielen tavoin päivämäärämuoto koskee vain nykyistä laitetta.
+
 ### Teema
 
-Valitse jokin seuraavista:
+Valitse seuraavista:
 
-- **Järjestelmän mukaan** – noudattaa käyttöjärjestelmän vaalean/tumman teeman asetusta (oletus)
-- **Vaalea** – käyttää aina vaaleaa teemaa
-- **Tumma** – käyttää aina tummaa teemaa
+- **Järjestelmä** – noudattaa käyttöjärjestelmän vaalean/tumman tilan asetusta (oletus)
+- **Vaalea** – käytä aina vaaleaa teemaa
+- **Tumma** – käytä aina tummaa teemaa
 
 Teema-asetus tallennetaan selaimen paikalliseen tallennustilaan.
 
@@ -59,22 +69,22 @@ Teema-asetus tallennetaan selaimen paikalliseen tallennustilaan.
 
 #### Sukupuun oletusnäkymä
 
-Määrittää, mikä kaaviotyyppi avautuu oletusarvoisesti, kun siirryt [Sukupuu](../tree/) -sivulle. Vaihtoehdot ovat Esipolvikaavio, Jälkeläiskaavio, Tiimalasikaavio, Sukulaisuussuhdekaavio, Viuhkakaavio ja Elinajat.
+Määrittää, mikä kaaviotyyppi avataan oletusarvoisesti, kun siirryt [Sukupuu](../tree/) -sivulle. Vaihtoehdot ovat Esipolvikaavio, Jälkeläiskaavio, Tiimalasikaavio, Sukulaisuussuhdekaavio, Viuhkakaavio ja Elinkaaret.
 
 Tämä asetus tallennetaan selaimen paikalliseen tallennustilaan.
 
 ## Lisäosat
 
-Jos sukupuusi omistaja on asentanut [lisäosia](../../administration/plugins/), ne näkyvät kohdassa **Asetukset > Lisäosat**. Lisäosa suoritetaan puolestasi vasta, kun otat **Lataa**-asetuksen käyttöön erikseen kussakin selaimessa. Sen jälkeen se voi nähdä ja muuttaa kaiken, minkä sinäkin voit.
+Jos sukupuusi omistaja on asentanut [lisäosia](../../administration/plugins/), ne näkyvät kohdassa **Asetukset > Lisäosat**. Lisäosa suoritetaan puolestasi vasta, kun otat **Lataa**-asetuksen käyttöön erikseen jokaisessa selaimessa. Lisäosa voi sen jälkeen nähdä ja muuttaa kaiken, minkä sinäkin voit.
 
 ## Kehittäjän työkalut
 
-### API-tunnus
+### API-tunniste
 
-Kopioi nykyisen istuntotunnuksesi leikepöydälle. Tunnusta voidaan käyttää suoraan REST-sovellusliittymään todentamiseen, esimerkiksi Gramps Web -instanssisi tarjoamassa vuorovaikutteisessa Swagger-käyttöliittymässä osoitteessa `/api/swagger-ui`.
+Kopioi nykyisen istuntosi tunnisteen leikepöydälle. Tunnistetta voidaan käyttää suoraan REST API:n todentamiseen, esimerkiksi Gramps Web -esiintymäsi tarjoamassa vuorovaikutteisessa Swagger-käyttöliittymässä osoitteessa `/api/swagger-ui`.
 
-Avaa Swagger-käyttöliittymä uudessa välilehdessä napsauttamalla **Käynnistä Swagger**. Istuntosi on tällöin jo käytettävissä.
+Avaa Swagger-käyttöliittymä uudessa välilehdessä napsauttamalla **Käynnistä Swagger**, jolloin istuntosi on jo käytettävissä.
 
 :::note
-Istuntotunnus on lyhytkestoinen. Kopioi se juuri ennen sen käyttöä Swaggerissa, sillä se saattaa vanhentua.
+Istuntotunniste on lyhytkestoinen. Kopioi se juuri ennen sen käyttöä Swaggerissa, sillä se saattaa vanhentua.
 :::

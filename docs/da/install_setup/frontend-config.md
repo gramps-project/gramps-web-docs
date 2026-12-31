@@ -1,9 +1,9 @@
 ---
 title: Tilpasning af frontend
-description: Sådan ændrer du Gramps Web-frontends adfærd med indstillinger i dens config.js-fil.
+description: Sådan ændrer du Gramps Web-frontends funktionsmåde med indstillinger i dens config.js-fil.
 ---
 
-Gramps Web-frontenden er en Javascript-applikation, der distribueres som et sæt statiske HTML-, CSS- og Javascript-filer. Normalt er det ikke nødvendigt med nogen særlig konfiguration af frontenden. Du kan dog ændre noget af adfærden ved at angive de relevante indstillinger i `config.js`-filen i distributionens rodmappe.
+Gramps Web-frontenden er en Javascript-applikation, der distribueres som et sæt statiske HTML-, CSS- og Javascript-filer. Normalt er ingen særlig konfiguration nødvendig for frontenden. Du kan dog ændre visse funktioner ved at angive passende indstillinger i `config.js`-filen i distributionens rodmappe.
 
 Filen skal have følgende struktur:
 
@@ -31,23 +31,23 @@ Følgende indstillingsnøgler findes.
 Key |Type | Description 
 ----|-----|-----------
 `hideDNALink` | boolean | Hvis true, skjules DNA-linket på navigationslinjen.
-`hideRegisterLink` | boolean | Hvis true, skjules registreringslinket på login-siden. Dette bør bruges til installationer med flere træer. Det skjuler kun linket; hvis du vil deaktivere registrering, skal du angive `REGISTRATION_DISABLED` i [serverkonfigurationen](../configuration/), som siden Gramps Web API 3.26 også skjuler linket.
-`loginRedirect` | string | URL, der viderestilles til, når du ikke er logget ind og navigerer til en anden side end "login" eller "register"
+`hideRegisterLink` | boolean | Hvis true, skjules registreringslinket på login-siden. Dette bør bruges til installationer med flere træer. Det skjuler kun linket; for at deaktivere registrering skal du angive `REGISTRATION_DISABLED` i [serverkonfigurationen](../configuration/), hvilket siden Gramps Web API 3.26 også skjuler linket.
+`loginRedirect` | string | URL, der skal viderestilles til, når du ikke er logget ind og navigerer til en vilkårlig anden side end "login" eller "register"
 `mapBaseStyleLight` | string | MapLibre-stil-URL til grundkortet i lyst tema (standard: `https://tiles.openfreemap.org/styles/liberty`)
 `mapBaseStyleDark` | string | MapLibre-stil-URL til grundkortet i mørkt tema (standard: `https://tiles.openfreemap.org/styles/dark`)
 `mapOhmStyle` | string | MapLibre-stil-URL til OpenHistoricalMap-overlayet (standard: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
 `mapWikidata` | boolean | Hvis false, fjernes laget [Wikidata-bygninger](../../user-guide/map/#wikidata-buildings) fra kortet (standard: true)
 `pluginDevUrl` | string | Adresse på et plugin, der skal indlæses under [pluginudvikling](../../development/plugins/). Kun lokale adresser accepteres.
 `pluginMirrors` | array | Websteder, som plugins kan installeres fra (standard: `https://plugins.grampsweb.org`), se [nedenfor](#plugins)
-`pluginsEnabled` | boolean | Hvis true, kan træejere installere [plugins](../../administration/plugins/) (standard: false)
+`pluginsEnabled` | boolean | Hvis false, kan ingen [plugins](../../administration/plugins/) installeres eller indlæses (standard: true)
 
 ## Plugins
 
-Hvis du vil lade træejere installere [plugins](../../administration/plugins/), skal du angive `pluginsEnabled`:
+Ejere af slægtstræer kan installere [plugins](../../administration/plugins/), og hver bruger beslutter, om de skal indlæses. Hvis du vil deaktivere plugins for hele serveren, skal du angive `pluginsEnabled` til `false`:
 
 ```javascript
 window.grampsjsConfig = {
-    pluginsEnabled: true
+    pluginsEnabled: false
 }
 ```
 
@@ -55,7 +55,6 @@ Plugins installeres fra `https://plugins.grampsweb.org`. Hvis du vil bruge [et a
 
 ```javascript
 window.grampsjsConfig = {
-    pluginsEnabled: true,
     pluginMirrors: [
         {name: 'Gramps Web', url: 'https://plugins.grampsweb.org'},
         {name: 'My mirror', url: 'https://plugins.example.org'}
@@ -63,4 +62,4 @@ window.grampsjsConfig = {
 }
 ```
 
-Plugins indlæses kun, hvis Gramps Web leveres via HTTPS eller på `localhost`. Hvis din webserver sender en Content Security Policy, skal den tillade `blob:` i `script-src` samt spejlenes adresser i `connect-src`.
+Plugins indlæses kun, hvis Gramps Web leveres over HTTPS eller på `localhost`. Hvis din webserver sender en Content Security Policy, skal den tillade `blob:` i `script-src` og spejlenes adresser i `connect-src`.

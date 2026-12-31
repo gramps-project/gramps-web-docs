@@ -1,25 +1,25 @@
 ---
 title: Plugins
-description: Comment les propriétaires d’arbres généalogiques installent, mettent à jour et suppriment les plugins Gramps Web, et pourquoi chaque utilisateur doit les activer.
+description: Comment les propriétaires d’arbres installent, mettent à jour et suppriment les plugins Gramps Web, et pourquoi chaque utilisateur doit les activer.
 ---
 
-Les plugins étendent Gramps Web avec des fonctionnalités supplémentaires. La [liste des plugins](../../plugins/) présente les plugins disponibles. Les propriétaires d’arbres généalogiques les installent pour leur arbre sous **Paramètres > Plugins**.
+Les plugins ajoutent des fonctionnalités à Gramps Web. La [liste des plugins](../../plugins/) présente ceux qui sont disponibles. Les propriétaires d’arbres les installent pour leur arbre sous **Paramètres > Plugins**.
 
-:::note[Les plugins doivent être activés sur le serveur]
-Les plugins sont désactivés par défaut. Si vous ne voyez pas **Plugins** dans les paramètres, la personne qui gère votre serveur doit d’abord définir [`pluginsEnabled`](../../install_setup/frontend-config/#plugins). Gramps Web 26.12.0 ou une version ultérieure est requis.
+:::note[Si vous ne voyez pas Plugins dans les paramètres]
+La personne qui gère votre serveur a peut-être [désactivé les plugins](../../install_setup/frontend-config/#plugins). Jusqu’à Gramps Web 26.12.1, ils sont désactivés sauf si `pluginsEnabled` est défini sur `true`.
 :::
 
 ## Avant d’installer un plugin
 
-Un plugin s’exécute avec les autorisations de la personne qui l’utilise : il peut lire, modifier et supprimer tout ce qu’elle peut lire, modifier ou supprimer, y compris les données privées.
+Un plugin s’exécute avec les autorisations de la personne qui l’utilise : il peut lire, modifier et supprimer tout ce à quoi cette personne a accès, y compris les données privées.
 
-Les plugins sont des logiciels tiers, développés indépendamment de Gramps Web. Un responsable de Gramps Web examine un plugin avant sa première mise en ligne, mais pas chaque nouvelle version. Installez uniquement les plugins auxquels vous faites confiance ; leur code source est accessible depuis la liste.
+Les plugins sont des logiciels tiers, développés indépendamment de Gramps Web. Un responsable de Gramps Web examine un plugin avant sa première inscription dans la liste, mais pas chaque nouvelle version. Installez uniquement les plugins auxquels vous faites confiance ; leur code source est accessible depuis la liste.
 
 ## Chaque utilisateur active les plugins
 
-L’installation d’un plugin le rend disponible pour tous les utilisateurs de l’arbre, mais il ne s’exécute que pour les utilisateurs qui l’acceptent. Vous l’acceptez en l’installant ; tous les autres doivent activer **Charger** sous **Paramètres > Plugins**.
+L’installation d’un plugin le rend disponible pour tout le monde dans l’arbre, mais il ne s’exécute que pour les utilisateurs qui l’acceptent. Vous l’acceptez en l’installant ; les autres doivent activer **Charger** sous **Paramètres > Plugins**.
 
-Ce choix s’applique à un seul navigateur ; il doit donc être effectué à nouveau sur un autre appareil. Il s’applique également à une seule version : après une mise à jour qui modifie le code du plugin, les utilisateurs doivent à nouveau activer **Charger**.
+Ce choix s’applique à un seul navigateur ; vous devez donc le refaire sur un autre appareil. Il s’applique également à une seule version : après une mise à jour qui modifie le code du plugin, les utilisateurs doivent à nouveau activer **Charger**.
 
 Pour ajouter les pages d’un plugin au menu principal pour tout le monde, activez **Afficher dans le menu**. Les utilisateurs qui ne chargent pas le plugin ne les voient pas.
 
@@ -31,6 +31,6 @@ Si une version s’avère dangereuse, les responsables peuvent la retirer. Gramp
 
 ## Si un plugin ne se charge pas
 
-- **Gramps Web n’est pas fourni via HTTPS.** Les navigateurs fournissent la fonction qui vérifie le code d’un plugin uniquement sur les pages HTTPS et sur `localhost` ; les plugins ne se chargent donc pas à une adresse telle que `http://192.168.1.10:5055`. Consultez [Docker avec Let's Encrypt](../../install_setup/lets_encrypt/) pour découvrir une méthode de configuration de HTTPS.
-- **Vous êtes connecté en tant qu’administrateur.** Les plugins ne s’exécutent jamais avec le rôle Admin, qui donne accès à tous les arbres du serveur. Les administrateurs peuvent les installer, mais doivent utiliser un compte doté du rôle Owner ou d’un rôle inférieur pour s’en servir.
-- **Le serveur envoie une Content Security Policy.** Il doit [autoriser les plugins](../../install_setup/frontend-config/#plugins).
+- **Gramps Web n’est pas servi via HTTPS.** Les navigateurs fournissent uniquement la fonction qui vérifie le code d’un plugin sur les pages HTTPS et sur `localhost` ; les plugins ne se chargent donc pas à une adresse telle que `http://192.168.1.10:5055`. Consultez [Docker avec Let's Encrypt](../../install_setup/lets_encrypt/) pour découvrir une manière de configurer HTTPS.
+- **Vous êtes connecté en tant qu’administrateur.** Les plugins ne s’exécutent jamais avec le rôle Admin, qui donne accès à tous les arbres du serveur. Les administrateurs peuvent les installer, mais ils doivent utiliser un compte doté du rôle Owner ou d’un rôle inférieur pour les utiliser.
+- **Le serveur envoie une politique de sécurité du contenu.** Il doit [autoriser les plugins](../../install_setup/frontend-config/#plugins).

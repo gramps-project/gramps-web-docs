@@ -1,9 +1,9 @@
 ---
 title: Benutzereinstellungen
-description: So änderst du dein eigenes Konto, Passwort, deine Anmeldemethoden, Sprache, Darstellung und Familienstammbaum-Einstellungen in Gramps Web und erhältst ein API-Token.
+description: So änderst du dein eigenes Konto, Passwort, deine Anmeldemethoden, Sprache, dein Design und deine Familienstammbaum-Einstellungen in Gramps Web und erhältst ein API-Token.
 ---
 
-Die Benutzereinstellungen sind über das Benutzersymbol in der oberen App-Leiste und anschließend über **Benutzereinstellungen** erreichbar. Die Seite ist in auf- und zuklappbare Abschnitte gegliedert. Änderungen werden sofort wirksam, sofern nicht anders angegeben.
+Die Benutzereinstellungen sind über das Benutzersymbol in der oberen App-Leiste und anschließend über **Benutzereinstellungen** erreichbar. Die Seite ist in aus- und einklappbare Abschnitte gegliedert. Änderungen werden sofort wirksam, sofern nicht anders angegeben.
 
 :::note
 Änderungen in den Benutzereinstellungen betreffen nur dein eigenes Konto. Einstellungen, die alle Benutzer des Stammbaums betreffen, werden in den [Administrationseinstellungen](../../administration/settings/) verwaltet.
@@ -11,15 +11,15 @@ Die Benutzereinstellungen sind über das Benutzersymbol in der oberen App-Leiste
 
 ## Konto
 
-Umfasst deine Profilinformationen, Anmeldedaten und Kontosicherheit.
+Enthält deine Profilinformationen, Zugangsdaten und Kontosicherheit.
 
 ### Benutzerinformationen
 
 Zeigt deinen **Benutzernamen** und deine aktuelle **Benutzerrolle** (z. B. Gast, Mitglied, Bearbeiter). Diese Angaben sind schreibgeschützt.
 
-### E-Mail-Adresse ändern
+### E-Mail ändern
 
-Gib eine neue E-Mail-Adresse ein und klicke auf **Absenden**, um die mit deinem Konto verknüpfte Adresse zu aktualisieren. Die E-Mail-Adresse wird zum Zurücksetzen des Passworts und (falls konfiguriert) für Benachrichtigungen verwendet.
+Gib eine neue E-Mail-Adresse ein und klicke auf **Absenden**, um die mit deinem Konto verknüpfte Adresse zu aktualisieren. Die E-Mail-Adresse wird für das Zurücksetzen des Passworts und (falls konfiguriert) für Benachrichtigungen verwendet.
 
 ### Passwort ändern
 
@@ -29,13 +29,17 @@ Dieser Abschnitt ist ausgeblendet, wenn der Server die Anmeldung nur über einen
 
 ### Verknüpfte Anmeldemethoden
 
-Wenn dein Server Single Sign-on anbietet (siehe [OIDC-Authentifizierung](../../install_setup/oidc/)), kannst du ein Konto eines Anbieters, z. B. Google oder den Anmeldedienst deiner Organisation, mit deinem Gramps-Web-Konto verknüpfen. Du kannst dich dann mit diesem Anbieter anmelden und gelangst zu deinem bestehenden Konto, einschließlich deiner Rolle und deiner Bearbeitungen. Dieser Abschnitt wird nur angezeigt, wenn Single Sign-on aktiviert ist und der Server das Verknüpfen unterstützt (Gramps Web API 3.24 und höher).
+Wenn dein Server Single Sign-on anbietet (siehe [OIDC-Authentifizierung](../../install_setup/oidc/)), kannst du ein Konto bei einem Anbieter, beispielsweise Google oder dem Anmeldesystem deiner Organisation, mit deinem Gramps-Web-Konto verknüpfen. Du kannst dich dann mit diesem Anbieter anmelden und gelangst in dein bestehendes Konto – mit deiner Rolle und deinen Bearbeitungen. Dieser Abschnitt wird nur angezeigt, wenn Single Sign-on aktiviert ist und der Server die Verknüpfung unterstützt (Gramps Web API 3.24 und höher).
 
-Um ein Konto zu verknüpfen, klicke auf **Verknüpfen mit** und den Namen des Anbieters, melde dich beim Anbieter an und du wirst zu deinen Einstellungen zurückgeleitet. Wenn du dich vor Kurzem nicht angemeldet hast, wirst du zuerst aufgefordert, dich erneut anzumelden.
+Um ein Konto zu verknüpfen, klicke auf **Verknüpfen mit** und den Namen des Anbieters, melde dich beim Anbieter an und du wirst zu deinen Einstellungen zurückgebracht. Wenn du dich nicht kürzlich angemeldet hast, wirst du zuerst aufgefordert, dich erneut anzumelden.
 
-Ein Anbieterkonto kann nur mit einem Gramps-Web-Konto verknüpft werden. Wenn du „Diese Anmeldung ist bereits mit einem anderen Konto verknüpft“ siehst, ist sie an anderer Stelle verknüpft, beispielsweise mit einem Konto, das erstellt wurde, als du dich zum ersten Mal mit diesem Anbieter angemeldet hast. Ein Administrator kann dieses andere Konto löschen. Danach kannst du es mit deinem Konto verknüpfen.
+Ein Anbieterkonto kann nur mit einem Gramps-Web-Konto verknüpft werden. Wenn die Meldung „Diese Anmeldung ist bereits mit einem anderen Konto verknüpft“ angezeigt wird, ist sie an anderer Stelle verknüpft, beispielsweise mit einem Konto, das bei deiner ersten Anmeldung mit diesem Anbieter erstellt wurde. Ein Administrator kann dieses andere Konto löschen. Danach kannst du es mit deinem Konto verknüpfen.
 
-Um die Verknüpfung eines Kontos aufzuheben, klicke auf **Verknüpfung aufheben**. Wenn es deine letzte verknüpfte Anmeldemethode ist, musst du zusätzlich dein Passwort eingeben, damit du dich anschließend weiterhin anmelden kannst. Wenn dein Konto über Single Sign-on erstellt wurde und du nie ein Passwort festgelegt hast, verwende **Passwort vergessen** auf der Anmeldeseite, um zuerst eines festzulegen (dafür muss der Server E-Mails versenden können). Wenn der Server die Anmeldung nur über einen Anbieter erlaubt, kann die Verknüpfung des letzten Kontos nicht aufgehoben werden.
+Um ein Konto zu entknüpfen, klicke auf **Entknüpfen**. Wenn es deine letzte verknüpfte Anmeldemethode ist, musst du außerdem dein Passwort eingeben, damit du dich anschließend weiterhin anmelden kannst. Wenn dein Konto über Single Sign-on erstellt wurde und du nie ein Passwort festgelegt hast, verwende **Passwort vergessen** auf der Anmeldeseite, um zuerst eines festzulegen (dazu muss der Server E-Mails versenden können). Wenn der Server die Anmeldung nur über einen Anbieter erlaubt, kann das letzte verknüpfte Konto nicht entknüpft werden.
+
+### Zugriffstoken
+
+Listet die Token auf, die anderen Anwendungen eingeschränkten Zugriff auf dein Konto gewähren, beispielsweise dem [Gramps-Web-Sync-Addon](../../administration/sync/) auf jedem deiner Computer. Wenn du ein Gerät verlierst oder eine Anwendung nicht mehr verwendest, klicke auf **Widerrufen**, um ihren Zugriff zu beenden.
 
 ## Darstellung
 
@@ -45,27 +49,33 @@ Steuert die auf deinem Gerät gespeicherten Anzeigeeinstellungen.
 
 Wähle die Sprache für die Gramps-Web-Oberfläche aus. Die Spracheinstellung wird im lokalen Speicher des Browsers gespeichert und gilt nur für das aktuelle Gerät.
 
-### Darstellung
+### Datumsformat
+
+Wähle aus, wie Datumsangaben angezeigt werden (Gramps Web API 3.27 oder höher). Die verfügbaren Formate hängen von der Sprache ab. Wenn du die Sprache änderst, wird das Format daher auf den Standardwert `YYYY-MM-DD` zurückgesetzt. Einige Datumsangaben, beispielsweise die von Adressen, werden immer im Standardformat angezeigt.
+
+Wie die Sprache gilt auch das Datumsformat nur für das aktuelle Gerät.
+
+### Design
 
 Wähle zwischen:
 
 - **System** – folgt der Hell-/Dunkel-Einstellung des Betriebssystems (Standard)
-- **Hell** – verwendet immer die helle Darstellung
-- **Dunkel** – verwendet immer die dunkle Darstellung
+- **Hell** – verwendet immer das helle Design
+- **Dunkel** – verwendet immer das dunkle Design
 
-Die Darstellungseinstellung wird im lokalen Speicher des Browsers gespeichert.
+Die Designeinstellung wird im lokalen Speicher des Browsers gespeichert.
 
 ### Familienstammbaum-Einstellungen
 
 #### Standardansicht des Familienstammbaums
 
-Legt fest, welcher Diagrammtyp standardmäßig geöffnet wird, wenn du zur Seite [Familienstammbaum](../tree/) navigierst. Die Optionen sind Vorfahrenbaum, Nachkommenbaum, Sanduhrdiagramm, Beziehungsdiagramm, Fächerdiagramm und Lebensspannen.
+Legt fest, welcher Diagrammtyp standardmäßig geöffnet wird, wenn du zur Seite [Familienstammbaum](../tree/) navigierst. Zur Auswahl stehen Vorfahrenbaum, Nachkommenbaum, Sanduhrdiagramm, Beziehungsdiagramm, Fächerdiagramm und Lebensspannen.
 
 Diese Einstellung wird im lokalen Speicher des Browsers gespeichert.
 
 ## Plugins
 
-Wenn der Besitzer deines Stammbaums [Plugins](../../administration/plugins/) installiert hat, werden sie unter **Einstellungen > Plugins** aufgelistet. Ein Plugin wird erst für dich ausgeführt, wenn du **Laden** aktivierst – in jedem Browser separat. Es kann dann alles sehen und ändern, was auch du sehen und ändern kannst.
+Wenn der Besitzer deines Stammbaums [Plugins](../../administration/plugins/) installiert hat, werden sie unter **Einstellungen > Plugins** aufgelistet. Ein Plugin wird erst für dich ausgeführt, wenn du **Laden** aktivierst – in jedem Browser separat. Danach kann es alles sehen und ändern, was auch du sehen und ändern kannst.
 
 ## Entwicklertools
 

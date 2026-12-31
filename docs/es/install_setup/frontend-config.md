@@ -1,6 +1,6 @@
 ---
 title: Personalización del frontend
-description: Cómo cambiar el comportamiento del frontend de Gramps Web mediante opciones en su archivo config.js.
+description: Cómo cambiar el comportamiento del frontend de Gramps Web con opciones en su archivo config.js.
 ---
 
 El frontend de Gramps Web es una aplicación Javascript que se implementa como un conjunto de archivos estáticos HTML, CSS y Javascript. Normalmente, no es necesaria ninguna configuración especial para el frontend. Sin embargo, puedes cambiar algunos comportamientos estableciendo las opciones adecuadas en el archivo `config.js` situado en la raíz de la distribución.
@@ -24,30 +24,30 @@ services:
       - ./config.js:/app/static/config.js:ro
 ```
 
-Ejecuta `docker compose up -d` para aplicar el cambio. Crea el archivo antes de hacerlo: si falta, Docker crea un directorio con ese nombre. Si editas el archivo posteriormente, ejecuta `docker compose restart grampsweb`.
+Ejecuta `docker compose up -d` para aplicar el cambio. Crea el archivo antes de hacerlo: si falta, Docker crea un directorio con ese nombre en su lugar. Si editas el archivo más tarde, ejecuta `docker compose restart grampsweb`.
 
 Existen las siguientes claves de opciones.
 
 Key |Type | Description 
 ----|-----|-----------
-`hideDNALink` | boolean | Si es true, oculta el enlace al ADN en la barra de navegación.
+`hideDNALink` | boolean | Si es true, oculta el enlace de ADN en la barra de navegación.
 `hideRegisterLink` | boolean | Si es true, oculta el enlace de registro en la página de inicio de sesión. Debes usarlo en implementaciones con varios árboles. Solo oculta el enlace; para impedir el registro, establece `REGISTRATION_DISABLED` en la [configuración del servidor](../configuration/), que desde Gramps Web API 3.26 también oculta el enlace.
-`loginRedirect` | string | URL a la que se redirige cuando no has iniciado sesión y navegas a cualquier página distinta de "login" o "register"
-`mapBaseStyleLight` | string | URL del estilo de MapLibre para el mapa base en el tema claro (valor predeterminado: `https://tiles.openfreemap.org/styles/liberty`)
-`mapBaseStyleDark` | string | URL del estilo de MapLibre para el mapa base en el tema oscuro (valor predeterminado: `https://tiles.openfreemap.org/styles/dark`)
-`mapOhmStyle` | string | URL del estilo de MapLibre para la superposición de OpenHistoricalMap (valor predeterminado: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
-`mapWikidata` | boolean | Si es false, elimina del mapa la capa de [edificios de Wikidata](../../user-guide/map/#wikidata-buildings) (valor predeterminado: true)
+`loginRedirect` | string | URL a la que redirigir cuando no hayas iniciado sesión y navegues a cualquier página distinta de "login" o "register"
+`mapBaseStyleLight` | string | URL del estilo de MapLibre para el mapa base en el tema claro (predeterminado: `https://tiles.openfreemap.org/styles/liberty`)
+`mapBaseStyleDark` | string | URL del estilo de MapLibre para el mapa base en el tema oscuro (predeterminado: `https://tiles.openfreemap.org/styles/dark`)
+`mapOhmStyle` | string | URL del estilo de MapLibre para la superposición de OpenHistoricalMap (predeterminado: `https://www.openhistoricalmap.org/map-styles/main/main.json`)
+`mapWikidata` | boolean | Si es false, elimina del mapa la capa de [edificios de Wikidata](../../user-guide/map/#wikidata-buildings) (predeterminado: true)
 `pluginDevUrl` | string | Dirección de un plugin que se cargará durante el [desarrollo de plugins](../../development/plugins/). Solo se aceptan direcciones locales.
-`pluginMirrors` | array | Sitios desde los que se pueden instalar plugins (valor predeterminado: `https://plugins.grampsweb.org`); consulta [más abajo](#plugins)
-`pluginsEnabled` | boolean | Si es true, los propietarios de los árboles pueden instalar [plugins](../../administration/plugins/) (valor predeterminado: false)
+`pluginMirrors` | array | Sitios desde los que se pueden instalar plugins (predeterminado: `https://plugins.grampsweb.org`); consulta [más abajo](#plugins)
+`pluginsEnabled` | boolean | Si es false, no se podrán instalar ni cargar [plugins](../../administration/plugins/) (predeterminado: true)
 
 ## Plugins
 
-Para permitir que los propietarios de los árboles instalen [plugins](../../administration/plugins/), establece `pluginsEnabled`:
+Los propietarios de árboles pueden instalar [plugins](../../administration/plugins/), y cada usuario decide si cargarlos. Para desactivar los plugins en todo el servidor, establece `pluginsEnabled` en `false`:
 
 ```javascript
 window.grampsjsConfig = {
-    pluginsEnabled: true
+    pluginsEnabled: false
 }
 ```
 
@@ -55,7 +55,6 @@ Los plugins se instalan desde `https://plugins.grampsweb.org`. Para usar [otro e
 
 ```javascript
 window.grampsjsConfig = {
-    pluginsEnabled: true,
     pluginMirrors: [
         {name: 'Gramps Web', url: 'https://plugins.grampsweb.org'},
         {name: 'My mirror', url: 'https://plugins.example.org'}
@@ -63,4 +62,4 @@ window.grampsjsConfig = {
 }
 ```
 
-Los plugins solo se cargan si Gramps Web se sirve mediante HTTPS o en `localhost`. Si tu servidor web envía una política de seguridad de contenido, debe permitir `blob:` en `script-src` y las direcciones de los espejos en `connect-src`.
+Los plugins solo se cargan si Gramps Web se sirve mediante HTTPS o en `localhost`. Si tu servidor web envía una Política de Seguridad de Contenido, debe permitir `blob:` en `script-src` y las direcciones de los espejos en `connect-src`.

@@ -1,35 +1,35 @@
 ---
 title: Kayıt
-description: Bir Gramps Web örneğinde yeni bir kullanıcı hesabının nasıl kaydedileceği ve soy ağacı sahibi tarafından nasıl etkinleştirileceği.
+description: Bir Gramps Web örneğinde yeni bir kullanıcı hesabının nasıl kaydedileceği ve ağaç sahibi tarafından nasıl etkinleştirileceği.
 ---
 
-Tek soy ağacı içeren bir kurulumda herkes bir Gramps Web örneğinde yeni bir hesap kaydedebilir, ancak giriş yapmak için kullanılabilmesi öncesinde site sahibi tarafından manuel olarak etkinleştirilmesi gerekir.
+Tek ağaçlı bir kurulumda herkes bir Gramps Web örneğinde yeni bir hesap kaydedebilir, ancak hesap oturum açmak için kullanılmadan önce site sahibi tarafından manuel olarak etkinleştirilmesi gerekir.
 
-Çoklu soy ağacı içeren bir kurulumda kullanıcıların kaydolmak için ayrıca soy ağacı kimliğine ihtiyacı vardır; pratikte bu, soy ağacı sahibi tarafından paylaşılan bir kayıt bağlantısını kullanarak kaydolabilecekleri anlamına gelir.
+Çok ağaçlı bir kurulumda kullanıcıların kaydolmak için ayrıca ağaç kimliğine ihtiyacı vardır; pratikte bu, ağaç sahibi tarafından paylaşılan bir kayıt bağlantısını kullanarak kaydolabilecekleri anlamına gelir.
 
-## 1. Kayıt formunu bulma
+## 1. Kayıt formunu bulun
 
-Gramps Web ana sayfasındaki giriş formunda genellikle "Yeni hesap kaydet" bağlantısı bulunur.
+Gramps Web ana sayfasındaki oturum açma formunda genellikle "Yeni hesap kaydet" bağlantısı bulunur.
 
-Bu bağlantı yoksa ya bu sunucuda kayıt devre dışı bırakılmıştır ya da bu, Gramps Web'in çoklu soy ağacı içeren bir kurulumudur. Her iki durumda da sizin için bir hesap oluşturabilecek veya size bir kayıt bağlantısı gönderebilecek olan soy ağacı sahibiyle iletişime geçin.
+Bu bağlantı yoksa ya bu sunucuda kayıt devre dışıdır ya da bu, Gramps Web'in çok ağaçlı bir kurulumudur. Her iki durumda da sizin için bir hesap oluşturabilecek veya size bir kayıt bağlantısı gönderebilecek olan ağaç sahibiyle iletişime geçin.
 
-Sunucu harici bir hesapla (Google, Microsoft veya kuruluşunuzun tek oturum açma sistemi gibi) oturum açmayı destekliyorsa kayıt sayfası bunları da sunar. Bunlardan birini seçtiğinizde hesabınız parola olmadan ve aşağıda açıklanan e-posta doğrulaması yapılmadan oluşturulur. Sunucu rolleri otomatik olarak atamadığı sürece hesabın yine de soy ağacı sahibi tarafından etkinleştirilmesi gerekir (4. adım).
+Sunucu harici bir hesapla (Google, Microsoft veya kuruluşunuzun tek oturum açma sistemi gibi) oturum açmayı destekliyorsa kayıt sayfası bunları da sunar. Bunlardan birini seçtiğinizde hesabınız parola olmadan ve aşağıda açıklanan e-posta doğrulaması yapılmadan oluşturulur. Sunucu rolleri otomatik olarak atamadığı sürece hesabın yine de ağaç sahibi tarafından etkinleştirilmesi gerekir (4. adım).
 
-Soy ağacı sahibi kayıt bağlantısını [Settings > Manage users](../../administration/users/#registration-link-multi-tree-setup-only) altında bulup kopyalayabilir.
+Ağaç sahibi kayıt bağlantısını [Settings > Manage users](../../administration/users/#let-people-register-themselves) bölümünde bulup kopyalayabilir.
 
-## 2. Kayıt formunu gönderme
+## 2. Kayıt formunu gönderin
 
-Kayıt formunda dört zorunlu alan bulunur: kullanıcı adı, parola, e-posta adresi ve tam ad. Dört alanın tamamı doldurulduğunda kayıt işlemini başlatmak için "submit" düğmesine tıklayın.
+Kayıt formunda dört zorunlu alan bulunur: kullanıcı adı, parola, e-posta adresi ve tam ad. Dört alanın tamamı doldurulduğunda kayıt işlemini başlatmak için "submit" seçeneğine tıklayın.
 
 
-## 3. E-posta adresini doğrulama
+## 3. E-posta adresini doğrulayın
 
-Form gönderildikten sonra, sağlanan e-posta adresine bir e-posta doğrulama bağlantısı içeren otomatik bir e-posta gönderilir. Bu bağlantıya tıklamak bir doğrulama sayfası açar.
+Form gönderildikten sonra, sağlanan e-posta adresine bir e-posta doğrulama bağlantısı içeren otomatik bir e-posta gönderilir. Bu bağlantıya tıkladığınızda bir doğrulama sayfası açılır.
 
 Doğrulama e-postası ulaşmazsa (ve Spam klasörünüzü kontrol ettiyseniz), Gramps Web sunucu yöneticisi e-postayı doğru şekilde yapılandırmamış olabilir.
 
-## 4. Hesabı etkinleştirme
+## 4. Hesabı etkinleştirin
 
-E-posta adresi doğrulandıktan sonra soy ağacı sahibi bir e-posta bildirimi alır ve **Settings > Manage users** altında, **Pending accounts** bölümünde listelenen yeni kullanıcı hesabını, kullanıcı rolünü "disabled" rolünden [diğer rollerden](../../install_setup/users/) herhangi biriyle değiştirerek etkinleştirebilir.
+E-posta adresi doğrulandıktan sonra ağaç sahibi bir e-posta bildirimi alır ve yeni kullanıcı hesabını **Settings > Manage users** altında etkinleştirebilir. Hesap burada **Pending accounts** bölümünde listelenir; kullanıcı rolü "disabled" durumundan [diğer rollerden](../../install_setup/users/) herhangi biriyle değiştirilmelidir.
 
-Yeni kullanıcının hesabının etkinleştirildiğine dair otomatik bir bildirim almayacağını unutmayın; bu nedenle yöneticinin kendisini kişisel olarak bilgilendirmesi tavsiye edilir.
+Yeni kullanıcının hesabının etkinleştirildiğine dair otomatik bir bildirim *almayacağını* unutmayın; bu nedenle yöneticinin kullanıcıyı kişisel olarak bilgilendirmesi tavsiye edilir.
