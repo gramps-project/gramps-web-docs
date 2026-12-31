@@ -57,7 +57,7 @@ Once a proposal has been applied, older proposals in the same conversation can n
 
 ## Tips for asking questions
 
-- **Name the people.** The assistant doesn't know who you are or who your home person is, so instead of "my grandmother", ask about "the grandmother of Anna Smith (born 1950)". You can also use Gramps IDs, e.g. "the children of I0042".
+- **Name the people.** You can ask about "my grandmother" if the tree owner has [linked your account to a person](https://www.grampsweb.org/administration/users/#edit-a-user) in the tree (Gramps Web API 3.27 or later). Otherwise, the assistant doesn't know who you are, even if you have chosen a Home Person, so ask about "the grandmother of Anna Smith (born 1950)". You can also use Gramps IDs, e.g. "the children of I0042".
 - **Be specific** when names are common: "When did the John Smith born in 1850 in Boston marry?" is better than "When did John Smith marry?"
 - **Use your language.** You can ask in your own language and receive answers in the same language.
 - **Ask again differently** if an answer looks incomplete – for example by naming the place or time period you are interested in.

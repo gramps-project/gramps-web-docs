@@ -39,7 +39,7 @@ The web API **must** be served to the public internet over HTTPS. There are seve
 - Using docker hosting that includes SSL/TLS automatically
 - Using an Nginx Reverse Proxy with a Let's Encrypt certificate
 
-See [Docker with Let's Encrypt](https://www.grampsweb.org/install_setup/lets_encrypt/) for how to set up the former.
+See [Docker with Let's Encrypt](https://www.grampsweb.org/install_setup/lets_encrypt/) for how to set up the latter.
 
 If you plan to use Gramps Web only on your local network, you can skip this step.
 

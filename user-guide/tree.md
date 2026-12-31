@@ -87,8 +87,8 @@ Chart preference settings are stored in the browser's local storage, so they per
 
 ## Default chart type
 
-The chart type shown when you first open the Family Tree page can be configured in [User Settings](https://www.grampsweb.org/user-guide/settings/). Your chosen default applies on all your devices.
+The chart type shown when you first open the Family Tree page can be configured in [User Settings](https://www.grampsweb.org/user-guide/settings/). It is stored in your browser, so you have to choose it again on other devices.
 
 ## Editing the tree
 
-Users with the Editor role or above can add and link people directly from the Ancestor Tree. See [Editing the family tree](https://www.grampsweb.org/user-guide/tree-edit/) for details.
+Users with the Editor role or above can add and link people directly in the Ancestor Tree, Descendant Tree, Hourglass Graph and Relationship Graph. See [Editing the family tree](https://www.grampsweb.org/user-guide/tree-edit/) for details.
