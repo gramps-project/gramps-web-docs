@@ -14,7 +14,7 @@ This post covers the changes in Gramps Web 26.12.0 and Gramps Web API 3.27.
 When a relative is ready to look at your tree, having to register and then wait for approval can be enough to put them off.
 The request for e-mail invitations described the repeated back-and-forth needed just to get someone signed in.
 
-You can now create their account, choose their role, and send a [welcome e-mail](../../../../../administration/users/#add-a-user-manually) from the same dialog.
+You can now create their account, choose their role, and send a [welcome e-mail](../../../../../administration/users/#invite-users) from the same dialog.
 They follow the link, choose a password, and can sign in whenever it suits them, with access already approved.
 You don't need to send a temporary password or explain how to use “Forgot password”.
 

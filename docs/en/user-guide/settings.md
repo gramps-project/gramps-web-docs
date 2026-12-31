@@ -37,6 +37,10 @@ A provider account can only be linked to one Gramps Web account. If you see "Thi
 
 To unlink an account, click **Unlink**. If it is your last linked sign-in method, you also need to enter your password, so that you can still sign in afterwards. If your account was created through single sign-on and you never set a password, use **Forgot password** on the login page to set one first (this needs the server to send e-mails). If the server only allows signing in through a provider, the last linked account can't be unlinked.
 
+### Access tokens
+
+Lists the tokens that give other applications limited access to your account, for example the [Gramps Web Sync addon](../../administration/sync/) on each of your computers. If you lose a device or no longer use an application, click **Revoke** to end its access.
+
 ## Appearance
 
 Controls display preferences saved on your device.
@@ -44,6 +48,12 @@ Controls display preferences saved on your device.
 ### Language
 
 Select the language for the Gramps Web interface. The language setting is stored in the browser's local storage and applies only to the current device.
+
+### Date format
+
+Choose how dates are displayed (Gramps Web API 3.27 or later). The available formats depend on the language, so changing the language resets the format to the default, `YYYY-MM-DD`. A few dates, such as those of addresses, are always shown in the default format.
+
+Like the language, the date format only applies to the current device.
 
 ### Theme
 
